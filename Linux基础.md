@@ -41,3 +41,6 @@ GRUB boot loader 安装到了/dev/sda中
 
 软件包定制 1.Development Tools 
 
+6个字符界面，1个图形界面  
+ctrl+alt+F1/F2/F3... 图形到字符界面  
+字符到图形 alt+Fn  
