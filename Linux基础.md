@@ -1,0 +1,43 @@
+#Linux基础#
+
+##分区##
+
+/dev/cdrom 光驱  
+/dev/sda scsi硬盘  
+
+**例子**
+
+1. /dev/sda1 第一块scsi硬盘的第一个分区  
+2. /dev/sdb2 第二块scsi硬盘的第二个分区
+3. /dev/sda7 第一块scsi硬盘的第三个逻辑分区
+4. /dev/sdb4 第二块scsi硬盘的第四个主分区或扩展分区
+
+>sd后的英文意义为：第几块硬盘；分区规则:1~3为主分区，4为扩展分区，5之后为逻辑分区,逻辑分区在扩展分区里  
+
+CentOS  
+
+计算机通讯的前提：同一网段  
+虚拟机在本机上建立虚拟网卡  
+Vmnet1 Host-only  
+Vmnet8 NAT  
+
+---
+
+##安装##
+
+1. 默认流
+2. 自定义（create custom layout）
+
+swap分区，内存不够，硬盘预留的空间充当内存使用,即虚拟内存  
+根分区/ ext3  
+boot分区 启动文件  
+LVM 逻辑卷  
+
+GRUB boot loader 安装到了/dev/sda中  
+
+**桌面程序**
+
+1. Gnome
+
+软件包定制 1.Development Tools 
+
