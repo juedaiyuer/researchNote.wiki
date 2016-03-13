@@ -56,11 +56,21 @@ more:结果一页一页的查看
 cd - :切换最近使用的两次目录,相当于CS游戏里面的换武器操作...    
 ctrl+c:强制中断  
 jobs:查看后台  
-
+service:统一管理的一种服务管理器 /etc/rc.d/init.d 目录下的服务   
 
 ##系统启动流程##
 
+1. bios找到磁盘上的mbr主引导扇区(512个字节)
+2. 通过grub界面选择相应的启动内核
+3. 读取kernel内核文件-/boot/vmlinuz-*
+4. 读取init的镜像文件-/boot/initrd-*(系统启动镜像文件)
+5. init读取 /etc/inittab
+6. 读取启动级别(id:3:initdefault)
+7. 读取/etc/rc.d/rc.sysinit,完成时钟设置,主机名的设置,分区表的挂载(/etc/fstab)...
+8. 读取/etc/rc.d/rc脚本,通过该脚本吸收的级别,然后启动/etc/rc.d/rc3.d下所有以s开头的服务,不启动该目录下以K开头的服务
+9. 进入登录界面
 
+>chkconfig --level 3 服务名 on ;手动修改开机启动的程序./etc/rc.d/rc(level_number).d
 
   
   
