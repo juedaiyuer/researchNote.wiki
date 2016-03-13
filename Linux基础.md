@@ -1,5 +1,7 @@
 #Linux基础#
 
+[Linux服务器基础](http://study.163.com/course/courseMain.htm?courseId=788001)
+
 ##分区##
 
 /dev/cdrom 光驱  
@@ -41,6 +43,26 @@ GRUB boot loader 安装到了/dev/sda中
 
 软件包定制 1.Development Tools 
 
-6个字符界面，1个图形界面  
+6个字符界面，1个图形界面    
 ctrl+alt+F1/F2/F3... 图形到字符界面  
 字符到图形 alt+Fn  
+  
+##常用命令##
+
+/etc/passwd 保存账户的文件,只不过密码信息用x所替代  
+命令:写好的程序放置在 /bin ,一个可执行程序  
+
+more:结果一页一页的查看  
+cd - :切换最近使用的两次目录,相当于CS游戏里面的换武器操作...    
+ctrl+c:强制中断  
+jobs:查看后台  
+
+
+##系统启动流程##
+
+
+
+  
+  
+
+
