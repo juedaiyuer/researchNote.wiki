@@ -37,10 +37,20 @@
 >l 查看linux支持的文件系统
 >n 增加新的分区 
 
+*操作步骤*
 
+1. fdisk /dev/sdb
+2. n 建立新分区
+3. p 建立主分区
+4. +3072M空间（分3G空间） 
 
+*分区格式化*
 
+    mkfs.ext3 /dev/sdb1 
 
+*挂载*
+
+    mount /dev/sdb1 /mnt 
 
 ---
 
@@ -122,6 +132,16 @@ init 0|3|5|6
 >chkconfig --level 3 服务名 on ;手动修改开机启动的程序./etc/rc.d/rc(level_number).d
 
   
-  
+##软件包管理##
+
+###rpm包####
+
+使用命令：yum  
+
+1. 准备yum源
+2. 修改yum配置文件
+
+
+   
 
 
