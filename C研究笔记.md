@@ -106,6 +106,63 @@ PB,EB
     char *str = "hello"; //常量 ,保存在代码段 ,加载到内存后,不可以进行操作 
   
 
+##预处理##
+
+- gcc -E 命令 (.c->.i)
+- 跳转代码尾部 :$ (vim)
+- 展开头文件,宏替换
+
+**宏**
+
+    #define r 10
+
+- 宏替换,单纯指字符串的替换  
+- 宏通常用于常量,数组buffer
+
+**宏函数**
+
+    #define N(n) n*10 
+
+- 宏可以传递参数  
+
+**typedef**
+
+- 通俗解释:起别名  
+- typedef int tni ;
+- type int *p q ; q my = null; (int* 的别名为q) 
+- typedef预处理之后,有别于宏替换,它不做任何替换
+
+*举例*
+
+size_t 相当于 typedef unsigned long size_t  
+
+*作用域*
+
+- typedef 如何在函数体内,仅在该函数体内有效
+- 宏是全局有效  
+
+##结构体##
+
+![结构体](https://github.com/juedaiyuer/my_images/blob/master/2016-03-14%20struct_c.png)
+
+- 模型有着太多的参数,数组实现比较困难,因为数组只能保存同一类型的数据,这个时候就需要结构体的出现  
+
+    struct weapon{
+      char name[20];
+      int atk;
+      int price;
+    };
+
+    struct weapon w1;
+
+---
+
+
+
+    
+  
+
+
   
   
 
