@@ -71,6 +71,8 @@
 2^40=T  
 PB,EB  
 
+**64Linux内存分配**
+
 ![内存](https://github.com/juedaiyuer/my_images/blob/master/mm.png)
 
 - 绿色区域为自由可分配内存
@@ -88,9 +90,22 @@ PB,EB
 
 **数组申明的内存排列**
 
-- x (gdb) 
+- x (gdb) examime命令:查看内存地址中的值  
+
+**指针运算**
+
+- 指针偏移运算,效果很好  
+- pointer+3 ; pointer[3] 
+
+**字符数组**
+
+- C语言中字符数组以\0结尾  
+- 一个字符一个字节  
+
+    char str[] ="hello"; //变量初始化 ,保存在数据段,加载到内存后,在栈空间内可以进行更改操作
+    char *str = "hello"; //常量 ,保存在代码段 ,加载到内存后,不可以进行操作 
   
-  
+
   
   
 
