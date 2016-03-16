@@ -115,7 +115,22 @@
 
 ##析构函数##
   
-    ~类名()
+    ~类名(){}
+
+
+**对象数组**
+
+    Coordinage coor[3] //栈实例化对象数组
+    coor[0].m_iX  //访问成员
+
+    Coordinate *p = new Coordinate[3];  //堆实例化对象数组
+    p[0].m_iX  // p->m_iX 
+
+    p++;
+
+    P->m_iX;   // 第二个单元
+    
+
 
 
 
