@@ -188,12 +188,62 @@
 
 ##对象指针##
 
+**单一对象**
 
 	Coordinate *p = new Coordinate;
 
     p->member;
     (*p).member; //这个最是让自己匪夷所思的,p指向了Obj,*p的意思就是读取了Obj
 
+
+---
+
+**对象数组指针**
+
+	#include <iostream>
+	using namespace std;
+	class Coordinate
+	{
+	    
+	public:
+		Coordinate()
+		{
+		}
+		// 打印坐标的函数
+		void printInfo()  
+		{
+		    cout<<"("<<m_iX<<","<<m_iY<<")"<<endl;
+		}
+	public:
+		int m_iX;
+		int m_iY;
+	};
+	int main(void)
+	{
+		//定义对象数组
+	    Coordinate *coorArr = new Coordinate[2];
+	    coorArr[0].m_iX = 1;
+	    coorArr[0].m_iY = 2;
+	    coorArr[1].m_iX = 3;
+	    coorArr[1].m_iY = 4;
+
+
+		//遍历数组，打印对象信息
+		for(int i = 0; i < 2; i++)
+		{
+			coorArr[i].printInfo();
+		}	
+		return 0;
+	}
+
+
+- 指针访问对象数组成员:指针名[偏移量].成员
+
+*测试*
+1. &coorArr[0] 打印出来的结果是地址,coorArr[0]是一个数值嘛?
+2. 测试结果,error,姑且就把它当作对象看待
+
+---
 
 ##对象成员指针##
 
@@ -385,6 +435,11 @@ const修饰的是p, 指针为常量
 
 - getX, getY为普通成员函数,有着读写权限.
 
+
+
+##继承##
+
+![公有继承](https://github.com/juedaiyuer/my_images/blob/master/public.png)
 
 
 	
