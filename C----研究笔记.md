@@ -172,16 +172,226 @@
 
 ---
 
-'
-    Test(const Test& arr){
 
-      m_pArr = new int[m_iCount];
-      for(int i=0;i<m_iCount;i++)
-      {
-        m_pArr[i] = arr.m_pArr[i];
-      }
+	Test(const Test& arr){
+
+		m_pArr = new int[m_iCount];
+        for(int i=0;i<m_iCount;i++)
+        {
+          m_pArr[i] = arr.m_pArr[i];
+        }
+
+	}
+
+---
+
+
+##对象指针##
+
+
+	Coordinate *p = new Coordinate;
+
+    p->member;
+    (*p).member; //这个最是让自己匪夷所思的,p指向了Obj,*p的意思就是读取了Obj
+
+
+##对象成员指针##
+
+	class Line
+	{
+	public:
+		Line();
+		~Line();
+	private:
+		Coordinate *m_pCoorA;
+		Coordinate *m_pCoorB;
+	}
+
+    Line::Line()
+	{
+		m_pCoorA = new Coordinate(1,3);
+		m_pCoorB = new Coordinate(5,6);
+
+	}
+
+	Line::~Line()
+	{
+		delete m_pCoorA;
+		delete m_pCoorB;
+	}
+
+
+
+![对象成员指针](https://github.com/juedaiyuer/my_images/blob/master/Point.png)
+
+
+
+##this指针##
+
+
+- 解决参数与数据成员同名  
+- this指针在参数列表中的位置  
+
+    return (*this) //返回一个对象
+
+- 返回引用对象,比如第一次操作改变了成员变量,第二次操作 返回对象.成员变量,变量会发生改变
+- 如果直接返回一个对象,第二次操作不会改变变量
+
+
+**this指针的特殊用法**
+
+---
+
+    #include<iostream>
+    using namespace std;
+
+    class Array
+    {
+        public:
+        Array(int len):m_len(len)
+        {
+            cout<<"构造函数"<<endl;
+        }
+
+        void set(int len)
+        {
+            m_len = len;
+        }
+
+        int get()
+        {
+            return m_len;
+        }
+
+        Array printinfo()
+        {
+            cout<<"m_len= "<<m_len<<endl;
+            return (*this);
+        }
+
+        private:
+        int m_len;
+    };
+
+
+	
+
+---
+
+
+*测试程序1*
+
+	int main()
+	{
+		    Array arr1(10);
+		    arr1.printinfo().set(5);
+		    cout<<arr1.get()<<endl;
+		    return 0;
+	}
+
+
+
+- 测试结果arr1的数值没有发生改变,因为返回的另外一个对象,该对象为临时对象
+
+
+*解决方法*
+
+    Array& printinfo()
+    {
+        cout<<"m_len= "<<m_len<<endl;
+        return (*this);
     }
 
-'
+- 将返回对象修改为返回引用,指向同一个内存区域,就可以测试成功
 
+*返回对象修改为对象指针*
+
+    Array* printinfo()
+    {
+        cout<<"m_len= "<<m_len<<endl;
+        return this;
+    }
+
+	int main()
+	{
+		    Array arr1(10);
+		    arr1.printinfo()->set(5);
+		    cout<<arr1.get()<<endl;
+		    return 0;
+	}
+
+
+
+
+##const##
+
+1. const int * p = int const *p 
+
+const修饰的是(*p) , 即指针指向的数值,数值为常量
+
+2. int * const p 
+
+const修饰的是p, 指针为常量
+
+3. int x=3 const int &y = x x=0正确,y=20错误(const修饰了引用y,y为常量,不可以赋值)
+
+4. int x =3 (变量) const int x= 3 (常量) 
+
+
+- 如果成员变量前const修饰,那么构造函数在函数体内定义,这样的方法会产生error;但是倘若使用初始化列表的方法的话,程序会成功,初始化列表完成了成员变量的初始化,然后const修饰,之后成员变量为常量,不可进行赋值操作了.
+- 常对象成员,也可以用初始化列表这样的技术手段
+
+
+**常成员函数**
+
+函数 const;
+
+- 常成员函数中不能改变成员变量的数值
+
+    void change() const
+    {
+        m_iX = 10;
+    }
+
+    void change(const *this)
+    {
+        this->m_iX = 10;  //error const修饰了(*p)指向的数值,数值为常量
+    }
+
+
+    //互为重载
+    void changeX() const;
+    void changeX();
+
+  
+- 调用的时候需要前面const来区分,否则调用普通函数,而不是常成员函数
+- 常成员函数的本质是内部使用常this指针
+- 常成员函数内不能调用普通的成员函数
+
+
+**常指针与常引用**
+
+	int main(void)
+	{
+		Coordinate coor1(3,5);
+		const Coordinate &coor2 = coor1;
+		const Coordinate *pCoor3 = &coor1;
+		
+		coor1.printInfo();
+		coor2.getX();  //error getX()要求传入读写权限的参数,而coor2传入的this指针只有读权限	
+		pCoor3->getY(); //error ...同上
+       	return 0;
+	}
+
+- getX, getY为普通成员函数,有着读写权限.
+
+
+
+	
+
+
+
+
+
+    
 
