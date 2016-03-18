@@ -441,12 +441,118 @@ const修饰的是p, 指针为常量
 
 ![公有继承](https://github.com/juedaiyuer/my_images/blob/master/public.png)
 
-
+![保护继承](https://github.com/juedaiyuer/my_images/blob/master/protected.png)
 	
+![私有继承](https://github.com/juedaiyuer/my_images/blob/master/private.png)
+
+- 继承,函数体内的成员函数访问(public,private,protected),实例化对象访问(public),搞清楚这些就没有问题了
+- 隐藏,子类出现与父类同名的函数,可以通过特殊手段访问隐藏的父类成员
+- 访问时:对象名.父类名::成员 
+- 当子类函数名相同,参数不同,能否利用重载特性来调用父类和子类呢?
+- 不能,只能进行隐藏,不能利用重载特性,调用依然采用 对象名.父类名::成员 
 
 
+**is-A**
+
+*例子程序,基类Person,派生类Soldier*
+
+	int main()
+	{
+		Soldier s1;
+		Person p1 = s1;
+		Person *p2 = &s1;
+		
+		//错误代码
+		s1 = p1;
+		Soldier *s2 = &p1;
+		return 0;
+	}
+
+- 子类可以赋值给父类
+- 基类的指针,引用可以接收子类对象
+
+	void fun1(Person *p){}
+	void fun2(Person &p){}
+
+	int main()
+	{
+		
+		Person p1;
+		Soldier s1;
+		
+		fun1(&p1);
+		fun1(&s1);
+
+		fun2(p1);
+		fun2(s1);
+	}
 
 
+- 内存解释,子类数据丢失(父类 = 子类)
+- 父类指针,只能指向自己的那部分,子类独有的部分不能指向
 
+	Person *p = new Soldier;
+
+- 当父类指针指向堆中子类对象,构造函数调用顺序,父类->子类 析构函数只执行父类析构,内存泄漏.采用需析构函数的技术手段
+
+**虚析构函数**
     
+	virtual ~Person(); //父类析构,可以继承到子类
+
+- delete指针可以释放掉内存
+- 析构函数执行顺序:1.子类 2.父类
+
+
+临时对象的销毁机制,影响了程序的效率;所以传递对象参数的时候一般选择引用传递,指针传递
+
+	test(Person &p){}
+	test(Person *p){}
+
+
+*多重继承*
+
+  A->B->C
+
+
+*多继承*
+
+  子类对象有多个父类
+
+  public:A,public:C...
+
+*虚继承*
+
+![菱形继承](https://github.com/juedaiyuer/my_images/blob/master/diamond.png)
+
+- 解决继承手法带来的数据冗余问题
+- 重定义问题的解决方式
+- 菱形继承问题当中,重定义经常遇到,使用宏定义
+
+#ifdef 头文件
+#define 头文件
+.
+.
+.
+#endif
+
+*虚继承的自我理解*
+
+A : a()
+B : public A {a()}
+C : public A {a()}	
+D : public B,public C
+
+- D的实例化对象,想要用到a(),但是B,C两个类都有a()方法,于是矛盾产生了.
+- 当然页可以采用 B::a() ,C::a()这样的方式进行调用 
+
+
+##多态##
+
+
+
+
+
+
+
+
 
