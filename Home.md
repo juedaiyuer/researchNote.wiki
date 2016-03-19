@@ -1,5 +1,17 @@
 Welcome to the C_Research_note wiki!
 
+#基础项#
+
+
+1. [计算机体系结构](https://github.com/juedaiyuer/C_Research_note/wiki/computer-system-architecture)
+2. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Base-Research)
+ 
+
+#语言项#
+
+1. [C笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
+2. [C++笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
+
 
 #项目#
 
