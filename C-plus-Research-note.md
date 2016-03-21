@@ -650,6 +650,87 @@ static
 - 给原有的运算符赋予新的功能,本质:函数的重载
 - 关键字:operator
 
+*一元运算符*
+
+成员函数的重载
+
+    Coordinate & operator-()
+    {
+        this->m_iX = -m_iX;
+        this->m_iY = -m_iY;
+        return *this;
+    }
+
+    -coor1; // coor1.operator-();
+
+友元函数的重载
+
+>貌似是友元函数参数里面没有默认的this指针要传递,所有用到了引用传递参数
+
+    friend Coordinate& operator(Coordinate& e)
+    {
+        e.m_iX = -e.m_iX;
+        e.m_iY = -e.m_iY;
+        return e;
+    }
+
+*前置++定义*
+
+
+    Coordinate & operator++()
+    {
+        m_iX++;
+        m_iY++;
+        return *this;
+    }
+
+
+*后置++定义*
+
+    Coordinate  operator++(int)  //采用标志位的方式
+    {
+        Coordinate old(*this);
+        this->m_iX++;
+        this->m_iY++;
+        return old;
+    }
+
+*二元运算符*
+
+    Coordinate operator + (const Coordinate &coor)
+    {
+        Coordinate temp;
+        temp.m_iX = this->m_iX + coor.m_iX;
+        temp.m_iY= this->m_iY + coor.m_iY;
+        return temp;
+    }
+
+    coor3 = coor1 + coor2; //coor1.operator+(coor2)
+
+
+友元函数的重载
+
+    friend Coordinate operator + (const Coordinate& coor1,const Coordinate& coor2)
+    {...}
+
+    coor3 = coor1 + coor2; // operator+(coor1,coor2)
+
+
+*<<运算符*
+
+    class Coordinate
+    {
+        friend ostream& operator<<(ostream &out,const Coordinate &coor)
+        {
+            out<<coor.m_iX<<","<<coor.m_iY;
+            return out;
+        }
+    }
+
+- 输出运算符仅能使用友元函数重载
+
+
+
 
 
 
