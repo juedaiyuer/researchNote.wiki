@@ -718,6 +718,8 @@ static
 
 *<<运算符*
 
+    #include<ostream>
+
     class Coordinate
     {
         friend ostream& operator<<(ostream &out,const Coordinate &coor)
@@ -727,14 +729,93 @@ static
         }
     }
 
+    cout << 对象名
+
 - 输出运算符仅能使用友元函数重载
 
+[]索引运算符仅能使用成员函数重载
 
 
+**模板**
+
+- 比较两个数字的大小,逻辑相同,仅是数据类型不一样
+- 模板技术将类型作为参数
+- 关键字:template typename class
 
 
+    template<class T>
+    T max(T a,T b)
+    {
+        return (a>b)?a:b;
+    }
+
+    int ival = max(100,99); //不指定类型,编译器自行判断
+    char cval = max<char>('A','B');
 
  
+*变量作为模板参数*
+
+    template <int size>
+    void display()
+    {
+        cout<<size<<endl;
+    }
+
+    display<10>();
+
+*多参数函数模板*
+
+    template <typename T,typename C>
+
+
+    template <typename T,int size>
+    void display(T a)
+    {
+        for(int i=0;i<size;i++)
+        cout<<a<<endl;
+    }
+
+    display<int,5>(15);
+    
+
+**类模板**
+
+- 模板代码不能分离编译,h文件与c文件的分离
+- 类外定义
+
+    template<...>
+    返回数据类型 类名<...>::成员函数
+
+
+**标准函数库**
+
+- 使用STL的时候,不要忘记相应的include哦...
+- 迭代器相对应的是begin(),end();数据成员相对应的是front(),
+- vector 
+- list[i] 无法使用,需要使用迭代器遍历
+- map 没有push_back方法,方法为insert
+
+    map<int,string> m;
+    pair<int,string> p1(3,"rose");
+    m.insert(p1);
+
+    cout<<m[3]<<endl; //通过索引来访问数据
+
+
+
+*普通方式*
+
+    for(int k = 0;k<vec.size();k++)
+    {
+        cout<<vec[k]<<endl;
+    }
+
+*迭代器方式*
+
+    vector<string>::iterator citer = vec.begin();
+    for(;citer!=vec.end();citer++)
+        cout<<*citer<<endl;
+
 
 
 
