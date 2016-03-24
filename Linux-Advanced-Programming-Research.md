@@ -1,12 +1,5 @@
 #Linux高级程序设计#
 
-1. [Linux高级程序设计](http://study.163.com/course/courseMain.htm?courseId=490007)
-
-**课程讲师的网页地址**
-
-[守望者](http://watchmen.cn/portal.php)
-
----
 
 工具:sourceinsight
 
@@ -143,6 +136,45 @@ ps -aux | grep file(可执行文件名)
 **进程执行时,如何申请内存空间,申请哪些空间**
 
 
+##Posix磁盘文件内容管理##
+
+- 磁盘文件需要经过系统调用,一个程序(进程)与要操作的文件建立联系
+- 操作磁盘文件,要用到内存做到桥梁作用,系统调用磁盘文件,返回一个文件描述符
+- Linux操作系统提供了open系统调用,任何的进程访问一个文件,需要使用open,返回一个文件描述符
+
+1. 用户程序从用户空间向内核空间提交打开文件申请
+2. 操作系统会在内核中检查请求的合法性,在内核中申请这个打开文件的信息(读写位置,在磁盘中的位置...用struct files来存储).并且添加到当前进程的PCB块中的打开文件列表数组中,对应的这个数组下标即文件描述符
+3. 文件描述符返回用户空间,用户空间进行操作
+
+进程控制块-打开文件列表-文件表项(struct file)
+
+系统认为每个进程打开了三个文件  
+printf/scanf  
+文件描述符0(标准输入-键盘 STDIN_FILENO) 1(标准输出-显示器 STDOUT_FILENO) 2(标准错误输出-显示器 STDERR_FILENO)
+
+- IO系统调用函数
+
+1. 建立与断开联系 open/close
+
+*open*
+
+	int open(const char *pathname, int flags);
+    int open(const char *pathname, int flags, mode_t mode);
+    int creat(const char *pathname, mode_t mode);
+
+flag:  
+只读 O_READONLY  
+只写 O_WRITEONLY  
+读写 O_RDWR  
+追加 O_APPEND  
+
+mode  
+创建新文件的权限  
+新创建一个文件的真正权限: mode & ~umask  
+
+打开文件成功,返回一个新的文件描述符  
+
+系统调用函数 time:12:00 (...)程序
 
 
 
@@ -152,6 +184,22 @@ ps -aux | grep file(可执行文件名)
 
 
 
+  读写文件内容 read/write
+  文件位置的修改 lseek
+
+
+
+---
+
+source:
+
+1. [Linux高级程序设计](http://study.163.com/course/courseMain.htm?courseId=490007)
+
+**课程讲师的网页地址**
+
+[守望者](http://watchmen.cn/portal.php)
+
+Linux高级程序设计(evernote)
 
 
 
