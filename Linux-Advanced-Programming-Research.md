@@ -141,6 +141,8 @@ ps -aux | grep file(可执行文件名)
 - 磁盘文件需要经过系统调用,一个程序(进程)与要操作的文件建立联系
 - 操作磁盘文件,要用到内存做到桥梁作用,系统调用磁盘文件,返回一个文件描述符
 - Linux操作系统提供了open系统调用,任何的进程访问一个文件,需要使用open,返回一个文件描述符
+- 读写文件内容 read/write
+- 文件位置的修改 lseek
 
 1. 用户程序从用户空间向内核空间提交打开文件申请
 2. 操作系统会在内核中检查请求的合法性,在内核中申请这个打开文件的信息(读写位置,在磁盘中的位置...用struct files来存储).并且添加到当前进程的PCB块中的打开文件列表数组中,对应的这个数组下标即文件描述符
@@ -174,18 +176,138 @@ mode
 
 打开文件成功,返回一个新的文件描述符  
 
-系统调用函数 time:12:00 (...)程序
+	#include<fcntl.h>
+	#include<sys/types.h>
+	#include<stdio.h>
+	#include<stdlib.h>
+
+	int main(int argc,char* argv[])
+	{
+	    int fd;
+	    fd = open(argv[1],O_RDONLY|O_CREAT,0664);
+	    if(-1 == fd)
+	    {
+	            perror("open");
+	            exit(EXIT_FAILURE);
+	    }
+	    printf("fd:%d\n",fd);
+	    close(fd);
+	}
 
 
+- 测试程序,功能:打开一个文件返回ID,亦可以创建一个目录下不存在的文件 ./a.out 文件名
+
+*简单的拷贝文件实现*
 
 
+	#include<fcntl.h>
+	#include<sys/types.h>
+	#include<stdio.h>
+	#include<stdlib.h>
+
+	// cp src -> dst
+	// argv[1] src
+	// argv[2] dst
+	int main(int argc,char* argv[])
+	{
+	    if(argc !=3)
+	    {
+	            printf("please input message format as :%s src_file dst_file\n",argv[0]);
+	            exit(EXIT_FAILURE);
+	    }
+
+	    int fd_src,fd_dst;
+	    fd_src = open(argv[1],O_RDONLY);
+	    if(-1 == fd_src)
+	    {
+	            perror("open");
+	            exit(EXIT_FAILURE);
+	    }
+	    printf("fd_src:%d\n",fd_src);
+
+	    fd_dst = open(argv[2],O_WRONLY|O_CREAT,0664);
+	    if(-1 == fd_dst)
+	    {
+	            perror("open");
+	            exit(EXIT_FAILURE);
+	    }
+
+	    //内存空间,并且初始化
+	    char buf[1024];
+	    int ret = 0;
+	    memset(buf,'\0',1024);
+
+	    ret = read(fd_src,buf,1024); //src文件读入内存,返回读入的字节数
+	    write(fd_dst,buf,ret);
+
+	    close(fd_src);
+	    close(fd_dst);
+	}
+
+- 测试程序,文件大小有限制.
+- 文件大小解决办法
+
+    char buf[1024];
+    int ret = 0;
+
+    while(1)
+    {
+        memset(buf,'\0',1024);
+
+        ret = read(fd_src,buf,1024); //src文件读入内存,返回读入的字节数
+
+        if(ret == -1)
+        {
+                perror("read");
+                exit(EXIT_FAILURE);
+        }
+        else if(ret == 0)
+                break;
+        else
+                write(fd_dst,buf,ret);
+
+    }
 
 
+- 对当前文件的读写位置进行定位,可以在文件中添加空洞 lseek
+- 文件头 SEEK_SET ----当前读写位置SEEK_CUR ---- 文件尾 SEEK_END ; 偏移
+- 也可以用这个函数来实现文件大小的获取,把文件的读写位置设置为文件结束,因为这个函数返回当前读写位置距离文件头的偏移字节数
 
 
+**文件描述符操作**
 
-  读写文件内容 read/write
-  文件位置的修改 lseek
+- 复制 dup,dup2,fcntl,两个文件描述符指向同一表项
+
+	close(0)
+	dup(3)
+
+- 这个代码可以实现输入的重定向,默认从0读数据,现在0指向的表被复制为3,这样从0读实际上就是从3指向的文件读,也就实现了输入的重定向
+
+	dup(3,0) // 等效于 close(0) dup(3)
+
+*锁定*
+
+- 并发的环境,除了使用并发的工具来保护共享文件外,也可以使用文件锁,flock
+
+1. LOCK_SH 共享锁
+2. LOCK_EX exclusive lock 排它锁
+3. LOCK_UN
+4. LOCK_NB 非阻塞式申请
+
+如果锁定某一部分,可以使用fcntl函数  
+
+*属性控制,权限状态,拥有者等*
+
+- fcntl 当前的读写状态,当前文件描述符所在的进程等系列信息
+
+*提高效率,同步磁盘*
+
+- mmap函数打开虚拟地址空间,以后操作类似于操作这个文件
+
+
+**文件流与目录流管理**
+
+- ANSI
 
 
 
@@ -199,7 +321,8 @@ source:
 
 [守望者](http://watchmen.cn/portal.php)
 
-Linux高级程序设计(evernote)
+pos:
+title:Linux高级程序设计(evernote)
 
 
 
