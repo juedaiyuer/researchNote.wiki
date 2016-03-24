@@ -19,3 +19,9 @@ Welcome to the C_Research_note wiki!
 1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_note)
 
 
+#图像处理#
+
+1. opencv
+2. halcon
+3. clmage
+4. Matlab图像处理库
