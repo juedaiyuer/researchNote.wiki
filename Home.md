@@ -20,7 +20,7 @@ Welcome to the C_Research_note wiki!
 
 #项目#
 
-1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_note)
+1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_home_page)
 
 
 #图像处理#
@@ -32,4 +32,8 @@ Welcome to the C_Research_note wiki!
 
 #VR#
 
-1. Oculus
+1. [Oculus](https://www.oculus.com/en-us/)
+
+#算法#
+
+>虐千万遍仍待为初恋,敲门砖级别.
