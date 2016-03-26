@@ -20,7 +20,7 @@ Welcome to the C_Research_note wiki!
 
 #项目#
 
-1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_note)
+1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_home_page)
 
 
 #图像处理#
