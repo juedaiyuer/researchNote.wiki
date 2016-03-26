@@ -32,4 +32,8 @@ Welcome to the C_Research_note wiki!
 
 #VR#
 
-1. Oculus
+1. [Oculus](https://www.oculus.com/en-us/)
+
+#算法#
+
+>虐千万遍仍待为初恋,敲门砖级别.
