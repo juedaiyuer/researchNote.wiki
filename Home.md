@@ -1,5 +1,9 @@
 Welcome to the C_Research_note wiki!
 
+#个人资源#
+
+[个人资源集合](https://github.com/juedaiyuer/codeworkplace)
+
 #基础项#
 
 
