@@ -2,7 +2,8 @@ Welcome to the C_Research_note wiki!
 
 #个人资源#
 
-[个人资源集合](https://github.com/juedaiyuer/codeworkplace)
+[个人资源集合](https://github.com/juedaiyuer/codeworkplace)  
+[linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
 
 #基础项#
 
