@@ -53,6 +53,8 @@ fork/vfork
 
     int execl(const char *path, const char *arg, ...); //最后一个参数必须是空指针
     int execle(const char *path, const char *arg, ..., char * const envp[]); //最后一个参数必须指向一个新的环境变量
+    ...
+
 
 
 
