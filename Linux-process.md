@@ -55,6 +55,17 @@ fork/vfork
     int execle(const char *path, const char *arg, ..., char * const envp[]); //最后一个参数必须指向一个新的环境变量
     ...
 
+##Linux特殊进程##
+
+**守护进程Daemon**
+
+- Linux下的大多数服务器程序就是通过守护进程实现的,httpd
+- 启动脚本启动,/etc/rc.d
+- 利用inetd超级服务器启动,telnet
+- 由cron命令定时启动,终端nohup命令
+
+
+
 
 
 
