@@ -64,7 +64,17 @@ fork/vfork
 - 利用inetd超级服务器启动,telnet
 - 由cron命令定时启动,终端nohup命令
 
+##管道##
 
+![IPC](https://github.com/juedaiyuer/my_images/blob/master/ipc.png)
+
+- 同主机进程间数据交互机制:无名管道(PIPE),有名管道(FIFO),消息队列(Message Queue),共享内存(share memory)
+
+*无名管道*
+
+- 循环队列的方式,应用程序只能使用系统调用来访问
+- 单向的
+- 读写管道使用的是read,write系统调用
 
 
 
