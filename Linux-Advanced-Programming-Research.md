@@ -350,6 +350,28 @@ mode
     
     size_t fwrite(const void *ptr, size_t size, size_t nmemb,FILE *stream);
 
+    feof() //判断文件流末尾
+
+**文件流定位**
+
+- ftell 返回当前读写位置
+- fseek 修改当前的读写位置
+- rewind 重置读写位置
+
+*代码示例*
+
+1. ftell和fseek实现某文件大小-length_example.c
+2. 实现文件复制操作-cp_examlpe.c
+    
+**流的格式化输入输出**
+
+>page:108
+
+- printf/scanf
+- fprintf/fscanf
+
+
+
 ---
 
 source:
