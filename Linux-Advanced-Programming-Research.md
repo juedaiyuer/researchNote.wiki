@@ -305,12 +305,50 @@ mode
 - mmap函数打开虚拟地址空间,以后操作类似于操作这个文件
 
 
-**文件流与目录流管理**
+***
 
-- ANSI
+
+##ANSI C文件IO管理##
+
+>position : Linux高级程序设计-第四章
+
 - 流是在文件描述符基础上进行的封装,添加了如下的信息,使功能
 1. 缓冲区
 2. 读写位置
+
+*缓冲区*
+
+1. 全缓冲区: /usr/include/stdio.h    
+   BUFSIZ
+2. 行缓冲区  
+   换行符,缓冲区满才刷新行缓冲    
+   部分系统默认128个字节  
+   终端即行缓冲  
+3. 不带缓冲区  
+   wirte()系统调用函数,标准出错流stderr  
+
+
+*IO操作*
+
+    FILE *fopen(const char *path, const char *mode); //文件流
+    w      
+    Truncate  file  to  zero length or create text file for writing.  The stream is positioned at the beginning of the file.
+    int fclose(FILE *fp);
+
+    int fflush(FILE *stream); //更新缓存区内容
+
+    //字符读写操作
+    
+    while(ch = fget(fp)!=EOF);   //按字符输出到标准输出stdout
+        fputc(ch,std); 
+  
+    //行读写文件流
+
+    size_t fread(void *ptr, size_t size, size_t nmemb, FILE *stream);
+
+    The  function  fread()  reads  nmemb elements of data, each size bytes long, from the stream pointed to by stream, storing them at the location given by ptr.
+    
+    size_t fwrite(const void *ptr, size_t size, size_t nmemb,FILE *stream);
 
 ---
 
