@@ -1,5 +1,7 @@
 Welcome to the C_Research_note wiki!
 
+>技能点管理
+
 #个人资源#
 
 1. [个人资源集合](https://github.com/juedaiyuer/codeworkplace)  
