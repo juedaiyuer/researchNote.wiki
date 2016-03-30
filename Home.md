@@ -39,7 +39,14 @@ Welcome to the C_Research_note wiki!
 #VR#
 
 1. [Oculus](https://www.oculus.com/en-us/)
+2. [Hololens](https://www.microsoft.com/microsoft-hololens/en-us)
 
 #算法#
 
 >虐千万遍仍待为初恋,敲门砖级别.
+
+---
+
+- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
+
+
