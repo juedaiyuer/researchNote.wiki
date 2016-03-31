@@ -49,4 +49,11 @@ Welcome to the C_Research_note wiki!
 
 - [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
 
+---
+
+#数据库#
+
+1. Mysql
+2. MongoDB
+
 
