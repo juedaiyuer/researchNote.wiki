@@ -54,6 +54,6 @@ Welcome to the C_Research_note wiki!
 #数据库#
 
 1. Mysql
-2. MongoDB
+2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
 
 
