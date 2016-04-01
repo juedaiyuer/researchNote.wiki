@@ -9,7 +9,6 @@
 - cat
 - more
 - less : 在more的使用上增加了扩展,不仅可以分页,还能回翻,搜索操作
-
 - tail -number file 文件末尾number行
 - tail -f file 实时刷新文件的尾部
 - head -number file 文件头number行
@@ -23,7 +22,6 @@
 
 - free  查看内存使用状况
 - top   查看实时刷新的系统进程信息
-
 - ps -ef  查看系统中当前瞬间的进程信息快照
 - ps -ef | grep myshell.sh  搜索myshell进程的信息
 - kill -9 pid  杀掉进程  （-9 表示强制杀死）
