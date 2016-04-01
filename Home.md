@@ -4,10 +4,10 @@
 >[技能名]HomePage命名做为管理点,做为中继；实现树状图分布
 
 ---
-#管理点#
+#二级管理点#
 
-1. JavaHomePage 
-2. SocketHomePage 
+1. JavaHomePage--java研究笔记
+2. SocketHomePage--网络编程 
 
 
 ---
