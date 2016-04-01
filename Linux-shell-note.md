@@ -1,0 +1,35 @@
+#Linux命令使用笔记#
+
+>琢磨命令的想法  
+>不要增加无谓的参数,man, help即可；
+
+
+**查看文件内容**
+
+- cat
+- more
+- less : 在more的使用上增加了扩展,不仅可以分页,还能回翻,搜索操作
+
+- tail -number file 文件末尾number行
+- tail -f file 实时刷新文件的尾部
+- head -number file 文件头number行
+
+**磁盘信息查看**
+
+- df -h 查看磁盘空间状态信息
+- du -sh * 查看当前目录下所有子目录和文件的汇总大小
+
+**进程信息查看**
+
+- free  查看内存使用状况
+- top   查看实时刷新的系统进程信息
+
+- ps -ef  查看系统中当前瞬间的进程信息快照
+- ps -ef | grep myshell.sh  搜索myshell进程的信息
+- kill -9 pid  杀掉进程  （-9 表示强制杀死）
+
+
+
+
+
+
