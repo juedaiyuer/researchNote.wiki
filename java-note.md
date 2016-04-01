@@ -26,4 +26,11 @@
 3. 若文件无public修饰,文件名随意给一个类的名字即可
 4. javac编译的时候,它会给每一个类生成一个.class文件
 
+---
+
+##Hashmap研究##
+
+>Java HashMap工作原理及实现(evernote)
+
+
 
