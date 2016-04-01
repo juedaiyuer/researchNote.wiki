@@ -1,8 +1,16 @@
-Welcome to the C_Research_note wiki!
+#Wiki#
 
 >技能点管理  
->[技能名]_home_page命名做为管理点,做为中继；实现树状图分布
+>[技能名]HomePage命名做为管理点,做为中继；实现树状图分布
 
+---
+#管理点#
+
+1. JavaHomePage 
+2. SocketHomePage 
+
+
+---
 #个人资源#
 
 1. [个人资源集合](https://github.com/juedaiyuer/codeworkplace)  
@@ -23,11 +31,11 @@ Welcome to the C_Research_note wiki!
 1. [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 2. [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
-4. [java研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/java-home-page)
+4. [java研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 
 #项目#
 
-1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/Socket_home_page)
+1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
 
 
 #图像处理#
