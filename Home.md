@@ -6,8 +6,9 @@
 ---
 #二级管理点#
 
-1. JavaHomePage--java研究笔记
-2. SocketHomePage--网络编程 
+1. JavaHomePage---java研究笔记
+2. SocketHomePage---网络编程 
+3. AlgorithmHomePage---算法笔记
 
 
 ---
@@ -53,6 +54,8 @@
 #算法#
 
 >虐千万遍仍待为初恋,敲门砖级别.
+
+- [算法笔记](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
 
 ---
 
