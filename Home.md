@@ -53,7 +53,7 @@
 
 #算法#
 
->虐千万遍仍待为初恋,敲门砖级别.
+>虐千万遍仍待为初恋,敲门砖级别.战略型
 
 - [算法笔记](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
 
