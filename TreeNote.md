@@ -37,11 +37,19 @@
 3. 对于任何非空二叉树T,N(0)表示叶结点的个数,N(1)非叶结点有一个儿子的个数...N(0) = N(2)+1
 
 
-*常用的遍历方法*
+*存储结构*
+
+1. 顺序存储结构(数组存储方法)
+2. 链表存储
+
+
+##常用的遍历方法##
+
+###递归方式###
 
 ![树](https://github.com/juedaiyuer/my_images/blob/master/Tree.png)
 
-- 先序遍历 根-左子树-右子树
+*先序遍历 根-左子树-右子树*
 
 	void PreOrderTraversal(BinTree BT)
 	{
@@ -53,8 +61,12 @@
 		}
 	}
 
+> ABDFECGHI
 
-- 中序 左子树-根结点-右子树
+
+*中序 左子树-根结点-右子树*
+
+
 
 	void PreOrderTraversal(BinTree BT)
 	{
@@ -66,16 +78,86 @@
 		}
 	}
 
->(D->B->E->F)->A->(G->H->C->I)
+> DBEFAGHCI
 
 
-3. 后序 右-根-左
+3. 后序 左子树-右子树-根结点
+
+> DEFBHGICA
+
 4. 层次遍历 
 
-*存储结构*
+- 递归方式经过结点的路径相同,访问时机不一样
+- 先序:第一次经过结点访问；中序:第二次经过结点访问；后序:第三次经过访问
 
-1. 顺序存储结构(数组存储方法)
-2. 链表存储
+
+![二叉树](https://github.com/juedaiyuer/my_images/blob/master/binaryTree.png)
+
+
+###非递归方式###
+
+使用堆栈
+
+**中序遍历非递归**
+
+	void InOrderTraversal(BinTree BT)
+	{
+		BinTree T = BT;
+		Stack S = CreateStack(MaxSize);
+		while(T || !IsEmpty(S)){
+			while(T)  //遇到结点,指向左儿子,一直到没有左儿子
+			{
+				while(T);
+				Push(S,T);
+				T = T->left;
+			}
+			if(!IsEmpty(S)){
+				T = Pop(S);
+				printf("%5d",T->Data);
+				T = T->Right;   //遍历结点的右儿子
+			}
+		}
+	}
+
+
+###层序遍历###
+
+存储结构:堆栈,队列
+
+**队列实现**
+
+	void LevelOrderTraversal(BinTree BT)
+	{
+		Queue Q;
+		BinTree T;
+		if(!BT) return;
+		Q = CreateQueue(MaxSize);
+		AddQ(Q,BT);
+		while(!IsEmpty(Q))
+		{
+			T = DeleteQ(Q);
+			printf("%d\n",T->Data);
+			if(T->Left) AddQ(Q,T->Left);
+			if(T->Right) AddQ(Q,T->Right);
+		}
+	}
+
+
+##应用##
+
+**二叉树高度**
+
+后序遍历实现
+
+
+**二元运算表达式树及其遍历**
+
+1. 叶结点为数值
+2. 非叶结点为运算符
+3. 根结点是左右子树的连接运算符,譬如+；左子树+右子树
+4. 中序表达式受运算符优先级影响,解决方式是增加()
+
+
 
 
 
