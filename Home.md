@@ -32,7 +32,7 @@
 1. [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 2. [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
-4. [java研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
+4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 
 #项目#
 
