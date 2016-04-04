@@ -32,11 +32,12 @@
 1. [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 2. [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
-4. [java研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
+4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 
 #项目#
 
 1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
+2. [数据分析个人主页---笔记篇]()
 
 
 #图像处理#
@@ -53,7 +54,7 @@
 
 #算法#
 
->虐千万遍仍待为初恋,敲门砖级别.
+>虐千万遍仍待为初恋,敲门砖级别.战略型
 
 - [算法笔记](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
 
