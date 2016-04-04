@@ -158,6 +158,169 @@
 4. 中序表达式受运算符优先级影响,解决方式是增加()
 
 
+##二叉搜索树##
+
+- Binary Search Tree (BST)
+- 左子树<根结点<右子树
+- 查找的效率决定于树的高度
+- 最大元素在最右分支的端结点
+- 最小元素在最左分支的端结点
+
+
+---
+
+*尾递归方法*
+
+	Position Find(Element x,BinTree BST)
+	{
+		if(!BST) return NULL;
+		if(x>BST->Data)
+			return Find(x,BST->Right);
+		else if(x<BST->Data)
+			return Find(x,BST->Left);
+		else
+			return BST;
+	}
+
+*非递归函数的执行效率高,迭代*
+
+	Position IterFind(ElementType x,BinTree BST)
+	{
+		while(BST)
+		{
+			if(x>BST->Data)
+				BST = BST->Right;
+			else if(x<BST->Data)
+				BST = BST->Left;
+			else
+				return BST;
+		}
+		return null;
+	}
+
+
+*查找最小元素的递归函数*
+
+	Position FindMin(BinTree BST)
+	{
+		if(!BST) return null;
+		else if(!BST->Left) 
+			return BST;
+		else 
+			return FindMin(BST->Left);
+	}	
+
+
+*查找最大元素的迭代函数*
+
+	Position FindMax(BinTree BST)
+	{
+		if(BST)
+			while(BST->Right) BST = BST->Right;
+		return BST;
+	}
+
+
+###插入###
+
+
+*插入递归*
+
+	BinTree Insert(ElementType x,BinTree BST)
+	{
+		if(!BST)
+		{
+			BST = malloc(sizeof(struct TreeNode));
+			BST->Data = x;
+			BST->Left = BST->Right = null
+		}else
+			if(x<BST->Data)
+				BST->Left = Insert(x,BST->Left); // 递归插入左子树
+			else if(x>BST->Data)
+				BST->Right = Insert(x,BST->Right);
+
+		return BST;
+			
+	}
+
+
+
+##删除##
+
+1. 叶结点 直接删除,其父结点的指针置于null
+2. 删除的结点只有一个儿子的结点
+3. 删除结点有左右儿子.(右子树的最小元素,左子树的最大元素)
+
+*递归删除结点有两个儿子的方式*
+
+	BinTree Delete(ElmentType x,BinTree BST)
+	{
+		Position Tmp;
+		if(!BST) printf("要删除的元素未找到");
+		else if(x<BST->Data)
+			BST->Left = Delete(x,BST->Left);
+		else if(x>BST->Right)
+			BST->Right = Delete(x,BST->Right);
+		else
+			if(BST->Left&&BST->Right)
+			{
+				Tmp = FindMin(BST->Right); //在右子树中找到最小的元素
+				BST->Data = Tmp->Data;
+				BST->Right = Delete(BST->Data,BST->Right); //删除点的右子树的最小元素
+			}else{
+				Tmp = BST;
+				if(!BST->Left)
+					BST = BST->Right;
+				else if(!BST->Right)
+					BST = BST->Left;
+				free(Tmp);
+			}	
+		return BST;
+	}
+
+
+##平衡二叉树##
+
+平均查找长度ASL  
+平衡因子(Balance Factor),BF,BF(T)=Hl-Hr  
+平衡二叉树(Balanced Binary Tree),AVL树,|BF(T)|小于等于1  
+
+![AVL高度](https://github.com/juedaiyuer/my_images/blob/master/AVLHeight.png)
+
+记录当前结点的高度,空节点为-1,叶子结点为0...
+
+*设高度为h的平衡二叉树的最少结点数*
+
+N(h) = N(h-1)+N(h-2)+1; 类似于斐波那契序列F(n)=F(n-1)+F(n-2)  
+
+###平衡二叉树的调整###
+
+**左左情况**
+
+![左左旋转](https://github.com/juedaiyuer/my_images/blob/master/LL.png)
+
+![左左旋转](https://github.com/juedaiyuer/my_images/blob/master/LL1.png)
+
+左子树的左边结点  
+
+**右右旋转**
+
+![右右旋转](https://github.com/juedaiyuer/my_images/blob/master/RR.png)
+
+![右右旋转](https://github.com/juedaiyuer/my_images/blob/master/RR1.png)
+
+右子树的右边结点  
+
+![左右旋转](https://github.com/juedaiyuer/my_images/blob/master/LR.png)
+
+
+![右左旋转](https://github.com/juedaiyuer/my_images/blob/master/RL.png)
+
+
+
+
+
+
 
 
 
