@@ -279,11 +279,13 @@
 	}
 
 
-##平衡二叉树##
+##平衡二叉树AVL##
 
 平均查找长度ASL  
 平衡因子(Balance Factor),BF,BF(T)=Hl-Hr  
 平衡二叉树(Balanced Binary Tree),AVL树,|BF(T)|小于等于1  
+搜索算法复杂度是log(n)量级  
+
 
 ![AVL高度](https://github.com/juedaiyuer/my_images/blob/master/AVLHeight.png)
 
@@ -294,6 +296,11 @@
 N(h) = N(h-1)+N(h-2)+1; 类似于斐波那契序列F(n)=F(n-1)+F(n-2)  
 
 ###平衡二叉树的调整###
+
+- 结点上标记的数字为平衡因子
+- 发现者:平衡因子被打破1界限
+- 麻烦结点:打破平衡的结点
+
 
 **左左情况**
 
@@ -311,10 +318,21 @@ N(h) = N(h-1)+N(h-2)+1; 类似于斐波那契序列F(n)=F(n-1)+F(n-2)
 
 右子树的右边结点  
 
+**左右旋转**
+
 ![左右旋转](https://github.com/juedaiyuer/my_images/blob/master/LR.png)
 
 
+**右左旋转**
+
 ![右左旋转](https://github.com/juedaiyuer/my_images/blob/master/RL.png)
+
+
+**AVL旋转树实例**
+
+>在线工具ProcessOn编辑
+
+![旋转树示例](https://www.processon.com/diagraming/57026d35e4b0bf3d8fd378d9)
 
 
 
