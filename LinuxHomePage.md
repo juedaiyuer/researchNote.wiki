@@ -1,4 +1,9 @@
 #Linux个人主页#
 
 1. [Linux命令行](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxShellNote)
+2. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 
+##高级程序设计##
+
+1. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxAdvancedProgrammingResearch)
+2. [Linux高级程序设计---进程](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxProcess)
