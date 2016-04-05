@@ -11,6 +11,7 @@
 1. JavaHomePage---java研究笔记
 2. SocketHomePage---网络编程 
 3. AlgorithmHomePage---算法笔记
+4. LinuxHomePage---Linux笔记
 
 
 ---
@@ -35,11 +36,13 @@
 2. [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
 4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
+5. [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
 
 #项目#
 
 1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
 2. [数据分析个人主页---笔记篇]()
+
 
 
 #图像处理#
