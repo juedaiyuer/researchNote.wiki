@@ -26,6 +26,12 @@
 - ps -ef | grep myshell.sh  搜索myshell进程的信息
 - kill -9 pid  杀掉进程  （-9 表示强制杀死）
 
+**查看源码**
+
+- ctags 可定位源代码的函数...相关信息；与vim配套
+
+
+
 
 
 
