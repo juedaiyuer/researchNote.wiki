@@ -335,9 +335,6 @@ N(h) = N(h-1)+N(h-2)+1; 类似于斐波那契序列F(n)=F(n-1)+F(n-2)
 [连接地址](https://www.processon.com/diagraming/57026d35e4b0bf3d8fd378d9)
 
 
-<iframe id="embed_dom" name="embed_dom" frameborder="0" style="border:1px solid #000;display:block;width:430px; height:320px;" src="https://www.processon.com/embed/57026d35e4b0bf3d8fd378d9"></iframe>
-
-
 ![AVL旋转实例1](https://github.com/juedaiyuer/my_images/blob/master/AVLRotation.png)
 
 ![AVL旋转实例2](https://github.com/juedaiyuer/my_images/blob/master/AVLRotation1.png)
