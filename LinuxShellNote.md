@@ -31,6 +31,16 @@
 - ctags 可定位源代码的函数...相关信息；与vim配套
 
 
+**Firefox观看flash视频**
+
+
+
+**打开终端**
+
+ctrl+alt+T
+
+
+
 
 
 
