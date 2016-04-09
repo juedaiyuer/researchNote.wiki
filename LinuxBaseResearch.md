@@ -1,7 +1,5 @@
 #Linux基础#
 
-[Linux服务器基础](http://study.163.com/course/courseMain.htm?courseId=788001)
-
 ##分区##
 
 /dev/cdrom 光驱  
@@ -131,6 +129,24 @@ init 0|3|5|6
 
 >chkconfig --level 3 服务名 on ;手动修改开机启动的程序./etc/rc.d/rc(level_number).d
 
+**运行级别**
+
+0 关机  
+1 单用户模式  
+2 不完全命令行模式,不包含NFS服务  
+3 完全的命令行模式  
+4 系统保留  
+5 图形模式  
+6 重启动  
+
+runlevel 查看当前运行级别  
+/etc/inittab (已弱化...分配到其它文件)  
+
+
+
+
+
+
   
 ##软件包管理##
 
@@ -142,6 +158,53 @@ init 0|3|5|6
 2. 修改yum配置文件
 
 
+##日记管理##
+
+*日志服务*
+rsyslogd  
+
+	ps aux | grep rsyslogd
+	chkconfig --list | grep rsyslog 查看服务是否自启动
+
+**/var/log下的目录**
+
+cron 系统定时任务相关  
+cups 打印信息  
+dmesg 开机时内核自检信息  
+btmp 记录错误登录的日志；命令lastb亦可查看  
+>当服务器承受大量的攻击,该文件会记录大量的错误登录,这个时候采取封IP等相关的措施  
+
+lastlog 记录系统中所有用户最后一次的登录时间；命令lastlog  
+message 记录系统重要信息的日志,如果系统出现问题,首先要检查该日志  
+secure 记录验证和授权方面的信息  
+
+
+**日志等级**
+
+1. debug 
+2. info 
+3. notice
+4. warning
+5. err
+6. crit 临界状态信息
+7. alert 警告状态信息
+8. emerg 疼痛等级信息
+
+**日志记录位置**
+1. 日志文件的绝对路径
+2. 系统设备文件 /dev/lp0 打印日志信息(很少用到)
+3. 转发给远程主机 @192.168.0.210:514 (相当于搭建一个日志服务器)
+4. 用户名
+5. 忽略或丢弃日志
+
+
+##服务管理##
+
+
    
+---
 
+source:
 
+- [Linux服务器基础](http://study.163.com/course/courseMain.htm?courseId=788001)
+- [LAMP兄弟连---Linux基础](http://study.163.com/course/courseMain.htm?courseId=1097084)
