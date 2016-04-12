@@ -33,7 +33,10 @@
 
 **Firefox观看flash视频**
 
-
+1. 下载install_flash_player_11_linux.i386.tar.gz,解压后有LPGL,usr,libflashplayer.so,readme.txt
+2. 将libflashplayer.so拷到firefox的插件目录/usr/lib/mozilla/plugin/下
+3. 将解压后usr/目录下所有文件拷到/usr下
+4. 关闭重启
 
 **打开终端**
 

@@ -1,0 +1,63 @@
+#maven笔记#
+
+开发项目,需要下载各种各样的jar包,有用的,没用的,冲突的,项目还没有开始开发就臃肿的可以不要不要的.  
+项目管理工具,Maven,Ant,gradle...  
+
+bin:包含了mvn的运行脚本  
+boot:包含了一个类加载器的框架  
+
+##配置环境变量##
+
+	vim /etc/profile	//配置环境变量
+	
+	#maven set
+	export M2_HOME=/home/juedaiyuer/apache-maven-3.3.9
+	export M2=$M2_HOME/bin
+	export PATH=$M2:$PATH
+
+	保存
+
+	source profile //不用重启
+
+	mvn -version
+
+	Apache Maven 3.3.9 (bb52d8502b132ec0a5a3f4c09453c07478323dc5; 2015-11-11T00:41:47+08:00)
+	Maven home: /home/juedaiyuer/apache-maven-3.3.9
+	Java version: 1.8.0_65, vendor: Oracle Corporation
+	Java home: /usr/jdk1.8.0_65/jre
+	Default locale: zh_CN, platform encoding: UTF-8
+	OS name: "linux", version: "3.19.0-56-generic", arch: "i386", family: "unix"
+
+
+##Eclipse上使用maven##
+
+本机环境-ubuntu  
+
+groupId 项目的包名  
+artifactId 模块名(标准格式:项目名-模块名)  
+
+默认仓库下载地址: /home/juedaiyuer/.m2/repository  
+也可以设置仓库,放置在你的项目文件中,配置文件settings.xml  
+
+
+
+##pom.xml##
+
+坐标 groupId, artifactId, packaging, version  
+maven坐标格式:groupId:artifactId:packaging:version  
+
+##maven的依赖管理##
+
+	<dependencies>
+	<dependency>
+	  <groupId>junit</groupId>
+	  <artifactId>junit</artifactId>
+	  <version>3.8.1</version>
+	  <scope>test</scope>
+	</dependency>
+	</dependencies>
+
+
+
+
+

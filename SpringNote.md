@@ -16,7 +16,11 @@ DI(依赖注入)是一种实现方式
 3. 属性注入
 
 
-**spring的Bean配置**
+##spring容器##
+
+![spring Ioc container](https://github.com/juedaiyuer/my_images/blob/master/spring.png)
+
+**配置元数据(metadata)**
 
 *XML配置*
 
@@ -29,7 +33,14 @@ DI(依赖注入)是一种实现方式
                     http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context-2.5.xsd
                     http://www.springframework.org/schema/tx http://www.springframework.org/schema/tx/spring-tx-2.5.xsd">
 
-        <bean id="userDaoImpl" class = "sample.spring.ioc.UserDaoImpl"/>
+        <bean id="..." class = "...">
+			<!-- collaborators and configuration for this bean go here -->	
+		</bean>
+	
+		<bean id="..." class="...">
+		    <!-- collaborators and configuration for this bean go here -->
+		</bean>
+			<!-- more bean definitions go here -->	
     </beans>
 
 **Bean的配置项**
@@ -42,11 +53,28 @@ Init-method:在bean实例化后要调用的方法(已定义好)
 Destroy-method:bean从容器里删除之前要调用的方法  
 
 
-*注解配置*
+**实例化容器**
+
+spring容器:  
+
+所在位置org.springframework.context.ApplicationContext  
+
+实例化容器:  
+
+	ApplicationContext context = new ClassPathXmlApplicationContext(new string[]{"services.xml","daos.xml"})
+
+	context.getBean("id"); //方法来获取bean的实例
+
+---
+
+##依赖管理##
+
+
+---
 
 **单元测试**
 
-下载junit-*.jar并引入工程  
+下载junit-*.jar并引入工程 
 
 
 ##Eclipse中spring的配置##
@@ -57,8 +85,55 @@ Java Build Path选项中加入相依赖的jar文件
 
 ---
 
+[Building Java Projects with Maven](http://spring.io/guides/gs/maven/)
+
+上面的文档的pom.xml定义
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+	    <modelVersion>4.0.0</modelVersion>
+	    <groupId>org.springframework</groupId>
+	    <artifactId>gs-maven</artifactId>
+	    <packaging>jar</packaging>
+	    <version>0.1.0</version>
+
+	    <build>
+		<plugins>
+		    <plugin>
+		        <groupId>org.apache.maven.plugins</groupId>
+		        <artifactId>maven-shade-plugin</artifactId>
+		        <version>2.1</version>
+		        <executions>
+		            <execution>
+		                <phase>package</phase>
+		                <goals>
+		                    <goal>shade</goal>
+		                </goals>
+		                <configuration>
+		                    <transformers>
+		                        <transformer
+		                            implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
+		                            <mainClass>hello.HelloWorld</mainClass>
+		                        </transformer>
+		                    </transformers>
+		                </configuration>
+		            </execution>
+		        </executions>
+		    </plugin>
+		</plugins>
+	    </build>
+	</project>
+
+mvn compile 生成target  
+mvn package 
+
+
+---
+
 source:
 
 1. imooc
 2. spring2.0技术手册
+3. [springFramework4.x参考文档ZH](https://github.com/waylau/spring-framework-4-reference)
 
