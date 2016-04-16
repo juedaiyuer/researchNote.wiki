@@ -43,8 +43,31 @@ artifactId 模块名(标准格式:项目名-模块名)
 
 ##pom.xml##
 
+	<modelVersion> 指定了当前的pom的版本
+
+	<groupId> 反写的公司网址+项目名
+	<artifactId> 项目名+模块名
+	<version> 版本号 第一个数字:大版本号 第二个数字:分支版本号 第三个数字:小版本号
+
+
+
 坐标 groupId, artifactId, packaging, version  
 maven坐标格式:groupId:artifactId:packaging:version  
+
+snapshot 快照  
+alpha 内部测试  
+beta 公测  
+Release 稳定  
+GA 正式发布  
+
+
+
+
+
+
+
+
+
 
 ##maven的依赖管理##
 
@@ -58,6 +81,12 @@ maven坐标格式:groupId:artifactId:packaging:version
 	</dependencies>
 
 
+
+---
+
+source:
+
+1. imooc 项目管理利器--maven
 
 
 

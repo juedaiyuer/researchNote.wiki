@@ -126,7 +126,61 @@ Java Build Path选项中加入相依赖的jar文件
 	</project>
 
 mvn compile 生成target  
-mvn package 
+mvn package 在target目录下生成jar;jar的名称为artifactId-version;  
+mvn install 将打包好的jar包安装到你的本地库中(.m2)  
+
+**Declare dependencies**
+
+
+	package hello;
+
+	import org.joda.time.LocalTime;
+
+	public class HelloWorld {
+		public static void main(String[] args) {
+			LocalTime currentTime = new LocalTime();
+			System.out.println("The current local time is: " + currentTime);
+			Greeter greeter = new Greeter();
+			System.out.println(greeter.sayHello());
+		}
+	}
+
+
+mvn compile出现error,错误原因如下:
+
+>If you were to run mvn compile to build the project now, the build would fail because you’ve not declared Joda Time as a compile dependency in the build. 
+
+在project标签内声明依赖关系  
+
+	<properties>
+		<java.version>1.8</java.version>
+	</properties>
+
+	<dependencies>
+		<dependency>
+		    <groupId>joda-time</groupId>
+		    <artifactId>joda-time</artifactId>
+		    <version>2.2</version>
+		</dependency>
+	</dependencies>
+
+
+---
+
+##spring quick start##
+
+[官网描述方法的一个尝试](http://projects.spring.io/spring-framework/#quick-start)
+
+	<dependencies>
+		<dependency>
+		    <groupId>org.springframework</groupId>
+		    <artifactId>spring-context</artifactId>
+		    <version>4.2.5.RELEASE</version>
+		</dependency>
+	</dependencies>
+
+
+
 
 
 ---
