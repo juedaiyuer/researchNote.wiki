@@ -11,3 +11,5 @@
 1. [spring笔记](https://github.com/juedaiyuer/C_Research_note/wiki/springNote)
 
 ##javaEE##
+
+1. [jsp](https://github.com/juedaiyuer/C_Research_note/wiki/jspNote)
