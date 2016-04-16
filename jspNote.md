@@ -135,6 +135,32 @@ jsp内置对象是web容器创建的一组对象,不使用new关键字就可以�
 		}
 	%>
 
+out对象  
+jspWriter类的实例,向客户端输出内容  
+
+*常用方法*
+println() 向客户端打印字符串  
+flush() 将缓存区内容输出到客户端  
+clear() 清除缓冲区的内容,在flush调用会抛出异常  
+clearBuffer() ...不会抛出异常  
+getBufferSize() 返回缓冲区大小(字节数)  
+getRemaining() 缓存区剩余  
+isAutoFlush() 缓存区满,自动清空或者抛出异常  
+close() 关闭输出流  
+
+
+**表单提交方式**
+
+get  
+以明文的方式通过URL提交数据,数据在URL中可以看到,提交的数据最多不超过2KB,安全性较低效率较高.适合提交数据量不大,安全性不高的数据.比如:搜索,查询功能  
+post  
+将用户提交的信息封装在HTML HEADER内.适合提交数据量大,安全性高的用户信息.比如:注册,修改,上传等功能  
+
+	<form name="regForm.jsp" action="动作" method="get/post">
+	
+	</form>
+
+
 **myEclipse使用技巧**
 
 	alt+/ 自动提示
