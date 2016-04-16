@@ -3,6 +3,7 @@
 1. [Linux命令行](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxShellNote)
 2. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 3. [Vim使用](https://github.com/juedaiyuer/C_Research_note/wiki/VimNote)
+4. [git笔记](https://github.com/juedaiyuer/C_Research_note/wiki/gitNote)
 
 ##高级程序设计##
 
