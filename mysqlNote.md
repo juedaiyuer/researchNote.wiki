@@ -16,7 +16,7 @@ Inner Join
 
 Left Outer Join  
 
-![内连接集合关系图](https://github.com/juedaiyuer/my_images/blob/master/leftOuterJoin.png)
+![左外连接集合关系图](https://github.com/juedaiyuer/my_images/blob/master/leftOuterJoin.png)
 
 
 **右外连接**
@@ -33,6 +33,43 @@ Left Outer Join
 	ON table_name1.column_name=table_name2.column_name
 
 **全连接**
+
+![全连接集合关系图](https://github.com/juedaiyuer/my_images/blob/master/fullJoin.png)
+
+Full join 关键字会从左表和右表返回所有的行  
+mysql默认不支持full join查询
+
+
+**Cross Join**
+
+交叉连接,又称笛卡尔连接或叉乘,很少情况使用.  
+
+**Join的使用技巧**
+
+*使用join优化子查询*
+
+*使用join优化聚合子查询*
+
+*分组选择*
+
+
+##行列转换##
+
+报表统计,汇总显示  
+
+sum函数的使用  
+
+汇总显示:  
+使用了cross join处理技巧  
+case命令  
+
+*列转行*
+属性拆分  
+ETL数据处理  
+
+
+
+
 
 
 
