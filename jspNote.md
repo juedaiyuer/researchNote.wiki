@@ -393,13 +393,93 @@ source-generator getters and setters 选项
 
 	<jsp:useBean id="标识符(实例化的对象名)" class="java类名" scope="作用范围" />
 
+在jsp页面中实例化或者在指定范围内使用javabean  
+
 jsp:setProperty 给已经实例化的javabean对象的属性赋值  
 
 	<jsp:setProperty name="id" property="*"/> 跟表单关联
-	<jsp:setProperty name="id" property="属性名"/>
+	<jsp:setProperty name="id" property="属性名"/> 跟表单部分匹配
 	<jsp:setProperty name="id" property="属性名" value="数值"/> 手工设置
 	<jsp:setProperty name="id" property="propertyName" param="request对象中的参数名"/> 跟request参数关联
 
+
+
+jsp:getProperty  
+
+获取javabean对象的属性  
+
+
+**作用域范围**
+
+page 当前页面有效  
+request 可以通过HttpRequest.getAttribute()方法取得Javabean对象  
+session HttpSession.getAttribute()  
+application application.getAttribute(),全局范围   
+
+>各个变量的生存周期
+
+
+**Model1**
+
+
+##状态管理##
+
+http协议的无状态性  
+保存用户状态的两大机制  
+1. Session
+2. Cookie
+
+**Cookie**
+是web服务器保存在客户端的一系列文本信息  
+
+典型应用  
+1. 判定注册用户是否已经登陆网站
+2. 购物车的处理
+3. 系统自动记录已经浏览过的视频
+4. 登陆是否记住登陆状态
+
+---
+
+*JSP创建与使用Cookie*
+
+	Cookie newCookie = new Cookie(String key,Object value);
+
+	response.addCookie(newCookie); //写入cookie对象
+
+	Cookie[] cookies = request.getCookies(); //读取Cookie对象
+
+
+
+*常用方法*
+
+	setMaxAge(int expiry) 设置有效期,以秒为单位
+
+	setValue(String value) cookie赋值
+
+	getName() 获取cookie的名称
+
+	getValue() 获取cookie的值
+
+	getMaxAge() 获取cookie的有效时间
+
+**cookie 登陆示例**
+
+使用URLEncode解决无法在Cookie中保存中文字符串问题  
+URLDecoder函数  
+
+**Session与Cookie对比**
+
+Session  
+1. 在服务器保存用户信息
+2. 保存的是Object类型
+3. 随会话的结束而将其存储的数据销毁
+4. 保存重要的信息
+
+cookie  
+1. 在客户端保存用户信息
+2. cookie保存的是String类型
+3. 可以长期保存在客户端
+4. 保存不重要的用户信息
 
 
 **jsp动作元素**
@@ -427,6 +507,12 @@ tomcat处理静态Html的能力不如apache
 
 tomcat在线管理  
 
+
+---
+
+source  
+
+1. imooc-[JAVA遇见HTML--JSP篇]
 
 
 
