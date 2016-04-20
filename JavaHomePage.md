@@ -4,7 +4,7 @@
 2. [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 3. [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
 4. [注解](https://github.com/juedaiyuer/C_Research_note/wiki/Annotation)
-5. [jdbc]()
+5. [jdbc](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
 
 
 ##Spring篇##
@@ -14,3 +14,5 @@
 ##javaEE##
 
 1. [jsp](https://github.com/juedaiyuer/C_Research_note/wiki/jspNote)
+2. [servlet](https://github.com/juedaiyuer/C_Research_note/wiki/servletNote)
+3. [过滤器](https://github.com/juedaiyuer/C_Research_note/wiki/javaFilter)
