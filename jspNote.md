@@ -126,7 +126,7 @@ jsp页面生命周期:
 
 jsp内置对象是web容器创建的一组对象,不使用new关键字就可以使用的内置对象  
 
-例子  
+**例子** 
 	
 	<%
 	int[] value = {60,70,80};
@@ -135,7 +135,9 @@ jsp内置对象是web容器创建的一组对象,不使用new关键字就可以�
 		}
 	%>
 
-out对象  
+out对象没有创建,就可以直接使用  
+
+###out对象###  
 jspWriter类的实例,向客户端输出内容  
 
 *常用方法*
@@ -161,16 +163,34 @@ post
 	</form>
 
 
-**request对象**
+###request对象###
 
 客户端请求信息封装在request对象中,通过它了解客户的需求,做出响应.  
-它是HttpServletRequest的实例  
+它是java.servlet.HttpServletRequest的实例  
 具有请求域,完成请求之前一直有效  
+request对象主要用于客户端请求处理  
 
 request对象的方法:  
 
 	getParameter(string name) 返回指定参数的参数值
-	getParameterValues(string name) 返回包含参数name的所有值数组,比如checkbox复选表单
+	getParameterValues(string name) 返回包含参数name的所有值数组,比如checkbox复选表单	
+	setAttribute(string,obj)
+	getAttribute(string)
+	getContentType() 请求体的MIME类型
+	getProtocol() 返回请求的协议类型及版本号
+	getServerName() 返回接受请求的服务器主机名
+	getServerPort() 服务器端口号
+	getCharacterEncoding() 字符编码方式
+	setCharacterEncoding() 设定请求字符编码方式
+	getContentLength() 请求体长度
+	getRemoteAddr() 返回发送此请求体的客户端IP地址
+	getRealPath() 返回虚拟路径的真实地址
+	getContextPath() 上下文路径
+	getPathInfo() 返回有关任何路径信息
+
+使用request内置对象中的getParameter()获取表单提交的数值,此方法经常使用  
+
+**中文乱码问题**
 
 	//解决中文乱码问题,无法解决URL传递参数的中文乱码问题
 	<%
@@ -183,37 +203,24 @@ request对象的方法:
            connectionTimeout="20000"
            redirectPort="8443" URIEncoding="utf-8"/>
 
-	
-	setAttribute(string,obj)
-	getAttribute(string)
 
-	getContentType() 请求体的MIME类型
-	getProtocol() 返回请求的协议类型及版本号
-	getServerName() 返回接受请求的服务器主机名
-
-	getServerPort() 服务器端口号
-	getCharacterEncoding() 字符编码方式
-	setCharacterEncoding() 设定请求字符编码方式
-	getContentLength() 请求体长度
-	getRemoteAddr() 返回发送此请求体的客户端IP地址
-	getRealPath() 返回虚拟路径的真实地址
-	getContextPath() 上下文路径
-
-
-**reponse对象**
+###reponse对象###
 
 reponse对象包含了响应客户请求的有关信息,但在JSP中很少直接用到它  
-HttpServletResponse类的实例  
+javax.servlet.HttpServletResponse类的实例  
 具有页面作用域  
 
-reponse对象常用方法  
+**reponse对象常用方法**
 
 	PrintWriter getWriter() 向客户端输出字符的一个对象
 	sendRedirect(java.lang.String location) 重新定向客户端的请求
 
 
+**demo**
+
 	PrintWriter outer = reponse.getWriter(); //提前于内置out对象
 	outer.println("---string---");
+
 
 *请求转发与请求重定向*
 
@@ -228,33 +235,38 @@ reponse对象常用方法
 >面试经常问到的问题,方向javaEE
 
 
-**session**
+###session###
 
 客户端和服务器的一次会话  
-在服务器内存中保存着不同用户的session  
-
-jsp内置对象  
+在服务器内存中保存着不同用户的session   
 在第一个JSP页面被装载时自动创建,完成会话期管理  
 当一个客户访问一个服务器时,可能在服务器的不同页面之间切换,需要session对象管理  
-session对象是httpsession类的实例  
+session对象是java.servlet.http.HttpSession类的实例  
+
+**常用方法**
 
 	long getCreationTime() 
 	getId()
-	setAttribute(string name,Obj value) 属性保存,类似于key-value
-	getAttribute(string name)
+	setAttribute(string name,Object obj) 提供一个关键字和一个对象值,保存在session中
+	getAttribute(string name) 
 	String[] getValueNames() 所有可用属性的数组
 	getMaxInactiveInterval() 两次请求间隔多长时间session被取消,存活时间
 	setMaxInactiveInterval() 
 
-程序demo:  
+session保存和查找的信息不能是基本数据类型,而应该是java相对应的对象,例如Integer,Double...  
+session内置对象使用非常频繁  
+
+
+**demo**
 
 	<%
-		SimpleDateFormat sdf = new SimpleDateFormat("YYYY年MM月dd日 HH:mm:ss");//需要倒入java.text.*
+		SimpleDateFormat sdf = new SimpleDateFormat("YYYY年MM月dd日 HH:mm:ss");//需要倒入java.text.*; 时间日期获取代码
 
 		Date d = new Date(session.getCreateTime());
 	%>
 
 	Session创建时间: <%=sdf.format(d)%>
+
 
 
 **session的生命周期**
@@ -287,40 +299,46 @@ session对象是httpsession类的实例
 	</session-config>
 
 
-**application对象**
+###application对象###
 
-实现了用户间数据的共享,可存放全局变量  
+实现了用户间数据的共享,类似于系统全局变量,而且只有一个实例  
 开始于服务器的启动,终止于服务器的关闭  
 在用户的前后连接或不同用户之间的连接中,可以对application对象的同一属性进行操作  
-是ServletContext类的实例  
+是javax.servlet.ServletContext类的实例  
+多使用于网络聊天系统  
 
-常用方法  
+**常用方法**
 
 	setAttribute(string name,obj value) 属性 K-V
 	getAttribute(string name)
-	
 	getAttributeNames() 返回所有可用属性名的枚举
-
 	getServletInfo() 返回JSP(servlet)引擎名及版本号
 
 
-**page对象**
+**网站计数器应用**
+
+
+
+
+###page对象###
 
 指向当前JSP页面本身,类似类中的this指针.  
 java.lang.Object类的实例  
 
-	getClass() 
-	hashCode()
+	getClass() 返回当时Object的类
+	hashCode()	返回此Object的哈希代码
 	equals(Object obj)
 	copy(Object obj)
 	clone()
-	toString()
+	toString() 将此时的Object类转换成字符串
 	notify() 唤醒一个等待的线程
 	notifyAll() 唤醒所有等待的线程
 	wait(int taimeout) 线程等待,直到timeout结束或者唤醒
 	wati() 
 
-**pageContext对象**
+page内置对象在实际开发过程并不经常使用  
+
+###pageContext对象###
 
 提供了对JSP页面内所有对象及名字空间的访问  
 可以访问到本页所在的sessio,也可以取本页面所在的application的某一属性值  
@@ -341,7 +359,7 @@ java.lang.Object类的实例
 	include(String relativeUrlPath) 在当前页面包含另一页面
 
 
-**config对象**
+###config对象###
 在一个servlet初始化时,jsp引擎向它传递信息用的.此信息包含Servlet初始化时所要用到的参数以及服务器相关信息.
 
 常用方法  
@@ -350,7 +368,7 @@ java.lang.Object类的实例
 	String getInitParameter(Sting name) 返回初始化参数的值
 	Enumeration getInitParameterNames() 返回Servlet初始化所需要参数的枚举
 
-**exception对象**
+###exception对象###
 
 是一个异常对象,当一个页面在运行过程中发生了异常,就产生这个对象.如果一个JSP页面要应用此对象,就必须把isErrorPage设为true,否则无法编译.是java.lang.Throwable的对象.  
 
@@ -487,6 +505,52 @@ cookie
 动作标签  
 
 
+###指令与动作###
+
+**指令**
+
+	<%@ include file="URL" %> 
+
+1. 发生作用的时间:页面转换期间
+2. 包含内容:文件的实际内容
+3. 转换成Servlet,主页面和包含页面转换为一个Servlet
+4. 编译时间 较慢,资源必须被解析
+4. 执行时间 较快
+
+**动作**
+
+	<jsp:include page="" />
+
+1. 发生动作时间:请求期间
+2. 包含内容:页面的输出
+3. 主页面和包含页面分别转换成独立的Servlet
+4. 编译时间 较快
+5. 执行时间 较慢,每次资源必须被解析
+
+
+	<jsp:forward page="" />
+	
+	等同于request.getRequestDispatcher("/url").forward(request,response);
+
+	
+	<jsp:param name="" value="" />
+	
+	通常与forward动作一起使用,作为其子标签；传递参数,可以覆盖掉表单提交
+
+
+##项目案例##
+
+使用JDBC,导入jar包在WEB-IN  
+
+实现DBHelper类型  
+
+	String driver = "com.mysql.jdbc.Driver"; //数据库驱动
+	String url = "jdbc:mysql://localhost:3306/shopping?useUnicode=true&characterEncoding=UTF //连接数据库的URL地址
+	String username = "";
+	String password = "";
+	
+静态代码块负责加载驱动  
+
 
 
 
@@ -513,6 +577,7 @@ tomcat在线管理
 source  
 
 1. imooc-[JAVA遇见HTML--JSP篇]
+2. evernote[JSP九大内置对象] tag:jsp
 
 
 
