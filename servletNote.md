@@ -92,6 +92,55 @@ Superclass javax.servlet.http.HttpServlet
 注册方式  
 
 
+**使用myEclipse创建servlet**
+
+new-servlet  
+
+IDE自动生成的servlet相关的文件  
+
+##tomcat装载servlet##
+
+**自动装载**
+servlet容器启动时自动装在某些servlet,实现它只需要在web.xml文件的<servlet>标签内添加代码
+
+	<loadon-startup>
+		数字优先级,越小优先级别越高
+	</loadon-startup>
+
+
+**客户端首次发送请求**
+
+在servlet容器启动后,客户向Servlet发送请求  
+
+**servlet类文件更新**
+重新装载Servlet  
+class文件更改  
+
+##servlet与九大内置对象##
+
+![servlet与jsp内置九大对象](http://img.blog.csdn.net/20160421100153172)
+
+##servlet获取表单信息##
+
+servlet获取表单,request.getParameter(string);  
+获取复选框类型,getParameterValues(string);  
+获取成功之后,将信息保存在session中  
+保存之后使用内部转发或者请求重定向,显示用户信息  
+
+[servlet获取表单数据源代码](https://github.com/juedaiyuer/codeworkplace/tree/master/java/ServletGetFormInfoDemo)
+
+![servlet获取表单信息流程图](http://img.blog.csdn.net/20160421181228434)
+
+##路径跳转##
+
+path变量表示项目的根目录  
+
+	<a href="<%=path%>/servlet/HelloServlet" />
+
+web.xml中的url-pattern处必须以/开头,表示项目的根目录  
+
+
+
 
 
 
