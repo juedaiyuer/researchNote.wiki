@@ -33,7 +33,9 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 
 
 
-**解决每一次push需要输入username password; wiki;http clone的情景**
+**git push需要输入username password**
+
+一般在用https的时候,每一次push,都需要输入用户名和密码,所有用到了cache技巧来避免；个人习惯设置1天的时间
 
 	git config --global credential.helper cache
 	git config --global credential.helper 'cache --timeout=3600'

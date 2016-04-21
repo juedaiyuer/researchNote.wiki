@@ -71,7 +71,14 @@
 
 #数据库#
 
-1. Mysql
+1. [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
 2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
+
+---
+
+#图像#
+
+1. [ps个人笔记]()
+
 
 
