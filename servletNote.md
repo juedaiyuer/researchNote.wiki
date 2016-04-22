@@ -139,6 +139,77 @@ path变量表示项目的根目录
 
 web.xml中的url-pattern处必须以/开头,表示项目的根目录  
 
+**请求重定向**
+
+	response.sendRedirect(request.getContextPath()+"/yourfile");
+
+请求重定向的使用方式,获得上下文.  
+获得上下文的方法,request.getContextPath()方式  
+
+
+**服务器内部跳转**
+
+使用服务器内部跳转方式,/代表了项目的根目录  
+
+	request.getRequestDispatcher("/yourfile").forward(request,response);
+
+
+##Servlet获取初始化参数##
+
+在web.xml中配置servlet时,可以配置一些初始化参数.而在servlet中可以通过ServletConfig接口提供的方法来获取这些参数  
+
+通过超链接的方式访问servlet  
+
+web.xml中servlet标签内init-param标签中的子标签来设置初始化参数,代码段如下  
+
+	<servlet>
+	
+	...
+	
+	<init-param>
+		<param-name>username</param-name>
+		<param-value>admin</param-value>
+	</init-param>
+	<init-param>
+		<param-name>password</param-name>
+		<param-value>admin</param-value>
+	</init-param>
+	</servlet>
+
+
+通过getInitParameter("string")获取初始化参数  
+
+##MVC模型##
+
+![mvc.png](http://img.blog.csdn.net/20160422122737934)
+
+EIS 企业信息系统  
+
+**model2**
+
+![model1](http://img.blog.csdn.net/20160422123406317)
+
+![model2](http://img.blog.csdn.net/20160422123746977)
+
+
+##购物车示例##
+
+**购物车设计**
+
+属性:  
+购买商品的集合   
+方法:  
+添加,删除,计算总金额  
+
+保存属性的数据结构  
+key-value,采用map方式存储数据结构  
+
+![cartEntity.png 购物车实现方法](http://img.blog.csdn.net/20160422180338495)
+
+**测试购物车**
+
+遍历购物商品的集合  
+
 
 
 
