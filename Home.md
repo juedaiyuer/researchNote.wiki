@@ -78,7 +78,7 @@
 
 #图像#
 
-1. [ps个人笔记]()
+1. [ps个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
 
 
 
