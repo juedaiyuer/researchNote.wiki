@@ -5,6 +5,8 @@
 	show databases；  显示所有数据库
 	show tables; 显示当前所在库的数据表
 
+	CREATE DATABASE IF NOT EXISTS your_database; 创建数据库
+
 
 ##JOIN##
 

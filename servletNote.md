@@ -210,6 +210,20 @@ key-value,采用map方式存储数据结构
 
 遍历购物商品的集合  
 
+###两个重写###
+
+**如何保证购物车中不出现相同商品的记录**
+
+重写Items商品类的hashcode()和equals方法  
+
+**购买数量的累加**
+
+
+###servlet设计###
+
+![servlet](http://img.blog.csdn.net/20160424163556929)
+
+
 
 
 
