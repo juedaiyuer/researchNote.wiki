@@ -27,7 +27,7 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 	//git rebase 远程主机名/分支名 
  
 
-
+>git pull 本质是将远程库拉到了本地库(不包括工作区,暂存区...)
 
 
 

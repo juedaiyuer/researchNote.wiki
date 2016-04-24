@@ -194,6 +194,8 @@ EIS 企业信息系统
 
 ##购物车示例##
 
+[购物车源代码](https://github.com/juedaiyuer/codeworkplace/tree/master/java/ServletCartDemo)
+
 **购物车设计**
 
 属性:  
@@ -221,13 +223,26 @@ key-value,采用map方式存储数据结构
 
 ###servlet设计###
 
-![servlet](http://img.blog.csdn.net/20160424163556929)
+![cartDemo](http://img.blog.csdn.net/20160424164634387)
+
+实现购买数量的增加和删减功能的实现  
+
+	<td>购买数量：<span id="sub" onclick="sub();">-</span><input type="text" id="number" name="number" value="1" size="2"/><span id="add" onclick="add();">+</span></td>
 
 
+**界面层调用**
 
 
+	function selflog_show(id)
+	{ 
+	 var num =  document.getElementById("number").value; 
+	 J.dialog.get({id: 'haoyue_creat',title: '购物成功',width: 600,height:400, link: '<%=path%>/servlet/CartServlet?id='+id+'&num='+num+'&action=add', cover:true});
+	}
 
 
+**显示购物车**
+
+首先判断session中是否有购物车对象
 
 
 
