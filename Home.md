@@ -44,6 +44,7 @@
 3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
 4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 5. [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
+6. [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
 
 #项目#
 
