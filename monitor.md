@@ -413,6 +413,10 @@ org.apache.catalina.session.Persistentmanager管理
 </html>
 
 
+**统计在线用户**
+
+统计访问者的来源(ip),使用request对象  
+
 
 
 
