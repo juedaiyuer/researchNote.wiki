@@ -8,15 +8,19 @@
 
 - cat
 - more
-- less : 在more的使用上增加了扩展,不仅可以分页,还能回翻,搜索操作
+- less : 在more的使用上增加了扩展,不仅可以分页,还能回翻,搜索操作(向前翻页:ctrl+f 向后翻页:ctrl+b)
 - tail -number file 文件末尾number行
 - tail -f file 实时刷新文件的尾部
 - head -number file 文件头number行
 
 **磁盘信息查看**
 
+查看文件系统中磁盘的使用情况.  
+
 - df -h 查看磁盘空间状态信息
 - du -sh * 查看当前目录下所有子目录和文件的汇总大小
+
+
 
 **进程信息查看**
 
@@ -43,6 +47,30 @@
 ctrl+alt+T
 
 
+**grep**
+
+	grep "string" file-name 在给定的文件中搜索指定的字符串
+	
+	-i 命令参数 忽略大小写
+
+
+##帮助##
+
+	whatis command 当行描述给定的命令
+	man command 命令手册
+	
+
+**uname**
+
+显示系统的重要信息,如内核名称,主机名,内核版本,处理机类型
+
+	-a 查看所有信息
+
+	
+##free##
+
+	-m 单位转换成KB
+	-g 单位转换成GB
 
 
 
