@@ -129,16 +129,17 @@ ServletContext,是一个全局的储存信息的空间，服务器开始，其�
 
 购物网站来说,从数据库提取物品信息,如果采用session存储这些物品信息,每一个用户都需要访问一次数据库；采用上下文的话,每一个用户只需要访问上下文读入物品信息即可.  
 
+---
 
-
-
-**接口**
+###接口###
 
 1. ServletContextAttributeListener
 2. HttpSessionAttributeListener
 3. ServletRequestAttributeListener
 
-接口中定义的方法  
+**接口中定义的方法**
+
+属性的添加,替换,删除  
 
 1. attributeAdded
 2. attributeRemoved
@@ -154,6 +155,72 @@ ServletContext,是一个全局的储存信息的空间，服务器开始，其�
 getParameter必须是url带参数形式  
 getAttribute获取参数的方式只有setAttribute设置参数的时候,才能够有效  
 
+
+###ServletContextAttributeListener###
+
+
+	package Listener;
+
+	import java.text.MessageFormat;
+
+	import javax.servlet.ServletContextAttributeEvent;
+	import javax.servlet.ServletContextAttributeListener;
+
+	public class MyServletContextAttributeListener implements
+			ServletContextAttributeListener {
+
+		public void attributeAdded(ServletContextAttributeEvent arg0) {
+			// TODO Auto-generated method stub
+			String str = MessageFormat.format("ServletContext域对象中添加了属性:{0} 属性值:{1}",arg0.getName(),arg0.getValue());
+			System.out.println(str);
+		}
+
+		public void attributeRemoved(ServletContextAttributeEvent arg0) {
+			// TODO Auto-generated method stub
+			String str = MessageFormat.format("ServletContext域对象中删除了属性:{0} 属性值:{1}",arg0.getName(),arg0.getValue());
+			System.out.println(str);
+		}
+
+		public void attributeReplaced(ServletContextAttributeEvent arg0) {
+			// TODO Auto-generated method stub
+			String str = MessageFormat.format("ServletContext域对象中替换了属性:{0} ",arg0.getName());
+			System.out.println(str);
+		}
+
+	}
+
+
+web.xml配置  
+
+Test.jsp添加测试片段  
+
+	<%
+		application.setAttribute("name", "juedaiyuer");
+		application.setAttribute("name", "zhanhunyiran");
+		application.removeAttribute("name");
+	%>
+
+
+###HttpSessionAttributeListener###
+
+	<%
+		session.setAttribute("user", "user01");
+		session.setAttribute("user", "user02");
+		session.removeAttribute("user");
+	%>
+
+
+###ServletRequestAttributeListener###
+
+	<%
+		request.setAttribute("user", "user01");
+		request.setAttribute("user", "user02");
+		request.removeAttribute("user");
+	%>	
+
+
+
+---
 
 ##绑定HttpSession监听器##
 
@@ -202,6 +269,149 @@ org.apache.catalina.session.Persistentmanager管理
 >不需要在web.xml文件中注册
 
 >创建一个javabean
+
+
+###HttpSessionBindingListener的示例###
+
+用myEclipse创建一个类实现HttpSessionBindingListener接口  
+
+	package entity;
+
+	import javax.servlet.http.HttpSessionBindingEvent;
+	import javax.servlet.http.HttpSessionBindingListener;
+
+	public class User implements HttpSessionBindingListener {
+
+		private String username;
+		private String password;
+		
+		public void valueBound(HttpSessionBindingEvent arg0) {
+			// TODO Auto-generated method stub
+			System.out.println("valueBound---name:"+arg0.getName());
+		}
+
+		public void valueUnbound(HttpSessionBindingEvent arg0) {
+			// TODO Auto-generated method stub
+			System.out.println("valueUnbound---name:"+arg0.getName());
+		}
+	
+		public String getUsername() {
+			return username;
+		}
+
+		public void setUsername(String username) {
+			this.username = username;
+		}
+
+		public String getPassword() {
+			return password;
+		}
+
+		public void setPassword(String password) {
+			this.password = password;
+		}
+
+	}
+
+	<%@page import="entity.User"%>
+
+	session.setAttribute("currentUser", new User());
+
+	session.removeAttribute("currentUser");
+
+
+
+###HttpSessionActivationListener的示例###
+
+**javabean**
+
+	package entity;
+
+	import java.io.Serializable;
+
+	import javax.servlet.http.HttpSessionActivationListener;
+	import javax.servlet.http.HttpSessionEvent;
+
+	public class User2 implements HttpSessionActivationListener,Serializable {
+	
+		private String name;
+		private static final long serialUID = 1;
+	
+		public void sessionDidActivate(HttpSessionEvent se) {
+			// TODO Auto-generated method stub
+			System.out.println("活化到硬盘,session的id:"+se.getSession().getId());
+		}
+
+		public void sessionWillPassivate(HttpSessionEvent se) {
+			// TODO Auto-generated method stub
+			System.out.println("钝化到硬盘,session的id:"+se.getSession().getId());
+		}
+	
+	
+	
+		public  User2(String name)
+		{
+			this.name = name;
+		}
+
+	}
+
+
+---
+
+##servlet3.0监听器使用##
+
+	@WebListener
+
+	该注解用于将类声明为监听器,被@WebListener标注的类必须实现以下至少一个接口
+
+	*Listener
+
+	无法定义监听器的顺序
+
+	
+
+##统计在线用户及人数##
+
+**统计在线人数**
+
+	package manager;
+
+	import javax.servlet.annotation.WebListener;
+	import javax.servlet.http.HttpSessionEvent;
+	import javax.servlet.http.HttpSessionListener;
+
+	@WebListener
+	public class MySessionManger implements HttpSessionListener {
+		
+		private int  userNumber;
+	
+		@Override
+		public void sessionCreated(HttpSessionEvent arg0) {
+			// TODO Auto-generated method stub
+			userNumber++;
+			arg0.getSession().getServletContext().setAttribute("userNum", userNumber);
+		}
+
+		@Override
+		public void sessionDestroyed(HttpSessionEvent arg0) {
+			// TODO Auto-generated method stub
+			userNumber--;
+			arg0.getSession().getServletContext().setAttribute("userNum", userNumber);
+		}
+
+	}
+
+将在线用户数保存在上下文  
+
+使用了EL表达式  
+
+<html>
+	<body>
+		当前用户在线人数${userNum}
+	</body>
+</html>
+
 
 
 
