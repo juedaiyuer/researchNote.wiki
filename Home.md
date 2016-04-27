@@ -7,13 +7,13 @@
 
 ---
 
->广度管理
+>广度管理(当前页)
 
 
 ---
 #二级管理点#
 
->深度管理
+>深度管理(HomePage系列)
 
 1. JavaHomePage---java研究笔记
 2. SocketHomePage---网络编程 
@@ -87,6 +87,7 @@
 #图像#
 
 1. [ps个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
+2. [图像笔记](https://github.com/juedaiyuer/C_Research_note/wiki/pictrueHomePage)
 
 
 

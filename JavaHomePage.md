@@ -5,6 +5,7 @@
 3. [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
 4. [注解](https://github.com/juedaiyuer/C_Research_note/wiki/Annotation)
 5. [jdbc](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
+6. [报表实现](https://github.com/juedaiyuer/C_Research_note/wiki/reportForm)
 
 
 ##Spring篇##
