@@ -7,6 +7,9 @@
 
 	CREATE DATABASE IF NOT EXISTS your_database; 创建数据库
 
+	CREATE DATABASE IF NOT EXISTS hibernate DEFAULT charset=utf8 COLLATE utf8_general_ci;
+
+
 
 ##JOIN##
 

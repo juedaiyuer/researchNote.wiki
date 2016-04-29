@@ -12,4 +12,13 @@ Import
 
 alt+shift+s - Generate Getters and Setters  
 
+Generate Constructor using Fields 创建构造方法包含类的全部成员
 
+
+**格式化代码**
+
+shift+ctrl+f  
+source-format  
+
+
+ctrl+shift+o 导入包  
