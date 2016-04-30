@@ -50,6 +50,7 @@
 
 1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
 2. [数据分析个人主页---笔记篇]()
+3. [wordpress]()
 
 
 
@@ -89,5 +90,9 @@
 1. [ps个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
 2. [图像笔记](https://github.com/juedaiyuer/C_Research_note/wiki/pictrueHomePage)
 
+---
+
+模具,数控...  
+3D,Unity3D  
 
 

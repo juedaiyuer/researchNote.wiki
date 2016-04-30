@@ -2,6 +2,8 @@
 
 ##命令使用笔记##
 
+	mysql -uroot -p 连接数据库
+
 	show databases；  显示所有数据库
 	show tables; 显示当前所在库的数据表
 

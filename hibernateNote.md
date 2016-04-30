@@ -65,6 +65,20 @@ Find:Jboss-tool
     </session-factory>
 
 
+**属性说明**
+
+	show_sql 是否把运行时的SQL语句输出到控制台,编码阶段便于测试
+	format_sql 输出到控制台的SQL语句是否进行排版,便于阅读
+	hbm2ddl.auto 可以帮助由java代码生成数据库脚本,进而生成具体的表结构.create|update|create-drop|validate
+	default_schema 默认的数据库
+	dialect 方言,hibernate可针对特殊的数据库进行优化
+
+	create 将原有表删除,添加记录
+	update	保留原有的数据
+
+
+
+
 ###创建持久化类###
 
 **遵循javabean设计原则**
@@ -220,8 +234,121 @@ NEW-Source Folder
 		
 	}
 
+---
+
+##深入##
+
+![hibernate流程](http://img.blog.csdn.net/20160430104336041)
+
+不建议直接使用JDBC的connection操作数据库,而是通过session操作数据库  
+session可以理解为操作数据库的对象  
+session与connection的关系,多对一关系,一个connection可以供多个session使用  
+调用session的方法,save(),update(),delete(),createQuery()等  
 
 
+**transaction**
+
+hibernate对数据的操作都是封装到事务中,并且默认是非自动提交方式.所以session保存对象时,如果不开启事务,并且手工提交事务,对象不会真正保存在数据库当中  
+
+
+**session详解**
+
+如何获得session对象:  
+openSession  
+getCurrentSession  
+
+如果使用getCurrentSession需要在hibernate.cfg.xml文件中进行配置  
+
+	本地事务(jdbc事务)
+	<property name="hibernate.current_session_context_class">thread</property>
+	
+	全局事务(jta事务)
+	<property name="hibernate.current_session_context_class">jta</property>
+
+
+1. getCurrentSession在事务提交或者回滚之后会自动关闭,而openSession需要手动关闭.如果没有关闭,多次之后会导致连接池溢出
+2. openSession每次创建新的session对象,getCurrentSession使用现有的session对象
+3. getCurrentSession类似于单例模式
+
+
+session对象的doWork()方法  
+
+
+**hbm配置文件**
+
+	<hibernate-mapping
+		schema="schemaName"
+		catalog="catalogName"
+		default-cascade="cascade_style" //级联风格
+		default-access="field|property|classname" //访问策略
+		default-lazy="true|false" //记载策略
+		package="packagename"
+
+	/>
+
+	
+	<class
+		name="ClassName"
+		table="tableName"
+		batch-size="N"
+		where="condition"
+		entity-name="EntityName"
+
+	/>
+
+	
+	<id
+		name="propertyName"
+		type="typename"
+		colunm="column_name"
+		length="length"
+		<generator class="generatorClass">
+		
+	/id>
+
+
+**主键生成策略**
+
+
+##单表操作##
+
+###单一主键###
+
+	assigned 由java应用程序负责生成(手工赋值)
+	native 由底层数据库自动生成标识符,如果是mysql就是increment;如果是oracle就是sequence...
+
+
+
+
+![hibernate对象类型](http://img.blog.csdn.net/20160430171831528)
+
+**组件属性**
+
+实体类中的某个属性属于用户自定义的类的对象  
+
+	<component name="address" class="Address">
+		<property name="postcode" column="POSTCODE"></property>
+		<property name="phone" column="PHONE"></property>
+		<property name="address" column="ADDRESS"></property>
+	</component>
+
+
+
+
+
+
+---
+
+##测试遇到的问题##
+
+	java.lang.NoClassDefFoundError: org/hamcrest/SelfDescribing
+
+
+
+
+
+
+---
 
 **导入jar包**
 
