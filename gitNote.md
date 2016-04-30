@@ -46,4 +46,11 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 	git config --local -e
 
 	--local 查看仓库级的config
+
+
+
+**git技巧**
+
+	git add . 
+
 	
