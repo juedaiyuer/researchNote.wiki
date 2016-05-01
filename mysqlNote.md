@@ -11,6 +11,11 @@
 
 	CREATE DATABASE IF NOT EXISTS hibernate DEFAULT charset=utf8 COLLATE utf8_general_ci;
 
+	
+	DESC table_Name; 查看表结构
+
+	status; 当前mysql的version的各种信息
+
 
 
 ##JOIN##

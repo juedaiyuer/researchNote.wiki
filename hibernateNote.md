@@ -1,5 +1,13 @@
 #Hibernate笔记#
 
+##源代码##
+
+[测试源代码](https://github.com/juedaiyuer/codeworkplace/tree/master/java/hibernateDemo)
+
+1. 所需jar包(如果使用最新jar包,部分方法已经废弃或者不用)
+2. 测试用例
+
+
 ORM 对象/关系映射  
 
 **实际项目中写SQL语句不好吗?**
@@ -72,6 +80,8 @@ Find:Jboss-tool
 	hbm2ddl.auto 可以帮助由java代码生成数据库脚本,进而生成具体的表结构.create|update|create-drop|validate
 	default_schema 默认的数据库
 	dialect 方言,hibernate可针对特殊的数据库进行优化
+
+    //ddl生成策略 
 
 	create 将原有表删除,添加记录
 	update	保留原有的数据
@@ -333,6 +343,20 @@ session对象的doWork()方法
 	</component>
 
 
+**单表CRUD操作**
+
+	save
+    update
+    delete
+    get/load(查询单个记录)
+
+
+**get与load区别**
+
+在不考虑缓存的情况下,get方法会在调用之后立即向数据库发出sql语句,返回持久化对象  
+load方法会在调用后返回一个代理对象,该代理对象只保存了实体对象的id,直到使用对象的非主键属性时才会发出sql语句  
+查询数据库中不存在的数据时,get方法返回NULL,load方法抛出异常org.hibernate.ObjectNotFoundException  
+
 
 
 
@@ -351,9 +375,8 @@ session对象的doWork()方法
 ---
 
 **导入jar包**
-
-	lib/required Hibernate必备
 	
+导入hibernate的jar包(文件中lib/required)  
 导入Mysql的jdbc驱动  
 导入junit4的jar包  
 

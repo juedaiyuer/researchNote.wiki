@@ -18,4 +18,5 @@
 2. [servlet](https://github.com/juedaiyuer/C_Research_note/wiki/servletNote)
 3. [过滤器](https://github.com/juedaiyuer/C_Research_note/wiki/javaFilter)
 4. [监听器](https://github.com/juedaiyuer/C_Research_note/wiki/monitor)
-5. [Hibernate](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
+5. [Hibernate笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
+6. [Hibernate笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote2)

@@ -35,6 +35,7 @@
 2. [计算机组成原理](https://github.com/juedaiyuer/C_Research_note/wiki/Computer-composition-principle)
 3. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 4. [设计模式](https://github.com/juedaiyuer/Design-Pattern/wiki)
+5. [缓存(UNTODO)]()
  
 
 #语言项#
@@ -91,6 +92,8 @@
 2. [图像笔记](https://github.com/juedaiyuer/C_Research_note/wiki/pictrueHomePage)
 
 ---
+
+**我要自学网**
 
 模具,数控...  
 3D,Unity3D  
