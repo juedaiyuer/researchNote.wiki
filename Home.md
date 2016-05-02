@@ -46,6 +46,7 @@
 4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 5. [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
 6. [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
+7. [Python个人主页(UNTODO)]()
 
 #项目#
 
@@ -98,11 +99,24 @@
 1. [前端首页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
 
 
+
 ---
 
-##我要自学网##
+
+
+
+---
+
+#我要自学网#
 
 模具,数控...  
 3D,Unity3D  
+
+---
+
+#文化#
+
+1. [文化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/cultureNote)
+
 
 

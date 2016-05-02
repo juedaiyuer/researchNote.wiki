@@ -22,3 +22,11 @@ source-format
 
 
 ctrl+shift+o 导入包  
+
+**打印的快捷方法**
+
+	sysout+alt+/ 
+		
+	system.out.println("...");
+
+
