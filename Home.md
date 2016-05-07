@@ -34,7 +34,7 @@
 1. [计算机体系结构](https://github.com/juedaiyuer/C_Research_note/wiki/computer-system-architecture)
 2. [计算机组成原理](https://github.com/juedaiyuer/C_Research_note/wiki/Computer-composition-principle)
 3. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
-4. [设计模式](https://github.com/juedaiyuer/Design-Pattern/wiki)
+4. [设计模式](https://github.com/juedaiyuer/C_Research_note/wiki/DesignPatternHomePage)
 5. [缓存(UNTODO)]()
  
 
