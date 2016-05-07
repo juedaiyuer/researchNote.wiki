@@ -23,10 +23,11 @@ source-format
 
 ctrl+shift+o 导入包  
 
-**打印的快捷方法**
+**打印语句操作快捷方法**
 
 	sysout+alt+/ 
 		
 	system.out.println("...");
 
 
+alt+enter 项目properties  
