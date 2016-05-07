@@ -54,3 +54,8 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 	git add . 
 
 	
+**git安装**
+
+雪峰大大博客上已经详细讲述...
+
+[廖雪峰](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
