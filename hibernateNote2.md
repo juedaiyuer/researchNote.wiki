@@ -53,8 +53,8 @@ cfg.xml (config的简写)
 	    
 	    <!-- 指定映射文件的路径 -->
 
-		<mapping resource="entity/Grade.hbm.xml"/>
-		<mapping resource="entity/Student.hbm.xml"/>
+		<mapping resource="Grade.hbm.xml"/>
+		<mapping resource="Student.hbm.xml"/>
 
 	    </session-factory>
 	</hibernate-configuration>
@@ -292,6 +292,10 @@ cfg.xml (config的简写)
 学生的构造方法(without id )和无参构造方法  
 
 在学生表中添加相应的班级编号,需要在班级中添加学生,建立关联关系  
+
+
+
+
 
 
 
