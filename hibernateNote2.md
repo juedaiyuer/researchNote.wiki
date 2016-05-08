@@ -1,4 +1,4 @@
-#hibernate笔记2#
+#hibernate笔记(二)#
 
 ##映射类型##
 
@@ -15,13 +15,13 @@
 
 ###jar包###
 
-**手动添加jar包**
+**1.手动添加jar包**
 
 1. 建立一个lib,将jar包复制到lib下
 2. 选择lib目录下的所有jar包
 2. 鼠标右键-bulid path
 
-**IDE本身支持**
+**2.IDE本身支持**
 
 鼠标右键-MyEclipse-Add Hibernate Capabilities  
 
@@ -51,7 +51,10 @@ cfg.xml (config的简写)
 		<property name="show_sql">true</property>
 		<property name="hbm2ddl.auto">update</property>
 	    
-	    	<!-- 指定映射文件的路径 -->
+	    <!-- 指定映射文件的路径 -->
+
+		<mapping resource="entity/Grade.hbm.xml"/>
+		<mapping resource="entity/Student.hbm.xml"/>
 
 	    </session-factory>
 	</hibernate-configuration>
@@ -104,6 +107,8 @@ cfg.xml (config的简写)
 	
     }
 
+1. 获取会话的工具类
+
 
 ###mysql数据库中建立表###
 
@@ -134,6 +139,7 @@ cfg.xml (config的简写)
 
 >一对多的关系,一个班级对应多名学生
 
+**学生类**
     package entity;
 
     import java.io.Serializable;
@@ -166,6 +172,8 @@ cfg.xml (config的简写)
     }
 
 
+**班级类**
+
     package entity;
 
     import java.io.Serializable;
@@ -177,8 +185,10 @@ cfg.xml (config的简写)
 	    private String gname;
 	    private String gdesc;
 	
-	    //在一方定义一个多方的集合
-	    //使用Set集合,不可以重复
+	    /**
+			1.在一方定义一个多方的集合
+		    2.使用Set集合,学生不可以重复
+		*/
 	    private Set<Student> students = new HashSet<Student>();
 
 	    public int getGid() {
@@ -229,7 +239,63 @@ cfg.xml (config的简写)
 
 ###映射文件的配置###
 
-**说明**
+**班级Grade映射文件**
+
+    <hibernate-mapping>
+	    <class name="entity.Grade" table="grade">
+		    <id name="gid" column="gid" type="java.lang.Integer">
+			    <generator class="increment"></generator>
+		    </id>
+		    <property name="gname" type="java.lang.String">
+			    <column name="gname" length="20" not-null="true"></column>
+		    </property>
+		    <property name="gdesc">
+			    <column name="gdesc"></column>
+		    </property>
+		    <!-- 配置一对多关联关系 -->
+		    <set name="students" table="student">
+                <!--指定关联的外键列-->
+			    <key column="gid"></key>
+			    <one-to-many class="entity.Student"/>
+		    </set>
+	    </class>
+    </hibernate-mapping>
+
+1. 班级映射文件
+2. class标签对应持久化类,table对应数据库中的数据表
+3. id标签为主键,generator对应生成策略
+4. property标签对应了其它属性
+
+**学生Student映射文件**
+
+    <hibernate-mapping>
+	    <class name="entity.Student" table="student">
+		    <id name="sid" column="sid" type="java.lang.Integer">
+			    <generator class="increment"></generator>
+		    </id>
+		    <property name="sname" type="java.lang.String">
+			    <column name="sname" length="20" not-null="true"></column>
+		    </property>
+		    <property name="sex">
+			    <column name="sex"></column>
+		    </property>
+		    <!-- 配置多对一关联关系 -->
+		    
+	    </class>
+    </hibernate-mapping>
+
+###测试###
+
+单向一对多关系(班级--->学生)  
+
+班级的构造方法(wihtout id and students)  
+学生的构造方法(without id )和无参构造方法  
+
+在学生表中添加相应的班级编号,需要在班级中添加学生,建立关联关系  
+
+
+
+---
 
 
 ##MyEclipse使用技巧##

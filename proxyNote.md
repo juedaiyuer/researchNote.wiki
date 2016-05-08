@@ -148,6 +148,96 @@ virtual Proxy
 
 ##JDK动态代理##
 
+![jdk动态代理](http://img.blog.csdn.net/20160507093615037)
+
+java动态代理类位于java.lang.reflect包下,一般主要涉及两个类:  
+
+**1.Interface InvocationHandler**
+
+	public object invoke(Object obj,Method method,Object[] args)
+
+这个抽象方法在代理类中动态实现  
+
+**2.Proxy**
+
+	static Object newProxyInstance(ClassLoader loader,Class[] interfaces,InvocationHandler h)
+
+返回代理类的一个实例,返回后的代理类可以当作被代理类使用  
+
+
+**代码如下**
+
+	package jdkproxy;
+
+	public interface Moveable {
+		void move();
+	}
+
+
+	package jdkproxy;
+
+	public class Car implements Moveable{
+		public void move()
+		{
+			System.out.println("---汽车行驶中---");
+		}
+
+	}
+
+	package jdkproxy;
+
+	import java.lang.reflect.InvocationHandler;
+	import java.lang.reflect.Method;
+
+	public class TimeHandler implements InvocationHandler {
+
+	public TimeHandler(Object target) {
+		super();
+		this.target = target;
+	}
+
+	private Object target;
+
+	@Override
+	public Object invoke(Object proxy, Method method, Object[] args) throws Throwable {
+		// TODO Auto-generated method stub
+
+		System.out.println("---时间处理---");
+
+		method.invoke(target);
+
+		System.out.println("---时间结束---");
+		return null;
+	}
+
+	}
+
+	package jdkproxy;
+
+	import java.lang.reflect.InvocationHandler;
+	import java.lang.reflect.Proxy;
+
+
+
+	//JDK动态代理测试类
+
+	public class Test {
+
+		public static void main(String[] args) {
+		
+			Car car = new Car();
+			InvocationHandler h = new TimeHandler(car);
+			Class<?> cls = car.getClass();
+		
+			Moveable m =(Moveable)Proxy.newProxyInstance(cls.getClassLoader(), cls.getInterfaces(),h);
+			m.move();
+
+		}
+
+	}	
+
+
+
 
 ##cglib##
 
@@ -160,6 +250,7 @@ CGLIB是直接继承代理
 时间耗费:JDK时间效率高  
 单例的对象使用CGLib  
 
+---
 
 **代码示例**
 
@@ -199,6 +290,32 @@ CGLIB是直接继承代理
       proxyImp.say(); 
      } 
     } 
+
+
+---
+
+##JDK动态代理的内部实现##
+
+**动态代理实现思路**
+实现功能:通过Proxy的newProxyInstance返回代理对象  
+1. 声明一段源码(动态产生代理)
+2. 编译源码(JDK Compiler API),产生新的类(代理类)
+3. 将这个类load到内存当中,产生一个新的对象(代理对象)
+4. return 代理对象
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
