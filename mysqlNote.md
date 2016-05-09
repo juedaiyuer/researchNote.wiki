@@ -16,6 +16,10 @@
 
 	status; 当前mysql的version的各种信息
 
+	truncate table 表名; 清空表中的数据,不记录mysql日志
+
+	delete from 表名 where 表达式 删除表中的某些数据
+
 
 
 ##JOIN##

@@ -294,8 +294,244 @@ cfg.xml (config的简写)
 在学生表中添加相应的班级编号,需要在班级中添加学生,建立关联关系  
 
 
+	package entity;
+
+	import java.util.Set;
+
+	import org.hibernate.Session;
+	import org.hibernate.Transaction;
+
+	import util.hibernateUtil;
+
+	public class Test {
+		public static void main(String[] args) {
+			//add();
+			//findStudentByGrade();
+			//update();
+			delete();
+		}
+
+		//将学生添加到班级
+		public static void add()
+		{
+			Grade g = new Grade("电气一班","信息学院");
+			Student stu1 = new Student("依然", "女");
+			Student stu2 = new Student("牧月", "女");
+	
+			//在学生表中添加相应的班级编号,需要在班级中添加学生,建立关联关系
+			g.getStudents().add(stu1);
+			g.getStudents().add(stu2);
+
+			Session session = hibernateUtil.getSession();
+			Transaction tx = session.beginTransaction();
+			session.save(g);
+			session.save(stu1);
+			session.save(stu2);
+			tx.commit();
+			hibernateUtil.closeSession(session);
+	
+		}
+
+		//学生信息的查询,班级中学生信息
+		//建立关联关系后,可以方便的从一个对象导航到另一个对象
+		//注意关联的方向 班级--->学生
+
+		public static void findStudentByGrade()
+		{
+			Session session = hibernateUtil.getSession();
+			Grade grade = (Grade) session.get(Grade.class,1);
+			System.out.println(grade.getGname()+","+grade.getGdesc());
+	
+			Set<Student>  students = grade.getStudents();
+			for(Student stu:students)
+			{
+				System.out.println(stu.getSname()+","+stu.getSex());
+			}
+	
+		}
+
+		//修改学生信息
+		public static void update()
+		{
+			Grade g = new Grade("健行一班", "健行学院");
+	
+			Session  session = hibernateUtil.getSession();
+			Transaction tx = session.beginTransaction();
+			Student stu = (Student)session.get(Student.class, 1);
+			g.getStudents().add(stu);
+			session.save(g);
+			tx.commit();
+			hibernateUtil.closeSession(session);
+		}
+
+		//删除学生信息
+		public static void delete()
+		{
+			Session session = hibernateUtil.getSession();
+			Transaction tx = session.beginTransaction();
+			Student stu = (Student)session.get(Student.class, 1);
+			session.delete(stu);
+			tx.commit();
+			hibernateUtil.closeSession(session);
+		}
+	}
 
 
+![set属性](http://img.blog.csdn.net/20160509150222164)
+
+---
+
+##单向多对一关联##
+
+通过在多方持有一方的引用实现,需要在多的一端使用  
+
+1. 在多方的持久化类中定义一个多方的引用,并且生成getter/setter  
+2. 映射文件的配置(多方)；一方配置不用更改
+
+	package test;
+
+	import org.hibernate.Session;
+	import org.hibernate.Transaction;
+
+	import util.hibernateUtil;
+	import entity.Grade;
+	import entity.Student;
+
+
+	//测试单向多对一(学生--->班级)
+
+	public class Test2 {
+		public static void main(String[] args) {
+			save();
+		}
+	
+		//保存
+		public static void save()
+		{
+			Grade g = new Grade("电气一班", "信息学院");
+			Student stu1 = new Student("王九九","女");
+			Student stu2 = new Student("林浣溪", "女");
+		
+			//设置关联关系
+			stu1.setGrade(g);
+			stu2.setGrade(g);
+		
+			Session session = new hibernateUtil().getSession();
+			Transaction tx = session.beginTransaction();
+			session.save(g);
+			session.save(stu1);
+			session.save(stu2);
+			tx.commit();
+			hibernateUtil.closeSession(session);
+		
+		}
+	}
+
+---
+
+##双向多对一##
+
+	package test;
+
+	import org.hibernate.Session;
+	import org.hibernate.Transaction;
+
+	import util.hibernateUtil;
+	import entity.Grade;
+	import entity.Student;
+
+
+	//测试单向多对一(学生--->班级)
+
+	public class Test2 {
+		public static void main(String[] args) {
+			save();
+		}
+	
+		//保存
+		public static void save()
+		{
+			Grade g = new Grade("电气一班", "信息学院");
+			Student stu1 = new Student("王九九","女");
+			Student stu2 = new Student("林浣溪", "女");
+		
+			//设置关联关系
+			g.getStudents().add(stu1);
+			g.getStudents().add(stu2);
+			stu1.setGrade(g);
+			stu2.setGrade(g);
+		
+			Session session = new hibernateUtil().getSession();
+			Transaction tx = session.beginTransaction();
+			session.save(g);
+			session.save(stu1);
+			session.save(stu2);
+			tx.commit();
+			hibernateUtil.closeSession(session);
+		
+		}
+	}
+
+
+---
+
+##inverse属性##
+
+**set标签**
+指定关联关系的控制方向,默认由one方来维护  
+在关联关系中,inverse="false",则为主动方,由主动方负责维护关联关系  
+在一对多关联中,只能设置one方的inverse为true,这将有助于性能的改善  
+
+
+##cascade属性##
+
+	session.save(g);
+	session.save(stu1);
+	session.save(stu2);
+
+1. 操作麻烦,保存班级,仍然需要进行保存学生的操作
+2. 级联操作简化
+
+当设置了cascade属性不为none时,hibernate会自动持久化所关联的对象  
+
+cascade属性的设置会带来性能上的变动,需谨慎设置  
+
+![cascade属性](http://img.blog.csdn.net/20160509165642828)
+
+##查询操作##
+
+查询学生所在班级的信息  
+
+	//查询学生所在班级信息
+	public static void findGradeByStudent()
+	{
+		Session session = hibernateUtil.getSession();
+		Student stu =(Student) session.get(Student.class, 2);
+		System.out.println(stu.getSid()+","+stu.getSname()+","+stu.getSex());
+		
+		Grade g = stu.getGrade();
+		System.out.println(g.getGid()+","+g.getGname()+","+g.getGdesc());
+		hibernateUtil.closeSession(session);
+	}
+
+---
+
+##总结##
+
+**实现单向一对多**
+
+1. 在one方的实体中添加保存many方的集合
+2. 在one方的配置文件中添加one-to-many标签
+
+**实现单向多对一**
+
+1. 在many方的实体中添加one方的引用
+2. 在many方的配置文件中添加many-to-one标签
+
+**常用属性**
+
+1. cascade:设置级联关系
+2. inverse:设置哪一方维护关联关系
 
 
 
@@ -329,7 +565,12 @@ MyEclipse的右上角-open perspective-MyEclipse Database Explorer
 **创建实体包entity**
 
 
+---
 
+##资源##
+
+1. imooc Hibernate初探之一对多映射
+2. [代码](https://github.com/juedaiyuer/codeworkplace/tree/master/java/hibernateOne2Many)
 
 
 

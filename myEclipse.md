@@ -31,3 +31,8 @@ ctrl+shift+o 导入包
 
 
 alt+enter 项目properties  
+
+
+alt+/ 函数提示  
+
+
