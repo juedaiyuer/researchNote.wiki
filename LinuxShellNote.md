@@ -77,6 +77,7 @@ ctrl+alt+T
 	
 	dash
 
+ctrl+c 放弃当前任务
 
 
 
