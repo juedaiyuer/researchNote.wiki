@@ -80,4 +80,16 @@ ctrl+alt+T
 ctrl+c 放弃当前任务
 
 
+##创建目录##
+
+	mkdir -p /yourpath/{a,b,c,d,e}
+
+**尝试**
+	//maven测试中用到
+	mkdir -p src/main/java test/java
+
+
+##创建文件##
+	touch yourfile //创建文件
+	
 

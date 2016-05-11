@@ -29,6 +29,60 @@ boot:包含了一个类加载器的框架
 	OS name: "linux", version: "3.19.0-56-generic", arch: "i386", family: "unix"
 
 
+##maven目录结构##
+
+	src
+		-main
+			-java
+				-package(自定义包名)
+		-test
+			-java
+				-package(自定义包名)
+		-resources(资源文件)
+
+
+##第一次maven测试##
+
+	//maven测试中用到
+	mkdir -p src/main/java test/java
+
+	/main/java/maventest 目录	
+	
+	package maventest
+
+	public class HelloWorld
+	{
+		public String sayHello()
+		{
+			return "Hello World!";
+		}
+	}
+
+	
+	/test/java/maventest	
+	
+	package maventest
+
+	import org.junit.*;
+	import org.Assert.*;
+
+	public class  HelloWorldTest() {
+		@Test
+		public void testHello()
+		{
+			Assert.assertEquals("Hello World!",new HelloWorld().sayHello());
+		}
+	}
+	
+
+**配置pom.xml**
+
+在struts文件的lib,struts2-core文件(jar),META-INF/maven/org.apache.struts/struts2-core/pom.xml复制过来  
+
+
+
+
+
 ##Eclipse上使用maven##
 
 本机环境-ubuntu  
@@ -84,7 +138,7 @@ GA 正式发布
 
 ---
 
-source:
+#source#
 
 1. imooc 项目管理利器--maven
 
