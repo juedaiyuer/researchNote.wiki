@@ -41,14 +41,16 @@ boot:包含了一个类加载器的框架
 		-resources(资源文件)
 
 
-##第一次maven测试##
+
+
+##第一次maven测试(without IDE)##
 
 	//maven测试中用到
 	mkdir -p src/main/java test/java
 
-	/main/java/maventest 目录	
+	/main/java/maven 目录	
 	
-	package maventest
+	package maven.example01;
 
 	public class HelloWorld
 	{
@@ -59,54 +61,103 @@ boot:包含了一个类加载器的框架
 	}
 
 	
-	/test/java/maventest	
+	/test/java/maven	
 	
-	package maventest
+	package maven.example01;
 
 	import org.junit.*;
 	import org.Assert.*;
 
-	public class  HelloWorldTest() {
+	public class  HelloWorldTest{
 		@Test
 		public void testHello()
 		{
 			Assert.assertEquals("Hello World!",new HelloWorld().sayHello());
 		}
 	}
-	
 
 **配置pom.xml**
 
 在struts文件的lib,struts2-core文件(jar),META-INF/maven/org.apache.struts/struts2-core/pom.xml复制过来  
 
 
+	<?xml version="1.0" encoding="UTF-8"?>
+
+	<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+		<modelVersion>4.0.0</modelVersion>
+		
+		<groupId>maven</groupId>
+		<artifactId>maven-example01</artifactId>
+		<version>0.0.1SNAPSHOT</version>
+
+		<dependencies>
+		    <dependency>
+		        <groupId>junit</groupId>
+		        <artifactId>junit</artifactId>
+		        <version>4.10</version>
+		    </dependency>
+		</dependencies>
+	</project>
+
+
+**调试**
+
+	mvn -v
+	mvn compile 项目编译
+	mvn test 运行
+	mvn package 打包
+	mvn clean 删除target
+	mvn install 安装jar包到本地仓库
+
+
+**自动建立目录骨架**
+
+archetype插件用于创建符合maven规定的目录骨架  
+
+	mvn archetype:generate 按照提示进行选择
+
+	mvn archetype:generate -DgroupId yourgroup -DartifactId yourartifactId -Dversion yourversion -Dpackage yourpackge
+
+##坐标与仓库##
+
+**pom.xml配置文档**
 
 
 
-##Eclipse上使用maven##
+本地仓库和远程仓库  
 
-本机环境-ubuntu  
+超级pom:maven文件 lib/maven-model-builder-3.3.9.jar//org/apache/maven/model/pom.xml  
 
-groupId 项目的包名  
-artifactId 模块名(标准格式:项目名-模块名)  
+https://repo.maven.apache.org/maven2 全球仓库的地址  
+
+**镜像仓库**
+
+maven文件夹/conf/settings.xml  
+
+mirror标签  
+
+配置完后访问镜像仓库,原仓库不再访问  
+
+**更改仓库位置**
 
 默认仓库下载地址: /home/juedaiyuer/.m2/repository  
+
 也可以设置仓库,放置在你的项目文件中,配置文件settings.xml  
 
+localRepository标签 修改仓库位置  
 
-
-##pom.xml##
+**坐标**
 
 	<modelVersion> 指定了当前的pom的版本
+
+	//坐标三标签
 
 	<groupId> 反写的公司网址+项目名
 	<artifactId> 项目名+模块名
 	<version> 版本号 第一个数字:大版本号 第二个数字:分支版本号 第三个数字:小版本号
 
-
-
-坐标 groupId, artifactId, packaging, version  
 maven坐标格式:groupId:artifactId:packaging:version  
+包名应该与坐标相吻合  
 
 snapshot 快照  
 alpha 内部测试  
@@ -115,8 +166,27 @@ Release 稳定
 GA 正式发布  
 
 
+##eclipse下maven的使用##
+
+window-preferences中查看是否有maven选项,如果有不用安装；  
+
+将maven插件复制到eclipse/dropins  
+
+eclipse运行在JRE上,需要添加JDK  
+
+配置JDK相同的JRE  
+
+Add JRE  
 
 
+
+**修改eclipse.ini文件**
+
+-vm  
+jdk文件路径(yourjdk/bin)/javaw.exe  
+
+
+**maven配置修改为本机的maven**
 
 
 
