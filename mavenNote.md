@@ -34,10 +34,10 @@ boot:包含了一个类加载器的框架
 	src
 		-main
 			-java
-				-package(自定义包名)
+				主代码
 		-test
 			-java
-				-package(自定义包名)
+				测试代码
 		-resources(资源文件)
 
 
@@ -168,29 +168,86 @@ GA 正式发布
 
 ##eclipse下maven的使用##
 
+**查看IDE是否安装maven**
 window-preferences中查看是否有maven选项,如果有不用安装；  
+
+**安装maven到IDE**
 
 将maven插件复制到eclipse/dropins  
 
+**配置**
+
+maven的一些核心插件需要JDK  
 eclipse运行在JRE上,需要添加JDK  
-
-配置JDK相同的JRE  
-
-Add JRE  
-
-
 
 **修改eclipse.ini文件**
 
 -vm  
 jdk文件路径(yourjdk/bin)/javaw.exe  
 
+**修改eclipse默认的JRE**
+
+配置JRE,与JDK同用；
+
+![JRE](http://img.blog.csdn.net/20160513095155724)
+
+add只需要选择JDK所在目录即可  
+
 
 **maven配置修改为本机的maven**
 
+![eclipse修改本机的maven](http://img.blog.csdn.net/20160513095539658)
 
 
+##生命周期和插件##
 
+**完整的项目构建过程**
+
+清理-编译-测试-打包-集成测试-验证-部署
+
+**maven生命周期**
+
+clean 清理项目  
+default 构建项目  
+site 生成项目站点  
+
+
+##pom.xml##
+
+坐标信息  
+
+**标签**
+
+	name 项目描述名
+	url 项目的地址
+	description 项目的描述
+	developers 项目开发人员列表
+	licenses 许可证信息
+	organization 组织信息
+	dependencies 依赖列表
+		dependency 依赖项
+			groupId
+			artifactId
+			version
+			type
+			scope
+			optional 设置依赖是否可选
+			exclusions 排除依赖传递列表
+				exclusion
+
+	dependencyManagement 依赖的管理(不会引入实际的以来当中,一般定义在父模块中,供子模块继承)
+
+	build 构建行为提供支持
+		plugins 插件列表
+			plugin 插件
+				groupId
+				artifactId
+				version
+				
+
+	parent 
+	modules 聚合多个maven项目
+		module
 
 
 ##maven的依赖管理##
@@ -204,6 +261,41 @@ jdk文件路径(yourjdk/bin)/javaw.exe
 	</dependency>
 	</dependencies>
 
+**scope标签**
+
+	compile 默认的范围,编译测试运行都有效
+	provided 在编译和测试时有效
+	runtime 在测试和运行时有效
+	test 测试时有效
+	system 与本机系统相关联,可移植性差
+	import 导入的范围,它只使用在dependencyManagement中,表示从其它的pom中导入dependecy的配置
+
+
+**依赖的传递**
+
+**依赖冲突**
+
+- 短路优先(优先解析路径短的)
+- 先声明先优先(如果路径长度相同)
+
+	
+	A->B->C->X(jar)
+	A->D->X(jar)	
+
+	优先解析路径短的
+	
+**聚合和继承**
+
+
+##使用maven构建web项目##
+
+new-maven-webapp  
+
+添加servlet依赖  
+
+
+
+
 
 
 ---
@@ -211,6 +303,7 @@ jdk文件路径(yourjdk/bin)/javaw.exe
 #source#
 
 1. imooc 项目管理利器--maven
+2. [mvnrepository](http://mvnrepository.com/)
 
 
 

@@ -8,6 +8,7 @@
 ---
 
 >广度管理(当前页)
+>跨语言
 
 
 ---
@@ -36,6 +37,7 @@
 3. [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 4. [设计模式](https://github.com/juedaiyuer/C_Research_note/wiki/DesignPatternHomePage)
 5. [缓存(UNTODO)]()
+6. [环境变量---个人版](https://github.com/juedaiyuer/C_Research_note/wiki/environmentVariable)
  
 
 #语言项#
