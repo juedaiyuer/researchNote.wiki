@@ -20,7 +20,20 @@
 
 	delete from 表名 where 表达式 删除表中的某些数据
 
+	DROP TABLE tb_name 删除表
 
+---
+
+**Mysql数据库中文乱码问题**
+
+1. 建库设定编码问题
+2. 连接mysql数据库的url编码问题
+
+	jdbc:mysql://127.0.0.1:3306/test?useUnicode=true&characterEncoding=utf8
+
+
+
+---
 
 ##JOIN##
 

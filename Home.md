@@ -56,6 +56,7 @@
 2. [数据分析个人主页---笔记篇]()
 3. [wordpress]()
 4. [项目管理---maven](https://github.com/juedaiyuer/C_Research_note/wiki/mavenNote)
+5. [秒杀系统](https://github.com/juedaiyuer/C_Research_note/wiki/secKill)
 
 
 #图像处理#

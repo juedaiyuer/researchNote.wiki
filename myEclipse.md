@@ -1,4 +1,5 @@
-#myEclipse操作笔记#
+#eclipse系列操作笔记#
+
 
 **导入项目**
 
@@ -35,4 +36,5 @@ alt+enter 项目properties
 
 alt+/ 函数提示  
 
+ctrl+shift+o 自动导入所需要的包(1)  
 
