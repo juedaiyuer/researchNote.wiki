@@ -21,4 +21,5 @@
 5. [Hibernate笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
 6. [Hibernate笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote2)
 7. [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
-8. [mybatis笔记](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
+8. [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
+9. [mybatis笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)

@@ -22,6 +22,8 @@
 
 	DROP TABLE tb_name 删除表
 
+	select * from tb_name 查询表中的数据
+
 ---
 
 **Mysql数据库中文乱码问题**
@@ -30,8 +32,6 @@
 2. 连接mysql数据库的url编码问题
 
 	jdbc:mysql://127.0.0.1:3306/test?useUnicode=true&characterEncoding=utf8
-
-
 
 ---
 

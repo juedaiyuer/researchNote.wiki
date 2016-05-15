@@ -93,3 +93,7 @@ ctrl+c 放弃当前任务
 	touch yourfile //创建文件
 	
 
+##使用技巧##
+
+1. ctrl+L 清屏
+2. tab 命令自动补全
