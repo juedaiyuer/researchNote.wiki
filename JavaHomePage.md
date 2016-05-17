@@ -1,5 +1,9 @@
 #java个人首页#
 
+**jar包**
+[maven中央仓库](http://mvnrepository.com/)
+
+##基础篇##
 1. [java笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaNote)
 2. [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 3. [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
@@ -10,7 +14,9 @@
 
 ##Spring篇##
 
-1. [spring笔记](https://github.com/juedaiyuer/C_Research_note/wiki/springNote)
+1. [spring笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/springNote)
+2. [spring笔记(二)---RESTful Web Service的简单实现](https://github.com/juedaiyuer/C_Research_note/wiki/springNote2)
+3. [spring笔记(三)---用户注册案例](https://github.com/juedaiyuer/C_Research_note/wiki/springNote3)
 
 ##javaEE##
 

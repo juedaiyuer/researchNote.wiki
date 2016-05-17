@@ -5,12 +5,12 @@
 控制反转,应用程序本身不负责依赖对象的创建和维护,而是由外部容器负责创建和维护  
 DI(依赖注入)是一种实现方式  
 
-步骤  
+**步骤**
 1. 找IOC容器
 2. 容器返回对象
 3. 使用对象
 
-实现IoC通常有三种方式:
+**实现IoC通常有三种方式**
 1. 利用接口或者继承,一般以接口较多.这种实现方式和lazy load相同
 2. 构造函数注入
 3. 属性注入
@@ -19,6 +19,9 @@ DI(依赖注入)是一种实现方式
 ##spring容器##
 
 ![spring Ioc container](https://github.com/juedaiyuer/my_images/blob/master/spring.png)
+
+
+###bean定义###
 
 **配置元数据(metadata)**
 
@@ -45,25 +48,154 @@ DI(依赖注入)是一种实现方式
 
 **Bean的配置项**
 
-bean id="类名" class="位置(包名.类名)"  
-id:标识该bean的名称,通过factory.getBean("id")来获得实例  
-class:该bean的类路径  
-Singleton:默认为true,单实例模式.如果是false,即原型模式,每一次获取都是一个新的实例  
-Init-method:在bean实例化后要调用的方法(已定义好)  
-Destroy-method:bean从容器里删除之前要调用的方法  
+1. bean id="类名" class="位置(包名.类名)"
+2. id:标识该bean的名称,通过factory.getBean("id")来获得实例
+3. name:给bean起个别名
+3. Singleton:默认为true,单实例模式.如果是false,即原型模式,每一次获取都是一个新的实例 
+4. Init-method:在bean实例化后要调用的方法(已定义好) 
+5. Destroy-method:bean从容器里删除之前要调用的方法 
 
 
 **实例化容器**
 
-spring容器:  
+应用上下文接口org.springframework.context.ApplicationContext代表了spring Ioc容器；负责实例化,配置和组装beans
 
-所在位置org.springframework.context.ApplicationContext  
-
-实例化容器:  
 
 	ApplicationContext context = new ClassPathXmlApplicationContext(new string[]{"services.xml","daos.xml"})
 
 	context.getBean("id"); //方法来获取bean的实例
+
+---
+
+##一个spring例子##
+
+**定义一个接口**
+
+	public interface OneInterface {
+	
+		public void say(String arg);
+	
+	}
+
+
+**接口的一个实现类**
+
+	public class OneInterfaceImpl implements OneInterface {
+	
+		public void say(String arg) {
+			System.out.println("ServiceImpl say: " + arg);
+		}
+
+	}
+
+**spring的配置**
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<beans xmlns="http://www.springframework.org/schema/beans"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.springframework.org/schema/beans
+		    http://www.springframework.org/schema/beans/spring-beans.xsd" >
+		    
+		<bean id="oneInterface" class="com.imooc.ioc.interfaces.OneInterfaceImpl"></bean>
+	
+	</beans>
+
+
+
+**单元测试父类**
+
+	package com.imooc.test.base;
+
+	import org.junit.After;
+	import org.junit.Before;
+	import org.springframework.beans.BeansException;
+	import org.springframework.context.support.ClassPathXmlApplicationContext;
+	import org.springframework.util.StringUtils;
+
+	public class UnitTestBase {
+	
+		private ClassPathXmlApplicationContext context;
+	
+		private String springXmlpath;
+	
+		public UnitTestBase() {}
+	
+		public UnitTestBase(String springXmlpath) {
+			this.springXmlpath = springXmlpath;
+		}
+	
+		@Before
+		public void before() {
+			if (StringUtils.isEmpty(springXmlpath)) {
+				springXmlpath = "classpath*:spring-*.xml";
+			}
+			try {
+				context = new ClassPathXmlApplicationContext(springXmlpath.split("[,\\s]+"));
+				context.start();
+			} catch (BeansException e) {
+				e.printStackTrace();
+			}
+		}
+	
+		@After
+		public void after() {
+			context.destroy();
+		}
+	
+		@SuppressWarnings("unchecked")
+		protected <T extends Object> T getBean(String beanId) {
+			try {
+				return (T)context.getBean(beanId);
+			} catch (BeansException e) {
+				e.printStackTrace();
+				return null;
+			}
+		}
+	
+		protected <T extends Object> T getBean(Class<T> clazz) {
+			try {
+				return context.getBean(clazz);
+			} catch (BeansException e) {
+				e.printStackTrace();
+				return null;
+			}
+		}
+
+	}
+
+
+**单元测试**
+
+	package com.imooc.test.ioc.interfaces;
+
+	import org.junit.Test;
+	import org.junit.runner.RunWith;
+	import org.junit.runners.BlockJUnit4ClassRunner;
+	//import org.springframework.test.context.ContextConfiguration;
+	//import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
+
+
+
+	import com.imooc.ioc.interfaces.OneInterface;
+	import com.imooc.test.base.UnitTestBase;
+
+	@RunWith(BlockJUnit4ClassRunner.class)
+	public class TestOneInterface extends UnitTestBase {
+
+		public TestOneInterface() {
+			super("classpath*:spring-ioc.xml");
+		}
+	
+		@Test
+		public void testSay() {
+			OneInterface oneInterface = super.getBean("oneInterface");
+			oneInterface.say("This is a test.");
+		}
+
+	}
+
+
+
 
 ---
 
@@ -185,9 +317,9 @@ mvn compile出现error,错误原因如下:
 
 ---
 
-source:
+#source#
 
 1. imooc
-2. spring2.0技术手册
+2. spring2.0技术手册(百度云---码农/java)
 3. [springFramework4.x参考文档ZH](https://github.com/waylau/spring-framework-4-reference)
-
+4. Spring IOC容器中实例化bean(evernote) 

@@ -1,7 +1,24 @@
 #Building a RESTful Web Service#
 
-spring官网demo实现记录  
+##Maven准备工作##
 
-Build with Maven  
+**创建一个目录**
+
+	mkdir -p src/main/java/hello
+
+	src
+		main
+			java
+				hello
 
 
+
+
+
+
+
+---
+
+#source#
+
+1. [spring-GUIDES-Buiding a RESTful Web Service](https://spring.io/guides/gs/rest-service/)
