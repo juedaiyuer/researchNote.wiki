@@ -71,19 +71,23 @@ DI(依赖注入)是一种实现方式
 
 **定义一个接口**
 
+	package juedaiyuer;
+
 	public interface OneInterface {
-	
 		public void say(String arg);
-	
 	}
 
 
 **接口的一个实现类**
 
+	package juedaiyuer;
+
 	public class OneInterfaceImpl implements OneInterface {
-	
+
+		@Override
 		public void say(String arg) {
-			System.out.println("ServiceImpl say: " + arg);
+			System.out.println("悄悄话:"+arg);
+
 		}
 
 	}
@@ -123,6 +127,8 @@ DI(依赖注入)是一种实现方式
 		public UnitTestBase(String springXmlpath) {
 			this.springXmlpath = springXmlpath;
 		}
+
+		
 	
 		@Before
 		public void before() {
@@ -164,6 +170,8 @@ DI(依赖注入)是一种实现方式
 	}
 
 
+
+
 **单元测试**
 
 	package com.imooc.test.ioc.interfaces;
@@ -199,7 +207,110 @@ DI(依赖注入)是一种实现方式
 
 ---
 
-##依赖管理##
+##spring注入##
+
+1. 设值注入
+2. 构造注入
+
+###代码示例###
+
+	public interface InjectionDAO {
+	
+		public void save(String arg);
+	
+	}
+
+	public class InjectionDAOImpl implements InjectionDAO {
+	
+		public void save(String arg) {
+			//模拟数据库保存操作
+			System.out.println("保存数据：" + arg);
+		}
+
+	}
+
+	public interface InjectionService {
+	
+		public void save(String arg);
+	
+	}
+
+	public class InjectionServiceImpl implements InjectionService {
+	
+		private InjectionDAO injectionDAO;
+	
+		//构造器注入
+		public InjectionServiceImpl(InjectionDAO injectionDAO1) {
+			this.injectionDAO = injectionDAO1;
+		}
+	
+		//设值注入
+		public void setInjectionDAO(InjectionDAO injectionDAO) {
+			this.injectionDAO = injectionDAO;
+		}
+
+		public void save(String arg) {
+			//模拟业务操作
+			System.out.println("Service接收参数：" + arg);
+			arg = arg + ":" + this.hashCode();
+			injectionDAO.save(arg);
+		}
+	
+	}
+
+
+**spring配置**
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<beans xmlns="http://www.springframework.org/schema/beans"
+		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.springframework.org/schema/beans
+		    http://www.springframework.org/schema/beans/spring-beans.xsd" >
+		    
+	<!--         <bean id="injectionService" class="com.imooc.ioc.injection.service.InjectionServiceImpl"> -->
+	<!--         	<property name="injectionDAO" ref="injectionDAO"></property> -->
+	<!--         </bean> -->
+
+			<bean id="injectionService" class="com.imooc.ioc.injection.service.InjectionServiceImpl">
+		    	<constructor-arg name="injectionDAO" ref="injectionDAO"></constructor-arg>
+		    </bean>
+		    
+		    <bean id="injectionDAO" class="com.imooc.ioc.injection.dao.InjectionDAOImpl"></bean>
+	
+	</beans>
+
+
+**单元测试**
+
+	package com.imooc.test.ioc.interfaces;
+
+	import org.junit.Test;
+	import org.junit.runner.RunWith;
+	import org.junit.runners.BlockJUnit4ClassRunner;
+
+	import com.imooc.ioc.injection.service.InjectionService;
+	import com.imooc.test.base.UnitTestBase;
+
+	@RunWith(BlockJUnit4ClassRunner.class)
+	public class TestInjection extends UnitTestBase {
+	
+		public TestInjection() {
+			super("classpath:spring-injection.xml");
+		}
+	
+		@Test
+		public void testSetter() {
+			InjectionService service = super.getBean("injectionService");
+			service.save("这是要保存的数据");
+		}
+	
+		@Test
+		public void testCons() {
+			InjectionService service = super.getBean("injectionService");
+			service.save("这是要保存的数据");
+		}
+	
+	}	
 
 
 ---
