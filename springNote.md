@@ -94,6 +94,8 @@ DI(依赖注入)是一种实现方式
 
 **spring的配置**
 
+    spring-ioc.xml
+
 	<?xml version="1.0" encoding="UTF-8"?>
 	<beans xmlns="http://www.springframework.org/schema/beans"
 		xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -434,3 +436,4 @@ mvn compile出现error,错误原因如下:
 2. spring2.0技术手册(百度云---码农/java)
 3. [springFramework4.x参考文档ZH](https://github.com/waylau/spring-framework-4-reference)
 4. Spring IOC容器中实例化bean(evernote) 
+5. [Java笔记 – 泛型](http://www.tuicool.com/articles/RNZNna)

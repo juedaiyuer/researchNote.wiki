@@ -9,3 +9,7 @@
 
 1. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxAdvancedProgrammingResearch)
 2. [Linux高级程序设计---进程](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxProcess)
+
+##source##
+
+1.  鸟哥私房菜(全) pos:码农/
