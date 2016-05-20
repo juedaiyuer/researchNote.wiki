@@ -10,6 +10,12 @@
 1. BeanFactory提供配置结构和基本功能,加载并初始化Bean.
 2. ApplicationContext保存了Bean对象,可以在Spring中广泛使用.
 
+>applicationContext包含BeanFactory的所有功能  
+BeanFactory加载后,如果Bean的某一个属性没有注入,第一次调用getBean方法才会抛出异常；  
+而ApplicationContext则在初始化时,检查所依赖属性是否注入  
+
+
+
 
 ##生命周期##
 
@@ -59,7 +65,8 @@
 	}
 
 	
-
+	
+	
 
 
 ---
@@ -67,3 +74,4 @@
 ##source##
 
 1. evernote-Spring IOC容器中实例化bean
+
