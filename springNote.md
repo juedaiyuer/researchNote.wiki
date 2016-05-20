@@ -1,4 +1,4 @@
-#Spring#
+#Spring笔记[一]---初步尝试#
 
 ##IOC##
 
@@ -73,8 +73,9 @@ DI(依赖注入)是一种实现方式
 
 	package juedaiyuer;
 
-	public interface OneInterface {
-		public void say(String arg);
+	public interface OneInterface 
+	{
+		public void  say(String arg);
 	}
 
 
@@ -89,12 +90,12 @@ DI(依赖注入)是一种实现方式
 			System.out.println("悄悄话:"+arg);
 
 		}
-
 	}
+
 
 **spring的配置**
 
-    spring-ioc.xml
+    spring-ioc.xml(文件在src目录下)
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<beans xmlns="http://www.springframework.org/schema/beans"
@@ -102,7 +103,7 @@ DI(依赖注入)是一种实现方式
 		xsi:schemaLocation="http://www.springframework.org/schema/beans
 		    http://www.springframework.org/schema/beans/spring-beans.xsd" >
 		    
-		<bean id="oneInterface" class="com.imooc.ioc.interfaces.OneInterfaceImpl"></bean>
+		<bean id="oneInterface" class="juedaiyuer.OneInterfaceImpl"></bean>
 	
 	</beans>
 
@@ -110,7 +111,7 @@ DI(依赖注入)是一种实现方式
 
 **单元测试父类**
 
-	package com.imooc.test.base;
+	package test.base;
 
 	import org.junit.After;
 	import org.junit.Before;
@@ -118,20 +119,21 @@ DI(依赖注入)是一种实现方式
 	import org.springframework.context.support.ClassPathXmlApplicationContext;
 	import org.springframework.util.StringUtils;
 
+	import juedaiyuer.OneInterface;
+
 	public class UnitTestBase {
-	
+
 		private ClassPathXmlApplicationContext context;
-	
+
 		private String springXmlpath;
-	
-		public UnitTestBase() {}
-	
+
+		public UnitTestBase() {
+		}
+
 		public UnitTestBase(String springXmlpath) {
 			this.springXmlpath = springXmlpath;
 		}
 
-		
-	
 		@Before
 		public void before() {
 			if (StringUtils.isEmpty(springXmlpath)) {
@@ -140,29 +142,35 @@ DI(依赖注入)是一种实现方式
 			try {
 				context = new ClassPathXmlApplicationContext(springXmlpath.split("[,\\s]+"));
 				context.start();
+				System.out.println("单元测试基类---Before");
 			} catch (BeansException e) {
 				e.printStackTrace();
 			}
+
 		}
-	
+
 		@After
 		public void after() {
 			context.destroy();
+			System.out.println("单元测试基类---After");
 		}
-	
+
 		@SuppressWarnings("unchecked")
 		protected <T extends Object> T getBean(String beanId) {
 			try {
-				return (T)context.getBean(beanId);
+				System.out.println("单元测试基类---通过id获取实例");
+				return (T) context.getBean(beanId);
+
 			} catch (BeansException e) {
 				e.printStackTrace();
 				return null;
 			}
 		}
-	
+
 		protected <T extends Object> T getBean(Class<T> clazz) {
 			try {
-				return context.getBean(clazz);
+				System.out.println("单元测试基类---通过clazz获取实例");
+				return (T) context.getBean(clazz);
 			} catch (BeansException e) {
 				e.printStackTrace();
 				return null;
@@ -176,35 +184,61 @@ DI(依赖注入)是一种实现方式
 
 **单元测试**
 
-	package com.imooc.test.ioc.interfaces;
+	package test.base;
 
 	import org.junit.Test;
 	import org.junit.runner.RunWith;
 	import org.junit.runners.BlockJUnit4ClassRunner;
-	//import org.springframework.test.context.ContextConfiguration;
-	//import org.springframework.test.context.junit4.SpringJUnit4ClassRunner;
 
-
-
-	import com.imooc.ioc.interfaces.OneInterface;
-	import com.imooc.test.base.UnitTestBase;
+	import juedaiyuer.OneInterface;
 
 	@RunWith(BlockJUnit4ClassRunner.class)
-	public class TestOneInterface extends UnitTestBase {
-
-		public TestOneInterface() {
+	public class TestOneInterfaceImpl  extends UnitTestBase{
+		public TestOneInterfaceImpl()
+		{
 			super("classpath*:spring-ioc.xml");
 		}
 	
 		@Test
-		public void testSay() {
+		public void testSay()
+		{
 			OneInterface oneInterface = super.getBean("oneInterface");
-			oneInterface.say("This is a test.");
+			oneInterface.say("this is a test");
 		}
 
 	}
 
 
+**示例代码**
+
+[示例代码](https://github.com/juedaiyuer/codeworkplace/tree/master/java/springDemo/step1/springDemo)
+
+
+---
+
+##spring的实例化##
+
+###构造器实例化###
+
+	<bean id="oneInterface" class="juedaiyuer.OneInterfaceImpl"></bean>
+
+	//测试代码
+
+	package juedaiyuer;
+
+	import org.springframework.context.ApplicationContext;
+	import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+	public class test {
+	
+		public static void main(String[] args) {
+			ApplicationContext  ctx = new ClassPathXmlApplicationContext(new String[]{"spring-ioc.xml"});
+			OneInterface  oneinterface =   (OneInterface) ctx.getBean("oneInterface");
+		
+			oneinterface.say("提莫队长正在待命");
+		}
+
+	}
 
 
 ---
@@ -437,3 +471,13 @@ mvn compile出现error,错误原因如下:
 3. [springFramework4.x参考文档ZH](https://github.com/waylau/spring-framework-4-reference)
 4. Spring IOC容器中实例化bean(evernote) 
 5. [Java笔记 – 泛型](http://www.tuicool.com/articles/RNZNna)
+
+---
+
+#Bug思考#
+
+**不要忘记commons-logging的jar引入,不然会报错**
+	
+	//错误代码
+	java.lang.NoClassDefFoundError: org/apache/commons/logging/LogFactory
+
