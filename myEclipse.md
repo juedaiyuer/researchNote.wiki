@@ -36,7 +36,11 @@ alt+enter 项目properties
 
 alt+/ 函数提示  
 
-ctrl+shift+o 自动导入所需要的包(1)  
+ctrl+shift+o 自动导入所需要的包  
 
-ctrl+/ 代码注释
+ctrl+/ 代码注释  
+
+ctrl+shift+/ 代码区域注释(/**/) ； ctrl+shift+\ 区域注释代码取消  
+
+
 
