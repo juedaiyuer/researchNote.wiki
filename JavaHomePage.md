@@ -15,8 +15,9 @@
 ##Spring篇##
 
 1. [spring笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/springNote)
-2. [spring笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/springNote2)
-3. [spring笔记(三)---用户注册案例](https://github.com/juedaiyuer/C_Research_note/wiki/springNote3)
+2. [spring笔记(二)---基于XML的Bean装配](https://github.com/juedaiyuer/C_Research_note/wiki/springNote2)
+3. [spring笔记(三)---基于注解的Bean装配](https://github.com/juedaiyuer/C_Research_note/wiki/springNote3)
+3. [spring笔记(三)---用户注册案例]()
 
 ##javaEE##
 

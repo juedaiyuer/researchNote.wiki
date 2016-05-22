@@ -1,4 +1,4 @@
-#spring笔记(二)#
+#spring笔记(二)---基于XML的Bean装配#
 
 ##Bean容器初始化##
 
@@ -313,6 +313,91 @@ spring中提供了一些以Aware结尾的接口,实现了Aware接口的bean在�
 **使用自动装配,可以减少下面的代码配置**
 
 	<property name="autoWiringDAO" ref="autoWiringDAO"> </property>
+
+
+---
+
+##Resource##
+
+针对资源文件的统一接口  
+
+	UrlResource
+	ClassPathResource
+	FileSystemResource
+	ServletContextResource
+	InputStreamResource
+	ByteArrayResource
+
+**ResourceLoader**
+
+>All application contexts implement the ResourceLoader interface,and therefore all application contexts may be used to obtain Resource instances
+
+
+	<bean  id="myResource" class="juedaiyuer.resource.myResource" ></bean>
+
+
+
+	package juedaiyuer.resource;
+
+	import java.io.IOException;
+
+	import org.springframework.beans.BeansException;
+	import org.springframework.context.ApplicationContext;
+	import org.springframework.context.ApplicationContextAware;
+	import org.springframework.core.io.Resource;
+
+
+	public class myResource implements ApplicationContextAware  {
+	
+		private ApplicationContext applicationContext;
+	
+		@Override
+		public void setApplicationContext(ApplicationContext applicationContext)
+				throws BeansException {
+			this.applicationContext = applicationContext;
+		}
+	
+		public void resource() throws IOException {
+			Resource resource = applicationContext.getResource("config.txt");
+			System.out.println(resource.getFilename());
+			System.out.println(resource.contentLength());
+		}
+
+	}
+
+	
+	package test;
+
+	import java.io.IOException;
+
+	import org.junit.Test;
+	import org.junit.runner.RunWith;
+	import org.junit.runners.BlockJUnit4ClassRunner;
+
+	import juedaiyuer.resource.myResource;
+	import test.UnitTestBase;
+
+	@RunWith(BlockJUnit4ClassRunner.class)
+	public class TestResource extends UnitTestBase {
+	
+		public TestResource() {
+			super("classpath:spring-resource.xml");
+		}
+	
+		@Test
+		public void testResource() {
+			myResource rs = super.getBean("myResource");
+			try {
+				rs.resource();
+			} catch (IOException e) {
+				e.printStackTrace();
+			}
+		}
+	
+	}
+
+
+**将一个目录配置到工程的Path中,可以直接写入文件名,而不是全类名**
 
 
 ---
