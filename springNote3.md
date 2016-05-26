@@ -349,4 +349,150 @@ xml配置文件只需要配置需要扫描的包即可
 	
 	}
 
+##Autowired注解##
+
+1. 解析依赖性接口(beanfactory,applicationContext,environment,resourceloader,applicationEventPublisher,messagesource...)
+2. 可以用于装配key为string的Map
+3. 如果希望数组有序,可以让bean实现org.springframework.core.Ordered接口或使用@Order注解
+4. Spring BeanPostProcessor处理,不能在自己的BeanPostProcessor或BeanfactoryBeanPostProcessor类型应用该注解,这些类型必须通过XML或Spring的@Bean注解
+5. order注解只对数组有效
+
+###数组及map的自动注入###
+
+	package juedaiyuer.annotation.multibean;
+
+	public interface BeanInterface {
+
+	}
+
+
+	package juedaiyuer.annotation.multibean;
+
+	import org.springframework.core.annotation.Order;
+	import org.springframework.stereotype.Component;
+
+	//@Order(2)
+	@Component
+	public class BeanImplOne implements BeanInterface {
+
+	}
+
+
+	package juedaiyuer.annotation.multibean;
+
+	import org.springframework.core.annotation.Order;
+	import org.springframework.stereotype.Component;
+
+	//@Order(1)
+	@Component
+	public class BeanImplTwo implements BeanInterface {
+
+	}
+
+	package juedaiyuer.annotation.multibean;
+
+	import java.util.List;
+	import java.util.Map;
+
+	import org.springframework.beans.factory.annotation.Autowired;
+	import org.springframework.beans.factory.annotation.Qualifier;
+	import org.springframework.stereotype.Component;
+
+	@Component
+	public class BeanInvoker {
+	
+		@Autowired
+		private List<BeanInterface> list;
+	
+		@Autowired
+		private Map<String, BeanInterface> map;
+	
+		@Autowired
+		@Qualifier("beanImplTwo")
+		private BeanInterface beanInterface;
+	
+		public void say() {
+			if (null != list && 0 != list.size()) {
+				System.out.println("list...");
+				for (BeanInterface bean : list) {
+					System.out.println(bean.getClass().getName());
+				}
+			} else {
+				System.out.println("List<BeanInterface> list is null !!!!!!!!!!");
+			}
+		
+			System.out.println();
+		
+			if (null != map && 0 != map.size()) {
+				System.out.println("map...");
+				for (Map.Entry<String, BeanInterface> entry : map.entrySet()) {
+					System.out.println(entry.getKey() + "      " + entry.getValue().getClass().getName());
+				}
+			} else {
+				System.out.println("Map<String, BeanInterface> map is null !!!!!!!!!!");
+			}
+		
+			System.out.println();
+			if (null != beanInterface) {
+				System.out.println(beanInterface.getClass().getName());
+			} else {
+				System.out.println("beanInterface is null...");
+			}
+		
+		
+		}
+
+	}
+
+
+
+	package test;
+
+	import org.junit.Test;
+	import org.junit.runner.RunWith;
+	import org.junit.runners.BlockJUnit4ClassRunner;
+
+	import juedaiyuer.annotation.injection.service.InjectionService;
+	import juedaiyuer.annotation.multibean.BeanInvoker;
+
+
+
+	@RunWith(BlockJUnit4ClassRunner.class)
+	public class TestInjection extends UnitTestBase {
+	
+		public TestInjection() {
+			super("classpath:spring-beanannotation.xml");
+		}
+	
+		@Test
+		public void testMultiBean() {
+			BeanInvoker invoker = super.getBean("beanInvoker");
+			invoker.say();
+		}
+	
+	}
+
+
+##Qualifier注解##
+
+按照类型自动装配可能多个bean实例的情况,可以使用spring的qualifier注解缩小范围(或指定唯一),也可以用于制定单独的构造器参数或方法参数  
+
+可用于注解集合类型变量  
+
+如果通过名字进行注解注入,主要使用的不是@autowired(即使在技术上能够通过@qualifier指定bean的名字),替代方法是使用JSR-250的@Resource注解,它通过其独特的名称来定义识别特定的目标.  
+
+因语义差异,集合或Map类型的bean无法通过@autowired来注入,因为没有类型匹配这样的bean,@resource注解通过唯一名称引用集合或map的bean  
+
+适用于fields,constructors,multi-argument mehods这些允许在参数级别使用qualifier注解缩小范围  
+
+@resource适用于成员变量,只有一个参数的setter方法,所以在目标是构造器或一个多参数方法时,最好的方式是使用qualifiers  
+
+
+
+
+
+
+
+
+
 
