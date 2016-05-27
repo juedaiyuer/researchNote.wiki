@@ -25,3 +25,11 @@
 	
 	@Bean(initMethod="myInit") //定义初始化
 	@Bean(destroyMethod="myDestroy") //定义销毁方法
+
+
+	
+**ImportResource注解**
+
+
+
+	
