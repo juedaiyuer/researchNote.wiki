@@ -31,3 +31,10 @@
 7. [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
 8. [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
 9. [mybatis笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
+
+##项目##
+
+###秒杀系统###
+1. [创建项目及依赖](https://github.com/juedaiyuer/C_Research_note/wiki/secKillCreate)
+2. [数据库设计](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDataBase)
+

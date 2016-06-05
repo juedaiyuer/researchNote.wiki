@@ -24,6 +24,34 @@
 
 	select * from tb_name 查询表中的数据
 
+
+---
+##mysql版本更新##
+
+**mysql版本5.5->5.6**
+
+**备份mysql配置文件**
+
+	sudo mkdir /backup
+	sudo tar cvfvz /backup/mysql_conf.tgz /etc/mysql
+
+**数据库导出到一个.sql文件,并且把数据存放路径下面的数据也备份起来**
+
+	mysqldump -u root -p -A --events > /backup/backup_db.sql
+
+	用到了mysqldump命令行
+
+
+
+
+
+
+##参考资料##
+
+1. [教你在 Debian 和 Ubuntu 上升级 MySQL](https://linux.cn/article-2476-1.html)
+
+
+
 ---
 
 **Mysql数据库中文乱码问题**
