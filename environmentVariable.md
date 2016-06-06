@@ -22,3 +22,6 @@
 	#set tomcat
 	export TOMCAT_HOME=/home/juedaiyuer/apache-tomcat-9.0.0.M4
 
+	#mysql5.6 set
+	export MYSQL_HOME=/opt/mysql/server-5.6/bin
+
