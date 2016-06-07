@@ -2,6 +2,8 @@
 
 **mysql版本5.5->5.6**
 
+##备份##
+
 **备份mysql配置文件**
 
 	sudo mkdir /backup
@@ -21,6 +23,9 @@
 	sudo service mysql stop
 
 **卸载mysql软件包**
+
+	//purge参数为彻底删除文件
+	sudo apt-get purge softname 
 
 	sudo apt-get remove mysql-server mysql-client mysql-common
 	sudo apt-get autoremove
@@ -72,9 +77,49 @@
 
 **stackoverflow解决方案**
 
+	ERROR 2002 (HY000): Can't connect to local MySQL server through socket '/var/run/mysqld/mysqld.sock' (2)
+
+
+---
+
+##mysql安装##
+
+mysql官网有一个mysql-server*.deb-bundle.tar(bundle有一捆的意思)
+
+
+
+
+
+---
+
+#mysql---Version#
+
+**mysql各个版本的区别**
+
+1. community server 社区版本,开源免费,但不提供官方技术支持
+2. enterprise 企业版本,需付费
+3. cluster 集群版,开源免费,可以将几个mysql server封装成一个server
+4. cluster cge 高级集群版 需付费
+5. workbench(GUI TOOL) 一款专为MYSQL设计的ER/数据库建模工具[社区版 OSS 商用版 SE]
+
+
+##安装方法##
+
+**通过源码编译安装**
+
+
+
+
+**二进制安装**
+
+**不针对特定平台的通用安装方法,后缀tar.gz**
+
+**使用RPM或其他包进行安装**
 	
 
 
+
+---
 
 ##参考资料##
 

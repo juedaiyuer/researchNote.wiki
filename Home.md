@@ -97,6 +97,7 @@
 #数据库#
 
 1. [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
+2. [mysql---版本笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlVersionNote)
 2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
 
 ---

@@ -72,7 +72,18 @@ ZZ 保存退出(快捷键)
 
 
 
+**配置文件vimrc**
 
+syntax off 关闭高亮
+
+**自动缩进**
+
+	set autoindent
+	set cindent
+
+**自动加入文件头**
+
+	
 
 
 

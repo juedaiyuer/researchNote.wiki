@@ -97,3 +97,34 @@ ctrl+c 放弃当前任务
 
 1. ctrl+L 清屏
 2. tab 命令自动补全
+
+##ubuntu安装和查看已安装##
+
+
+
+**shell高亮显示**
+
+	echo -e 终端颜色+显示内容+结束后的颜色
+
+	echo -e "\e[1;35m juedaiyuer say hi~ \e[1;0m"
+
+	1为设置终端颜色；0为不设置颜色
+	
+	数值35m,颜色数值
+
+	$(tput sgr0) 初始化输入输出终端 
+
+	
+
+	
+
+	
+
+
+
+
+
+
+
+**参考文件**
+[ubuntu安装和查看已安装](http://www.cnblogs.com/forward/archive/2012/01/10/2318483.html)
