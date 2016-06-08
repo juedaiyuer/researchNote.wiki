@@ -84,12 +84,32 @@
 
 ##mysql安装##
 
-mysql官网有一个mysql-server*.deb-bundle.tar(bundle有一捆的意思)
+mysql官网有一个mysql-server*.deb-bundle.tar
+
+**bundle有一捆的意思**
+
+**安装顺序**
+	
+	dpkg -i ...
+
+	mysql-common	
+	libmysqlclient
+	libmysqlclient-dev
+	libmysqld-dev
+	mysql-community-client
+	mysql-client
+	
+	sudo apt-get install libmecab2
+
+	mysql-community-server
+	mysql-server
+	mysql-community-source
+	mysql-community-test
+	mysql-testsuite
 
 
-
-
-
+		
+	
 ---
 
 #mysql---Version#
