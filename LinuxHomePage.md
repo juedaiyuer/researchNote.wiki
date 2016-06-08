@@ -12,4 +12,5 @@
 
 ##source##
 
-1.  鸟哥私房菜(全) pos:码农/
+1. 鸟哥私房菜(全) pos:码农/
+2. [Linux命令大全](http://man.linuxde.net/)
