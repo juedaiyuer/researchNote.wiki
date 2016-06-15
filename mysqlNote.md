@@ -39,6 +39,36 @@
 
 ---
 
+**mysqld与mysqld_safe的区别**
+
+
+在Unix和NetWare中推荐使用mysqld_safe来启动mysqld服务器  
+
+安全启动脚本  
+
+
+---
+
+##error1045处理日志##
+
+ERROR 1045 (28000): Access denied for user 'root'@'localhost' (using password: YES)
+
+	root@juedaiyuer:/home/juedaiyuer# /etc/init.d/mysql stop
+	root@juedaiyuer:/usr/bin# ./mysqld_safe --user=mysql --skip-grant-tables --skip-networking &
+	root@juedaiyuer:/usr/bin# mysql -u root -p
+
+	mysql> use mysql;
+	mysql> FLUSH PRIVILEGES;
+	mysql> quit
+
+	root@juedaiyuer:/usr/bin# /etc/init.d/mysql restart
+	root@juedaiyuer:/usr/bin# mysql -u root -p
+
+...
+	
+
+---
+
 ##JOIN##
 
 根据两个或多个表中的列之间的关系,来查询数据  

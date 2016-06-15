@@ -1,0 +1,5 @@
+#MySQL个人笔记篇#
+
+1. [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
+2. [Mysql---版本笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlVersionUpdate)
+3. [Mysql5.7版本新特征](https://github.com/juedaiyuer/C_Research_note/wiki/mySQL5.7Note)
