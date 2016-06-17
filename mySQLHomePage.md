@@ -7,6 +7,12 @@
 5. [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
 
 
+**扛得住双11的Mysql数据库专栏**
+
+1. [mysql笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlWithEcommerce)
+
+
+
 ##source##
 
 1. [mysql官方文档](http://dev.mysql.com/doc/)

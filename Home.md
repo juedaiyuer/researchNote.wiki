@@ -61,6 +61,12 @@
 6. [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
 7. [Python个人主页(UNTODO)]()
 
+#数据库#
+
+1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLHomePage)
+2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
+3. [SQL注入]()
+
 #项目#
 
 1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
@@ -94,11 +100,7 @@
 
 ---
 
-#数据库#
 
-1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLHomePage)
-2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
-3. [SQL注入]()
 
 ---
 
