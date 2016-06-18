@@ -28,6 +28,16 @@
 
 	select * from tb_name 查询表中的数据
 
+
+**事务**
+	
+	--事务的开启
+	mysql> begin;
+	
+	--事务的提交
+	mysql> commit;
+
+
 ---
 
 **Mysql数据库中文乱码问题**

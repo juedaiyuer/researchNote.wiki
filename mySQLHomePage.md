@@ -10,6 +10,7 @@
 **扛得住双11的Mysql数据库专栏**
 
 1. [mysql笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlWithEcommerce)
+2. [mysql性能笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPerformence)
 
 
 
