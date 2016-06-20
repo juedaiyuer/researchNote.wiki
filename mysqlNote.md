@@ -16,7 +16,7 @@
 
 	DESC table_Name; 查看表结构
 
-	show create table 表名\G; 
+	show create table 表名\G; 查看表的定义
 
 	status; 当前mysql的version的各种信息
 
@@ -27,6 +27,9 @@
 	DROP TABLE tb_name 删除表
 
 	select * from tb_name 查询表中的数据
+
+
+
 
 
 **事务**

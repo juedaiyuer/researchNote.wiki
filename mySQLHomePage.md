@@ -5,6 +5,7 @@
 3. [Mysql5.7版本新特征](https://github.com/juedaiyuer/C_Research_note/wiki/mySQL5.7Note)
 4. [Mysql5.7---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mySQL5.7Replication)
 5. [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
+6. [Mysql数据库的启动/停止/重启](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRS)
 
 
 **扛得住双11的Mysql数据库专栏**
