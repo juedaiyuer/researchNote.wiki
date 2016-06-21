@@ -217,7 +217,17 @@ MySQL服务器自带的基准测试工具,随MySQL一起安装
 
 **文件IO测试**
 
+模拟了innodb的特点  
+
+生成的测试文件要比内存大  
+
+	free -m 
 	
+	sysbench --test=fileio --file-total-size=6G prepare
+
+	sysbench --test=fileio help 查看文件io测试的参数
+
+	sysbench --test=fileio --num-thread=8 --init-rng=on --file-total-size=1G --file-test-mode=rndrw --report-interval=1 run
 
 
 
