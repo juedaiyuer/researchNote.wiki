@@ -566,3 +566,147 @@ create temporary table 建立的临时表
 	federated=1 
 	
 	
+**如何选择正确的存储引擎参考条件**
+
+1. 事务
+2. 备份
+3. 崩溃恢复
+4. 存储引擎的特性
+
+建议:不要混合使用存储引擎  
+
+
+##Mysql配置##
+
+**命令行参数**
+
+	mysqld_safe --datadir=/data/sql_data	
+
+**配置文件**
+	/etc/my.cnf (centos)
+	/etc/mysql/my.cnf(Debian)
+
+	#mysql读取配置文件的顺序
+	mysqld --help --verbose | grep -A 1 'Default options'
+
+	Default options are read from the following files in the given order:
+	/etc/my.cnf /etc/mysql/my.cnf /data/mysqld/etc/my.cnf ~/.my.cnf
+
+**全局参数**
+
+	set global 参数名=参数值;
+	set @@global.参数名:=参数值;
+
+**会话参数**
+
+	set [session] 参数名=参数值;
+	set @@session.参数名:=参数值;
+
+**内存配置相关参数**
+
+	#确定MySQL的每个连接使用的内存
+	#为每一个线程所分配,当有很多连接的时候,占据内存几倍的数量
+	sort_buffer_size
+	join_buffer_size
+	read_buffer_size(n*4k)
+	read_rnd_buffer_size 索引
+	
+	#确定需要为操作系统保留多少内存
+	
+	#如何为缓存池分配内存
+	#影响了innodb的性能,延迟写入的功能
+	#总内存-(每个线程所需要的内存*连接数)-系统保留内存
+	Innodb_buffer_pool_size
+
+	#myisam引擎的配置
+	key_buffer_size
+
+	#myisam表索引所占用的空间大小
+	select sum(index_lengt) from information_schema.tables where engine='myisam'
+	
+	#mysql的系统表还在使用myisam存储引擎
+
+	
+**IO相关配置参数**
+
+	innodb_log_file_size
+	innodb_log_files_in_group
+
+	#32M~128M
+	innodb_log_buffer_size 事务日志缓冲区大小
+
+	#0:每秒进行一次log写入cache,并flush log到磁盘
+	#1[默认]:在每次事务提交执行log写入cache,并flush log到磁盘
+	#2[建议]:每次事务提交,执行log数据写入到cache,每秒执行一次flush log到磁盘
+	innodb_flush_log_at_trx_commit 
+	
+	innodb_flush_method=O_DIRECT
+	
+	innodb_file_per_table=1 建立单独表空间(强烈建议)
+
+	innodb_doublewrite=1 双写缓存
+
+事务日志总大小=innodb_log_files_in_group*innodb_log_file_size  
+
+[选择合适的innodb_log_file_size](http://imysql.cn/node/84)
+
+	#OFF:每次写操作后刷新键缓冲中的脏块到磁盘
+	#ON:只对在键表时指定了delay_key_write选项的表使用延迟刷新
+	#ALL:对所有Myisam表都使用延迟键写入
+	delay_key_write 
+
+
+**安全配置**
+
+	expire_logs_days 指定自动清理binlog的天数
+	max_allowed_packet 控制Mysql可以接受的包的大小
+	skip_name_resolve 禁用DNS查找
+	sysdate_is_now 确保sysdate()返回确定性日期
+	read_only 禁止非super权限的用户写权限
+	skip_slave_start 禁用slave自动恢复
+	sql_mode 设置MySQL所使用的SQL模式
+
+		strict_trans_tables
+		no_engine_subtitution
+		no_zero_data
+		no_zero_in_date
+		only_full_group_by
+
+**其它配置**
+
+	sync_binlog 控制Mysql如何向磁盘刷新binlog
+	
+	#一起使用的两个参数
+	#控制内存临时表大小
+	tmp_table_size
+	max_heap_table_size
+
+	max_connections 控制允许的最大连接数
+
+
+**数据库设计对性能的影响**
+
+1. 过分的反范式化为表建立太多的列
+2. 过分的范式化造成太多的表关联
+3. 在OLTP环境中使用不恰当的分区表
+4. 使用外键保证数据的完整性
+
+**性能优化顺序**
+
+1. 数据库结构设计和SQL语句
+2. 数据库存储引擎的选择和参数配置
+3. 系统选择及优化
+4. 硬件升级
+
+
+
+---
+
+##source##
+
+1. [iMySQL---专注MySQL十余年](http://imysql.cn/)
+
+
+	
+		
+
