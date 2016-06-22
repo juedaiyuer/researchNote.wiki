@@ -84,13 +84,15 @@
 
 ##mysql安装##
 
-mysql官网有一个mysql-server*.deb-bundle.tar
+**mysql官网提供的集成包**
 
-**bundle有一捆的意思**
+![myqlBundle示意图](http://img.blog.csdn.net/20160622161819455)
+
+>bundle有一捆的意思  
 
 **安装顺序**
 	
-	dpkg -i ...
+	sudo dpkg -i ...
 
 	mysql-common	
 	libmysqlclient

@@ -9,7 +9,9 @@
 	service mysqld restart
 
 2. 使用mysqld脚本启动
-	/etc/init.d/mysqld restart	
+	/etc/init.d/mysqld restart
+
+	mysqld restart	
 
 
 ##source##

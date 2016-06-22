@@ -8,6 +8,12 @@
 4. [git笔记](https://github.com/juedaiyuer/C_Research_note/wiki/gitNote)
 5. [linux---硬件查询命令](https://github.com/juedaiyuer/C_Research_note/wiki/linuxHardware)
 
+
+##命令行##
+
+- [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
+
+
 ##高级程序设计##
 
 1. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxAdvancedProgrammingResearch)
