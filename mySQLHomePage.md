@@ -16,7 +16,8 @@
 - [mysql基准测试](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBenchmarkTest)
 - [sysbench测试](https://github.com/juedaiyuer/C_Research_note/wiki/sysbench)
 - [mysql---二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
-- [mysql-复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
+- [mysql---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
+- [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
 
 
 ##遇到问题##

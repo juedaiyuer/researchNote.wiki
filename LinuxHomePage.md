@@ -12,6 +12,7 @@
 ##命令行##
 
 - [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
+- [scp](https://github.com/juedaiyuer/C_Research_note/wiki/scp)
 
 
 ##高级程序设计##
