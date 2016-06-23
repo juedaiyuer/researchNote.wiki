@@ -18,6 +18,7 @@
 - [mysql---二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 - [mysql---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
 - [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
+- [mysql---高可用架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlHighAvailability)
 
 
 ##遇到问题##

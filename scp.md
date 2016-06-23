@@ -4,6 +4,11 @@
 
 	sudo scp 文件 myserver@192.168.3.9:/tmp
 
+##命令参数##
+
+	-p 保留原文件的修改时间，访问时间和访问权限
+
+---
 
 **Permission denied**
 
@@ -16,3 +21,4 @@ tmp的目录其它用户的读写---rwt
 ##source##
 
 - [scp命令](http://man.linuxde.net/scp)
+- [每天一个linux命令（60）：scp命令](http://www.cnblogs.com/peida/archive/2013/03/15/2960802.html)
