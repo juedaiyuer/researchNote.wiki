@@ -304,31 +304,6 @@ GTID即全局事务ID,其保证为每一个在主上提交的事务在复制集�
 3. 提供读写分离功能
 
 
-**如何避免MySQL单点故障**
-
-1. 利用SUN共享存储或DRDB磁盘复制解决MySQL单点故障
-
-![共享存储](https://github.com/juedaiyuer/my_images/blob/master/mysql/SUNShared.png)
-
->共享存储并不是一种好的解决单点故障的方式  
-
-![DRDB](https://github.com/juedaiyuer/my_images/blob/master/mysql/DRDB.png)
-
-利用多写集群或NDB集群来解决MySQL单点故障  
-
-	Percona:pxc
-
-![DRDB](https://github.com/juedaiyuer/my_images/blob/master/mysql/pxc.png)
-
-如果内存不足NDB集群的性能会非常差  
-
-利用MySQL主从复制来解决MySQL单点故障,解决主服务器的单点问题  
-
-**如何解决主服务器的单点问题**
-
-1. 主服务器切换后如何通知应用新的主服务器的IP地址
-2. 如何检查MySQL主服务器是否可用
-3. 如何处理从服务器和主服务器之间的那种复制关系
 
 
 
