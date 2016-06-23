@@ -82,6 +82,52 @@
 
 **Innodb阻塞**
 
+	SELECT b.trx_mysql_thread_id AS '被阻塞线程',
+		   b.trx_query AS '被阻塞SQL',
+		   c.trx_mysql_thread_id AS '阻塞线程',
+		   c.trx_query AS '阻塞SQL',
+		   (UNIX_TIMESTAMP()-UNIX_TIMESTAMP(c.trx_started)) AS '阻塞时间'
+	FROM information_schema.innodb_lock_waits a
+	JOIN information_schema.innodb_trx b ON a.requesting_trx_id=b.trx_id
+	JOIN information_schema.innodb_trx c ON a.blocking_trx_id=c.trx_id
+	WHERE (UNIX_TIMESTAMP()-UNIX_TIMESTAMP(c.trx_started))>60
+
+
+	mysql> select connection_id(); 查看当前用户的连接数
+
+	mysql> set global innodb_lock_wait_timeout=180; 
+
+	mysql> begin; 
+
+	#线程1
+	mysql> select * from t for update; t表加排它锁
+
+	#线程2
+	mysql> select * from t for update; 遭到阻塞
+
 	
+##MySQL主从复制监控##
+
+>参与复制的主从服务器之间一定会存在着一些延迟  
+
+	show slave status;
+	
+>当网络出现问题时,master上有大量的binlog没有同步到slave上,上面的命令并不能有效的显示延迟值  
+
+	show master status\G;
+
+>当每次修复完主从复制,都要检查主从复制数据的一致性  
+
+	pt-table-checksum 工具
+
+	pt-table-checksum u=dba,p='password' \
+		--databases mysql \
+		--replicate test.checksums
+
+	GRANT SELECT,PROCESS,SUPER,REPLICATION SLAVE ON *.* TO 'dba'@'ip' IDENTIFIED BY 'password';
+
+	
+	
+
 
 
