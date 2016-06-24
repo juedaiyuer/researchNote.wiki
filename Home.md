@@ -22,6 +22,7 @@
 1. [个人资源集合](https://github.com/juedaiyuer/codeworkplace)  
 2. [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
 3. [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
+4. [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
 
 ##基础项##
 
@@ -36,17 +37,18 @@
 
 ##语言项##
 
-1. [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
-2. [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
-3. [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
-4. [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
-5. [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
-6. [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
-7. [Python个人主页(UNTODO)]()
+- [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
+- [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
+- [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
+- [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
+- [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
+- [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
+- [Python个人主页(UNTODO)]()
+- [前端个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
 
 ##数据库##
 
-1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLHomePage)
+1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
 2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
 3. [SQL注入]()
 
