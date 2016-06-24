@@ -28,6 +28,40 @@
 4. 运行MMM监控服务
 5. 测试
 
+>主从配置  
+
+**配置yum源**
+
+	wget http://mirrors.opencas.cn/epel/epel-release-latest-6.noarch.rpm
+
+	wget http://rpms.famillecollet.com/enterprise/remi-release-6.rpm
+
+	rpm -ivh epel-release-latest-6.noarch.rpm
+
+	rpm -ivh remi-release-6.rpm
+
+	vi /etc/yum.repos.d/remi.repo
+
+		enabled=1
+	
+	vi /etc/yum.repos.d/epel.repo
+
+		baseurl 去掉注释
+		mirrorlist 注释掉
+
+**安装**
+	
+	yum sercha mmm
+	
+	yum install mysql-mmm-agent.noarch -y
+	
+	yum -y install mysql-mmm*
+
+	mysql> grant replication client on *.* to 'mmm_monitor'@'192.168.3.%' identified by 'yourpassword';
+	
+	mysql> grant super,replication client,process on *.* to 'mmm_monitor'@'192.168.3.%' identified by 'yourpassword';
+
+	
 
 
 

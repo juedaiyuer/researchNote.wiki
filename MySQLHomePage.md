@@ -22,6 +22,8 @@
 - [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
 - [mysql---高可用架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlHighAvailability)
 - [mysql---MMM架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMMM)
+- [mysql---Btree索引和Hash索引](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBtreeHashIndex)
+- [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
 
 
 ##遇到问题##
