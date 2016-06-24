@@ -24,6 +24,7 @@
 - [mysql---MMM架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMMM)
 - [mysql---Btree索引和Hash索引](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBtreeHashIndex)
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
+- [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
 
 
 ##遇到问题##
