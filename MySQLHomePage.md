@@ -17,6 +17,7 @@
 - [mysql性能笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPerformence)
 - [mysql基准测试](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBenchmarkTest)
 - [sysbench测试](https://github.com/juedaiyuer/C_Research_note/wiki/sysbench)
+- [mysql结构优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlStructureOptimization)
 - [mysql---二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 - [mysql---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
 - [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
@@ -26,6 +27,7 @@
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
 - [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
 - [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
+- [读写分离和负载均衡](https://github.com/juedaiyuer/C_Research_note/wiki/RWSplittingAndLoadBalancing)
 
 
 ##遇到问题##
