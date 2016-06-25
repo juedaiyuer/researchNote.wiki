@@ -3,26 +3,13 @@
 >CA,CE  
 
 ---
-
-**掌握技术阶段**
-
-1. ctrl+c与ctrl+v阶段
-2. 呕吐阶段
-3. I'm everywhere(借用于<超体>电影)
-
-**习惯于以点爆破** 
-
-**不记录死的快**
-
-**HomePage管理**
-
----
 ##个人资源##
 
-1. [个人资源集合](https://github.com/juedaiyuer/codeworkplace)  
+1. [代码库](https://github.com/juedaiyuer/codeworkplace)  
 2. [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
 3. [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 4. [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
+5. [个人常用资源集合](https://github.com/juedaiyuer/C_Research_note/wiki/source)
 
 ##基础项##
 
@@ -54,11 +41,12 @@
 
 ##项目##
 
-1. [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
-2. [数据分析个人主页---笔记篇]()
-3. [wordpress]()
-4. [项目管理---maven](https://github.com/juedaiyuer/C_Research_note/wiki/mavenNote)
-5. [秒杀系统](https://github.com/juedaiyuer/C_Research_note/wiki/secKill)
+- [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
+- [数据分析个人主页---笔记篇]()
+- [wordpress]()
+- [项目管理---maven](https://github.com/juedaiyuer/C_Research_note/wiki/mavenNote)
+- [秒杀系统](https://github.com/juedaiyuer/C_Research_note/wiki/secKill)
+- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
 
 
 ##图像处理##
@@ -75,10 +63,6 @@
 
 ---
 
-- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
-
----
-
 #图像#
 
 1. [ps个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
@@ -86,23 +70,7 @@
 
 ---
 
-#前端装修#
-
-1. [前端首页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
-
-
-
----
-
 >Octave 科学计算软件
-
-
----
-
-#我要自学网#
-
-模具,数控...  
-3D,Unity3D  
 
 ---
 
@@ -112,10 +80,22 @@
 
 ---
 
-#养生与健康#
+##养生与健康##
 
->养生第一
->身体第一
+**养生第一,身体第一**
 
+**掌握技术阶段**
+
+1. ctrl+c与ctrl+v阶段
+2. 呕吐阶段
+3. I'm everywhere(借用于<超体>电影)
+
+**习惯于以点爆破** 
+
+**不记录死的快**
+
+**HomePage管理**
+
+**综合与专项**
 
 

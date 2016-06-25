@@ -25,6 +25,7 @@
 - [mysql---Btree索引和Hash索引](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBtreeHashIndex)
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
 - [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
+- [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
 
 
 ##遇到问题##
