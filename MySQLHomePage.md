@@ -29,6 +29,15 @@
 - [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
 - [读写分离和负载均衡](https://github.com/juedaiyuer/C_Research_note/wiki/RWSplittingAndLoadBalancing)
 
+##命令##
+
+- [mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin.md)
+
+
+
+
+
+
 
 ##遇到问题##
 
