@@ -1,5 +1,6 @@
 #MySQL个人笔记篇#
 
+- [Mysql书单](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBook)
 - [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
 - [Mysql---版本笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlVersionUpdate)
 - [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
@@ -61,5 +62,6 @@
 
 - [mysql官方文档](http://dev.mysql.com/doc/)
 - [MySQL 资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
+
 
 

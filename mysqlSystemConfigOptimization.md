@@ -1,6 +1,8 @@
 #mysql系统配置优化#
 
-##操作系统因素##
+##操作系统配置优化##
+
+>数据库是基于操作系统的,对于操作系统的一些参数配置也会影响到MySQL的性能
 
 **CentOS**
 
@@ -10,14 +12,14 @@
 
 **内核相关参数**
 	
-	/etc/sysctl.conf
+	#网络方面的配置:/etc/sysctl.conf
 
-	
 	net.core.somaxconn=65535 每个端口监听队列的长度
 	net.core.netdev_max_backlog=65535 
-	net.ipv4.tcp_max_syn_backlog=65535
+	net.ipv4.tcp_max_syn_backlog=65535 增加tcp支持的队列数
 
-	#加快TCP连接的回收
+	#减少断开连接时,资源回收
+	net.ipv4.tcp_max_tw_buckets=8000
 	net.ipv4.tcp_fin_timeout=10 处理tcp连接的等待时间
 	net.ipv4.tcp_tw_reuse=1
 	net.ipv4.tcp_tw_recycle=1
@@ -51,8 +53,10 @@
 
 
 **增加资源限制**
+
+>打开文件数的限制,可以使用ulimit -a查看目录的各位限制
 	
-	/etc/security/limit.conf
+	/etc/security/limits.conf
 
 	#Linux PAM,插入式认证模块的配置文件
 	#打开文件数的限制
@@ -66,6 +70,9 @@
 	#nofile 所限制的资源是打开文件的最大数目
 	#保证可以打开足够多的文件句柄
 	#重启操作系统生效
+
+>最好的MySQL服务器上关闭iptables,selinux等防火墙  
+>考虑到软件防火墙的消耗问题,硬件防火墙代替方案  
 
 
 **磁盘性能优化**
@@ -104,6 +111,12 @@ linux:ext3,ext4,xfs(***)
 
 	
 ##mysql本身性能影响##
+
+>MySQL配置文件,可以通过启动时指定配置参数和使用配置文件两种方法进行配置.在大多数情况下在/etc/my.cnf或者/etc/mysql/my.cnf
+
+	#MySQL查找配置文件的顺序
+	#后面覆盖前面的配置文件
+	mysqld --verbose --help | grep -A 1 'Default options'
 
 插件式存储引擎  
 
@@ -423,6 +436,7 @@ create temporary table 建立的临时表
 	
 	#确定需要为操作系统保留多少内存
 	
+	#非常重要的一个参数,只有innodb表,推荐配置为总内存的75%
 	#如何为缓存池分配内存
 	#影响了innodb的性能,延迟写入的功能
 	#总内存-(每个线程所需要的内存*连接数)-系统保留内存
@@ -436,8 +450,23 @@ create temporary table 建立的临时表
 	
 	#mysql的系统表还在使用myisam存储引擎
 
+	#MySQL5.5中新增加参数,可以控制缓冲池的个数,默认情况下只有一个缓冲池
+	#增加查询的并发性
+	innodb_buffer_pool_instances
+
+	#数据库Total MB
+	SELECT ENGINE,
+	ROUND(SUM(data_length+index_length)/1024/1024,1) AS "Total MB",
+	FROM INFORMATION_SCHEMA.TABLES WHERE table_schema not in
+	("information_schema","performance_schema")
+	GROUP BY ENGINE;
+
 	
 **IO相关配置参数**
+
+	#innodb读写的IO进程数,默认为4；读写负载的实际情况调整
+	innodb_read_io_threads
+	innodb_write_io_threads
 
 	innodb_log_file_size
 	innodb_log_files_in_group
@@ -446,15 +475,21 @@ create temporary table 建立的临时表
 	innodb_log_buffer_size 事务日志缓冲区大小
 
 	#0:每秒进行一次log写入cache,并flush log到磁盘
-	#1[默认]:在每次事务提交执行log写入cache,并flush log到磁盘
+	#1[默认]:在每次事务提交执行log写入cache,并flush log到磁盘,如果数据安全性要求比较高则使用该选项
 	#2[建议]:每次事务提交,执行log数据写入到cache,每秒执行一次flush log到磁盘
 	innodb_flush_log_at_trx_commit 
 	
 	innodb_flush_method=O_DIRECT
 	
-	innodb_file_per_table=1 建立单独表空间(强烈建议)
+	#默认为OFF,所有表都会建立在共享表空间
+	#建立单独表空间(强烈建议)
+	#无法收缩
+	innodb_file_per_table=1 
 
 	innodb_doublewrite=1 双写缓存
+
+	#什么情况下会刷新innodb表的统计信息
+	innodb_stats_on_metadata
 
 事务日志总大小=innodb_log_files_in_group*innodb_log_file_size  
 
