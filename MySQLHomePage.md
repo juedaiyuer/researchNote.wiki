@@ -6,6 +6,7 @@
 - [Mysql数据库的启动/停止/重启](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRS)
 - [mysql---备份]()
 
+
 ##MySQL5.7版本新特性##
 
 - [Mysql5.7版本新特征](https://github.com/juedaiyuer/C_Research_note/wiki/mySQL5.7Note)
@@ -20,18 +21,27 @@
 - [mysql结构优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlStructureOptimization)
 - [mysql---二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 - [mysql---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
+- [mysql备份工具---XtraBackup](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlXtrabackup)
 - [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
 - [mysql---高可用架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlHighAvailability)
 - [mysql---MMM架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMMM)
 - [mysql---Btree索引和Hash索引](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBtreeHashIndex)
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
 - [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
+- [mysql慢查询工具---pt-query-digest](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPtQueryDigest)
 - [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
 - [读写分离和负载均衡](https://github.com/juedaiyuer/C_Research_note/wiki/RWSplittingAndLoadBalancing)
 
+
+
+
+
+
+
 ##命令##
 
-- [mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin.md)
+- [mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin)
+- [查询执行计划---explain](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlExplain)
 
 
 

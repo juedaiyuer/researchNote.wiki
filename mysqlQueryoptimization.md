@@ -6,7 +6,9 @@
 2. 通过慢查日志获取存在性能问题的SQL
 3. 实时获取存在性能问题的SQL
 
-开销:磁盘IO和存储日志所需要的磁盘空间  
+##慢查询日志##
+
+>开销:磁盘IO和存储日志所需要的磁盘空间  
 
 	slow_query_log=on 启动停止记录慢查日志
 
@@ -26,10 +28,20 @@
 	log_queries_not_using_indexes 是否记录未使用索引的SQL
 
 	
-##配置##
+###配置###
+
+	mysql> show variables like 'slow_query_log';
 
 	mysql> set global slow_query_log=on;
 
+	mysql> set global slow_query_log_file='/home/mysql/sql_log/mysql-slow.log'
+
+	mysql> set global log_queries_not_using_indexes=on
+
+	mysql> set global long_query_time=1
+
+
+---
 
 ##常用的慢查日志分析工具##
 
@@ -45,8 +57,7 @@
 	t:总时间
 	l:锁的时间,查询时间
 	r:总数据行
-	ac,at,al,ar表示相应的倒序
-
+	
 	-t top
 	指定取前几条作为结束输出
 
@@ -60,13 +71,18 @@
 
 ###pt-query-digest###
 
->生成的测试报告要比mysqldumpslow要多  
+- [mysql慢查询工具---pt-query-digest](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPtQueryDigest)
 
-**参数**
 
-	--explain h=127.0.0.1,u=root,p=password
-	slow-mysql.log
+---
 
+##如何通过慢查日志发现有问题的SQL##
+
+1. 查询次数多且每次查询占用时间长的SQL(pt-query-digest分析的前几个查询)
+2. IO大的SQL(注意pt-query-digest分析中的Rows examine)
+3. 未命中索引的SQL(Rows examine和Rows Send的对比)
+
+---
 
 ##如何实时获取有性能问题的SQL##
 
@@ -337,6 +353,7 @@ MySQL解析器将使用MySQL语法规则验证和解析查询,包括检查语法
 ##source##
 
 - [MySQL慢查询分析mysqldumpslow](http://www.ccvita.com/410.html)
+- [pt-query-digest查询日志分析工具](http://blog.csdn.net/seteor/article/details/24017913)
 	
 	
 	
