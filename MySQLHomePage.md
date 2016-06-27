@@ -5,6 +5,7 @@
 - [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
 - [Mysql数据库的启动/停止/重启](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRS)
 - [mysql---备份]()
+- [mysql第三方工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlThirdPartyTool)
 
 
 ##MySQL5.7版本新特性##
@@ -15,7 +16,8 @@
 ##扛得住双11的Mysql数据库专栏##
 
 - [mysql笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlWithEcommerce)
-- [mysql性能笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPerformence)
+- [mysql---硬件优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlHardwareOptimization)
+- [mysql---系统配置优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSystemConfigOptimization)
 - [mysql基准测试](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBenchmarkTest)
 - [sysbench测试](https://github.com/juedaiyuer/C_Research_note/wiki/sysbench)
 - [mysql结构优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlStructureOptimization)
@@ -29,6 +31,7 @@
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
 - [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
 - [mysql慢查询工具---pt-query-digest](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPtQueryDigest)
+- [mysql---实时SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRealTimeSQLAcquisition)
 - [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
 - [读写分离和负载均衡](https://github.com/juedaiyuer/C_Research_note/wiki/RWSplittingAndLoadBalancing)
 
