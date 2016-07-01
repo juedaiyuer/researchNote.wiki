@@ -1,4 +1,27 @@
-#MySQL查询优化#
+#MySQL慢查询优化#
+
+##MySQL索引原理##
+
+	select
+	   count(*) 
+	from
+	   task 
+	where
+	   status=2 
+	   and operator_id=20839 
+	   and operate_time>1371169729 
+	   and operate_time<1371174603 
+	   and type=2;
+
+索引的最左匹配特性  
+
+###建立索引的几大原则###
+
+
+
+
+
+---
 
 ##如何获取有性能问题的SQL##
 
@@ -169,6 +192,7 @@
 
 - [MySQL慢查询分析mysqldumpslow](http://www.ccvita.com/410.html)
 - [pt-query-digest查询日志分析工具](http://blog.csdn.net/seteor/article/details/24017913)
+- [MySQL索引原理及慢查询优化---美团技术博客(evernote)](http://tech.meituan.com/mysql-index.html)
 	
 	
 	

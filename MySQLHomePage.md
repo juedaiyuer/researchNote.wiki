@@ -30,7 +30,7 @@
 - [mysql---MMM架构](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMMM)
 - [mysql---Btree索引和Hash索引](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBtreeHashIndex)
 - [mysql---索引优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
-- [mysql---SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
+- [mysql---慢查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlQueryoptimization)
 - [mysql慢查询工具---pt-query-digest](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlPtQueryDigest)
 - [mysql---实时SQL查询优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRealTimeSQLAcquisition)
 - [mysql---分库分表](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSharding)
