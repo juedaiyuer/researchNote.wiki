@@ -1,15 +1,16 @@
 #Wiki#
 
->CA,CE  
+>CA,CE
 
 ---
 ##个人资源##
 
-1. [代码库](https://github.com/juedaiyuer/codeworkplace)  
-2. [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
-3. [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
-4. [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
-5. [个人常用资源集合](https://github.com/juedaiyuer/C_Research_note/wiki/source)
+- [个人代码库](https://github.com/juedaiyuer/codeworkplace)
+- [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
+- [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
+- [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
+- [个人常用资源集合](https://github.com/juedaiyuer/C_Research_note/wiki/source)
+- [读书笔记系列](https://github.com/juedaiyuer/C_Research_note/wiki/bookReading)
 
 ##基础项##
 
