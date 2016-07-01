@@ -13,8 +13,10 @@
 ##命令行##
 
 - [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
+- [系统资源查看](https://github.com/juedaiyuer/C_Research_note/systemResource)
 - [scp](https://github.com/juedaiyuer/C_Research_note/wiki/scp)
 - [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
+- [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
 - [抓包工具---tcpdump]()
 
 
