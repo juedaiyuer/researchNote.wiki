@@ -10,6 +10,8 @@
 - [Java在线中文API](http://www.yq1012.com/api/)
 - [菜鸟要飞](http://www.newbiefly.com/)
 - [我要自学网](http://www.51zxw.net/default.aspx)
+- [在线工具-程序员的工具箱](http://tool.lu/)
+- [在线工具-aTool](http://www.atool.org/)
 
 ---
 
