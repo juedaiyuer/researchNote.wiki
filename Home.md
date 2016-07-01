@@ -37,7 +37,7 @@
 ##数据库##
 
 1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
-2. [MongoDB](https://github.com/juedaiyuer/C_Research_note/wiki/MongDB-Page)
+2. [MongoDB---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
 3. [SQL注入]()
 
 ##项目##
