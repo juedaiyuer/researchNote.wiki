@@ -8,6 +8,7 @@
 - [git笔记](https://github.com/juedaiyuer/C_Research_note/wiki/gitNote)
 - [linux---硬件查询命令](https://github.com/juedaiyuer/C_Research_note/wiki/linuxHardware)
 - [Wine](https://github.com/juedaiyuer/C_Research_note/wiki/wineNote.md)
+- [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
 
 
 ##命令行##
@@ -15,6 +16,7 @@
 - [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
 - [系统资源查看](https://github.com/juedaiyuer/C_Research_note/systemResource)
 - [scp](https://github.com/juedaiyuer/C_Research_note/wiki/scp)
+- [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
 - [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
 - [抓包工具---tcpdump]()

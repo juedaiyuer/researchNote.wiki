@@ -1,5 +1,7 @@
 #系统资源查看#
 
+##vmstat##
+
 	vmstat [刷新延时 刷新次数]
 
 	vmstat 1 5
@@ -84,5 +86,12 @@
 	-c 字符串:只列出以字符串开头的进程打开的文件
 	-u 用户名:只列出某个用户的进程打开的文件
 	-p pid:列出某个PID进程打开的文件
+
+	lsof | more 
+	lsof /sbin/init 查询某个文件被哪个进程调用
+	lsof -c httpd 查看httpd进程调用了哪些文件
+	lsof -u root 按照用户名,查询某用户的进程
+
+
 
 	
