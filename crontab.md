@@ -33,16 +33,32 @@
 	at> /sbin/shutdown -r now
 
 
-
-
-
-
-
-
-
 ###访问控制###
 
 	/etc/at.allow 白名单(优先级更高)
 	/etc/at.deny 黑名单
+
+---
+
+##crontab##
+
+	chkconfig --list | grep cron
+
+	service crond restart
+
+	/etc/cron.allow
+	/etc/cron.deny
+
+
+	crontab [选项]
+
+	-e:编辑crontab定时任务
+	-l:查询crontab任务
+	-r:删除当前用户所有的crontab任务
+
+	
+
+
+
 
 	
