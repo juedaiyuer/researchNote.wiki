@@ -4,13 +4,58 @@
 
 >反范式化设计,加快一些语句查询速度,影响其他语句性能  
 
+##选择合适的数据类型##
+
+1. 使用可以存下你的数据的最小的数据类型
+2. 使用简单的数据类型.int要比varchar类型在mysql处理简单
+3. 尽可能的使用not null定义字段
+4. 尽量少用text类型,非用不可时考虑分表
+
+###使用int来存储日期时间###
+
+>利用FROM_UNIXTIME(),UNIX_TIMESTAMP()两个函数进行转换  
+
+	CREATE TABLE test(id INT AUTO_INCREMENT NOT NULL,timestr INT,PRIMARY KEY(id));
+
+	INSERT INTO test(timestr) VALUES(UNIX_TIMESTAMP('2016-7-3 9:30:00'));
+
+	mysql> select * from test1;
+	+----+------------+
+	| id | timestr    |
+	+----+------------+
+	|  1 | 1467509400 |
+	+----+------------+
+
+	SELECT FROM_UNIXTIME(timestr) FROM test;
+
+
+###使用bigint存储ip地址###
+
+>INET_ATON(),INET_NTOA()两个函数来进行转换  
+
+>一般情况下使用varchar数据类型,大约15个字节  
+
+
+	CREATE TABLE sessions(id INT AUTO_INCREMENT NOT NULL,ipaddress BIGINT,PRIMARY KEY(id));
+
+	INSERT INTO sessions(ipaddress) VALUES (INET_ATON('192.168.1.103'));
+
+	mysql> select * from sessions;
+	+----+------------+
+	| id | ipaddress  |
+	+----+------------+
+	|  1 | 3232235879 |
+	+----+------------+
+
+	SELECT INET_NTOA(ipaddress) FROM sessions;
+
+
 ##数据库结构优化的目的##
 
 1. 减少数据冗余
 2. 尽量避免数据维护中出现更新,插入和删除异常
 3. 节约数据存储空间
 4. 提高查询效率
-
 
 >插入异常:如果表中的某个实体随着另一个实体而存在  
 >更新异常:如果更改表中的某个实体的单独属性时,需要对多行进行更新  
@@ -49,12 +94,11 @@
 3. 商品分类(对应关系表)
 
 
-
 ---
 
 ##数据库设计范式##
 
->第一范式是不可拆分  
+>第一范式是不可拆分,原子性  
 >第二是完全依赖  
 >第三消除传递依赖  
 
@@ -72,6 +116,38 @@
 ###第三范式##
 
 1. 第三范式需要确保数据表中的每一列数据都和主键直接相关，而不能间接相关
+
+---
+
+##反范式化##
+
+>为了查询效率的考虑把原本符合第三范式的表适当的增加冗余,以达到优化查询效率的目的,反范式化是空间换时间的操作  
+
+
+##表的垂直拆分##
+
+1. 把不常用的字段单独存放到一个表中
+2. 把大字段独立存放到一个表中
+3. 把经常一起使用的字段放到一起
+
+##表的水平拆分##
+
+>表的水平拆分为了解决单表的数据量过大的问题
+
+###常用的水平拆分方法###
+
+1. 对id进行hash运算,如果要拆分成5个表则使用mod(id,5)取出0~4的值
+2. 针对不同的hashID把数据存到不同的表中
+
+###挑战###
+
+1. 跨分区表进行数据查询
+2. 统计及后台报表操作
+
+ 
+
+
+
 
 ##source##
 
