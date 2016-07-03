@@ -1,6 +1,6 @@
 #MySQL---索引优化#
 
-**安装演示数据库**
+##安装演示数据库sakila##
 
 	http://downloads.mysql.com/docs/sakila-db.tar.gz
 
@@ -9,8 +9,29 @@
 	mysql -uroot -p <sakila-schema.sql
 	mysql -uroot -p <sakila-data.sql
 
+##如何选择合适的列建立索引##
+
+1. 在where从句,group by从句,order by从句,on从句中出现的列
+2. 索引字段越小越好
+3. 离散度大的列放在联合索引的前面
+
+    SELECT * FROM payment WHERE staff_id=2 AND customer_id=584;
+
+    index(staff_id,customer_id) < index(customer_id,staff_id) 
+
+    customer_id离散度更大
+
+    mysql> select count(distinct customer_id),count(distinct staff_id) from payment; 
+    +-----------------------------+--------------------------+
+    | count(distinct customer_id) | count(distinct staff_id) |
+    +-----------------------------+--------------------------+
+    |                         599 |                        2 |
+    +-----------------------------+--------------------------+
+
 	
 ##优化索引策略##
+
+
 
 **索引列上不能使用表达式或函数**
 
@@ -150,13 +171,33 @@
 	index(a),index(a,b)
 	primary key(id),index(a,id)
 
-	#检查
-	pt-duplicate-key-checker h=127.0.0.1
-
 	create index idx_customerid_staffid on payment(customer_id,staff_id);
+
+    use information_schema
+
+    #查找重复及冗余索引SQL
+    #执行失败,需要调试
+    SELECT a.TABLE_SCHEMA AS '数据名'
+          ,a.table_name AS '表名'
+          ,a.index_name AS '索引1'
+          ,b.INDEX_NAME AS '索引2'
+          ,a.COLUMN_NAME AS '重复列名'
+    FROM STATISTICS a JOIN STATISTICS b ON
+    a.TABLE_SCHEMA=b.TABLE.SCHEMA AND a.TABLE_NAME=b.table_name
+    AND a.SEQ_IN_INDEX=b.SEQ_IN_INDEX AND a.COLUMN_NAME=
+    b.COLUMN_NAME WHERE a.SEQ_IN_INDEX =1 AND a.INDEX_NAME <>
+    b.INDEX_NAME
+
+    #检查工具
+    #percona-toolkit
+	pt-duplicate-key-checker -uroot -p h=127.0.0.1
 
 	
 ###查找未被使用过的索引###
+
+>目前MySQL中还没有记录索引的使用情况,但是在perconMySQL和MariaDB中可以通过INDEX_STATISTICS表来查看哪些索引未被使用,但在MySQL中目前只能通过慢查日志pt-index-usage工具来进行索引使用情况分析  
+
+    pt-index-usage -uroot -p mysql-slow.log
 
 	mysql> SELECT object_schema,object_name,index_name,b.`TABLE_ROWS`
      FROM performance_schema.table_io_waits_summary_by_index_usage a
