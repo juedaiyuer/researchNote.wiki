@@ -29,16 +29,16 @@
 - [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 - [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 - [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
-- [java个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
-- [Linux个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
-- [PHP个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
-- [Python个人主页(UNTODO)]()
-- [前端个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
+- [java个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
+- [Linux个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
+- [PHP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
+- [Python个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/pythonHomePage)
+- [前端个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
 
 ##数据库##
 
-1. [MySQL---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
-2. [MongoDB---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
+1. [MySQL个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
+2. [MongoDB个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
 3. [SQL注入]()
 
 ##项目##
