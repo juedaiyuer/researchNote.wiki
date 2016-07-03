@@ -543,5 +543,8 @@ create temporary table 建立的临时表
 3. 系统选择及优化
 4. 硬件升级
 
+##配置第三方工具##
+
+- [Percon Configuration Wizard](https://tools.percona.com/wizard)
 
 
