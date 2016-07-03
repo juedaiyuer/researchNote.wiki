@@ -33,9 +33,9 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 
 
 
-**git push需要输入username password**
+##push需要每次输入用户名和密码##
 
-一般在用https的时候,每一次push,都需要输入用户名和密码,所有用到了cache技巧来避免；个人习惯设置1天的时间
+>一般在用https的时候,每一次push,都需要输入用户名和密码,所有用到了cache技巧来避免；个人习惯设置1天的时间
 
 	git config --global credential.helper cache
 	git config --global credential.helper 'cache --timeout=3600'
@@ -51,7 +51,7 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 
 **git技巧**
 
-	git add . 
+	git add .  一次性添加未提交的文件
 
 	
 **git安装**

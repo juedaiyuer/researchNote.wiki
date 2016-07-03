@@ -196,7 +196,37 @@
     ) AS c USING(actor_id);
 
 
+##limit优化##
+
+>常用于分页处理,时常会伴随order by从句使用,因此大多时候会使用Filesorts 这样会造成大量的IO问题
+
+	SELECT film_id,description FROM sakila.film ORDER BY title LIMIT 50,5;	
+
+	mysql> explain SELECT film_id,description FROM sakila.film ORDER BY title LIMIT 50,5;
+	+----+-------------+-------+------------+------+---------------+------+---------+------+------+----------+----------------+
+	| id | select_type | table | partitions | type | possible_keys | key  | key_len | ref  | rows | filtered | Extra          |
+	+----+-------------+-------+------------+------+---------------+------+---------+------+------+----------+----------------+
+	|  1 | SIMPLE      | film  | NULL       | ALL  | NULL          | NULL | NULL    | NULL |  949 |   100.00 | Using filesort |
+	+----+-------------+-------+------------+------+---------------+------+---------+------+------+----------+----------------+
+	1 row in set, 1 warning (0.00 sec)
+
 	
+###使用有索引的列或主键进行order by操作###
+
+	SELECT film_id,description FROM sakila.film ORDER BY film_id LIMIT 50,5;
+	
+	mysql> explain SELECT film_id,description FROM sakila.film ORDER BY film_id LIMIT 50,5;
+	+----+-------------+-------+------------+-------+---------------+---------+---------+------+------+----------+-------+
+	| id | select_type | table | partitions | type  | possible_keys | key     | key_len | ref  | rows | filtered | Extra |
+	+----+-------------+-------+------------+-------+---------------+---------+---------+------+------+----------+-------+
+	|  1 | SIMPLE      | film  | NULL       | index | NULL          | PRIMARY | 2       | NULL |   55 |   100.00 | NULL  |
+	+----+-------------+-------+------------+-------+---------------+---------+---------+------+------+----------+-------+
+	1 row in set, 1 warning (0.00 sec)
+
+>rows明显减少,没有使用filesort  
+	
+
+
 
 
 
