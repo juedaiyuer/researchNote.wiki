@@ -6,11 +6,12 @@
 ##个人资源##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
+- [个人常用资源集合](https://github.com/juedaiyuer/C_Research_note/wiki/source)
+- [个人读书笔记系列](https://github.com/juedaiyuer/C_Research_note/wiki/bookReading)
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/C_Research_note/blob/master/note/linux_header_note.csv)
 - [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
-- [个人常用资源集合](https://github.com/juedaiyuer/C_Research_note/wiki/source)
-- [读书笔记系列](https://github.com/juedaiyuer/C_Research_note/wiki/bookReading)
+
 
 ##基础项##
 
@@ -22,6 +23,7 @@
 - [环境变量---个人版](https://github.com/juedaiyuer/C_Research_note/wiki/environmentVariable)
 - [算法个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
 - [网络个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/networkHomePage)
+- [云计算个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/cloudcomputingHomePage)
  
 
 ##语言项##
