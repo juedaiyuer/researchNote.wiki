@@ -19,6 +19,7 @@
 - [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
 - [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
+- [wget](https://github.com/juedaiyuer/C_Research_note/wiki/wget)
 - [抓包工具---tcpdump]()
 
 
