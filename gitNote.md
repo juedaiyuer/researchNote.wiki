@@ -30,6 +30,9 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 >git pull 本质是将远程库拉到了本地库(不包括工作区,暂存区...)
 
 
+	#首次使用git,需要设定本地库的用户邮箱和用户名
+	git config --global user.email "you@example.com"
+	git config --global user.name "Your Name"
 
 
 
