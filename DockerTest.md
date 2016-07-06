@@ -37,4 +37,46 @@
 	#查看本机Docker中存在哪些镜像
 	$ sudo Docker images
 	
+	#返回所有容器和镜像
 	$ sudo docker info
+
+
+	$ sudo docker run hello-world
+
+##运行容器##
+
+	man docker-run
+
+	sudo docker run -i -t ubuntu /bin/bash
+
+	root@0be6200030a4:/# 
+
+##容器命名##
+
+	#容器命名
+	--name 
+
+	#启动已经停止运行的容器，会沿用docker run命令指定的参数来运行
+	sudo docker start 容器名
+
+	#附着到容器上
+	docker attach 容器名
+
+	#创建守护式容器（daemonized container）
+	#在容器运行的命令里使用了一个while循环，一直打印hello world.
+	#没有将主机的控制台附着到新的shell会话，仅仅返回了一个容器ID，仍在主机的命令行
+	sudo docker run --name 容器名 -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"
+
+	
+
+	
+
+	
+---
+
+##source##
+
+- 第一本Docker书
+	
+
+
