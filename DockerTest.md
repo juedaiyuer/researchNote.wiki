@@ -125,11 +125,13 @@
 	$ sudo docker inspect --format ='{{ .NetworkSettings.IPAddress}}' testDaemon
 	#可以指定多容器
 	$ sudo docker inspect --format ='{{ .Name}}' 容器1 容器2
+	#删除容器
+	$ sudo docker rm 容器名
+	#删除全部容器技巧
+	#-q参数只返回容器ID
+	$ sudo docker rm `docker ps -a -q`
 
 >f标志支持完整的GO语言模板  
-
-
-	
 
 	
 ---
