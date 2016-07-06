@@ -35,7 +35,7 @@
 	$ sudo docker ps
 
 	#查看本机Docker中存在哪些镜像
-	$ sudo Docker images
+	$ sudo docker images
 	
 	#返回所有容器和镜像
 	$ sudo docker info
@@ -51,23 +51,83 @@
 
 	root@0be6200030a4:/# 
 
+- 已经处于容器的命令行下
+
 ##容器命名##
 
-	#容器命名
 	--name 
 
+##重新启动已经停止的容器##
+
 	#启动已经停止运行的容器，会沿用docker run命令指定的参数来运行
+	#shell停留在本机
 	sudo docker start 容器名
 
 	#附着到容器上
-	docker attach 容器名
+	sudo docker attach 容器名
+
+
+##创建守护式容器##
+
+>除了创建交互式容器（interactive container）,也可以创建长期运行的容器，即守护式容器  
 
 	#创建守护式容器（daemonized container）
 	#在容器运行的命令里使用了一个while循环，一直打印hello world.
 	#没有将主机的控制台附着到新的shell会话，仅仅返回了一个容器ID，仍在主机的命令行
 	sudo docker run --name 容器名 -d ubuntu /bin/sh -c "while true; do echo hello world; sleep 1; done"
 
+	#获取容器日志
+	#-f 监控Docker日志；类似于tail -f
+	$ sudo docker logs testDaemon
+	$ sudo docker logs -f testDaemon
+	#获取最后10行日志
+	$ sudo docker logs --tail 10 testDaemon
+	#获取最新日志
+	$ sudo docker logs --tail 0 -f testDaemon
+	#获取最新日志，并加上实践戳
+	$ sudo docker logs --tail 0 -ft testDaemon
+
+
+##查看容器内进程##
+
+	$ sudo docker top 容器名
+
+##在容器内部运行进程##
+
+>运行进程种类：1.后台任务 2.交互式任务  
+
+	#后台任务
+	$ sudo docker exec -d testDaemon touch /etc/new_config_file
+
+	#打开shell的交互式任务
+	$ sudo docker exec -t -i testDaemon /bin/bash
 	
+
+##停止守护式容器##
+	
+	$ sudo docker stop testDaemon
+
+##自动重启容器##
+
+	--restart=
+		always
+		on-failure 只有退出代码为非0，才会自动重启
+		on-failure:5 设定重启次数
+
+##深入容器##
+
+	#了解更多信息
+	$ sudo docker inspect 容器名
+	#-f --format选定查看结果
+	#返回容器的运行状态
+	$ sudo docker inspect --format ='{{ .State.Running}}' 容器名
+	#返回容器的IP地址
+	$ sudo docker inspect --format ='{{ .NetworkSettings.IPAddress}}' testDaemon
+	#可以指定多容器
+	$ sudo docker inspect --format ='{{ .Name}}' 容器1 容器2
+
+>f标志支持完整的GO语言模板  
+
 
 	
 
