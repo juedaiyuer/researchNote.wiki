@@ -12,6 +12,7 @@
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [在线工具-程序员的工具箱](http://tool.lu/)
 - [在线工具-aTool](http://www.atool.org/)
+- [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
 
 ---
 
