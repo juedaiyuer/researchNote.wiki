@@ -243,6 +243,11 @@ docker run命令行指定的运行命令会覆盖Dockerfile中的CMD命令
 	ENV ENVIRONMENT development
 
 	
+##推送镜像到DockerHub##
+
+	#用户名/镜像名
+	$ sudo docker push juedaiyuer/apache2
+
 	
 
 ##删除镜像##
