@@ -5,6 +5,8 @@
 - [jarfire](http://cn.jarfire.org/)
 
 ##基础篇##
+
+- [JDK的具体安装](https://github.com/juedaiyuer/C_Research_note/wiki/jdk)
 - [java笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaNote)
 - [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 - [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
