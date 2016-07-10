@@ -21,6 +21,7 @@
 - [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
 - [wget](https://github.com/juedaiyuer/C_Research_note/wiki/wget)
+- [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
 
 
