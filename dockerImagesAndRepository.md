@@ -1,5 +1,10 @@
 #Docker镜像和仓库笔记#
 
+##镜像##
+
+	#显示本机上的 images
+	$ sudo docker images
+
 Docker镜像是由文件系统叠加而成的,最底端是一个引导文件系统-bootfs
 
 	$ sudo docker run -i -t --name test ubuntu /bin/bash
@@ -30,16 +35,21 @@ Docker镜像是由文件系统叠加而成的,最底端是一个引导文件系�
 	
 	#得到最后运行容器的ID
 	$ sudo docker ps -l -q
+
+##创建自己的images##
+
+###commit方法###
+
 	#提交
 	$ sudo docker commit 3aca9be3b7d2 镜像仓库/镜像名
 	
-	$ sudo docker commit -m '提交信息' --author="作者" 3aca9be3b7d2 镜像仓库/镜像名:标签
+	$ sudo docker commit -m '提交信息' --author="作者" 容器ID 镜像仓库/镜像名:标签
 
 	#查看新创建镜像的详细信息
 	$ sudo docker inspect test/apache-ubuntu
 		
 
-##Dockerfile##
+###Dockerfile方法###
 
 
 	#新建一个文件夹，创建Dockerfile文件
@@ -55,14 +65,15 @@ Docker镜像是由文件系统叠加而成的,最底端是一个引导文件系�
 	EXPOSE 80
 
 
-###说明###
+####说明####
 
-	FROM 基础镜像（base image）
-	MAINTAINER 作者
-	RUN 指令，每条指令创建一个新的镜像层，执行成功，提交该镜像层，执行下一条指令
+- FROM 基础镜像（base image）
+- MAINTAINER 作者
+- RUN 指令，每条指令创建一个新的镜像层，执行成功，提交该镜像层，执行下一条指令
+- 一个image不能超过127层
 	
 
-###构建镜像###
+####构建镜像####
 
 	#Dockerfile文件所在目录下执行
 	$ sudo docker build -t="test/webtest:v1" .
