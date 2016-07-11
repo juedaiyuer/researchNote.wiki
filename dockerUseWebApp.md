@@ -50,6 +50,21 @@
 	$ sudo docker port webapp 4567
 
 	
+	#测试Sinatra应用程序
+	$ curl -i -H 'Accept:application/json' -d 'name=Foo&status=Bar' http://localhost:32773/json
+	HTTP/1.1 200 OK 
+	Content-Type: text/html;charset=utf-8
+	Content-Length: 29
+	X-Xss-Protection: 1; mode=block
+	X-Content-Type-Options: nosniff
+	X-Frame-Options: SAMEORIGIN
+	Server: WEBrick/1.3.1 (Ruby/1.9.3/2013-11-22)
+	Date: Mon, 11 Jul 2016 02:29:19 GMT
+	Connection: Keep-Alive
+
+	{"name":"Foo","status":"Bar"}
+
+	
 ##构建Redis镜像和容器##
 
 	FROM ubuntu:14.04
@@ -118,11 +133,126 @@
 
 	#Docker的iptables和NAT配置
 
----
 
-##source##
+##连接Redis##
 
-[Docker从入门到实践笔记（一）](http://my.oschina.net/renguijiayi/blog/353835)
+	#查看Redis容器的网络配置
+	$ sudo docker inspect redis
+
+    "NetworkSettings": {
+        "Bridge": "",
+        "SandboxID": "41329028a8fffcc4f5c46f22e4f3c9453afcd37aa54dd7ae1a138b246e2ec447",
+        "HairpinMode": false,
+        "LinkLocalIPv6Address": "",
+        "LinkLocalIPv6PrefixLen": 0,
+        "Ports": {
+            "6379/tcp": [
+                {
+                    "HostIp": "0.0.0.0",
+                    "HostPort": "32768"
+                }
+            ]
+        },
+
+	...
+
+	#查看Redis容器的IP地址
+	$ sudo docker inspect -f '{{ .NetworkSettings.IPAddress }}' redis
+	172.17.0.2
+	
+	$ redis-cli -h 172.17.0.2
+	172.17.0.2:6379> 
+
+
+1. 要在应用程序里对Redis容器的IP地址做硬编码
+2. 重启容器，Docker会改变容器的IP地址
+
+
+##让Docker容器互连##
+
+	#启动另一个Redis容器
+	#测试前，需要删除重名容器
+	$ sudo docker run -d --name juedaiyuer/redis
+
+	#连接Redis容器
+	$ sudo docker run -p 4567 --name webapp --link redis:db -t -i -v $PWD/webapp:/opt/webapp juedaiyuer/sinatra /bin/bash
+
+	#查看连接信息
+	root@08d78050e896:/# cat /etc/hosts
+	127.0.0.1	localhost
+	::1	localhost ip6-localhost ip6-loopback
+	fe00::0	ip6-localnet
+	ff00::0	ip6-mcastprefix
+	ff02::1	ip6-allnodes
+	ff02::2	ip6-allrouters
+	172.17.0.2	db f1c6804d67e9 redis
+	172.17.0.3	08d78050e896
+
+	#显示用于连接的环境变量
+	root@08d78050e896:/# env
+	HOSTNAME=08d78050e896
+	DB_NAME=/webapp/db
+	DB_PORT_6379_TCP_PORT=6379
+	TERM=xterm
+	DB_PORT=tcp://172.17.0.2:6379
+	DB_PORT_6379_TCP=tcp://172.17.0.2:6379
+	
+	...
+
+	PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+	REFRESHED_AT=2016-07-10
+	PWD=/
+	DB_PORT_6379_TCP_ADDR=172.17.0.2
+	DB_PORT_6379_TCP_PROTO=tcp
+	SHLVL=1
+	HOME=/root
+	LESSOPEN=| /usr/bin/lesspipe %s
+	LESSCLOSE=/usr/bin/lesspipe %s %s
+	_=/usr/bin/env
+
+
+	#通过环境变量建立到Redis的连接
+	#web应用程序的lib/app.rb
+	require "rubygems"
+	require "sinatra"
+	require "json"
+
+	class App < Sinatra::Application
+
+	  set :bind, '0.0.0.0'
+
+	  get '/' do
+		"<h1>DockerBook Test Sinatra app</h1>"
+	  end
+
+	  post '/json/?' do
+		params.to_json
+	  end
+
+	end
+
+	#使用本地DNS
+	
+	#启动支持Redis的Sinatra应用程序
+	root@08d78050e896:~# nohup /opt/webapp/bin/webapp &
+	[1] 30
+	root@08d78050e896:~# nohup: ignoring input and appending output to 'nohup.out'
+
+	#测试支持Redis的Sinatra应用程序
+	$ curl -i -H 'Accept:application/json' -d 'name=Foo&status=Bar' http://localhost:32777/json
+	HTTP/1.1 200 OK 
+	Content-Type: text/html;charset=utf-8
+	Content-Length: 29
+	X-Xss-Protection: 1; mode=block
+	X-Content-Type-Options: nosniff
+	X-Frame-Options: SAMEORIGIN
+	Server: WEBrick/1.3.1 (Ruby/1.9.3/2013-11-22)
+	Date: Mon, 11 Jul 2016 06:58:15 GMT
+	Connection: Keep-Alive
+	{"name":"Foo","status":"Bar"}
+
+	#确认Redis存储了相关数据
+	
 	
 
 	

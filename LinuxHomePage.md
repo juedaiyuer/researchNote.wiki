@@ -12,6 +12,11 @@
 - [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
 
 
+##日积月累##
+
+- [Linux---root](su.md)
+
+
 ##命令行##
 
 - [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
