@@ -7,7 +7,7 @@
 - [Vim使用](https://github.com/juedaiyuer/C_Research_note/wiki/VimNote)
 - [git笔记](https://github.com/juedaiyuer/C_Research_note/wiki/gitNote)
 - [linux---硬件查询命令](https://github.com/juedaiyuer/C_Research_note/wiki/linuxHardware)
-- [Wine](https://github.com/juedaiyuer/C_Research_note/wiki/wineNote.md)
+- [Wine](https://github.com/juedaiyuer/C_Research_note/wiki/wineNote)
 - [Linux中文输入法---Fcitx](https://github.com/juedaiyuer/C_Research_note/wiki/fcitx)
 - [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
 

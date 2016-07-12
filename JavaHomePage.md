@@ -51,3 +51,10 @@
 
 - java那些事
 
+
+>长春的技术潮流：  
+>spring-mvc+hibernate  
+>struts  
+>网页端的开发：  
+>js,jquery  
+

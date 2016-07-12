@@ -1,12 +1,13 @@
 #MySQL个人笔记篇#
 
-- [Mysql书单](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBook)
 - [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
 - [Mysql---版本笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlVersionUpdate)
 - [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
 - [Mysql数据库的启动/停止/重启](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlRS)
 - [mysql---备份]()
 - [mysql第三方工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlThirdPartyTool)
+- [MySQL5.7的安装](https://github.com/juedaiyuer/C_Research_note/wiki/mysql5.7install)
+- [mysql组件笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlComponents)
 
 
 ##MySQL5.7版本新特性##
@@ -60,8 +61,9 @@
 
 ##source##
 
-- [mysql官方文档](http://dev.mysql.com/doc/)
-- [MySQL 资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
+- [MySQL官方文档](http://dev.mysql.com/doc/)
+- [MySQL资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
+- [MySQL个人书单](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBook)
 
 
 
