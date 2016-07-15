@@ -7,6 +7,7 @@
 ##基础篇##
 
 - [JDK的具体安装](https://github.com/juedaiyuer/C_Research_note/wiki/jdk)
+- [eclipse笔记](https://github.com/juedaiyuer/C_Research_note/wiki/eclipse)
 - [java笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaNote)
 - [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 - [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
@@ -15,6 +16,7 @@
 - [报表实现](https://github.com/juedaiyuer/C_Research_note/wiki/reportForm)
 - [java-NIO(UNTODO)](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO)
 - [java并发笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
+- [java多线程笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaMultiThread)
 
 
 ##Spring篇##
@@ -42,6 +44,12 @@
 - [创建项目及依赖](https://github.com/juedaiyuer/C_Research_note/wiki/secKillCreate)
 - [数据库设计](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDataBase)
 - [秒杀系统---DAO](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDao)
+
+
+##source##
+
+- [java中文在线API](http://www.yq1012.com/api/)
+
 
 ---
 
