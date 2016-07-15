@@ -10,6 +10,7 @@
 - [Wine](https://github.com/juedaiyuer/C_Research_note/wiki/wineNote)
 - [Linux中文输入法---Fcitx](https://github.com/juedaiyuer/C_Research_note/wiki/fcitx)
 - [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
+- [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
 
 
 ##日积月累##
@@ -29,6 +30,7 @@
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
 - [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
+- [grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
 
 
 ##高级程序设计##

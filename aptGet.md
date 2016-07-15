@@ -1,5 +1,9 @@
 #apt-get命令#
 
+##简介##
+
+>高级包装工具（英语：Advanced Packaging Tools,简称：APT）是Debian及其衍生发行版（如：ubuntu）的软件包管理器。APT可以自动下载，配置，安装二进制或者源代码格式的软 件包，因此简化了 Unix系统上管理软件的过程,apt-get命令一般需要root权限执行，所以一般跟着sudo命令
+
 	#更新设置到最新系统
 	apt-get update
 	apt-get upgrade
@@ -40,7 +44,9 @@
 	apt-get autoclean 清理无用的包
 	apt-get check 检查是否有损坏的依赖
 
+- [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
+
 
 ##source##
 
-- [apt-get常用命令](http://www.cnblogs.com/pswzone/archive/2012/04/09/2438885.html)
+
