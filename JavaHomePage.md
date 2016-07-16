@@ -17,6 +17,7 @@
 - [java-NIO(UNTODO)](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO)
 - [java并发笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
 - [java多线程笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaMultiThread)
+- [java线程的同步与锁](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSynchronizationLock)
 
 
 ##Spring篇##
