@@ -158,6 +158,178 @@
 4. 对于同步代码块，要看清楚什么对象已经用于锁定（synchronized后面括号的内容）。在同一个对象上进行同步的线程将彼此阻塞，在不同对象上锁定的线程将永远不会彼此阻塞。
 
 
+##线程同步##
+
+###同步方法###
+
+- 把竞争访问的资源标识为private；
+- 同步哪些修改变量的代码，使用synchronized关键字同步方法或代码。
+
+
+为了演示同步方法的使用，构建了一个信用卡账户，起初信用额为100w，然后模拟透支、存款等多个操作。显然银行账户User对象是个竞争资源，而多个并发操作的是账户方法oper(int x)，当然应该在此方法上加上同步，并将账户的余额设为私有变量，禁止直接访问。
+
+	package thread;
+
+	public class ThreadSynchronizedMethod {
+	
+		public static void main(String[] args) {
+		    ThreadSynchronizedMethod t = new ThreadSynchronizedMethod();
+		    User u = t.new User("张三", 100);
+		    MyThread t1 = t.new MyThread("线程A", u, 20);
+		    MyThread t2 = t.new MyThread("线程B", u, -60);
+		    MyThread t3 = t.new MyThread("线程C", u, -80);
+		    MyThread t4 = t.new MyThread("线程D", u, -30);
+		    MyThread t5 = t.new MyThread("线程E", u, 32);
+		    MyThread t6 = t.new MyThread("线程F", u, 21);
+
+		    t1.start();
+		    t2.start();
+		    t3.start();
+		    t4.start();
+		    t5.start();
+		    t6.start();
+		}
+
+		class MyThread extends Thread {
+		    private User u;
+		    /**存款金额*/
+		    private int y = 0;
+		    
+		    MyThread(String name, User u, int y) {
+		        super(name);
+		        this.u = u;
+		        this.y = y;
+		    }
+
+		    public void run() {
+		        u.oper(y);
+		    }
+		}
+
+		class User {
+		    /** 账号 */
+		    private String code;
+		    /** 余额 */
+		    private int cash;
+
+		    User(String code, int cash) {
+		        this.code = code;
+		        this.cash = cash;
+		    }
+
+		    public String getCode() {
+		        return code;
+		    }
+
+		    public void setCode(String code) {
+		        this.code = code;
+		    }
+
+		    /**
+		     * 存款
+		     * 
+		     * @param x 欲存款金额
+		     *            
+		     */
+		    public synchronized void oper(int x) {
+		        try {
+		            Thread.sleep(10L);
+		            this.cash += x;
+		            System.out.println("线程"+Thread.currentThread().getName() + "运行结束，增加“" + x
+		                    + "”，当前用户账户余额为：" + cash);
+		            Thread.sleep(10L);
+		        } catch (InterruptedException e) {
+		            e.printStackTrace();
+		        }
+		    }
+
+		    @Override
+		    public String toString() {
+		        return "User{" + "code='" + code + '\'' + ", cash=" + cash + '}';
+		    }
+		}
+	}
+
+###同步代码块###
+
+	
+##volatile关键字##
+
+	package thread;
+
+	public class ThreadVolatile extends Thread {
+		public static volatile int n = 0;
+
+		public void run() {
+		    for (int i = 0; i < 10; i++)
+		        try {
+		            n = n + 1;
+		            sleep(3); // 为了使运行结果更随机，延迟3毫秒
+
+		        } catch (Exception e) {
+		        }
+		}
+
+		public static void main(String[] args) throws Exception {
+
+		    Thread threads[] = new Thread[100];
+		    for (int i = 0; i < threads.length; i++)
+		        // 建立100个线程
+		        threads[i] = new ThreadVolatile();
+		    for (int i = 0; i < threads.length; i++)
+		        // 运行刚才建立的100个线程
+		        threads[i].start();
+		    for (int i = 0; i < threads.length; i++)
+		        // 100个线程都执行完后继续
+		        threads[i].join();
+		    System.out.println("n=" + ThreadVolatile.n);
+		}
+	}
+
+- 很多时侯输出的n都小于1000，这说明n=n+1不是原子级别的操作
+- n++,n=n+1表达式不是原子操作
+
+	package thread;
+
+	public class ThreadVolatile extends Thread {
+		public static volatile int n = 0;
+		
+		//使用synchronized关键字，让表达式原子操作
+		public static synchronized void inc(){
+			n++;
+		}
+
+		public void run() {
+		    for (int i = 0; i < 10; i++)
+		        try {
+	//                n = n + 1;
+		        	inc();
+		            sleep(3); // 为了使运行结果更随机，延迟3毫秒
+
+		        } catch (Exception e) {
+		        }
+		}
+
+		public static void main(String[] args) throws Exception {
+
+		    Thread threads[] = new Thread[100];
+		    for (int i = 0; i < threads.length; i++)
+		        // 建立100个线程
+		        threads[i] = new ThreadVolatile();
+		    for (int i = 0; i < threads.length; i++)
+		        // 运行刚才建立的100个线程
+		        threads[i].start();
+		    for (int i = 0; i < threads.length; i++)
+		        // 100个线程都执行完后继续
+		        threads[i].join();
+		    System.out.println("n=" + ThreadVolatile.n);
+		}
+	}
+
+
+>当变量的值由自身的上一个决定时，如n=n+1、n++等，volatile关键字将失效，只有当变量的值和自身上一个值无关时对该变量的操作才是原子级别的，如n = m + 1，这个就是原级别的。所以在使用volatile关键时一定要谨慎，如果自己没有把握，可以使用synchronized来代替volatile  
+
+
 ##source##
 
 - [Java多线程-线程的同步与锁](http://www.cnblogs.com/linjiqin/p/3208843.html)

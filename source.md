@@ -47,6 +47,7 @@
 - [竹子-博客](http://www.cnblogs.com/peida/)
 - [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
 - [平凡的世界](http://www.ccvita.com/)
+- [Ruthless](http://home.cnblogs.com/u/linjiqin/)
 
 ---
 

@@ -23,6 +23,7 @@
 - [java多线程笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaMultiThread)
 - [java线程的同步与锁](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSynchronizationLock)
 - [java线程的交互](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadInteraction)
+- [java线程池](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadPool)
 
 
 ##Spring篇##
@@ -55,6 +56,8 @@
 ##source##
 
 - [java中文在线API](http://www.yq1012.com/api/)
+- [Ruthless博客园java博文](http://www.cnblogs.com/linjiqin/category/499574.html)
+- [并发编程网](http://ifeve.com/)
 
 
 ---

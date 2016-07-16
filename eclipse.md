@@ -1,6 +1,9 @@
 #eclipse系列操作笔记#
 
 
+	ctrl + N  新建
+
+
 **导入项目**
 
 Import  
