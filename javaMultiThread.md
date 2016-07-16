@@ -1,5 +1,7 @@
 #java多线程笔记#
 
+[java线程](https://app.yinxiang.com/shard/s8/res/e2b2e817-8394-47f2-b2ba-55dfa03a1a99/0.jpg)
+
 ##创建线程##
 
 ###继承Thread类覆盖run方法###
