@@ -19,10 +19,12 @@
 
 ##java多线程##
 
-- [java并发笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
-- [java多线程笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaMultiThread)
+- [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
+- [如何创建并运行java线程](https://github.com/juedaiyuer/C_Research_note/wiki/javaCreateRunMultiThread)
+- [竞态条件与临界区](https://github.com/juedaiyuer/C_Research_note/wiki/javaRaceCondition)
 - [java线程的同步与锁](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSynchronizationLock)
 - [java线程的交互](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadInteraction)
+- [java线程的调度](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadScheduling)
 - [java线程池](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadPool)
 
 
@@ -58,6 +60,7 @@
 - [java中文在线API](http://www.yq1012.com/api/)
 - [Ruthless博客园java博文](http://www.cnblogs.com/linjiqin/category/499574.html)
 - [并发编程网](http://ifeve.com/)
+- [java并发编程实战(Brian Goetz)](http://jcip.net/)
 
 
 ---
