@@ -8,6 +8,7 @@
 - [mysql第三方工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlThirdPartyTool)
 - [MySQL5.7的安装](https://github.com/juedaiyuer/C_Research_note/wiki/mysql5.7install)
 - [mysql组件笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlComponents)
+- [MySQL常用工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlTools)
 
 
 ##MySQL5.7版本新特性##

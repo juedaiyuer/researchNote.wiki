@@ -35,6 +35,7 @@
 - [about云](http://www.aboutyun.com/forum-53-1.html)
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
+- [并发编程网](http://ifeve.com/)
 
 ---
 
@@ -48,6 +49,7 @@
 - [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
 - [平凡的世界](http://www.ccvita.com/)
 - [Ruthless](http://home.cnblogs.com/u/linjiqin/)
+
 
 ---
 

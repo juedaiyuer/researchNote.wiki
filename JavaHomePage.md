@@ -22,6 +22,7 @@
 - [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
 - [如何创建并运行java线程](https://github.com/juedaiyuer/C_Research_note/wiki/javaCreateRunMultiThread)
 - [竞态条件与临界区](https://github.com/juedaiyuer/C_Research_note/wiki/javaRaceCondition)
+- [线程安全和共享资源](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSafe)
 - [java线程的同步与锁](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSynchronizationLock)
 - [java线程的交互](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadInteraction)
 - [java线程的调度](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadScheduling)
