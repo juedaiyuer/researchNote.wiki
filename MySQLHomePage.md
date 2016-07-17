@@ -9,6 +9,7 @@
 - [MySQL5.7的安装](https://github.com/juedaiyuer/C_Research_note/wiki/mysql5.7install)
 - [mysql组件笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlTools)
+- [MySQL日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlLog)
 
 
 ##MySQL5.7版本新特性##

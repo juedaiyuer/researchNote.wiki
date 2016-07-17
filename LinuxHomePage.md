@@ -11,6 +11,7 @@
 - [Linux中文输入法---Fcitx](https://github.com/juedaiyuer/C_Research_note/wiki/fcitx)
 - [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
 - [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
+- [Ubuntu快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/ubuntuShortcut)
 
 
 ##日积月累##

@@ -8,3 +8,9 @@
 ###故障分析
 
     netstat -ntlp  | grep 3306
+
+
+##MySQL Community Server 5.7.13 did not start. Please check logs for more details##
+
+
+
