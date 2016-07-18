@@ -15,6 +15,9 @@
 	
 	[mysqld]
 
+	#不要忘记配置server-id,如果不配置会导致启动失败,mysql5.7测试
+	server-id=1
+
 	log-bin [=DIR \ [filename]]
 	
 	log_bin=mysql-bin 名字可以随便起(mysql-bin)
