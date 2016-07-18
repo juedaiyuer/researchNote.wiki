@@ -6,6 +6,8 @@
 2. 默认情况下，错误日志存储在mysql数据库的数据文件中
 3. 错误日志文件通常名称为:hostname.err
 
+---
+
 	#DIR 指定日志路径
 	#filename 日志名称,没有指定该参数时默认为主机名,重启mysql服务器即可生效
 	Log_error=DIR/[filename]
