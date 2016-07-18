@@ -9,7 +9,6 @@
 - [MySQL5.7的安装](https://github.com/juedaiyuer/C_Research_note/wiki/mysql5.7install)
 - [mysql组件笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlTools)
-- [MySQL日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlLog)
 
 
 ##MySQL5.7版本新特性##
@@ -25,7 +24,6 @@
 - [mysql基准测试](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBenchmarkTest)
 - [sysbench测试](https://github.com/juedaiyuer/C_Research_note/wiki/sysbench)
 - [mysql结构优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlStructureOptimization)
-- [mysql---二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 - [mysql---复制](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlReplication)
 - [mysql备份工具---XtraBackup](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlXtrabackup)
 - [mysql---监控](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlMonitor)
@@ -40,19 +38,16 @@
 - [读写分离和负载均衡](https://github.com/juedaiyuer/C_Research_note/wiki/RWSplittingAndLoadBalancing)
 
 
+##日志##
 
-
-
+- [MySQL日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlLog)
+- [MySQL二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 
 
 ##命令##
 
 - [mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin)
 - [查询执行计划---explain](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlExplain)
-
-
-
-
 
 
 
