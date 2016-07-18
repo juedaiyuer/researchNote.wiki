@@ -13,6 +13,15 @@
 1. 重做日志
 2. 回滚日志
 
+##MySQL日志种类##
+
+- 错误日志： -log-err
+- 查询日志： -log
+- 慢查询日志: -log-slow-queries
+- 更新日志: -log-update
+- 二进制日志： -log-bin 
+
+---
 
 ##错误日志##
 

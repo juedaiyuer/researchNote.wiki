@@ -44,10 +44,11 @@
 - [MySQL二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
 
 
-##命令##
+##常用工具##
 
-- [mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin)
+- [管理工具---mysqladmin](https://github.com/juedaiyuer/C_Research_note/wiki/mysqladmin)
 - [查询执行计划---explain](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlExplain)
+- [日志管理工具---mysqlbinlog](https://github.com/juedaiyuer/C_Research_note/wiki/)
 
 
 

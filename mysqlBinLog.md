@@ -14,8 +14,12 @@
 	+---------------+-------+
 	
 	[mysqld]
+
+	log-bin [=DIR \ [filename]]
 	
 	log_bin=mysql-bin 名字可以随便起(mysql-bin)
+
+	
 
 
 ##格式##
