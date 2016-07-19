@@ -42,9 +42,10 @@
 
 ##数据库##
 
-1. [MySQL个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
-2. [MongoDB个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
-3. [SQL注入]()
+- [MySQL个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
+- [MongoDB个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
+- [Oracle个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/oracleHomePage)
+- [SQL注入]()
 
 ##项目##
 
@@ -110,5 +111,5 @@
 
 **测试运行，RUN起来**
 
-**工作笔记扩充脑容量**
+**工作日志扩充脑容量**
 

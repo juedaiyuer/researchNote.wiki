@@ -32,6 +32,7 @@
 - [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
 - [grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
+- [端口查看---netstat](https://github.com/juedaiyuer/C_Research_note/wiki/netstat)
 
 
 ##高级程序设计##
