@@ -114,9 +114,49 @@
 
 ##用BIT GROUP FUNCTIONS做统计##
 
-	
+	#购物单表,记录时间,顾客信息等
+	#购物单明细表,购买商品
+
+---
+
+	#任务:用户购买商品的种类和每次购物总价
+	#从右向左计算
+	#数值第一位:面包
+	#数值第二位:牛奶
+	#数值第三位:饼干
+	#数值第四位:啤酒
+	...
+	#所代表的二进制表明了一个用户购物的情况
+
+	create table order_rab (id int,customer_id int,kind int);
+	insert into order_rab values(1,1,5),(2,1,4),(3,2,3),(4,2,4);
+
+	#统计两位顾客在这个超市一共购买过什么商品
+	# bit_or 逻辑或
+	select customer_id,bit_or(kind) from order_rab group by customer_id;
+
+	# bit_and 统计每个顾客每次购买的商品
 	
 
+##数据库名,表名大小写问题##
+
+大多数UNIX环境,操作系统对大小写的敏感性导致数据库名,表名大小写敏感  
+
+window不敏感  
+
+列,索引,存储子程序和触发器名在任何平台上对大小写不敏感  
+
+默认情况下,表别名在UNIX中敏感；但在window,mac os 中不敏感  
+
+
+	#如何在硬盘中保存,使用表名和数据库名
+	lower_case_tables_name
+
+
+
+##使用外键需要注意的问题##
+
+MySQL的外键功能仅对InnoDB存储引擎的表有作用  
 
 ##source##
 
