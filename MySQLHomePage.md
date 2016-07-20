@@ -40,7 +40,7 @@
 ##优化篇##
 
 - [常用SQL技巧和常见问题](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSQL)
-- [SQL优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlOptimization)
+- [SQL优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlOptimization2)
 
 
 ##日志##
