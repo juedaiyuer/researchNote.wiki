@@ -1,5 +1,6 @@
 #MySQL个人笔记篇#
 
+- [MySQL示例数据库](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlExampleDatabase)
 - [Mysql---个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlNote)
 - [Mysql---版本笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlVersionUpdate)
 - [Mysql数据库优化](https://github.com/juedaiyuer/C_Research_note/wiki/mySQLOptimization)
@@ -39,11 +40,14 @@
 
 ##优化篇##
 
+- [MySQL优化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlOptimizationNote)
 - [常用SQL技巧和常见问题](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlSQL)
 - [SQL优化](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlOptimization2)
+- [MySQL优化数据库对象](https://github.com/juedaiyuer/C_Research_note/wiki/OptimizingDatabaseObjects)
 
 
 ##日志##
+
 
 - [MySQL日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlLog)
 - [MySQL二进制日志](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBinLog)
