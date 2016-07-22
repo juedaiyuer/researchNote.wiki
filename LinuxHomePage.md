@@ -31,7 +31,8 @@
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
 - [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
-- [grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
+- [文本搜索工具---grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
+- [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
 - [端口查看---netstat](https://github.com/juedaiyuer/C_Research_note/wiki/netstat)
 
 
@@ -42,5 +43,6 @@
 
 ##source##
 
-- 鸟哥私房菜(全) pos:码农/
+- 鸟哥私房菜(全)-私人仓库 pos:码农
+- [鸟哥的Linux私房菜-官网](http://cn.linux.vbird.org/)
 - [Linux命令大全](http://man.linuxde.net/)
