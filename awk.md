@@ -41,11 +41,74 @@
 	#用到了指定分隔符
 	$ cat /etc/passwd | awk -F ':' '{print $1}'
 
+	#只是显示账户和账户对应的shell,两者之间用tab键分割
+	cat /etc/passwd | awk -F ':' '{print $1"\t"$7}'
+
+	#只显示账户和shell,以逗号分割；添加列名name,shell;在最后一行添加"blue,/bin/nosh"
+	cat /etc/passwd | awk -F ':' 'BEGIN {print "name,shell"} {print $1","$2} END{print "blue,/bin/nosh"}'
+
+	#搜索/etc/passwd有root关键字的所有行
+	awk -F : '/root/' /etc/passwd
+
+	#找root开头
+	awk -F: '/^root/' /etc/passwd
+
+	#搜索/etc/passwd有root关键字的所有行，并显示对应的shell
+	awk -F: '/root/{print $7}' /etc/passwd 
+
+##内置变量##
+
+	ARGC               命令行参数个数
+	ARGV               命令行参数排列
+	ENVIRON            支持队列中系统环境变量的使用
+	FILENAME           awk浏览的文件名
+	FNR                浏览文件的记录数
+	FS                 设置输入域分隔符，等价于命令行 -F选项
+	NF                 浏览记录的域的个数
+	NR                 已读的记录数
+	OFS                输出域分隔符
+	ORS                输出记录分隔符
+	RS                 控制记录分隔符
+
+###内置变量的使用###
+
+	#统计/etc/passwd:文件名，每行的行号，每行的列数，对应的完整行内容
+	#awk  -F ':'  '{print "filename:" FILENAME ",linenumber:" NR ",columns:" NF ",linecontent:"$0}' /etc/passwd
 
 
+##awk编程##
 
+	#统计/etc/passwd的账户人数
+	awk '{count++;print $0;} END{print "user count is ", count}' /etc/passwd	
+
+	
+	awk 'BEGIN {count=0;print "[start]user count is ", count} {count=count+1;print $0;} END{print "[end]user count is ", count}' /etc/passwd
+
+	#统计某个文件夹下的文件占用的字节数
+	ls -l |awk 'BEGIN {size=0;} {size=size+$5;} END{print "[end]size is ", size}'
+	#以M为单位显示
+	ls -l |awk 'BEGIN {size=0;} {size=size+$5;} END{print "[end]size is ", size/1024/1024,"M"}' 
+
+
+###条件语句###
+
+类似于C  
+
+	#统计某个文件夹下的文件占用的字节数,过滤4096大小的文件(一般都是文件夹)
+	ls -l |awk 'BEGIN {size=0;print "[start]size is ", size} {if($5!=4096){size=size+$5;}} END{print "[end]size is ", size/1024/1024,"M"}' 
+	
+
+###数组###
+
+因为awk中数组的下标可以是数字和字母，数组的下标通常被称为关键字(key)。值和关键字都存储在内部的一张针对key/value应用hash的表格里。由于hash不是顺序存储，因此在显示数组内容时会发现，它们并不是按照你预料的顺序显示出来的。数组和变量一样，都是在使用时自动创建的，awk也同样会自动判断其存储的是数字还是字符串。一般而言，awk中的数组用来从记录中收集信息，可以用于计算总和、统计单词以及跟踪模板被匹配的次数等等。  
+
+	#显示/etc/passwd的账户
+	awk -F ':' 'BEGIN {count=0;} {name[count] = $1;count++;}; END{for (i = 0; i < NR; i++) print i, name[i]}' /etc/passwd
+
+	
 
 
 ##source##
 
+- [The GNU Awk User’s Guide](http://www.gnu.org/software/gawk/manual/gawk.html)
 - [linux awk命令详解](http://www.cnblogs.com/ggjucheng/archive/2013/01/13/2858470.html)

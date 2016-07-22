@@ -17,7 +17,6 @@
 
 - [计算机体系结构](https://github.com/juedaiyuer/C_Research_note/wiki/computer-system-architecture)
 - [计算机组成原理](https://github.com/juedaiyuer/C_Research_note/wiki/Computer-composition-principle)
-- [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 - [设计模式](https://github.com/juedaiyuer/C_Research_note/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/C_Research_note/wiki/environmentVariable)
@@ -27,13 +26,8 @@
 - [大数据个人主页]()
 - [Docker个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/dockerHomePage)
 - [Interview个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/InterviewHomePage)
- 
-
-##语言项##
-
 - [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 - [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
-- [Linux高级程序设计](https://github.com/juedaiyuer/C_Research_note/wiki/Linux-Advanced-Programming-Research)
 - [java个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
@@ -45,6 +39,7 @@
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
 - [MongoDB个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/mongdbHomePage)
 - [Oracle个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/oracleHomePage)
+- [Redis个人笔记篇]()
 - [SQL注入]()
 
 ##项目##
@@ -112,4 +107,6 @@
 **测试运行，RUN起来**
 
 **工作日志扩充脑容量**
+
+**一味的收藏不能提升反而浪费时间**
 
