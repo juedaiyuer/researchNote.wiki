@@ -9,6 +9,7 @@
 
 [官网安装方法](https://github.com/gollum/gollum/wiki/Installation)
 
+	#Ubuntu 14.04安装方法
 	$ sudo apt-get update
 	$ sudo apt-get install ruby1.9.1 ruby1.9.1-dev make zlib1g-dev libicu-dev build-essential git
 	$ sudo gem install gollum

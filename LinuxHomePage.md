@@ -33,7 +33,9 @@
 - [抓包工具---tcpdump]()
 - [文本搜索工具---grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
 - [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
-- [端口查看---netstat](https://github.com/juedaiyuer/C_Research_note/wiki/netstat)
+- [网络状态信息---netstat](https://github.com/juedaiyuer/C_Research_note/wiki/netstat)
+- [more](https://github.com/juedaiyuer/C_Research_note/wiki/more)
+- [cut](https://github.com/juedaiyuer/C_Research_note/wiki/cut)
 
 
 ##高级程序设计##
