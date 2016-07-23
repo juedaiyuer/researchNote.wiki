@@ -44,5 +44,6 @@
 ##source##
 
 - 鸟哥私房菜(全)-私人仓库 pos:码农
+- [Linux个人书单](https://github.com/juedaiyuer/C_Research_note/wiki/linuxBook)
 - [鸟哥的Linux私房菜-官网](http://cn.linux.vbird.org/)
 - [Linux命令大全](http://man.linuxde.net/)

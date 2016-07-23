@@ -34,6 +34,11 @@
 - [Python个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/pythonHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
 
+##工具记录##
+
+- [Github使用笔记](https://github.com/juedaiyuer/C_Research_note/wiki/githubUse)
+- [wiki管理](https://github.com/juedaiyuer/ML_Research/blob/master/wikiHomePage)
+
 ##数据库##
 
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/MySQLHomePage)
