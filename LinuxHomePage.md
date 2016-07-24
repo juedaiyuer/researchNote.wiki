@@ -31,16 +31,22 @@
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
 - [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
-- [文本搜索工具---grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
-- [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
 - [more](https://github.com/juedaiyuer/C_Research_note/wiki/more)
 - [cut](https://github.com/juedaiyuer/C_Research_note/wiki/cut)
 - [tar](https://github.com/juedaiyuer/C_Research_note/wiki/tar)
 - [任务管理器---top](https://github.com/juedaiyuer/C_Research_note/wiki/top)
+- [多核CPU加速Linux命令](https://github.com/juedaiyuer/C_Research_note/wiki/MulticoreCPUAccelerationCommand)
 
 ###网络管理###
 
 - [网络状态信息---netstat](https://github.com/juedaiyuer/C_Research_note/wiki/netstat)
+
+
+###文本###
+
+- [文本搜索工具---grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
+- [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
+- [文本分析工具---sed](https://github.com/juedaiyuer/C_Research_note/wiki/sed)
 
 
 

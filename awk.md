@@ -5,7 +5,7 @@
 完整的awk脚本通常用来格式化文本文件中的信息  
 
 	#使用方法
-	awk '{pattern+action}' {filename}
+	awk '{/pattern/ action}' {filename}
 
 
 ##调用awk##
@@ -56,6 +56,63 @@
 	#搜索/etc/passwd有root关键字的所有行，并显示对应的shell
 	awk -F: '/root/{print $7}' /etc/passwd 
 
+	# (*)将会尝试匹配它可能检测到的最长的匹配
+
+	
+###结合集合使用awk####
+
+	awk '/a|1/ {print}' /etc/hosts
+
+	#匹配以K或k开始,后面跟着一个T的字符串
+
+
+###筛选文本例子###
+
+	#food_prices.list
+
+	No      Item_Name       Quantity        Price
+	1       Mangoes         10              $2.45
+	2       Apples          20              $1.50
+	3       Bananas         5               $0.90
+	4       Pineapples      10              $3.46
+	5       Oranges         10              $0.78
+	6       Tomatoes        5               $0.55
+	7       Onions          5               $0.45
+
+	#查找大于$2,结尾用*标记
+	awk '/ *\$[2-9]\.[0-9][0-9] */ { print $1, $2, $3, $4, "*" ; } / *\$[0-1]\.[0-9][0-9] */ { print ; }' food_prices.list
+
+	#上面的终端显示很糟
+	#printf的格式化输出
+	$ awk '/ *\$[2-9]\.[0-9][0-9] */ { printf "%-10s %-10s %-10s %-10s\n", $1, $2, $3, $4 "*" ; } / *\$[0-1]\.[0-9][0-9] */ { printf "%-10s %-10s %-10s %-10s\n", $1, $2, $3, $4; }' food_prices.list 
+
+	#使用$0字段
+	awk '/ *\$[2-9]\.[0-9][0-9] */ { print $0 "*" ; } / *\$[0-1]\.[0-9][0-9] */ { print ; }' food_prices.list 
+
+
+###使用比较操作符
+
+	#food_list.txt
+
+	No      Item_Name               Quantity        Price
+
+	1       Mangoes                    45           $3.45
+
+	2       Apples                     25           $2.45
+
+	3       Pineapples                 5            $4.45
+
+	4       Tomatoes                   25           $3.45
+
+	5       Onions                     15           $1.45
+
+	6       Bananas                    30           $3.45
+
+	#打印出数量小于等于30的行，并且在后面增加(**)
+	awk '$3 <= 30 { printf "%s\t%s\n", $0,"**" ; } $3 > 30 { print $0 ;}' food_list.txt
+	
+
+
 ##内置变量##
 
 	ARGC               命令行参数个数
@@ -105,6 +162,13 @@
 	#显示/etc/passwd的账户
 	awk -F ':' 'BEGIN {count=0;} {name[count] = $1;count++;}; END{for (i = 0; i < NR; i++) print i, name[i]}' /etc/passwd
 
+
+##炫酷功能##
+
+	#如何删除文件中的重复行，只保留不重复的
+	awk '!seen[$0]++' <filename>
+
+- [Remember sed and awk? All Linux admins should](http://www.infoworld.com/article/2985804/linux/remember-sed-awk-linux-admins-should.html)
 	
 
 
@@ -112,3 +176,4 @@
 
 - [The GNU Awk User’s Guide](http://www.gnu.org/software/gawk/manual/gawk.html)
 - [linux awk命令详解](http://www.cnblogs.com/ggjucheng/archive/2013/01/13/2858470.html)
+- awk 系列：如何使用 awk 和正则表达式过滤文本或文件中的字符串 evernote私人库
