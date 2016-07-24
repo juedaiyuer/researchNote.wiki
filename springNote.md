@@ -1,16 +1,18 @@
-#Spring笔记[一]---初步尝试#
+#Spring笔记[一]#
 
 ##IOC##
 
 控制反转,应用程序本身不负责依赖对象的创建和维护,而是由外部容器负责创建和维护  
 DI(依赖注入)是一种实现方式  
 
-**步骤**
+##步骤##
+
 1. 找IOC容器
 2. 容器返回对象
 3. 使用对象
 
-**实现IoC通常有三种方式**
+##实现IoC通常有三种方式##
+
 1. 利用接口或者继承,一般以接口较多.这种实现方式和lazy load相同
 2. 构造函数注入
 3. 属性注入
@@ -351,98 +353,12 @@ DI(依赖注入)是一种实现方式
 
 ---
 
-**单元测试**
-
-下载junit-*.jar并引入工程 
-
 
 ##Eclipse中spring的配置##
 
 project-properties:  
 
 Java Build Path选项中加入相依赖的jar文件
-
----
-
-[Building Java Projects with Maven](http://spring.io/guides/gs/maven/)
-
-上面的文档的pom.xml定义
-
-	<?xml version="1.0" encoding="UTF-8"?>
-	<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	    xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
-	    <modelVersion>4.0.0</modelVersion>
-	    <groupId>org.springframework</groupId>
-	    <artifactId>gs-maven</artifactId>
-	    <packaging>jar</packaging>
-	    <version>0.1.0</version>
-
-	    <build>
-		<plugins>
-		    <plugin>
-		        <groupId>org.apache.maven.plugins</groupId>
-		        <artifactId>maven-shade-plugin</artifactId>
-		        <version>2.1</version>
-		        <executions>
-		            <execution>
-		                <phase>package</phase>
-		                <goals>
-		                    <goal>shade</goal>
-		                </goals>
-		                <configuration>
-		                    <transformers>
-		                        <transformer
-		                            implementation="org.apache.maven.plugins.shade.resource.ManifestResourceTransformer">
-		                            <mainClass>hello.HelloWorld</mainClass>
-		                        </transformer>
-		                    </transformers>
-		                </configuration>
-		            </execution>
-		        </executions>
-		    </plugin>
-		</plugins>
-	    </build>
-	</project>
-
-mvn compile 生成target  
-mvn package 在target目录下生成jar;jar的名称为artifactId-version;  
-mvn install 将打包好的jar包安装到你的本地库中(.m2)  
-
-**Declare dependencies**
-
-
-	package hello;
-
-	import org.joda.time.LocalTime;
-
-	public class HelloWorld {
-		public static void main(String[] args) {
-			LocalTime currentTime = new LocalTime();
-			System.out.println("The current local time is: " + currentTime);
-			Greeter greeter = new Greeter();
-			System.out.println(greeter.sayHello());
-		}
-	}
-
-
-mvn compile出现error,错误原因如下:
-
->If you were to run mvn compile to build the project now, the build would fail because you’ve not declared Joda Time as a compile dependency in the build. 
-
-在project标签内声明依赖关系  
-
-	<properties>
-		<java.version>1.8</java.version>
-	</properties>
-
-	<dependencies>
-		<dependency>
-		    <groupId>joda-time</groupId>
-		    <artifactId>joda-time</artifactId>
-		    <version>2.2</version>
-		</dependency>
-	</dependencies>
-
 
 ---
 
