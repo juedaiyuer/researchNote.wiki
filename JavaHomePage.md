@@ -14,8 +14,13 @@
 - [注解](https://github.com/juedaiyuer/C_Research_note/wiki/Annotation)
 - [jdbc](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
 - [报表实现](https://github.com/juedaiyuer/C_Research_note/wiki/reportForm)
-- [java-NIO(UNTODO)](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO)
 - [javac](https://github.com/juedaiyuer/C_Research_note/wiki/javac.md)
+
+##NIO##
+
+- [java-NIO](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO) 
+- [NIO-channel](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOChannel)
+- [NIO-Buffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOBuffer)
 
 
 ##java多线程##
@@ -61,10 +66,16 @@
 - [数据库设计](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDataBase)
 - [秒杀系统---DAO](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDao)
 
+---
 
 ##source##
 
+###API###
 - [java中文在线API](http://www.yq1012.com/api/)
+- [java中文在线API---在线工具](http://tool.oschina.net/apidocs/apidoc?api=jdk-zh)
+
+###博客系列###
+
 - [Ruthless博客园java博文](http://www.cnblogs.com/linjiqin/category/499574.html)
 - [并发编程网](http://ifeve.com/)
 - [java并发编程实战(Brian Goetz)](http://jcip.net/)
