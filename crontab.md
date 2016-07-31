@@ -42,6 +42,16 @@
 
 ##crontab##
 
+
+###命令###
+
+	crontab -u	设定某个用户的cron服务，一般root用户在执行这个命令的时候需要此参数
+	crontab -l	列出某个用户cron服务的详细内容
+	crontab -r	删除没个用户的cron服务
+	crontab -e	编辑某个用户的cron服务 
+
+
+
 	chkconfig --list | grep cron
 
 	service crond restart
@@ -56,8 +66,30 @@
 	-l:查询crontab任务
 	-r:删除当前用户所有的crontab任务
 
-	
 
+	#/etc/crontab中的每行任务描述如下
+	17 *	* * *	root    cd / && run-parts --report /etc/cron.hourly
+	25 6	* * *	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.daily )
+	47 6	* * 7	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.weekly )
+	52 6	1 * *	root	test -x /usr/sbin/anacron || ( cd / && run-parts --report /etc/cron.monthly )
+	
+	minute hour day month dayofweek command
+
+	# /n 表示步进值 
+
+	#任务定期
+	#而不是按小时,天,周,月来执行
+	#需要添加/etc/cron.d目录
+
+	/var/spool/cron 所用用户定义的crontab存储目录
+
+	#自定义任务
+	crontab -e
+
+	
+##source##
+
+- [Linux定时任务Crontab详解](http://blog.chinaunix.net/uid-7552018-id-182133.html)
 
 
 

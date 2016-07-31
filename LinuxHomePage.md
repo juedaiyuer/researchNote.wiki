@@ -18,14 +18,13 @@
 
 - [Linux---root](su.md)
 
+---
 
 ##命令行##
 
 - [磁盘使用情况](https://github.com/juedaiyuer/C_Research_note/wiki/diskUsage)
 - [系统资源查看](https://github.com/juedaiyuer/C_Research_note/systemResource)
 - [scp](https://github.com/juedaiyuer/C_Research_note/wiki/scp)
-- [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
-- [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
 - [wget](https://github.com/juedaiyuer/C_Research_note/wiki/wget)
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
@@ -36,6 +35,19 @@
 - [tar](https://github.com/juedaiyuer/C_Research_note/wiki/tar)
 - [任务管理器---top](https://github.com/juedaiyuer/C_Research_note/wiki/top)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/C_Research_note/wiki/MulticoreCPUAccelerationCommand)
+
+
+###性能统计工具sysstat###
+
+- [性能统计工具---sysstat](https://github.com/juedaiyuer/C_Research_note/wiki/sysstat)
+- [系统活动报告---sar](https://github.com/juedaiyuer/C_Research_note/wiki/sar)
+
+
+###包管理工具###
+
+- [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
+- [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
+
 
 ###网络管理###
 
@@ -48,6 +60,7 @@
 - [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
 - [文本分析工具---sed](https://github.com/juedaiyuer/C_Research_note/wiki/sed)
 
+---
 
 ##网络编程##
 
