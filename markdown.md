@@ -6,6 +6,21 @@
 
 
 
+##工具篇##
+
+###Remarkable###
+
+
+
+
+
+---
+
 ##source##
 
 - [Markdown，你只需要掌握这几个](https://www.zybuluo.com/AntLog/note/63228)
+- [Linux上10个最好的Markdown编辑器(英文版)](http://www.tecmint.com/best-markdown-editors-for-linux/)
+
+###私人仓库###
+
+- Linux上10个最好的Markdown编辑器(evernote)

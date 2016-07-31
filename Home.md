@@ -35,6 +35,7 @@
 - [PHP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
 - [Python个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/pythonHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
+- [性能测试个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/performanceTestHomePage)
 
 ##工具记录##
 
