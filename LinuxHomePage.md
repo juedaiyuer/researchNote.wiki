@@ -41,6 +41,8 @@
 
 - [性能统计工具---sysstat](https://github.com/juedaiyuer/C_Research_note/wiki/sysstat)
 - [系统活动报告---sar](https://github.com/juedaiyuer/C_Research_note/wiki/sar)
+- [处理器统计信息---mpstat](https://github.com/juedaiyuer/C_Research_note/wiki/mpstat)
+- [进程和内核线程的统计信息---pidstat](https://github.com/juedaiyuer/C_Research_note/wiki/pidstat)
 
 
 ###包管理工具###
@@ -78,3 +80,4 @@
 - [Linux个人书单](https://github.com/juedaiyuer/C_Research_note/wiki/linuxBook)
 - [鸟哥的Linux私房菜-官网](http://cn.linux.vbird.org/)
 - [Linux命令大全](http://man.linuxde.net/)
+- [Linux开源中文社区](https://linux.cn/)
