@@ -40,8 +40,8 @@
 ##工具记录##
 
 - [Github使用笔记](https://github.com/juedaiyuer/C_Research_note/wiki/githubUse)
-- [wiki管理](https://github.com/juedaiyuer/ML_Research/blob/master/wikiHomePage)
-- [Markdown](https://github.com/juedaiyuer/ML_Research/blob/master/markdown)
+- [wiki管理](https://github.com/juedaiyuer/C_Research_note/wiki/wikiHomePage)
+- [Markdown](https://github.com/juedaiyuer/C_Research_note/wiki/markdown)
 
 ##数据库##
 
