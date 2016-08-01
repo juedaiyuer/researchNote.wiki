@@ -12,6 +12,7 @@
 - [Linux系统定时任务](https://github.com/juedaiyuer/C_Research_note/wiki/crontab)
 - [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
 - [Ubuntu快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/ubuntuShortcut)
+- [LVM](https://github.com/juedaiyuer/C_Research_note/wiki/LVM)
 
 
 ##日积月累##
@@ -36,14 +37,25 @@
 - [任务管理器---top](https://github.com/juedaiyuer/C_Research_note/wiki/top)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/C_Research_note/wiki/MulticoreCPUAccelerationCommand)
 
+###磁盘管理###
+
+- [fdisk](https://github.com/juedaiyuer/C_Research_note/wiki/fdisk)
+
+###系统资源###
+
+- [磁盘空间---df](https://github.com/juedaiyuer/C_Research_note/wiki/df)
+
 
 ###性能统计工具sysstat###
+
+>系统监控工具
 
 - [性能统计工具---sysstat](https://github.com/juedaiyuer/C_Research_note/wiki/sysstat)
 - [系统活动报告---sar](https://github.com/juedaiyuer/C_Research_note/wiki/sar)
 - [处理器统计信息---mpstat](https://github.com/juedaiyuer/C_Research_note/wiki/mpstat)
 - [进程和内核线程的统计信息---pidstat](https://github.com/juedaiyuer/C_Research_note/wiki/pidstat)
-
+- [vmstat](https://github.com/juedaiyuer/C_Research_note/wiki/vmstat)
+- [iostat](https://github.com/juedaiyuer/C_Research_note/wiki/iostat)
 
 ###包管理工具###
 
