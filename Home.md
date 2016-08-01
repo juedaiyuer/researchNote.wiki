@@ -36,6 +36,9 @@
 - [Python个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/pythonHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/frontendHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/performanceTestHomePage)
+- [Apache个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/apacheHomePage)
+- [图像处理个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/imageProcessingHomePage)
+- [VR个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/VRHomePage)
 
 ##工具记录##
 
@@ -56,30 +59,11 @@
 
 - [网络编程](https://github.com/juedaiyuer/C_Research_note/wiki/SocketHomePage)
 - [数据分析个人主页---笔记篇]()
-- [wordpress]()
+- [wordpress](https://github.com/juedaiyuer/C_Research_note/wiki/wordpressHomePage)
 - [项目管理---maven](https://github.com/juedaiyuer/C_Research_note/wiki/mavenNote)
 - [秒杀系统](https://github.com/juedaiyuer/C_Research_note/wiki/secKill)
 - [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
 
-
-##图像处理##
-
-1. opencv
-2. halcon
-3. clmage
-4. Matlab图像处理库
-
-##VR##
-
-1. [Oculus](https://www.oculus.com/en-us/)
-2. [Hololens](https://www.microsoft.com/microsoft-hololens/en-us)
-
----
-
-#图像#
-
-1. [ps个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
-2. [图像笔记](https://github.com/juedaiyuer/C_Research_note/wiki/pictrueHomePage)
 
 ---
 
@@ -87,15 +71,15 @@
 
 ---
 
-#文化#
+##文化##
 
-1. [文化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/cultureNote)
+- [文化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/cultureNote)
 
----
-
-##养生与健康##
+##健康##
 
 - [健康笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HealthHomePage)
+
+---
 
 
 **掌握技术阶段**
