@@ -4,10 +4,16 @@
 - [maven中央仓库](http://mvnrepository.com/)
 - [jarfire](http://cn.jarfire.org/)
 
+##工具篇##
+
+- [eclipse笔记](https://github.com/juedaiyuer/C_Research_note/wiki/eclipse)
+- [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/IntelliJIDEA)
+
+
+
 ##基础篇##
 
 - [JDK的具体安装](https://github.com/juedaiyuer/C_Research_note/wiki/jdk)
-- [eclipse笔记](https://github.com/juedaiyuer/C_Research_note/wiki/eclipse)
 - [java笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaNote)
 - [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 - [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)

@@ -12,3 +12,8 @@
 - [php安装](https://github.com/juedaiyuer/C_Research_note/wiki/phpinstall)
 
 
+##配置##
+
+	http://127.0.0.1/wordpress/
+
+

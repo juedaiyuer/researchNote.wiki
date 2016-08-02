@@ -36,7 +36,9 @@
 - [tar](https://github.com/juedaiyuer/C_Research_note/wiki/tar)
 - [任务管理器---top](https://github.com/juedaiyuer/C_Research_note/wiki/top)
 - [cp](https://github.com/juedaiyuer/C_Research_note/wiki/cp)
+- [make](https://github.com/juedaiyuer/C_Research_note/wiki/make)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/C_Research_note/wiki/MulticoreCPUAccelerationCommand)
+
 
 ###磁盘管理###
 
