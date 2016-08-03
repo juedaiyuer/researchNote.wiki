@@ -25,7 +25,10 @@
 
 ##前端到后台ThinkPHP开发整站##
 
+>版本3.2.3
+
 - [ThinkPHP3.2.3目录结构和运行原理](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphpNote)
+- [ThinkPHP3.2.3快速入门阅读笔记](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphp323Note)
 - [后台登录](https://github.com/juedaiyuer/C_Research_note/wiki/BackgroundLogin)
 
 
