@@ -3,6 +3,10 @@
 	#phpstorm安装目录bin下
 	$ sudo ./phpstorm.sh
 
+	#创建软连接
+	#终端输入phpstorm命令来启动
+	sudo ln -s /opt/yourphpstorm/bin/phpstorm.sh /usr/local/bin/phpstorm
+
 	
 
 
