@@ -60,6 +60,9 @@
 	...index.php/home/index/hello?name=juedaiyuer
 
 
+##视图##
+
+
 
 
 ##source##

@@ -29,6 +29,10 @@
 
 - [ThinkPHP3.2.3目录结构和运行原理](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphpNote)
 - [ThinkPHP3.2.3快速入门阅读笔记](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphp323Note)
+- [ThinkPHP的CURD操作](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphpCURD)
+- [ThinkPHP3.2.3的查询语言](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphp323query)
+- [ThinkPHP3.2.3的变量](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphp323Variable)
+- [ThinkPHP3.2.3的视图](https://github.com/juedaiyuer/C_Research_note/wiki/thinkphp323View)
 - [后台登录](https://github.com/juedaiyuer/C_Research_note/wiki/BackgroundLogin)
 
 
