@@ -2,6 +2,10 @@
 
 **一切皆文件**
 
+##更新源##
+
+- [Ubuntu14.04更新源](https://github.com/juedaiyuer/C_Research_note/wiki/Ubuntu1404UpdateSource)
+
 - [Linux命令行](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxShellNote)
 - [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 - [Vim使用](https://github.com/juedaiyuer/C_Research_note/wiki/VimNote)
