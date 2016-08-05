@@ -1,1 +1,15 @@
 #IntelliJIDEA个人笔记#
+
+##安装##
+
+	sudo ./idea.sh
+
+
+
+
+##获取注册码##
+
+- [服务器注册](http://idea.qinxi1992.cn/)
+- [IntelliJ IDEA 注册码](http://idea.qinxi1992.cn/)
+
+>百度搜索：IntelliJ IDEA 注册码；可以检索到上面的地址链接  

@@ -121,10 +121,32 @@
 
 适用于本系统  
 
+	
+###异步方式实现登录功能###
+
+利用jquery框架里面的异步方式处理  
+
+编写login.js文件，该文件核心是需要使用异步方式请求登录接口  
+
+Public/js/admin 后台公用的  
 
 
+	// Public/js/admin/login.js 前端登录业务类
+	var login = {
+		check : function () {
+		    alert(1);
+		}
+	}
 
+	//登录视图层
+	// View/Login/index.html
+	// 需要引入前端业务类 Public/js/admin/login.js
+	<!-- 引入前端业务类 Public/js/admin/login.js -->
+	<script src="/Public/js/admin/login.js"></script>
 
+	<!-- 登录按钮，触发事件 -->
+	<button class="btn btn-lg btn-primary btn-block" type="button" onclick="login.check()" >登录</button>
+	
 	
 
 ##所需插件##
@@ -135,6 +157,7 @@
 ##source##
 
 - imooc 后台登录功能
+- [jquery api](http://jquery.cuishifeng.cn/)
 
 
 
