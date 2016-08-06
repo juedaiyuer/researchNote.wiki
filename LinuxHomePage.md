@@ -41,7 +41,6 @@
 - [ls](https://github.com/juedaiyuer/C_Research_note/wiki/ls)
 - [wget](https://github.com/juedaiyuer/C_Research_note/wiki/wget)
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
-- [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 - [抓包工具---tcpdump]()
 - [more](https://github.com/juedaiyuer/C_Research_note/wiki/more)
 - [cut](https://github.com/juedaiyuer/C_Research_note/wiki/cut)
@@ -76,6 +75,7 @@
 
 - [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
+- [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 
 
 ###网络管理###
