@@ -73,7 +73,7 @@
 
 ###包管理工具###
 
-- [apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
+- [Debian高级包管理方法：apt-get](https://github.com/juedaiyuer/C_Research_note/wiki/aptGet)
 - [dpkg](https://github.com/juedaiyuer/C_Research_note/wiki/dpkg)
 - [gem](https://github.com/juedaiyuer/C_Research_note/wiki/gem)
 

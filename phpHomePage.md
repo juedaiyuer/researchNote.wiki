@@ -3,6 +3,7 @@
 - [php5---ubuntuAptinstall](https://github.com/juedaiyuer/C_Research_note/wiki/php5UbuntuAptinstall)
 - [php7源码安装](https://github.com/juedaiyuer/C_Research_note/wiki/php7Sourceinstall)
 - [phpstorm安装](https://github.com/juedaiyuer/C_Research_note/wiki/phpstorminstall)
+- [PHP开发APP接口](https://github.com/juedaiyuer/C_Research_note/wiki/phpAppInterface)
 
 ##代码##
 
