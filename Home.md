@@ -22,14 +22,14 @@
 - [设计模式](https://github.com/juedaiyuer/C_Research_note/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/C_Research_note/wiki/environmentVariable)
-- [算法个人主页---笔记篇](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
+- [算法个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/AlgorithmHomePage)
 - [网络个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/networkHomePage)
 - [云计算个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
 - [Docker个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/dockerHomePage)
 - [Interview个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/InterviewHomePage)
-- [C研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
-- [C++研究笔记](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
+- [C个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
+- [C++个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 - [java个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/phpHomePage)
@@ -39,6 +39,7 @@
 - [图像处理个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/VRHomePage)
 - [负载均衡]()
+- [科学计算软件---Octave](https://github.com/juedaiyuer/C_Research_note/wiki/octaveHomePage)
 
 ##服务器##
 
@@ -70,9 +71,11 @@
 - [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
 
 
----
+##设计##
 
->Octave 科学计算软件
+- [设计笔记](https://github.com/juedaiyuer/C_Research_note/wiki/DesignNote)
+- [PS笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
+
 
 ---
 
@@ -86,6 +89,7 @@
 
 ---
 
+##箴言##
 
 **掌握技术阶段**
 
@@ -103,7 +107,11 @@
 
 **仓库与整理笔记**
 
-**测试运行，RUN起来**
+**测试运行RUN**
 
 **一味的收藏不能提升反而浪费时间**
+
+**闲的无聊的时候，可以用公开课与笔记打发时间**
+
+**运行无BUG，其次考虑优化**
 
