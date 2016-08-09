@@ -37,34 +37,40 @@
 	ndd		...
 	p		粘贴当前光标所在行下；P 行上
 
-**替换和取消命令**
-r 替换光标所在字符  
-R 从光标所在处开始替换字符,按ESC结束  
-u 恢复上一步 类似于Word的文档  
+##编码##
 
-**搜索和搜索替换**
+	:set fileencoding	显示文件编码格式
 
-/string  
-n 查找下一个  
-:set ic 不区分大小写   
-:set noic ...  
-%s 全文替换  
+##替换和取消命令##
+
+	r	替换光标所在字符 
+	R	从光标所在处开始替换字符,按ESC结束 
+	u	恢复上一步，类似于Word的文档 
+
+##搜索和搜索替换##
+
+	/string
+	n			查找下一个
+	:set ic		不区分大小写
+	:set noic	...
+	%s			全文替换
 
 *例子*
 1. :%s /old /new /g
 2. :n1,n2 /old /new /g
 3. /g命令参数也可以为/c；替换之前查询 
 
-**保存和退出**
-:w filepath/filename 另存为  
-ZZ 保存退出(快捷键)  
+##保存和退出##
 
+	:w filepath/filename	另存为
+	ZZ						保存退出(快捷键)
+	：wq						保存退出
 
-**导入命令**
-:r 文件名 (导入文件内容到当前vim编辑的文件中,位置取决于光标所在位置)  
+##导入命令##
 
-:!which ls (ls命令所存的位置)  
-:r !date (将命令结果导入到当前文件中)  
+	:r filename		导入文件内容到当前vim编辑的文件中,位置取决于光标所在位置
+	:!which ls		ls命令所存的位置
+	:r !date		将命令结果导入到当前文件中
 
 **定义快捷键**
 :map [ctrl+v]+p  
@@ -77,11 +83,15 @@ ZZ 保存退出(快捷键)
 
 
 
-**配置文件vimrc**
+##配置文件##
 
-syntax off 关闭高亮
+	vimrc
 
-**自动缩进**
+##关闭高亮##
+
+	syntax off
+
+##自动缩进##
 
 	set autoindent
 	set cindent

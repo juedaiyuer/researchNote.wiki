@@ -23,11 +23,88 @@
 	#只能接受UTF-8编码的数据，如果传递其它格式的数据该函数会返回NULL
 	json_encode($value)
 
+	
+	<?php
+	/**
+	 * Created by PhpStorm.
+	 * User: root
+	 * Date: 16-8-8
+	 * Time: 下午5:16
+	 */
+
+	$arr = array(
+		'id' => 1,
+		'name' => 'juedaiyuer'
+
+	);
+
+	echo json_encode($arr);
+
+	// 浏览器显示的JSON数据
+	{"id":1,"name":"juedaiyuer"}
+
+	// 字符串的编码转换
+	iconv('原始编码'，'目标编码',$data)
+
+###通信数据标准格式###
+
+	code		状态码（200，400等）
+	message		提示信息（邮箱格式不正确；数据返回成功等）
+	data		返回数据
+
+
+###按json方式输出通信数据###
+
+
+	<?php
+
+	class Response{
+
+		public static function json($code,$message='',$data=array()){
+
+		    if(!is_numeric($code)){
+		        return '';
+		    }
+
+		    $result = array(
+		        'code'=>$code,
+		        'message'=>$message,
+		        'data'=>$data
+		    );
+
+		    echo json_encode($result);
+		    exit;
+		}
+	}
+
+	// 其它模块的调用
+	
+	<?php
+	/**
+	 * Created by PhpStorm.
+	 * User: root
+	 * Date: 16-8-9
+	 * Time: 下午7:42
+	 */
+
+	require_once('./resource.php');
+
+	// 可以根据需要从数据库获取信息
+	$arr = array(
+	    'id'=>1,
+	    'name'=>'juedaiyuer'
+	);
+
+	response::json(200,'数据返回成功',$arr);
+
+	// 浏览器测试结果
+	{"code":200,"message":"\u6570\u636e\u8fd4\u56de\u6210\u529f","data":{"id":1,"name":"juedaiyuer"}}
 
 
 
 ##源代码##
 
 - [源代码](https://github.com/juedaiyuer/codeworkplace/tree/master/My_PHP/APP_PHP)
+- [imooc---PHP开发APP接口](http://www.imooc.com/learn/163)
 
 

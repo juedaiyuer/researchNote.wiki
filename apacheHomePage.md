@@ -5,6 +5,11 @@
 - [apache虚拟目录和虚拟主机](https://github.com/juedaiyuer/C_Research_note/wiki/apacheVirtualHost)
 
 
+##日积月累##
+
+- [apache笔记](https://github.com/juedaiyuer/C_Research_note/wiki/apacheNote)
+
+
 ##source##
 
 - [apache2.4官方文档](http://httpd.apache.org/docs/2.4/)

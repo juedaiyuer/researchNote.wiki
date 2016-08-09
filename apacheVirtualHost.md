@@ -119,6 +119,13 @@ Forbidden
 You don't have permission to access /info.php on this server.
 
 
+	#解决方法 sudo vim /etc/apache2/apache2.conf
+	#修改 Require all granted
+	<Directory />
+        Options FollowSymLinks
+        AllowOverride None
+        Require all granted
+	</Directory>
 
 
 

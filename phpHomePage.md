@@ -5,24 +5,20 @@
 - [phpstorm安装](https://github.com/juedaiyuer/C_Research_note/wiki/phpstorminstall)
 - [PHP开发APP接口](https://github.com/juedaiyuer/C_Research_note/wiki/phpAppInterface)
 
-##代码##
-
-- [自己的PHP代码库](https://github.com/juedaiyuer/codeworkplace/tree/master/My_PHP)
-
 
 ##ThinkPHP##
 
 - [ThinkPHP笔记](https://github.com/juedaiyuer/C_Research_note/wiki/ThinkPHPNote)
 
 
----
+
 
 ##微信公众号##
 
 - [接入微信公众号API](https://github.com/juedaiyuer/codeworkplace/tree/master/AccessToTheWeChatPublicAPI)
 
 
----
+
 
 ##前端到后台ThinkPHP开发整站##
 
@@ -37,15 +33,20 @@
 - [后台登录](https://github.com/juedaiyuer/C_Research_note/wiki/BackgroundLogin)
 
 
----
+
 
 ##Yii2.0全力打造完整电商平台##
 
 
 
+##代码##
 
----
+- [自己的PHP代码库](https://github.com/juedaiyuer/codeworkplace/tree/master/My_PHP)
+
 
 ##source##
+
+-  [PHP官方](http://www.php.net/)
+-  [W3School---PHP](http://www.w3school.com.cn/php/index.asp)
 
 
