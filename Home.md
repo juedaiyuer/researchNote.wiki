@@ -74,7 +74,8 @@
 ##设计##
 
 - [设计笔记](https://github.com/juedaiyuer/C_Research_note/wiki/DesignNote)
-- [PS笔记](https://github.com/juedaiyuer/C_Research_note/wiki/psNote)
+- [ps个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/psHomePage)
+- [coreldraw个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/coreldrawHomePage)
 
 
 ---

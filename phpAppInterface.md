@@ -101,6 +101,83 @@
 	{"code":200,"message":"\u6570\u636e\u8fd4\u56de\u6210\u529f","data":{"id":1,"name":"juedaiyuer"}}
 
 
+###PHP生成XML数据###
+
+####组装字符串####
+
+    public static function xml(){
+        // show xml format in the broswer
+        // header("Content-Type:text/xml");
+        $xml = "<?xml version='1.0' encoding='utf-8'?>\n";
+        $xml .= "<root>\n";
+        $xml .= "<code>200</code>\n";
+        $xml .= "<message>data success</message>\n";
+        $xml .= "<data>\n";
+        $xml .= "<id>1</id>\n";
+        $xml .= "<name>juedaiyuer</name>\n";
+        $xml .= "</data>\n";
+        $xml .= "</root>\n";
+
+        echo $xml;
+    }
+
+
+####使用系统类####
+
+- DomDocument
+- XMLWriter
+- SimpleXML
+
+
+###XML封装通信数据方法###
+
+	public static function xmlEncode($code,$message,$data=array()){
+		if(!is_numeric($code)){
+		    return '';
+		}
+
+		$result = array(
+		    'code'=>$code,
+		    'message'=>$message,
+		    'data'=>$data
+		);
+
+		header("Content-Type:text/xml");
+		$xml = "<?xml version='1.0' encoding='utf-8'?>";
+		$xml .= "<root>";
+
+		$xml .= self::xmlToEncode($result);
+
+		$xml .= "</root>";
+	}
+
+	public static function xmlToEncode($data){
+		$xml = $attr = "";
+		foreach ($data as $key => $value) {
+
+			// 如果传递的参数里面有未写key的数组格式，比如array(4,6,7)
+			// 解决方式：
+			// <item id = '0'>4</item>
+			// <item id = '1'>6</item>			
+			// ...
+    
+			if(is_numeric($key)){
+		        $attr = "id = '{$key}''";
+		        $key = "item";
+		    }
+
+		    $xml .= "<{$key}{$attr}>";
+		    //如果传递参数里有数组格式，采用递归方式转化成xml格式
+		    $xml .= is_array($value)?self::xmlToEncode($value):$value;
+		    $xml .= "</{$key}>";
+		}
+
+		return $xml;
+	}
+
+
+###综合
+	
 
 ##源代码##
 
