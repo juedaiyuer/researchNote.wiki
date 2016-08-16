@@ -25,6 +25,9 @@
 	ctrl +				放大
 	ctrl -				缩小
 	space				移动
+	shift+L				切换套索工具
+	ctrl+0				还原大小
+	ctrl+T				更改图片大小
 
 ##选择区##
 
@@ -80,6 +83,11 @@
 填充-内容识别
 
 
+---
+
+##source##
+
+- [imooc选区的综合练习](http://www.imooc.com/video/3158)
 
 
 

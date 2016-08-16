@@ -17,11 +17,14 @@
 - [钢笔工具](https://github.com/juedaiyuer/C_Research_note/wiki/psPen)
 - [图层](https://github.com/juedaiyuer/C_Research_note/wiki/psLayer)
 - [辅助线](https://github.com/juedaiyuer/C_Research_note/wiki/psAuxiliaryLine)
+- [羽化](https://github.com/juedaiyuer/C_Research_note/wiki/psFeather)
+- [描边](https://github.com/juedaiyuer/C_Research_note/wiki/psStrokes)
 
 
 ##日积月累##
 
 - [人物图片的处理](https://github.com/juedaiyuer/C_Research_note/wiki/psPeopleImages)
+- [图像的合成](https://github.com/juedaiyuer/C_Research_note/wiki/psImageSynthesis)
 
 
 ##工具表##
@@ -33,3 +36,4 @@
 ##source##
 
 - [GIMP 与 PS 两者之间具有可比性吗？如果有的话，哪个更好？](http://www.zhihu.com/question/20701483)
+- [大牛设计师常用的资源站（evernote)](http://www.imooc.com/article/11643?block_id=tuijian_wz)
