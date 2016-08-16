@@ -25,6 +25,7 @@
 - [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
 - [Ubuntu快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/ubuntuShortcut)
 - [LVM](https://github.com/juedaiyuer/C_Research_note/wiki/LVM)
+- [Linux壁纸](https://github.com/juedaiyuer/C_Research_note/wiki/linuxWallpaper)
 
 
 ##日积月累##
@@ -42,7 +43,6 @@
 - [wget](https://github.com/juedaiyuer/C_Research_note/wiki/wget)
 - [traceroute](https://github.com/juedaiyuer/C_Research_note/wiki/traceroute)
 - [抓包工具---tcpdump]()
-- [more](https://github.com/juedaiyuer/C_Research_note/wiki/more)
 - [cut](https://github.com/juedaiyuer/C_Research_note/wiki/cut)
 - [tar](https://github.com/juedaiyuer/C_Research_note/wiki/tar)
 - [任务管理器---top](https://github.com/juedaiyuer/C_Research_note/wiki/top)
@@ -88,6 +88,13 @@
 - [文本搜索工具---grep](https://github.com/juedaiyuer/C_Research_note/wiki/grep)
 - [文本分析工具---awk](https://github.com/juedaiyuer/C_Research_note/wiki/awk)
 - [文本分析工具---sed](https://github.com/juedaiyuer/C_Research_note/wiki/sed)
+
+
+###文件查看###
+
+- [more](https://github.com/juedaiyuer/C_Research_note/wiki/more)
+- [less](https://github.com/juedaiyuer/C_Research_note/wiki/less)
+
 
 ---
 

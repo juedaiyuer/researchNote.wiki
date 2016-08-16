@@ -73,9 +73,11 @@
 
 ##设计##
 
+- [设计首页](https://github.com/juedaiyuer/C_Research_note/wiki/DesignHomePage)
 - [设计笔记](https://github.com/juedaiyuer/C_Research_note/wiki/DesignNote)
 - [ps个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/psHomePage)
 - [coreldraw个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/coreldrawHomePage)
+- [GIMP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/gimpHomePage)
 
 
 ---
