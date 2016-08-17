@@ -21,6 +21,11 @@
 - [描边](https://github.com/juedaiyuer/C_Research_note/wiki/psStrokes)
 
 
+##色彩##
+
+- [色板](https://github.com/juedaiyuer/C_Research_note/wiki/psPalette)
+
+
 ##日积月累##
 
 - [人物图片的处理](https://github.com/juedaiyuer/C_Research_note/wiki/psPeopleImages)

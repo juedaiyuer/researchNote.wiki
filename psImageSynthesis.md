@@ -6,8 +6,20 @@
 
 图层分层操作  
 
+图层---转换智能对象，位图矢量化  
+
+编辑---变化---斜切，扭曲，透视，变形  
+
+
+##两个图层合并##
+
+- 透明度调低
+- 抠图删除delete，恢复透明度
+
+
+
 
 
 ##source##
 
-- [imooc图像合成](http://www.imooc.com/video/3159)
+- [imooc图像合成video](http://www.imooc.com/video/3159)
