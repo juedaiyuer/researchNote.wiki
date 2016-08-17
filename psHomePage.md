@@ -25,6 +25,7 @@
 
 - [人物图片的处理](https://github.com/juedaiyuer/C_Research_note/wiki/psPeopleImages)
 - [图像的合成](https://github.com/juedaiyuer/C_Research_note/wiki/psImageSynthesis)
+- [ps快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/psShortcut)
 
 
 ##工具表##
