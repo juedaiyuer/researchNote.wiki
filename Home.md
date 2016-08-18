@@ -86,9 +86,16 @@
 
 - [文化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/cultureNote)
 
+
 ##健康##
 
 - [健康笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HealthHomePage)
+
+
+##精致生活##
+
+- [钓鱼个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/gofishingHomePage)
+
 
 ---
 

@@ -24,6 +24,7 @@
 ##色彩##
 
 - [色板](https://github.com/juedaiyuer/C_Research_note/wiki/psPalette)
+- [色彩调整](https://github.com/juedaiyuer/C_Research_note/wiki/psColorAdjustment)
 
 
 ##日积月累##
@@ -41,5 +42,5 @@
 
 ##source##
 
-- [GIMP 与 PS 两者之间具有可比性吗？如果有的话，哪个更好？](http://www.zhihu.com/question/20701483)
+- [GIMP与PS两者之间具有可比性](http://www.zhihu.com/question/20701483)
 - [大牛设计师常用的资源站（evernote)](http://www.imooc.com/article/11643?block_id=tuijian_wz)
