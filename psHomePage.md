@@ -24,7 +24,9 @@
 ##色彩##
 
 - [色板](https://github.com/juedaiyuer/C_Research_note/wiki/psPalette)
+- [色阶](https://github.com/juedaiyuer/C_Research_note/wiki/psHistogram)
 - [色彩调整](https://github.com/juedaiyuer/C_Research_note/wiki/psColorAdjustment)
+- [曲线](https://github.com/juedaiyuer/C_Research_note/wiki/psCurve)
 
 
 ##日积月累##
