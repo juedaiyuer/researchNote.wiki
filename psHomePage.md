@@ -19,6 +19,7 @@
 - [辅助线](https://github.com/juedaiyuer/C_Research_note/wiki/psAuxiliaryLine)
 - [羽化](https://github.com/juedaiyuer/C_Research_note/wiki/psFeather)
 - [描边](https://github.com/juedaiyuer/C_Research_note/wiki/psStrokes)
+- [滤镜](https://github.com/juedaiyuer/C_Research_note/wiki/psFilter)
 
 
 ##色彩##
@@ -34,6 +35,7 @@
 - [人物图片的处理](https://github.com/juedaiyuer/C_Research_note/wiki/psPeopleImages)
 - [图像的合成](https://github.com/juedaiyuer/C_Research_note/wiki/psImageSynthesis)
 - [ps快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/psShortcut)
+- [水墨画制作](https://github.com/juedaiyuer/C_Research_note/wiki/psInkPainting)
 
 
 ##工具表##
@@ -46,3 +48,4 @@
 
 - [GIMP与PS两者之间具有可比性](http://www.zhihu.com/question/20701483)
 - [大牛设计师常用的资源站（evernote)](http://www.imooc.com/article/11643?block_id=tuijian_wz)
+- [Photoshop 大神通关秘籍 (基础工具的使用)](http://www.imooc.com/article/10459?block_id=tuijian_wz)
