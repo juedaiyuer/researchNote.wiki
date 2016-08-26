@@ -36,6 +36,8 @@
 - [图像的合成](https://github.com/juedaiyuer/C_Research_note/wiki/psImageSynthesis)
 - [ps快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/psShortcut)
 - [水墨画制作](https://github.com/juedaiyuer/C_Research_note/wiki/psInkPainting)
+- [模糊手法](https://github.com/juedaiyuer/C_Research_note/wiki/psVague)
+- [人像摄影中如何用PS调整锐度与清晰度](https://github.com/juedaiyuer/C_Research_note/wiki/psSharpnessDefinition)
 
 
 ##工具表##
