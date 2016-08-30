@@ -95,6 +95,7 @@
 ##精致生活##
 
 - [钓鱼个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/gofishingHomePage)
+- [玉石个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/jadeHomePage)
 
 
 ---
