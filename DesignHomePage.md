@@ -10,3 +10,5 @@
 - [优设](http://www.uisdc.com/)
 - [设计师网址导航](http://hao.uisdc.com/)
 - [设计之家](http://www.sj33.cn/)
+- [伯乐在线-设计师大全](https://github.com/jobbole/awesome-design-cn)
+- [伯乐在线-资源](http://hao.jobbole.com/)

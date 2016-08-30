@@ -25,8 +25,10 @@
 ##NIO##
 
 - [java-NIO](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO) 
+- [NIO-ByteBuffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOByteBuffer)
 - [NIO-channel](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOChannel)
 - [NIO-Buffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOBuffer)
+- [NIO-scatter与gather](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOScatterAndGather)
 
 
 ##java多线程##
