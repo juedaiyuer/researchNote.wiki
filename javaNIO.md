@@ -28,6 +28,12 @@ NIO主要有三大核心部分：Channel(通道)，Buffer(缓冲区), Selector
 
 Selector允许单线程处理多个Channel。如果你的应用打开了多个连接（通道），但每个连接的流量都很低，使用Selector就会很方便。例如，在一个聊天服务器中。
 
+![单线程使用一个selector处理3个Channel](https://github.com/juedaiyuer/my_images/blob/master/java/NIO/overview-selectors.png)
+
+
+
+
+
 ---
 
 ##Source##
