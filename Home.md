@@ -96,6 +96,7 @@
 
 - [钓鱼个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/gofishingHomePage)
 - [玉石个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/jadeHomePage)
+- [道法自然](https://github.com/juedaiyuer/C_Research_note/wiki/daoHomePage)
 
 
 ---
