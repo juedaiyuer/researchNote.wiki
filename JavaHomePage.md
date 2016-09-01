@@ -52,6 +52,8 @@
 
 ##JVM##
 
+- [JVM笔记]（https://github.com/juedaiyuer/C_Research_note/wiki/JVMNote）
+
 
 ##Spring篇##
 
@@ -63,7 +65,6 @@
 - [spring笔记(三)---用户注册案例]()
 - [构建一个RESTful Web Service](https://github.com/juedaiyuer/C_Research_note/wiki/springRESTfulWebService)
 
----
 
 ##javaEE##
 
@@ -74,8 +75,13 @@
 - [Hibernate笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
 - [Hibernate笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote2)
 - [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
+
+
+##MyBatis##
+
 - [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
 - [mybatis笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
+
 
 ##项目##
 
