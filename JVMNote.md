@@ -22,7 +22,7 @@ Java虚拟机包括一套字节码指令集、一组寄存器、一个栈、一�
 - JVM(JavaVirtualMachine，Java虚拟机)是JRE的一部分。它是一个虚构出来的计算机，是通过在实际的计算机上仿真模拟各种计算机功能来实现的。JVM有自己完善的硬件架构，如处理器、堆栈、寄存器等，还具有相应的指令系统。Java语言最重要的特点就是跨平台运行。使用JVM就是为了支持与操作系统无关，实现跨平台。
 
 
-![JVM](https://github.com/juedaiyuer/my_images/tree/master/java/jvm.jpg)
+![JVM](https://github.com/juedaiyuer/my_images/blob/master/java/jvm.jpg)
 
 
 ##JVM执行程序的过程##
@@ -53,11 +53,11 @@ JRE（java运行时环境）由JVM构造的java程序的运行环境，也是Jav
 
 ##JVM体系结构##
 
-![JVM体系结构](https://github.com/juedaiyuer/my_images/tree/master/java/jvmarch.png)
+![JVM体系结构](https://github.com/juedaiyuer/my_images/blob/master/java/jvmarch.png)
 
 ##JVM运行时数据区##
 
-![JVM内存结构](https://github.com/juedaiyuer/my_images/tree/master/java/jvmMemoryStructure.png)
+![JVM内存结构](https://github.com/juedaiyuer/my_images/blob/master/java/jvmMemoryStructure.png)
 
 
 ###PC寄存器###
@@ -73,7 +73,7 @@ JVM栈是线程私有的，每个线程创建的同时都会创建JVM栈，JVM�
 
 它是JVM用来存储对象实例以及数组值的区域，可以认为Java中所有通过new创建的对象的内存都在此分配，Heap中的对象的内存需要等待GC进行回收。
 
-![JVM堆](https://github.com/juedaiyuer/my_images/tree/master/java/jvmHeap.png)
+![JVM堆](https://github.com/juedaiyuer/my_images/blob/master/java/jvmHeap.png)
 
 
 1. 堆是JVM中所有线程共享的，因此在其上进行对象内存的分配均需要进行加锁，这也导致了new对象的开销是比较大的
