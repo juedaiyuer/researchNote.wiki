@@ -80,6 +80,11 @@
 - [GIMP个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/gimpHomePage)
 
 
+##能源##
+
+- [工作笔记](https://github.com/juedaiyuer/C_Research_note/wiki/energyNote)
+
+
 ---
 
 ##文化##
