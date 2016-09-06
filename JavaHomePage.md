@@ -52,7 +52,12 @@
 
 ##JVM##
 
-- [JVM笔记]（https://github.com/juedaiyuer/C_Research_note/wiki/JVMNote）
+- [JVM笔记](https://github.com/juedaiyuer/C_Research_note/wiki/JVMNote)
+
+
+##日志##
+
+
 
 
 ##Spring篇##
@@ -72,14 +77,19 @@
 - [servlet](https://github.com/juedaiyuer/C_Research_note/wiki/servletNote)
 - [过滤器](https://github.com/juedaiyuer/C_Research_note/wiki/javaFilter)
 - [监听器](https://github.com/juedaiyuer/C_Research_note/wiki/monitor)
+- [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
+
+##Hibernate##
+
 - [Hibernate笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
 - [Hibernate笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote2)
-- [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
 
 
 ##MyBatis##
 
+- [IntelliJ ideal---mybatis插件安装](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisWithIntelliJideal)
 - [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
+- [mybatis的CURD](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisCURD)
 - [mybatis笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
 
 

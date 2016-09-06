@@ -1,6 +1,23 @@
 #myBatis笔记#
 
+>环境工具Eclipse  
+
+![MyBatis图标](https://github.com/juedaiyuer/my_images/blob/master/java/MyBatis/MyBatis.png)
+
+MyBatis是一个支持普通SQL查询，存储过程和高级映射的优秀持久层框架。MyBatis消除了几乎所有的JDBC代码和参数的手工设置以及对结果集的检索封装。MyBatis可以使用简单的XML或注解用于配置和原始映射，将接口和Java的POJO（Plain Old Java Objects，普通的Java对象）映射成数据库中的记录。
+
+
+##准备开发环境##
+
+创建测试项目，普通java项目或者是JavaWeb项目均可
+
+
 ##添加相应的jar包##
+
+**测试版本**
+
+- mybatis-3.1.1.jar 
+- mysql-connector-java-5.1.6-bin.jar (mysql驱动包)
 
 ##创建数据库和表##
 
@@ -15,19 +32,39 @@
 
 ###添加Mybatis的配置文件###
 
-	conf.xml
+	// src/conf.xml
+	<?xml version="1.0" encoding="UTF-8"?>
+	<!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0//EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
+	<configuration>
+		<environments default="development">
+		    <environment id="development">
+		        <transactionManager type="JDBC" />
+		        <!-- 配置数据库连接信息 -->
+		        <dataSource type="POOLED">
+		            <property name="driver" value="com.mysql.jdbc.Driver" />
+		            <property name="url" value="jdbc:mysql://localhost:3306/mybatis" />
+		            <property name="username" value="root" />
+		            <property name="password" value="XDP" />
+		        </dataSource>
+		    </environment>
+		</environments>
+		
+	</configuration>
 
-**定义表所对应的实体类**
+
+
+###定义表所对应的实体类###
 
 	package juedaiyuer.entity;
 
-	//数据库中user表所对应的实体类
-
 	public class User {
 	
+		//实体类的属性和表的字段名称一一对应
+
 		private int id;
 		private String name;
 		private int age;
+
 		public int getId() {
 			return id;
 		}
@@ -54,7 +91,9 @@
 	}
 
 
-**定义操作user表的sql映射文件userMapper.xml**
+###定义操作user表的sql映射文件userMapper.xml###
+
+	//创建一个mapping包，专门用于存放sql映射文件
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
@@ -77,7 +116,17 @@
 	</mapper>
 
 
-**测试代码**
+###在conf.xml文件中注册userMapper.xml文件###
+
+    <mappers>
+        <!-- 注册userMapper.xml文件 -->
+        <mapper resource="juedaiyuer/mapping/userMapper.xml"/>
+    </mappers>
+    
+
+
+
+###测试代码###
 
 	package juedaiyuer.test;
 
@@ -118,236 +167,10 @@
 	}
 
 
-##Mybatis的CURD##
-
-
-**工具类MyBatis**
-
-	package juedaiyuer.util;
-
-	import java.io.InputStream;
-
-	import org.apache.ibatis.session.SqlSession;
-	import org.apache.ibatis.session.SqlSessionFactory;
-	import org.apache.ibatis.session.SqlSessionFactoryBuilder;
-
-	public class MyBatisUtil {
-	
-		//获取SqlSessionFactory
-		public static SqlSessionFactory getSqlSessionFactory()
-		{
-			String resource = "conf.xml";
-			InputStream is = MyBatisUtil.class.getClassLoader().getResourceAsStream(resource);
-			SqlSessionFactory factory = new SqlSessionFactoryBuilder().build(is);
-			return factory;
-		}
-	
-		//获取SqlSession
-		public static SqlSession getSqlSession()
-		{
-			return getSqlSessionFactory().openSession();
-		}
-	
-		//选择是否自动提交
-		public static SqlSession getSqlSession(boolean isAutoCommit)
-		{
-			return getSqlSessionFactory().openSession(isAutoCommit);
-		}
-	
-	}
-
-
-**MyBatis对表执行操作---基于XML实现**
-
-	package juedaiyuer.test;
-
-	import java.util.List;
-
-	import org.apache.ibatis.session.SqlSession;
-
-	import juedaiyuer.entity.User;
-	import juedaiyuer.util.MyBatisUtil;
-
-	import org.junit.Test;
-
-	//MyBatis的CURD---基于XML实现
-
-
-	public class junitTest {
-	
-		@Test
-		public void testAdd()
-		{
-			//设定自动提交事务,不用进行sqlSession.commit()操作
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			String statement = "juedaiyuer.mapping.userMapper.addUser"; //映射sql的标识字符串
-			User user = new User();
-	//		user.setName("王九九");
-	//		user.setAge(20);
-		
-			user.setName("小红帽");
-			user.setAge(20);
-		
-			//执行插入操作
-			int retResult = sqlSession.insert(statement,user);
-			sqlSession.close();
-			System.out.println(retResult);
-		}
-	
-		@Test
-		public void testUpdate()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			String statement = "juedaiyuer.mapping.userMapper.updateUser"; //映射sql的标识字符串
-			User user = new User();
-			user.setId(4);
-			user.setName("王九九");
-			user.setAge(21);
-			//执行更改操作
-			int retResult = sqlSession.update(statement,user);
-		
-			sqlSession.close();
-			System.out.println(retResult);
-		
-		}
-	
-		@Test
-		public void testDelete()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			String statement = "juedaiyuer.mapping.userMapper.deleteUser"; //映射sql的标识字符串
-		
-			int retResult = sqlSession.update(statement,5);
-		
-			sqlSession.close();
-			System.out.println(retResult);
-		}
-	
-		//未测试通过
-		public void testGetAll()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			String statement = "juedaiyuer.mapping.userMapper.getAllUsers"; //映射sql的标识字符串
-		
-			List<User> UserList = sqlSession.selectList(statement);
-		
-			sqlSession.close();
-			System.out.println(UserList);
-		
-		}
-	}
-
-
-**MyBatis对表执行操作---基于注解实现**
-
-	package juedaiyuer.mapping;
-
-	import java.util.List;
-
-	import org.apache.ibatis.annotations.Delete;
-	import org.apache.ibatis.annotations.Insert;
-	import org.apache.ibatis.annotations.Select;
-	import org.apache.ibatis.annotations.Update;
-
-	import juedaiyuer.entity.User;
-
-	/**
-	 * @author  juedaiyuer
-	 * 
-	 * 1. 定义sql映射的接口,使用注解方法执行SQL
-	 * 
-	 * */
-
-	public interface UserMapperI {
-	
-		//使用insert注解指明add方法要执行的SQL
-		@Insert("insert into user(name,age) values (#{name},#{age})")
-		public int add(User user);
-	
-		@Delete("delete from user where id = #{id}")
-		public int deleteById(int id);
-	
-		@Update("update user set name=#{name},age=#{age} where id=#{id}")
-		public int update(User user);
-	
-		@Select("select * from user where id = #{id}")
-		public User getById(int id);
-	
-		@Select("select * from user ")
-		public List<User> getAll();
-	
-	}
-
->不需要编写实现类,由mybatis动态创建
->需要在conf.xml注册这个映射接口
-
-	 <mapper class="juedaiyuer.mapping.UserMapperI"/>
-
-
-	package juedaiyuer.test;
-
-	import java.util.List;
-
-	import org.apache.ibatis.session.SqlSession;
-	import org.junit.Test;
-
-	import juedaiyuer.entity.User;
-	import juedaiyuer.mapping.UserMapperI;
-	import juedaiyuer.util.MyBatisUtil;
-
-	/**
-	 * @author juedaiyuer
-	 * 
-	 * 1. Mybatis基于注解实现CURD单元测试
-	 * 
-	 * */
-
-	public class TestCURDAnnotationMapper {
-	
-		@Test
-		public void testAdd()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			UserMapperI mapper = sqlSession.getMapper(UserMapperI.class);
-		
-			User user = new User();
-			user.setName("秋意寒");
-			user.setAge(21);
-		
-			int add = mapper.add(user);
-		
-			sqlSession.close();
-			System.out.println(add);
-		}
-	
-		@Test
-		public void testDelete()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			UserMapperI mapper = sqlSession.getMapper(UserMapperI.class);
-		
-			int retResult = mapper.deleteById(6);
-		
-			sqlSession.close();
-			System.out.println(retResult);
-		}
-	
-		@Test
-		public void testGetAll()
-		{
-			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
-			UserMapperI mapper = sqlSession.getMapper(UserMapperI.class);
-		
-			List<User> userList = mapper.getAll();
-		
-			sqlSession.close();
-			System.out.println(userList);
-		}
-	
-	}
 
 
 ---
+
 ##BUG追思##
 
 **initializationError**
