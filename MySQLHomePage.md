@@ -64,6 +64,7 @@
 ##遇到问题##
 
 - [mysql---error笔记](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlError)
+- [mysql中文乱码问题](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlChineseGarbled)
 
 
 ##source##

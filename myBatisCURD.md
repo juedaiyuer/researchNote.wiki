@@ -1,5 +1,7 @@
 #mybatis的CURD#
 
+>junit版本：4.10  
+
 
 ##工具类MyBatis##
 
@@ -158,51 +160,57 @@
 	}
 
 
-**MyBatis对表执行操作---基于注解实现**
+##MyBatis对表执行操作---基于注解实现##
+
+
+###定义sql映射的接口###
 
 	package juedaiyuer.mapping;
 
 	import java.util.List;
-
+	import juedaiyuer.entity.User;
 	import org.apache.ibatis.annotations.Delete;
 	import org.apache.ibatis.annotations.Insert;
 	import org.apache.ibatis.annotations.Select;
 	import org.apache.ibatis.annotations.Update;
 
-	import juedaiyuer.entity.User;
-
 	/**
-	 * @author  juedaiyuer
-	 * 
-	 * 1. 定义sql映射的接口,使用注解方法执行SQL
-	 * 
-	 * */
-
+	 * @author juedaiyuer
+	 * 定义sql映射的接口，使用注解指明方法要执行的SQL
+	 */
 	public interface UserMapperI {
-	
-		//使用insert注解指明add方法要执行的SQL
-		@Insert("insert into user(name,age) values (#{name},#{age})")
+
+		//使用@Insert注解指明add方法要执行的SQL
+		@Insert("insert into user(name, age) values(#{name}, #{age})")
 		public int add(User user);
-	
-		@Delete("delete from user where id = #{id}")
+		
+		//使用@Delete注解指明deleteById方法要执行的SQL
+		@Delete("delete from user where id=#{id}")
 		public int deleteById(int id);
-	
+		
+		//使用@Update注解指明update方法要执行的SQL
 		@Update("update user set name=#{name},age=#{age} where id=#{id}")
 		public int update(User user);
-	
-		@Select("select * from user where id = #{id}")
+		
+		//使用@Select注解指明getById方法要执行的SQL
+		@Select("select * from user where id=#{id}")
 		public User getById(int id);
-	
-		@Select("select * from user ")
+		
+		//使用@Select注解指明getAll方法要执行的SQL
+		@Select("select * from user")
 		public List<User> getAll();
-	
 	}
 
->不需要编写实现类,由mybatis动态创建
->需要在conf.xml注册这个映射接口
 
-	 <mapper class="juedaiyuer.mapping.UserMapperI"/>
+需要说明的是，我们不需要针对UserMapperI接口去编写具体的实现类代码，这个具体的实现类由MyBatis帮我们动态构建出来，我们只需要直接拿来使用即可  
 
+
+###conf.xml文件中注册这个映射接口###
+
+	<mapper class="juedaiyuer/mapping/UserMapperI" />
+
+
+###单元测试###
 
 	package juedaiyuer.test;
 

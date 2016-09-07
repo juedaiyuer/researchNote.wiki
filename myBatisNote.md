@@ -21,7 +21,8 @@ MyBatis是一个支持普通SQL查询，存储过程和高级映射的优秀持�
 
 ##创建数据库和表##
 
-	create database if not exists mybatis; 创建mybatis数据库
+	// 创建mybatis数据库，字符集utf-8，防止乱码
+	create database if not exists mybatis default character set utf8 collate utf8_general_ci; 
 	use mybatis;
 	CREATE TABLE user(id INT PRIMARY KEY AUTO_INCREMENT,name VARCHAR(20),age INT) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 

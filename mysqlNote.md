@@ -7,12 +7,20 @@
 	show databases；  显示所有数据库
 	show tables; 显示当前所在库的数据表
 
+
+##创建数据库##
+
 	CREATE DATABASE IF NOT EXISTS your_database; 创建数据库
 
 	CREATE DATABASE IF NOT EXISTS hibernate DEFAULT charset=utf8 COLLATE utf8_general_ci;
 
 
-**表结构**	
+##删除数据库##
+
+	drop database 数据库名
+
+
+##表结构##	
 
 	DESC table_Name; 查看表结构
 
