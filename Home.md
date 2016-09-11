@@ -44,6 +44,7 @@
 ##服务器##
 
 - [Apache个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/apacheHomePage)
+- [生产环境服务器笔记](https://github.com/juedaiyuer/C_Research_note/wiki/serverNote)
 
 
 ##工具记录##
@@ -127,6 +128,8 @@
 **测试运行RUN**
 
 **一味的收藏不能提升反而浪费时间**
+
+**海量数据，有限时间，是一个矛盾命题**
 
 **闲的无聊的时候，可以用公开课与笔记打发时间**
 

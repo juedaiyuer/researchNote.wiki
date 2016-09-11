@@ -145,7 +145,7 @@
 			System.out.println(retResult);
 		}
 	
-		//未测试通过
+		@Test
 		public void testGetAll()
 		{
 			SqlSession sqlSession = MyBatisUtil.getSqlSession(true);
@@ -273,6 +273,18 @@
 		}
 	
 	}
+
+
+##问题##
+
+###插入数据乱码###
+
+	// mybatis的配置文件conf.xml
+	<property name="url" value="jdbc:mysql://localhost:3306/mybatis" />
+
+	// 修改
+	<property name="url" value="jdbc:mysql://127.0.0.1:3306/mybatis?characterEncoding=utf8" />
+
 
 
 ##source##
