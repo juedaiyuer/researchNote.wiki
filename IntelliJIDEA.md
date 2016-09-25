@@ -15,4 +15,4 @@
 
 ##source##
 
-- [插件的使用](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)
+- [插件的使用-极客学院](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)

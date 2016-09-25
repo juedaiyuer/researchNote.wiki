@@ -25,17 +25,19 @@
 
 ##IO##
 
-- [IO-FileInputStream](https://github.com/juedaiyuer/C_Research_note/wiki/javaIOFileInputStream)
+- [FileInputStream](https://github.com/juedaiyuer/C_Research_note/wiki/javaIOFileInputStream)
 
 
 
 ##NIO##
+
 
 - [java-NIO](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO) 
 - [NIO-ByteBuffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOByteBuffer)
 - [NIO-channel](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOChannel)
 - [NIO-Buffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOBuffer)
 - [NIO-scatter与gather](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOScatterAndGather)
+
 
 
 ##java多线程##
@@ -90,7 +92,7 @@
 - [IntelliJ ideal---mybatis插件安装](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisWithIntelliJideal)
 - [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
 - [mybatis的CURD](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisCURD)
-- [mybatis笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
+- [mybatis笔记(二)---优化配置](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
 
 
 ##项目##

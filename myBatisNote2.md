@@ -171,6 +171,8 @@ sql映射xml文件中引用的实体类,需要写上实体类的全类名(包名
 	</mapper>
 
 
+##source##
 
+- [MyBatis学习总结(三)——优化MyBatis配置文件中的配置](http://www.cnblogs.com/xdp-gacl/p/4264301.html)
 
 
