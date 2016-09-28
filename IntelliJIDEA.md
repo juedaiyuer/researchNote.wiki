@@ -13,6 +13,12 @@
 >百度搜索：IntelliJ IDEA 注册码；可以检索到上面的地址链接  
 
 
+##快捷键##
+
+	ctrl+shift+/	区域代码注释/**/
+
+
 ##source##
 
 - [插件的使用-极客学院](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)
+- [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
