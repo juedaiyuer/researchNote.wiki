@@ -16,6 +16,8 @@
 ##快捷键##
 
 	ctrl+shift+/	区域代码注释/**/
+	psvm+tab		public static void main的快速生成
+	sout+tab		system.out.println的快速生成
 
 
 ##source##
