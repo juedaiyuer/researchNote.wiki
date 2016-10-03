@@ -25,7 +25,7 @@
 	}
 
 
-##插入功能##
+##插入功能（添加节点）##
 
 	public TreeNode insert(int key) {
 		    //新增节点
@@ -59,6 +59,47 @@
 		}
 
 
+	// 测试
+
+##删除节点##
+
+
+	
+
+##最大值与最小值##
+
+	// 最大值一直往右走，最小值一直往左走
+    public int max(){
+        TreeNode node = root;
+        TreeNode parrent = null;
+        while (node != null){
+            parrent = node;
+            node = node.right;
+        }
+        return parrent.value;
+    }
+
+    public int min(){
+        TreeNode node = root;
+        TreeNode parrent = null;
+        while (node != null){
+            parrent = node;
+            node = node.left;
+        }
+        return parrent.value;
+    }
+
+
+##遍历树##
+
+	// 中序遍历，迭代法
+   public void display(TreeNode node) {
+        if (node != null) {
+            display(node.left);
+            System.out.println(node.value + ",");
+            display(node.right);
+        }
+    }
 
 
 
@@ -67,3 +108,23 @@
 
 - [Java实现二叉搜索树算法（BST）](http://ifeve.com/java%e5%ae%9e%e7%8e%b0-%e4%ba%8c%e5%8f%89%e6%90%9c%e7%b4%a2%e6%a0%91%e7%ae%97%e6%b3%95%ef%bc%88bst%ef%bc%89/)
 - [二叉查找树(三)之 Java的实现](http://www.cnblogs.com/skywang12345/p/3576452.html)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
