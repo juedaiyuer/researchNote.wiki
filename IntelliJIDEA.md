@@ -15,7 +15,7 @@
 
 ##快捷键##
 
-	ctrl+shift+/	区域代码注释/**/
+	ctrl+shift+/	区域代码注释/**/ 代码注释后，再按取消注释
 	psvm+tab		public static void main的快速生成
 	sout+tab		system.out.println的快速生成
 

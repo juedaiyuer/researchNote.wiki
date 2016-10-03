@@ -63,6 +63,10 @@
 
 ##删除节点##
 
+![BST1](https://github.com/juedaiyuer/my_images/blob/master/algorithm/bstdemo.png)
+
+
+
 
 	
 
