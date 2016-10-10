@@ -1,6 +1,7 @@
 #算法个人主页#
 
 - [Leetcode](https://leetcode.com/)
+- [自己的面试主页](https://github.com/juedaiyuer/C_Research_note/wiki/InterviewHomePage)
 
 ##数据结构篇##
 
@@ -10,3 +11,5 @@
 - [栈Stack](https://github.com/juedaiyuer/C_Research_note/wiki/stack)
 - [二叉搜索数算法BST](https://github.com/juedaiyuer/C_Research_note/wiki/javaBST)
 - [二叉数的遍历问题](https://github.com/juedaiyuer/C_Research_note/wiki/binaryTreeTraverse)
+- [二叉树的直观打印](https://github.com/juedaiyuer/C_Research_note/wiki/binaryTreePrintDirectly)
+- [二叉树的序列化和反序列化](https://github.com/juedaiyuer/C_Research_note/wiki/binaryTreeSerial)
