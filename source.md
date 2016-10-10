@@ -13,6 +13,7 @@
 - [在线工具-程序员的工具箱](http://tool.lu/)
 - [在线工具-aTool](http://www.atool.org/)
 - [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
+- [runoob资源](http://www.runoob.com/)
 
 ---
 
@@ -98,6 +99,10 @@
 1. [动画展示各种路径搜索算法](http://netsmell.com/post/pathfinding.html)
 
 ---
+
+##国学##
+
+- [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 
 
 
