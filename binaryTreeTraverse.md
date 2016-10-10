@@ -54,5 +54,41 @@
 		    }
 		}
 
-	
+
+		/*
+		* 1. 后序遍历，非递归，比较麻烦
+		* 思想如下：
+		* 1. 申请一个栈，记为s1,然后将头节点head压入s1
+		* 2. 从s1中弹出的节点记为cur,然后依次将cur的左孩子和右孩子压入s1中
+		* 3. 在整个过程中，每一个从s1中弹出的节点都放进s2中
+		* 4. 不断重复步骤2和步骤3,直到s1为空
+		* 5. 从s2中依次弹出节点并打印，打印的顺序就是后序遍历的顺序
+		* */
+		public void posOrderUnRecur1(TreeNode head){
+		    System.out.println("后序遍历非递归二叉树");
+		    if(head != null){
+		        Stack<TreeNode> s1 = new Stack<TreeNode>();
+		        Stack<TreeNode> s2 = new Stack<TreeNode>();
+		        s1.push(head);
+		        while(!s1.isEmpty()){
+		            head = s1.pop();
+		            s2.push(head);
+
+		            if (head.left != null){
+		                s1.push(head.left);
+		            }
+
+		            if(head.right != null){
+		                s1.push(head.right);
+		            }
+
+		        }
+
+		        while (!s2.isEmpty()){
+		            System.out.print(s2.pop().value+",");
+		        }
+
+		    }
+		    System.out.println();
+		}
 
