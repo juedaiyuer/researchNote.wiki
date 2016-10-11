@@ -27,7 +27,6 @@
 - [云计算个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
 - [Docker个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/dockerHomePage)
-- [Interview个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/InterviewHomePage)
 - [C个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/C-Research-note)
 - [C++个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/C-plus-Research-note)
 - [java个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/JavaHomePage)
