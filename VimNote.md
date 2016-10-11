@@ -51,14 +51,15 @@
 
 	/string
 	n			查找下一个
+	N			上一个匹配
 	:set ic		不区分大小写
 	:set noic	...
 	%s			全文替换
 
-*例子*
-1. :%s /old /new /g
-2. :n1,n2 /old /new /g
-3. /g命令参数也可以为/c；替换之前查询 
+
+	:%s /old /new /g
+	:n1,n2 /old /new /g
+	/g命令参数也可以为/c；替换之前查询 
 
 ##保存和退出##
 

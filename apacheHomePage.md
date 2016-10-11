@@ -8,6 +8,7 @@
 ##日积月累##
 
 - [apache笔记](https://github.com/juedaiyuer/C_Research_note/wiki/apacheNote)
+- [apache服务器启动](https://github.com/juedaiyuer/C_Research_note/wiki/apacheStart)
 
 
 ##source##

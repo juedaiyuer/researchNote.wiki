@@ -1,4 +1,4 @@
-#IntelliJIDEA个人笔记#
+#IntellijIDEA个人笔记#
 
 ##安装##
 
@@ -20,7 +20,14 @@
 	sout+tab		system.out.println的快速生成
 
 
+##Git使用##
+
+	菜单栏---VCS---Git
+
+
+
 ##source##
 
 - [插件的使用-极客学院](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)
 - [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
+- [IDEA快捷键---百度文库](http://wenku.baidu.com/view/f4111d0af12d2af90242e6f1.html)
