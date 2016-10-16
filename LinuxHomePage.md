@@ -14,7 +14,8 @@
 
 ##笔记篇##
 
-- [Linux命令行](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxShellNote)
+- [Linux命令使用笔记](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxShellNote)
+- [shell笔记](https://github.com/juedaiyuer/C_Research_note/wiki/shellNote)
 - [Linux基础](https://github.com/juedaiyuer/C_Research_note/wiki/LinuxBaseResearch)
 - [Vim使用](https://github.com/juedaiyuer/C_Research_note/wiki/VimNote)
 - [git笔记](https://github.com/juedaiyuer/C_Research_note/wiki/gitNote)
@@ -26,6 +27,7 @@
 - [Ubuntu快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/ubuntuShortcut)
 - [LVM](https://github.com/juedaiyuer/C_Research_note/wiki/LVM)
 - [Linux壁纸](https://github.com/juedaiyuer/C_Research_note/wiki/linuxWallpaper)
+
 
 
 ##日积月累##
