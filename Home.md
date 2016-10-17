@@ -86,8 +86,6 @@
 - [工作笔记](https://github.com/juedaiyuer/C_Research_note/wiki/energyNote)
 
 
----
-
 ##文化##
 
 - [文化笔记](https://github.com/juedaiyuer/C_Research_note/wiki/cultureNote)

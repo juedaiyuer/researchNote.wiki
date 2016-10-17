@@ -18,7 +18,7 @@
 - [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
 - [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
 - [注解](https://github.com/juedaiyuer/C_Research_note/wiki/Annotation)
-- [jdbc](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
+- [JDBC](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
 - [报表实现](https://github.com/juedaiyuer/C_Research_note/wiki/reportForm)
 - [javac](https://github.com/juedaiyuer/C_Research_note/wiki/javac.md)
 

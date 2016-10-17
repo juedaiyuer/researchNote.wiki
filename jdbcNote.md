@@ -8,14 +8,17 @@
 	Class.forName("com.mysql.jdbc.Driver"); 加载Mysql驱动
 	Class.forName("oracle.jdbc.driver.OracleDriver"); 加载Oracle驱动
 
+##驱动包##
+
+###驱动包下载地址###
 
 [Mysql JDBC驱动包下载](http://dev.mysql.com/downloads/connector/j/)
 
-新建lib文件夹,将jar包复制到jar包目录下  
+###驱动包导入###
 
-通常jar包的名称为mysql-connector-java-版本号-bin.jar
-
-鼠标右键-Build Path-Add to Build Path
+- 新建lib文件夹,将jar包复制到jar包目录下
+- 通常jar包的名称为mysql-connector-java-版本号-bin.jar
+- 鼠标右键-Build Path-Add to Build Path
 
 
 **获得数据库连接**
@@ -82,3 +85,12 @@ Add JARS
 *Web项目导包(Web项目需要使用到数据库)*
 
 驱动程序包复制到WEB-INF/lib文件夹下  
+
+
+
+##source##
+
+- [java MySQL连接](http://www.runoob.com/java/java-mysql-connect.html)
+
+
+
