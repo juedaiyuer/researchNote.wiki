@@ -15,9 +15,13 @@
 
 ##快捷键##
 
+	alt+F12				intellij的命令行模式
+	ctrl+shift+A	查找所有intellij的命令
 	ctrl+shift+/	区域代码注释/**/ 代码注释后，再按取消注释
 	psvm+tab		public static void main的快速生成
 	sout+tab		system.out.println的快速生成
+	alt+insert		创建class,interface....;在代码区域，快捷键为generate
+
 
 
 ##Git使用##
@@ -31,3 +35,4 @@
 - [插件的使用-极客学院](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)
 - [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
 - [IDEA快捷键---百度文库](http://wenku.baidu.com/view/f4111d0af12d2af90242e6f1.html)
+- [十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
