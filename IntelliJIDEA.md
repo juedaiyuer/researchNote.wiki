@@ -15,12 +15,18 @@
 
 ##快捷键##
 
-	alt+F12				intellij的命令行模式
+	alt+F12			intellij的命令行模式
 	ctrl+shift+A	查找所有intellij的命令
 	ctrl+shift+/	区域代码注释/**/ 代码注释后，再按取消注释
 	psvm+tab		public static void main的快速生成
 	sout+tab		system.out.println的快速生成
 	alt+insert		创建class,interface....;在代码区域，快捷键为generate
+	ctrl+o			override
+
+
+###位置定位###
+
+	F12				定位错误
 
 
 

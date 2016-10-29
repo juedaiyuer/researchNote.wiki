@@ -27,6 +27,7 @@
 - [Ubuntu快捷键](https://github.com/juedaiyuer/C_Research_note/wiki/ubuntuShortcut)
 - [LVM](https://github.com/juedaiyuer/C_Research_note/wiki/LVM)
 - [Linux壁纸](https://github.com/juedaiyuer/C_Research_note/wiki/linuxWallpaper)
+- [](https://github.com/juedaiyuer/C_Research_note/wiki/directoryStructure)
 
 
 
