@@ -1,5 +1,7 @@
 #git个人笔记#
 
+##命令##
+
 **如何查看远程库与本地库之间的改动**
 
 	git fetch //获取远程库最新信息
@@ -34,6 +36,9 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 	git config --global user.email "you@example.com"
 	git config --global user.name "Your Name"
 
+	git remote -v																	show what urls you have set
+	git remote set-url origin https://github.com/YOUR-USERNAME/your-repo.git		set your url
+
 
 
 ##push需要每次输入用户名和密码##
@@ -44,7 +49,7 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 	git config --global credential.helper 'cache --timeout=86400'
 
 
-**使用命令查看git的配置文件**
+##使用命令查看git的配置文件##
 
 	git config --local -e
 
@@ -52,12 +57,12 @@ git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安�
 
 
 
-**git技巧**
+##git技巧##
 
 	git add .  一次性添加未提交的文件
 
 	
-**git安装**
+##git安装##
 
 雪峰大大博客上已经详细讲述...
 
