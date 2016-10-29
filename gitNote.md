@@ -2,31 +2,18 @@
 
 ##命令##
 
-**如何查看远程库与本地库之间的改动**
-
-	git fetch //获取远程库最新信息
-	git diff 本地库 远程库 
-
-
-git pull 直接拉取远程库并且合并；实际上git fetch,git merge更安全些,可以在git fetch之后,查看更改情况.  
+###如何查看远程库与本地库之间的改动##
 
 远程主机的版本库有了更新(git术语为commit),需要将这些更新取回本地；  
 
-	git fetch <远程主机名>
-
-默认取回所有分支(branch),要取回特定分支的更新；
-	
-	git fetch <远程主机名> <分支名>
-
-	git branch -r 远程主机名/分支名
-
-	git branch -a 查看所有分支
-
-	git checkout -b newBranch 远程主机名/分支名 在分支的基础上创建一个新的分支
-
-	git merge 远程主机名/分支名 在本地分支上合并远程分支 
-
-	//git rebase 远程主机名/分支名 
+	git fetch <远程主机名> <分支名>		获取远程库最新信息
+	git diff 本地库 远程库 				查看改动
+	git pull 							直接拉取远程库并且合并；实际上git fetch,git merge更安全些,可以在git fetch之后,查看更改情况.
+	git branch -r						远程主机名/分支名
+	git branch -a 						查看所有分支
+	git checkout -b newBranch 			远程主机名/分支名 在分支的基础上创建一个新的分支
+	git merge 							远程主机名/分支名 在本地分支上合并远程分支 
+	git rebase 远程主机名/分支名 
  
 
 >git pull 本质是将远程库拉到了本地库(不包括工作区,暂存区...)
