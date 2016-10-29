@@ -6,26 +6,26 @@
 
 ##工具篇##
 
-- [eclipse笔记](https://github.com/juedaiyuer/C_Research_note/wiki/eclipse)
-- [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/C_Research_note/wiki/IntelliJIDEA)
+- [eclipse笔记](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
+- [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 
 
 
 ##基础篇##
 
-- [JDK的具体安装](https://github.com/juedaiyuer/C_Research_note/wiki/jdk)
-- [java笔记](https://github.com/juedaiyuer/C_Research_note/wiki/javaNote)
-- [hashMap笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HashMap_node)
-- [反射](https://github.com/juedaiyuer/C_Research_note/wiki/Reflection)
-- [注解](https://github.com/juedaiyuer/C_Research_note/wiki/Annotation)
-- [JDBC](https://github.com/juedaiyuer/C_Research_note/wiki/jdbcNote)
-- [报表实现](https://github.com/juedaiyuer/C_Research_note/wiki/reportForm)
-- [javac](https://github.com/juedaiyuer/C_Research_note/wiki/javac.md)
+- [JDK的具体安装](https://github.com/juedaiyuer/researchNote/wiki/jdk)
+- [java笔记](https://github.com/juedaiyuer/researchNote/wiki/javaNote)
+- [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap_node)
+- [反射](https://github.com/juedaiyuer/researchNote/wiki/Reflection)
+- [注解](https://github.com/juedaiyuer/researchNote/wiki/Annotation)
+- [JDBC](https://github.com/juedaiyuer/researchNote/wiki/jdbcNote)
+- [报表实现](https://github.com/juedaiyuer/researchNote/wiki/reportForm)
+- [javac](https://github.com/juedaiyuer/researchNote/wiki/javac.md)
 
 
 ##文档汇集##
 
-- [java的Comparable<T>接口](https://github.com/juedaiyuer/C_Research_note/wiki/javaComparableInterface)
+- [java的Comparable<T>接口](https://github.com/juedaiyuer/researchNote/wiki/javaComparableInterface)
 
 
 ##Collection集合##
@@ -35,36 +35,36 @@
 
 ##IO##
 
-- [FileInputStream](https://github.com/juedaiyuer/C_Research_note/wiki/javaIOFileInputStream)
+- [FileInputStream](https://github.com/juedaiyuer/researchNote/wiki/javaIOFileInputStream)
 
 
 
 ##NIO##
 
 
-- [java-NIO](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIO) 
-- [NIO-ByteBuffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOByteBuffer)
-- [NIO-channel](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOChannel)
-- [NIO-Buffer](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOBuffer)
-- [NIO-scatter与gather](https://github.com/juedaiyuer/C_Research_note/wiki/javaNIOScatterAndGather)
+- [java-NIO](https://github.com/juedaiyuer/researchNote/wiki/javaNIO) 
+- [NIO-ByteBuffer](https://github.com/juedaiyuer/researchNote/wiki/javaNIOByteBuffer)
+- [NIO-channel](https://github.com/juedaiyuer/researchNote/wiki/javaNIOChannel)
+- [NIO-Buffer](https://github.com/juedaiyuer/researchNote/wiki/javaNIOBuffer)
+- [NIO-scatter与gather](https://github.com/juedaiyuer/researchNote/wiki/javaNIOScatterAndGather)
 
 
 
 ##java多线程##
 
-- [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/C_Research_note/wiki/concurrencyJava)
-- [如何创建并运行java线程](https://github.com/juedaiyuer/C_Research_note/wiki/javaCreateRunMultiThread)
-- [竞态条件与临界区](https://github.com/juedaiyuer/C_Research_note/wiki/javaRaceCondition)
-- [线程安全和共享资源](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSafe)
-- [java线程的同步与锁](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadSynchronizationLock)
-- [java线程的交互](https://github.com/juedaiyuer/C_Research_note/wiki/ThreadInteraction)
-- [java线程的调度](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadScheduling)
-- [java线程池](https://github.com/juedaiyuer/C_Research_note/wiki/javaThreadPool)
+- [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/researchNote/wiki/concurrencyJava)
+- [如何创建并运行java线程](https://github.com/juedaiyuer/researchNote/wiki/javaCreateRunMultiThread)
+- [竞态条件与临界区](https://github.com/juedaiyuer/researchNote/wiki/javaRaceCondition)
+- [线程安全和共享资源](https://github.com/juedaiyuer/researchNote/wiki/ThreadSafe)
+- [java线程的同步与锁](https://github.com/juedaiyuer/researchNote/wiki/ThreadSynchronizationLock)
+- [java线程的交互](https://github.com/juedaiyuer/researchNote/wiki/ThreadInteraction)
+- [java线程的调度](https://github.com/juedaiyuer/researchNote/wiki/javaThreadScheduling)
+- [java线程池](https://github.com/juedaiyuer/researchNote/wiki/javaThreadPool)
 
 
 ##JVM##
 
-- [JVM笔记](https://github.com/juedaiyuer/C_Research_note/wiki/JVMNote)
+- [JVM笔记](https://github.com/juedaiyuer/researchNote/wiki/JVMNote)
 
 
 ##日志##
@@ -74,43 +74,43 @@
 
 ##Spring篇##
 
-- [spring构建---maven](https://github.com/juedaiyuer/C_Research_note/wiki/springBuildMaven)
-- [Maven在Eclipse中的配置](https://github.com/juedaiyuer/C_Research_note/wiki/MavenEclipse)
-- [spring笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/springNote)
-- [spring笔记(二)---基于XML的Bean装配](https://github.com/juedaiyuer/C_Research_note/wiki/springNote2)
-- [spring笔记(三)---基于注解的Bean装配](https://github.com/juedaiyuer/C_Research_note/wiki/springNote3)
+- [spring构建---maven](https://github.com/juedaiyuer/researchNotewiki/springBuildMaven)
+- [Maven在Eclipse中的配置](https://github.com/juedaiyuer/researchNote/wiki/MavenEclipse)
+- [spring笔记(一)](https://github.com/juedaiyuer/researchNote/wiki/springNote)
+- [spring笔记(二)---基于XML的Bean装配](https://github.com/juedaiyuer/researchNote/wiki/springNote2)
+- [spring笔记(三)---基于注解的Bean装配](https://github.com/juedaiyuer/researchNote/wiki/springNote3)
 - [spring笔记(三)---用户注册案例]()
-- [构建一个RESTful Web Service](https://github.com/juedaiyuer/C_Research_note/wiki/springRESTfulWebService)
+- [构建一个RESTful Web Service](https://github.com/juedaiyuer/researchNote/wiki/springRESTfulWebService)
 
 
 ##javaEE##
 
-- [jsp](https://github.com/juedaiyuer/C_Research_note/wiki/jspNote)
-- [servlet](https://github.com/juedaiyuer/C_Research_note/wiki/servletNote)
-- [过滤器](https://github.com/juedaiyuer/C_Research_note/wiki/javaFilter)
-- [监听器](https://github.com/juedaiyuer/C_Research_note/wiki/monitor)
-- [HQL笔记](https://github.com/juedaiyuer/C_Research_note/wiki/HQL)
+- [jsp](https://github.com/juedaiyuer/researchNote/wiki/jspNote)
+- [servlet](https://github.com/juedaiyuer/researchNote/wiki/servletNote)
+- [过滤器](https://github.com/juedaiyuer/researchNote/wiki/javaFilter)
+- [监听器](https://github.com/juedaiyuer/researchNote/wiki/monitor)
+- [HQL笔记](https://github.com/juedaiyuer/researchNote/wiki/HQL)
 
 ##Hibernate##
 
-- [Hibernate笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote)
-- [Hibernate笔记(二)](https://github.com/juedaiyuer/C_Research_note/wiki/hibernateNote2)
+- [Hibernate笔记(一)](https://github.com/juedaiyuer/researchNote/wiki/hibernateNote)
+- [Hibernate笔记(二)](https://github.com/juedaiyuer/researchNote/wiki/hibernateNote2)
 
 
 ##MyBatis##
 
-- [IntelliJ ideal---mybatis插件安装](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisWithIntelliJideal)
-- [mybatis笔记(一)](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote)
-- [mybatis的CURD](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisCURD)
-- [mybatis笔记(二)---优化配置](https://github.com/juedaiyuer/C_Research_note/wiki/myBatisNote2)
+- [IntelliJ ideal---mybatis插件安装](https://github.com/juedaiyuer/researchNote/wiki/myBatisWithIntelliJideal)
+- [mybatis笔记(一)](https://github.com/juedaiyuer/researchNote/wiki/myBatisNote)
+- [mybatis的CURD](https://github.com/juedaiyuer/researchNote/wiki/myBatisCURD)
+- [mybatis笔记(二)---优化配置](https://github.com/juedaiyuer/researchNote/wiki/myBatisNote2)
 
 
 ##项目##
 
 ###秒杀系统###
-- [创建项目及依赖](https://github.com/juedaiyuer/C_Research_note/wiki/secKillCreate)
-- [数据库设计](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDataBase)
-- [秒杀系统---DAO](https://github.com/juedaiyuer/C_Research_note/wiki/secKillDao)
+- [创建项目及依赖](https://github.com/juedaiyuer/researchNote/wiki/secKillCreate)
+- [数据库设计](https://github.com/juedaiyuer/researchNote/wiki/secKillDataBase)
+- [秒杀系统---DAO](https://github.com/juedaiyuer/researchNote/wiki/secKillDao)
 
 ---
 
