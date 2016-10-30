@@ -30,7 +30,7 @@
 
 ##Collection集合##
 
-
+- [Java中Map的用法笔记](https://github.com/juedaiyuer/researchNote/wiki/javaMap)
 
 
 ##IO##
