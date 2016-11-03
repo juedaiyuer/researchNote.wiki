@@ -22,6 +22,9 @@
 ##图##
 
 - [图笔记](https://github.com/juedaiyuer/researchNote/wiki/graphNote)
+- [深层优先遍历小记](https://github.com/juedaiyuer/researchNote/wiki/DFSNote)
+
+##Leetcode##
 
 ##Interview##
 

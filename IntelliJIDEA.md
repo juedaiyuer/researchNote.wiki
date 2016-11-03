@@ -29,6 +29,13 @@
 	F12				定位错误
 
 
+##智能提示##
+
+	ctrl+shift+space	智能提示
+	ctrl+shift+enter	完成当前语句
+	
+
+
 
 ##Git使用##
 
@@ -42,3 +49,7 @@
 - [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
 - [IDEA快捷键---百度文库](http://wenku.baidu.com/view/f4111d0af12d2af90242e6f1.html)
 - [十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
+- [ Intellij IDEA 使用技巧一](http://blog.csdn.net/wfp458113181wfp/article/details/24579781)
+
+
+>使用技巧目前正在浏览器中，随时查看
