@@ -35,6 +35,11 @@
 	ctrl+shift+enter	完成当前语句
 	
 
+##类，方法，文件定位##
+
+	ctrl+Q		查看方法，类的doc
+	ctrl+b		跳到类和方法的声明
+	ctrl+n		查找类
 
 
 ##Git使用##

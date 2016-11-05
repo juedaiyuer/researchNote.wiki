@@ -37,6 +37,7 @@
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
 - [并发编程网](http://ifeve.com/)
+- [电驴](http://www.verycd.com/)
 
 ---
 

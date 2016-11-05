@@ -14,9 +14,28 @@
 
 
 
+##拓扑排序##
+
+- 对一个有向无环图(Directed Acyclic Graph简称DAG)G进行拓扑排序，是将G中所有顶点排成一个线性序列，使得图中任意一对顶点u和v，若<u，v> ∈E(G)，则u在线性序列中出现在v之前。
+- 通常，这样的线性序列称为满足拓扑次序(Topological Order)的序列，简称拓扑序列。
+
+![TopologicalOrder](https://github.com/juedaiyuer/my_images/blob/master/algorithm/graph/TopologicalOrder.jpg)
+
+该DAG的拓扑序列为A B C D或者A C B D
+
+![TopologicalOrder1](https://github.com/juedaiyuer/my_images/blob/master/algorithm/graph/TopologicalOrder1.jpg)
+
+而此有向图是不存在拓扑序列的，因为图中存在环路
+
+
+- [拓扑排序](http://www.cnblogs.com/dolphin0520/archive/2011/04/16/2017737.html)
 
 
 
+##代码区##
+
+- [自己的代码](https://github.com/juedaiyuer/my_images/tree/master/algorithm/graph)
+- [参考代码](https://github.com/hapjin/data-structures-and-abstraction-with-java/tree/master/graph)
 
 
 ##source##

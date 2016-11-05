@@ -133,6 +133,8 @@
 
 ##博客##
 
+- [海子](http://www.cnblogs.com/dolphin0520/)
+
 ###微信公众号###
 
 - java那些事
@@ -143,4 +145,9 @@
 >struts  
 >网页端的开发：  
 >js,jquery  
+
+
+##书籍##
+
+- java核心技术
 

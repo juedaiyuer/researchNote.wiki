@@ -9,6 +9,7 @@
 - [编程面试的10大算法概念汇总](http://blog.jobbole.com/52144/)
 - [栈Stack](https://github.com/juedaiyuer/researchNote/wiki/stack)
 - [队列Queue](https://github.com/juedaiyuer/researchNote/wiki/queue)
+- [八皇后问题]()
 
 ##树##
 
@@ -20,6 +21,8 @@
 - [B+树]()
 
 ##图##
+
+[自己的测试代码](https://github.com/juedaiyuer/codeTest/tree/master/src/myAlgorithm/graph)
 
 - [图笔记](https://github.com/juedaiyuer/researchNote/wiki/graphNote)
 - [深层优先遍历小记](https://github.com/juedaiyuer/researchNote/wiki/DFSNote)
