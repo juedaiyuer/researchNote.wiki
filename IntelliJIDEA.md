@@ -37,14 +37,20 @@
 
 ##类，方法，文件定位##
 
-	ctrl+Q		查看方法，类的doc
-	ctrl+b		跳到类和方法的声明
-	ctrl+n		查找类
-
+	ctrl+Q			查看方法，类的doc
+	ctrl+b			跳到类和方法的声明
+	ctrl+n			查找类
+	ctrl+shift+I	原地查看类，方法的声明
+	ctrl+H			查看类的继承结构
 
 ##Git使用##
 
 	菜单栏---VCS---Git
+
+
+##调试##
+
+
 
 
 

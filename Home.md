@@ -118,6 +118,12 @@
 - [玉石个人主页](https://github.com/juedaiyuer/researchNote/wiki/jadeHomePage)
 - [道法自然](https://github.com/juedaiyuer/researchNote/wiki/daoHomePage)
 
+---
+
+##书籍##
+
+- [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
+
 
 ---
 
