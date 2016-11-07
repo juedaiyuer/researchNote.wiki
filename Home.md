@@ -31,7 +31,7 @@
 
 ##内功##
 
-- [编译原理]（）
+- [编译原理]()
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
 
 
