@@ -51,7 +51,11 @@
 
 ##调试##
 
-
+1. step over 		进入下一步，如果是方法，那就直接跳过 F8
+2. step into 		进入下一步，方法内部，但不会进入jdk封装的方法 F7
+3. Force Step Into	强制进入下一步，不管是什么方法，即使是jdk封装的方法，也会进入 Alt+Shift+F7
+4. Step Out			跳转到下一个断点，没有一直运行到最后 Shift+F8
+5. Run to Cursor	运行到光标处 (Alt+F9)
 
 
 
