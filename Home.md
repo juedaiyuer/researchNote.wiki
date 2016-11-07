@@ -18,6 +18,7 @@
 
 ---
 
+
 ##个人资源##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
@@ -28,14 +29,19 @@
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
 
 
-##基础项##
+##内功##
+
+- [编译原理]（）
+- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
+
+
+##招式##
 
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computer-system-architecture)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/Computer-composition-principle)
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
-- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
@@ -52,6 +58,7 @@
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+- [matlab]()
 
 ##服务器##
 
@@ -127,37 +134,8 @@
 
 ---
 
-##箴言##
+##杂谈##
 
-**掌握技术阶段**
+- [编程箴言](https://github.com/juedaiyuer/researchNote/wiki/zhenyan)
 
-1. ctrl+c与ctrl+v阶段
-2. 呕吐阶段
-3. I'm everywhere(借用于<超体>电影)
-
-**习惯于以点爆破** 
-
-**不记录死的快**
-
-**HomePage管理**
-
-**综合与专项**
-
-**仓库与整理笔记**
-
-**测试运行RUN**
-
-**一味的收藏不能提升反而浪费时间**
-
-**海量数据，有限时间，是一个矛盾命题**
-
-**闲的无聊的时候，可以用公开课与笔记打发时间**
-
-**运行无BUG，其次考虑优化**
-
-**说简单的确简单，说难也是真的难，就是这样的矛盾**
-
-**编程书籍的购买原则：买一本书籍，开始看，机上测试，笔记，下一书籍。其次电子书籍随意**
-
-**碎片时间的管理**
 
