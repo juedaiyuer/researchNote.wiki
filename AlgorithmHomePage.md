@@ -2,11 +2,14 @@
 
 - [Leetcode](https://leetcode.com/)
 
+##Doing##
+
+- [编程面试的10大算法概念汇总](http://blog.jobbole.com/52144/)
+
 ##数据结构篇##
 
 - [树](https://github.com/juedaiyuer/researchNote/wiki/TreeNote)---2016.4.2
 - [树2](https://github.com/juedaiyuer/researchNote/wiki/TreeNote2)---2016.4.9
-- [编程面试的10大算法概念汇总](http://blog.jobbole.com/52144/)
 - [栈Stack](https://github.com/juedaiyuer/researchNote/wiki/stack)
 - [队列Queue](https://github.com/juedaiyuer/researchNote/wiki/queue)
 - [八皇后问题]()

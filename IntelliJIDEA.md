@@ -42,6 +42,7 @@
 	ctrl+n			查找类
 	ctrl+shift+I	原地查看类，方法的声明
 	ctrl+H			查看类的继承结构
+	ctrl+u			定位到类的父类，接口
 
 ##Git使用##
 
@@ -61,6 +62,7 @@
 - [IDEA快捷键---百度文库](http://wenku.baidu.com/view/f4111d0af12d2af90242e6f1.html)
 - [十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
 - [ Intellij IDEA 使用技巧一](http://blog.csdn.net/wfp458113181wfp/article/details/24579781)
+- [Intellij IDEA调试功能使用总结](http://www.cnblogs.com/Bowu/p/4026117.html)
 
 
 >使用技巧目前正在浏览器中，随时查看
