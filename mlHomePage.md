@@ -1,0 +1,8 @@
+#机器学习个人主页#
+
+- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
+
+
+##doing##
+
+- [轻松看懂机器学习十大常用算法 ](http://mp.weixin.qq.com/s?__biz=MzA5ODUxOTA5Mg==&mid=2652550465&idx=1&sn=897766f19c692251b460b74bbb0e2ec1&chksm=8b7e441abc09cd0cbf1e6b01e54a243dbf99c77b4df0999e32d05a74d18d7d72cccdea89ffb2&mpshare=1&scene=1&srcid=1107l0IxDeBGuxjEzW7I35So#rd)

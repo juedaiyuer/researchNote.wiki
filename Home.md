@@ -25,9 +25,12 @@
 - [个人常用资源集合](https://github.com/juedaiyuer/researchNote/wiki/source)
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/researchNote/blob/master/note/linux_header_note.csv)
-- [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
 
+
+##技能图谱##
+
+- [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 
 ##内功##
 
@@ -46,8 +49,8 @@
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
-- [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/C-Research-note)
-- [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/C-plus-Research-note)
+- [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
+- [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
@@ -59,6 +62,7 @@
 - [负载均衡]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
 - [matlab]()
+- [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 
 ##服务器##
 
@@ -82,6 +86,11 @@
 - [Memached]()
 - [SQL注入]()
 
+##极客##
+
+- [Norse](http://map.norsecorp.com/#/)
+- [极客个人主页](https://github.com/juedaiyuer/researchNote/wiki/geekerHomePage)
+
 ##项目##
 
 - [网络编程](https://github.com/juedaiyuer/researchNote/wiki/SocketHomePage)
@@ -89,7 +98,7 @@
 - [wordpress](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [项目管理---maven](https://github.com/juedaiyuer/researchNote/wiki/mavenNote)
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
-- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
+
 
 
 ##设计##
