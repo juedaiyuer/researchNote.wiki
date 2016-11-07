@@ -1,5 +1,9 @@
 #java个人首页#
 
+##doing#
+
+- [我来告诉你，草根程序员如何进入BAT](http://blog.jobbole.com/107224/)
+
 ##jar包##
 - [maven中央仓库](http://mvnrepository.com/)
 - [jarfire](http://cn.jarfire.org/)
@@ -61,6 +65,7 @@
 - [java线程的交互](https://github.com/juedaiyuer/researchNote/wiki/ThreadInteraction)
 - [java线程的调度](https://github.com/juedaiyuer/researchNote/wiki/javaThreadScheduling)
 - [java线程池](https://github.com/juedaiyuer/researchNote/wiki/javaThreadPool)
+- [concurrentHashMap]()
 
 
 ##JVM##
@@ -138,13 +143,6 @@
 ###微信公众号###
 
 - java那些事
-
-
->长春的技术潮流：  
->spring-mvc+hibernate  
->struts  
->网页端的开发：  
->js,jquery  
 
 
 ##书籍##
