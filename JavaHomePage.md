@@ -19,12 +19,12 @@
 
 - [JDK的具体安装](https://github.com/juedaiyuer/researchNote/wiki/jdk)
 - [java笔记](https://github.com/juedaiyuer/researchNote/wiki/javaNote)
-- [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap_node)
 - [反射](https://github.com/juedaiyuer/researchNote/wiki/Reflection)
 - [注解](https://github.com/juedaiyuer/researchNote/wiki/Annotation)
 - [JDBC](https://github.com/juedaiyuer/researchNote/wiki/jdbcNote)
 - [报表实现](https://github.com/juedaiyuer/researchNote/wiki/reportForm)
 - [javac](https://github.com/juedaiyuer/researchNote/wiki/javac.md)
+- [final关键字](https://github.com/juedaiyuer/researchNote/wiki/javafinal)
 
 
 ##文档汇集##
@@ -35,7 +35,7 @@
 ##Collection集合##
 
 - [Java中Map的用法笔记](https://github.com/juedaiyuer/researchNote/wiki/javaMap)
-
+- [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap_node)
 
 
 ##IO##
@@ -57,6 +57,7 @@
 
 ##java多线程##
 
+- [java---volatile关键字](https://github.com/juedaiyuer/researchNote/wiki/javaVolatile)
 - [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/researchNote/wiki/concurrencyJava)
 - [如何创建并运行java线程](https://github.com/juedaiyuer/researchNote/wiki/javaCreateRunMultiThread)
 - [竞态条件与临界区](https://github.com/juedaiyuer/researchNote/wiki/javaRaceCondition)
@@ -65,11 +66,12 @@
 - [java线程的交互](https://github.com/juedaiyuer/researchNote/wiki/ThreadInteraction)
 - [java线程的调度](https://github.com/juedaiyuer/researchNote/wiki/javaThreadScheduling)
 - [java线程池](https://github.com/juedaiyuer/researchNote/wiki/javaThreadPool)
-- [concurrentHashMap]()
+- [concurrentHashMap](https://github.com/juedaiyuer/researchNote/wiki/concurrentHashMap)
 
 
 ##JVM##
 
+- [Java虚拟机学习（1）：体系结构 内存模型 ImportNew](http://www.importnew.com/22217.html)
 - [JVM笔记](https://github.com/juedaiyuer/researchNote/wiki/JVMNote)
 
 
