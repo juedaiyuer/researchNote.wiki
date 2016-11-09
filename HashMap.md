@@ -1,4 +1,7 @@
-##Hashmap研究##
+##hashMap笔记##
+
+![hashmap](https://github.com/juedaiyuer/my_images/blob/master/java/collection/hashmap.jpg)
+
 
 >Java HashMap工作原理及实现(evernote)
 
