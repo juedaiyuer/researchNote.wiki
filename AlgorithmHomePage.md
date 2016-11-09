@@ -18,6 +18,7 @@
 ##数组##
 
 - [未排序正数数组中累加和为给定值的最长子树组长度](https://github.com/juedaiyuer/researchNote/wiki/maxlength)
+- [未排序中累加和为给定值的最长子数组](https://github.com/juedaiyuer/researchNote/wiki/maxLenthAnyType)
 
 
 ##树##
