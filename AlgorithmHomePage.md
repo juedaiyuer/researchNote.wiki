@@ -5,23 +5,34 @@
 ##Doing##
 
 - [编程面试的10大算法概念汇总](http://blog.jobbole.com/52144/)
+- [我的谷歌算法之路]
 
 ##数据结构篇##
 
-- [树](https://github.com/juedaiyuer/researchNote/wiki/TreeNote)---2016.4.2
-- [树2](https://github.com/juedaiyuer/researchNote/wiki/TreeNote2)---2016.4.9
+
 - [栈Stack](https://github.com/juedaiyuer/researchNote/wiki/stack)
 - [队列Queue](https://github.com/juedaiyuer/researchNote/wiki/queue)
 - [八皇后问题]()
 
+
+##数组##
+
+- [未排序正数数组中累加和为给定值的最长子树组长度](https://github.com/juedaiyuer/researchNote/wiki/maxlength)
+
+
 ##树##
 
+- [树](https://github.com/juedaiyuer/researchNote/wiki/TreeNote)---2016.4.2
+- [树2](https://github.com/juedaiyuer/researchNote/wiki/TreeNote2)---2016.4.9
 - [二叉搜索数算法BST](https://github.com/juedaiyuer/researchNote/wiki/javaBST)
 - [二叉数的遍历问题](https://github.com/juedaiyuer/researchNote/wiki/binaryTreeTraverse)
 - [二叉树的直观打印](https://github.com/juedaiyuer/researchNote/wiki/binaryTreePrintDirectly)
 - [二叉树的序列化和反序列化](https://github.com/juedaiyuer/researchNote/wiki/binaryTreeSerial)
+- [Morris二叉树遍历](https://github.com/juedaiyuer/researchNote/wiki/morris)
+- [判断二叉树是否为平衡二叉树](https://github.com/juedaiyuer/researchNote/wiki/judgeAVL)
 - [红黑树](https://github.com/juedaiyuer/researchNote/wiki/RBTree)
 - [B+树]()
+- [AVL]()
 
 ##图##
 

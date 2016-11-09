@@ -4,6 +4,8 @@
 
 **工作日志扩充脑容量**
 
+**毛主席：身体才是革命的本钱**
+
 ---
 
 ##第二大脑##
@@ -34,8 +36,9 @@
 
 ##内功##
 
-- [编译原理]()
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
+- [编译原理]()
+
 
 
 ##招式##
@@ -76,6 +79,8 @@
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
+- [intellij ideal](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
+- [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 
 ##数据库##
 
