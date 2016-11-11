@@ -9,33 +9,20 @@
 
 		public static void main(String[] args) {
 			HashMap<String, Integer> map = new HashMap<String, Integer>();
-
 			map.put("语文", 1);
-
 			map.put("数学", 2);
-
 			map.put("英语", 3);
-
 			map.put("历史", 4);
-
 			map.put("政治", 5);
-
 			map.put("地理", 6);
-
 			map.put("生物", 7);
-
 			map.put("化学", 8);
 
 			//增强的for循环；entrySet实现了Set接口,里面存放了键值对k-v
-
 			for(Entry<String, Integer> entry : map.entrySet()) {
-
 			    System.out.println(entry.getKey() + ": " + entry.getValue());
-
 			}
-
 		}
-
 	}
 
 - HashMap参数,容量Capacity；负载因子 Load factor
@@ -44,7 +31,7 @@
 
 **哈希表**
 
-![哈希表](https://github.com/juedaiyuer/my_images/blob/master/hash.png)
+![hash](https://github.com/juedaiyuer/my_images/blob/master/hash.png)
 
 *哈希表是如何确定自己存储到哪一个数组节点中*
 
