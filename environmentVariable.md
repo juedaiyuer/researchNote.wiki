@@ -25,3 +25,5 @@
 	#mysql5.6 set
 	export MYSQL_HOME=/opt/mysql/server-5.6/bin
 
+
+
