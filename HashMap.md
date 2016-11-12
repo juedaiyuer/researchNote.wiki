@@ -25,7 +25,7 @@
 		}
 	}
 
-- HashMap参数,容量Capacity；负载因子 Load factor
+- HashMap参数,容量Capacity,负载因子Load factor。这两个参数影响HashMap性能的重要参数
 
 ---
 
@@ -52,22 +52,52 @@
 
 ##源码分析##
 
-*put(K key,V value)源码*
+	// HashMap构造函数源码
+	public HashMap(int initialCapacity, float loadFactor) {
+		    //初始容量不能<0
+		    if (initialCapacity < 0)
+		        throw new IllegalArgumentException("Illegal initial capacity: "
+		                + initialCapacity);
+		    //初始容量不能 > 最大容量值，HashMap的最大容量值为2^30
+		    if (initialCapacity > MAXIMUM_CAPACITY)
+		        initialCapacity = MAXIMUM_CAPACITY;
+		    //负载因子不能 < 0
+		    if (loadFactor <= 0 || Float.isNaN(loadFactor))
+		        throw new IllegalArgumentException("Illegal load factor: "
+		                + loadFactor);
 
+		    // 计算出大于 initialCapacity 的最小的 2 的 n 次方值。
+		    int capacity = 1;
+		    while (capacity < initialCapacity)
+		        capacity <<= 1;
+		    
+		    this.loadFactor = loadFactor;
+		    //设置HashMap的容量极限，当HashMap的容量达到该极限时就会进行扩容操作
+		    threshold = (int) (capacity * loadFactor);
+		    //初始化table数组
+		    table = new Entry[capacity];
+		    init();
+		}
+
+
+
+	/**
+	*	存储实现put(key,value)
+	*/
     public V put(K key, V value) 
     { 
-     // 如果 key 为 null，调用 putForNullKey 方法进行处理
+     // 如果key为null，调用putForNullKey方法进行处理,保存null与table第一个位置中，这是HashMap允许为null的原因
      if (key == null) 
          return putForNullKey(value);   
-     // 根据 key 的 keyCode 计算 Hash 值
+     // 根据key的keyCode计算Hash值
      int hash = hash(key.hashCode()); 
-     // 搜索指定 hash 值在对应 table 中的索引 
+     // 搜索指定hash值在对应table中的索引 
      int i = indexFor(hash, table.length);
-     // 如果 i 索引处的 Entry 不为 null，通过循环不断遍历 e 元素的下一个元素 
+     // 如果i索引处的Entry不为null，通过循环不断遍历e元素的下一个元素 
      for (Entry<K,V> e = table[i]; e != null; e = e.next) 
      { 
          Object k;   
-         //找到指定 key 与需要放入的 key 相等（hash 值相同,通过 equals 比较放回 true）  
+         //找到指定key与需要放入的key相等（hash值相同,通过equals比较放回true）  
          if (e.hash == hash && ((k = e.key) == key || key.equals(k)))   
          {   
              V oldValue = e.value;   
@@ -76,9 +106,9 @@
              return oldValue;   
          }   
      } 
-     // 如果 i 索引处的 Entry 为 null，表明此处还没有 Entry 
+     // 修改次数增加1
      modCount++; 
-     // 将 key、value 添加到 i 索引处
+     // 将key、value添加到i索引处
      addEntry(hash, key, value, i); 
      return null; 
     } 
@@ -105,7 +135,9 @@
     }
 
 
+##source##
 
+- [java提高篇（二三）-----HashMap](http://www.cnblogs.com/chenssy/p/3521565.html)
 
 
 
