@@ -22,7 +22,7 @@
 ##个人资源##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
-- [个人常用资源集合](https://github.com/juedaiyuer/researchNote/wiki/source)
+- [个人常用资源集合](https://github.com/juedaiyuer/researchNote/wiki/source)正逐步移除，转到Home,及HomePage
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/researchNote/blob/master/note/linux_header_note.csv)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
@@ -144,6 +144,16 @@
 
 - [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
 
+##Blog##
+
+- [点滴之间 聚沙成金](https://www.path8.net/tn/archives/category/linux) 关注于web开发,linux,安全.etc
+- [廖雪峰的官方网站](http://www.liaoxuefeng.com/)
+- [运维生存时间](https://www.ttlsa.com/)
+
+##website##
+
+- [stackoverflow](http://stackoverflow.com/)
+- [电驴](http://www.verycd.com/)
 
 ##杂谈##
 

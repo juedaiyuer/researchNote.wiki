@@ -112,6 +112,14 @@
 - [Linux高级程序设计](https://github.com/juedaiyuer/researchNote/wiki/LinuxAdvancedProgrammingResearch)
 - [Linux高级程序设计---进程](https://github.com/juedaiyuer/researchNote/wiki/LinuxProcess)
 
+##Linux内核##
+
+
+##Blog##
+
+- [点滴之间 聚沙成金](https://www.path8.net/tn/archives/category/linux) 关注于web开发,linux,安全.etc
+
+
 ##source##
 
 - 鸟哥私房菜(全)-私人仓库 pos:码农

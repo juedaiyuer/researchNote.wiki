@@ -10,3 +10,8 @@
 	查看没有安装的deb包命令
 	dpkg -c 查询deb包文件中所包含的文件 rpm -qlp
 	dpkg -I 查询deb包的详细信息
+
+
+##update-alternatives命令##
+
+update-alternatives是dpkg的实用工具，用来维护系统命令的符号链接，以决定系统默认使用什么命令

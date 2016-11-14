@@ -26,7 +26,6 @@
 - [实验楼](https://www.shiyanlou.com/)
 - [csdn](http://www.csdn.net/)
 - [博客园](http://www.cnblogs.com/)
-- [Stackoverflow](http://stackoverflow.com/)
 - [Quora](https://www.quora.com/)
 - [HackerNews](https://news.ycombinator.com/)
 - [Reddit](https://www.reddit.com/)
@@ -37,7 +36,7 @@
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
 - [并发编程网](http://ifeve.com/)
-- [电驴](http://www.verycd.com/)
+
 
 ---
 
@@ -46,7 +45,7 @@
 - [秋水Thinking](http://www.cnblogs.com/hnrainll/category/234345.html) 
 - [廖雪峰](http://www.liaoxuefeng.com/) 
 - [守望者-Watchmen](http://watchmen.cn/portal.php) 
-- [运维生存时间](https://www.ttlsa.com/)
+
 - [竹子-博客](http://www.cnblogs.com/peida/)
 - [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
 - [平凡的世界](http://www.ccvita.com/)
