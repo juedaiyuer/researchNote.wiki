@@ -32,7 +32,15 @@
 	juedaiyuer@juedaiyuer:~$ update-alternatives --display python
 	update-alternatives: error: no alternatives for python
 	
+Python的替代版本尚未被update-alternatives命令识别，更新替代列表
+
 	# 建立python的组，并添加python2和python3的可选项
+	# 最后一个参数指定了此选项的优先级，数字最高的优先级越大
+	update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
+	update-alternatives --install /usr/bin/python python /usr/bin/python3.4 2
+
+	#列出python可以替换的版本	
+	update-alternatives --list python
 	
 
 ##source##
