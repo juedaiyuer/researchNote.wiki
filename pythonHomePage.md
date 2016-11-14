@@ -7,6 +7,16 @@
 
 
 
+##函数##
+
+- [arange](https://github.com/juedaiyuer/researchNote/wiki/arange)
+
+
+##web框架##
+
+- django
+
+
 ##书籍##
 
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译
@@ -18,6 +28,6 @@
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
 
 
-
+>虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。
 
 	

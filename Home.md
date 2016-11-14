@@ -59,15 +59,18 @@
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
-- [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/researchNote/wiki/performanceTestHomePage)
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
-- [matlab]()
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
+
+##Data##
+
+- [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
+- [matlab]()
 
 ##服务器##
 
@@ -83,6 +86,7 @@
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
 - [intellij ideal](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
+- [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
 
 ##数据库##
 
