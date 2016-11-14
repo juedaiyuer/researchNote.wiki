@@ -13,6 +13,11 @@
 - 数据科学实战
 
 
+##source##
+
+- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+
+
 
 
 	

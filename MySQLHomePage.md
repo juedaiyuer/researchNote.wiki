@@ -71,7 +71,17 @@
 
 - [MySQL官方文档](http://dev.mysql.com/doc/)
 - [MySQL资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
-- [MySQL个人书单](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlBook)
+
+
+##书单##
+
+#MySQL个人书单#
+
+- 深入浅出MySQL:数据库开发、优化与管理维护
+- MySQL技术内幕:InnoDB存储引擎
+- 高性能MySQL
+- MySQL数据库开发，优化与管理维护
+
 
 
 

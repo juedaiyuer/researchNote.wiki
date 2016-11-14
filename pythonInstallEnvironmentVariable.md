@@ -50,8 +50,3 @@ Python的替代版本尚未被update-alternatives命令识别，更新替代列�
 
 
 
-
-
----
-
-
