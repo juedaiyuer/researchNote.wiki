@@ -64,13 +64,18 @@
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
-- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
-- [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
+
 
 ##Data##
 
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [matlab]()
+- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+
+##ai##
+
+- [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
+
 
 ##服务器##
 
