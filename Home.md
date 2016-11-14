@@ -1,6 +1,8 @@
 #Wiki#
 
->CA,CE
+>CA,CE  
+
+>Lantern
 
 **工作日志扩充脑容量**
 
@@ -153,12 +155,17 @@
 ##website##
 
 - [stackoverflow](http://stackoverflow.com/)
+- [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [电驴](http://www.verycd.com/)
 
 ##杂谈##
 
 - [编程箴言](https://github.com/juedaiyuer/researchNote/wiki/zhenyan)
 
+
+##个人书单##
+
+- 数据科学实战 Rachel Schutt
 
 ##大牛们的公众号##
 
