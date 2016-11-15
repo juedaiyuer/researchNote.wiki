@@ -26,6 +26,7 @@
 ##source##
 
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+- [Python](http://hyry.dip.jp/tech/default/userpage)
 
 
 >虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。

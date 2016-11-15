@@ -137,6 +137,21 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 		   [  8.,  16.,  24.,  32.,  40.,  48.,  56.,  64.,  72.],
 		   [  9.,  18.,  27.,  36.,  45.,  54.,  63.,  72.,  81.]])
 
+###zeors创建数组###
+
+	>>> np.zeros(10)
+	array([ 0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.])
+
+	>>> np.zeros((3,6))
+	array([[ 0.,  0.,  0.,  0.,  0.,  0.],
+		   [ 0.,  0.,  0.,  0.,  0.,  0.],
+		   [ 0.,  0.,  0.,  0.,  0.,  0.]])
+
+
+###empty###
+
+
+
 
 ##存取元素##
 
@@ -211,10 +226,25 @@ f:32bit的单精度浮点数类型
 	dtype([('name', 'S32'), ('age', '<i4'), ('weight', '<f4')])
 
 |:忽视字节顺序  
-<:低位字节在前  
->:高位字节在前  
+<:低位字节在前,小端模式（little endian）  
+>:高位字节在前,大端模式（big endian）  
 
 可以获得结构元素的某个字段
+
+##多维数组对象ndarray##
+
+>利用Python进行数据分析:第四章  
+
+array对象和list对象的区别是array对象的每一个元素都是数值，而list保存的是每个元素对象的指针  
+
+ndarray是一个通用的同构数据多维容器  
+
+
+
+
+
+##矩阵运算##
+
 
 
 
@@ -224,3 +254,5 @@ f:32bit的单精度浮点数类型
 - [NumPy-快速处理数据](http://old.sebug.net/paper/books/scipydoc/numpy_intro.html)
 - [SciPy.org](http://www.scipy.org/install.html)
 - [Numpy User Guide Quickestart tutorial](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
+- [ndarray对象](http://hyry.dip.jp/tech/book/page/scipy/numpy_ndarray.html)
+- 利用Python进行数据分析

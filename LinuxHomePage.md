@@ -52,6 +52,7 @@
 - [cp](https://github.com/juedaiyuer/researchNote/wiki/cp)
 - [make](https://github.com/juedaiyuer/researchNote/wiki/make)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/researchNote/wiki/MulticoreCPUAccelerationCommand)
+- [ftp](https://github.com/juedaiyuer/researchNote/wiki/ftp)
 
 
 ###磁盘管理###
