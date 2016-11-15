@@ -2,7 +2,9 @@
 
 >CA,CE  
 
->Lantern
+>Lantern  
+
+**code revies waitting...   payment++**
 
 **工作日志扩充脑容量**
 
@@ -81,6 +83,11 @@
 
 - [Apache个人主页](https://github.com/juedaiyuer/researchNote/wiki/apacheHomePage)
 - [生产环境服务器笔记](https://github.com/juedaiyuer/researchNote/wiki/serverNote)
+
+
+##玩转引擎##
+
+- [游戏引擎](https://github.com/juedaiyuer/researchNote/wiki/gameEngineHomePage)
 
 
 ##工具记录##
@@ -170,6 +177,7 @@
 - [stackoverflow](http://stackoverflow.com/)
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [电驴](http://www.verycd.com/)
+- [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 
 ##杂谈##
 
