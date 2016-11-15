@@ -1,6 +1,6 @@
 #Numpy笔记#
 
-##安装##
+##安装##u
 
 	pip install --user numpy scipy matplotlib ipython jupyter pandas sympy nose
 
@@ -18,6 +18,12 @@
 
 
 ##创建##
+
+多维数组对象ndarray  
+
+ndarray是一个通用的同构数据多维容器  
+
+array对象和list对象的区别是array对象的每一个元素都是数值，而list保存的是每个元素对象的指针  
 
 	>>> a=np.array([1,2,3,4])
 	>>> b=np.array([5,6,7,8])
@@ -137,7 +143,7 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 		   [  8.,  16.,  24.,  32.,  40.,  48.,  56.,  64.,  72.],
 		   [  9.,  18.,  27.,  36.,  45.,  54.,  63.,  72.,  81.]])
 
-###zeors创建数组###
+zeors创建数组
 
 	>>> np.zeros(10)
 	array([ 0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.,  0.])
@@ -148,16 +154,70 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 		   [ 0.,  0.,  0.,  0.,  0.,  0.]])
 
 
-###empty###
+empty
+
+- [numpy.empty](https://docs.scipy.org/doc/numpy/reference/generated/numpy.empty.html)
+
+产生随机数，创建新数组，只分配内存空间但不填充任何值
+
+	>>> np.empty((2,3))
+	array([[  0.00000000e+000,   6.88677313e-317,   4.71627160e-317],
+		   [  6.93397412e-310,   0.00000000e+000,   0.00000000e+000]])
+
+
+##数据类型##
+
+	dtype	
+
+直接映射到相应的机器表示  
+
+双精度浮点型float,8字节，64位  
+
+显示转换其dtype---astype
+
+	>>> arr=np.array([1,2,3,4,5])
+	>>> arr.dtype
+	dtype('int64')
+	>>> float_arr=arr.astype(np.float)
+	>>> float_arr.dtype
+	dtype('float64')
+
+
+##数组和标量之间的运算##
+
+矢量化
+
+大小相等的数组之间的任何算数运算都会将运算应用到元素级
+
+	>>> arr=np.array([[1.,2.,3.],[4.,5.,6.]])
+	>>> arr
+	array([[ 1.,  2.,  3.],
+		   [ 4.,  5.,  6.]])
+	>>> arr*arr
+	array([[  1.,   4.,   9.],
+		   [ 16.,  25.,  36.]])
+
+数组与标量的算数运算也会将标量值传播到各个元素
+
+	>>> 1/arr
+	array([[ 1.        ,  0.5       ,  0.33333333],
+		   [ 0.25      ,  0.2       ,  0.16666667]])
+
+不同大小的数组之间的运算叫做广播（broadcasting）
 
 
 
+
+
+---
 
 ##存取元素##
 
 	>>> a=np.arange(10)
 	>>> a[5]  #下标获取
 	5
+
+切片
 	
 	>>> a[3:5] #范围值获取大于等于3,小于5
 	array([3, 4])
@@ -167,6 +227,8 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 
 	>>> a[0:-1] #从数组后往前数
 	array([0, 1, 2, 3, 4, 5, 6, 7, 8])
+
+将一个标量值赋值给一个切片，该值会自动传播到整个选区，数组切片是原始数组的视图
 
 	>>> a[2:4] = 100,101 #修改元素的值
 
@@ -180,7 +242,11 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 	>>> a[5:1:-1]  #小于等于5，大于1,倒序
 	array([5, 4, 3, 2])
 
-和Python的列表序列不同，通过下标范围获取的新的数组是原始数组的一个视图，和原始数组共享一个内存
+和Python的列表序列不同，通过下标范围获取的新的数组是原始数组的一个视图，和原始数组共享一个内存  
+
+numpy设计的目的是处理大数据，将数据来回复制会产生何等的性能和内存问题，有别于复制数组数据的编程语言  
+
+如果想要得到ndarray切片的一份副本而非视图，需要显式进行复制操作，譬如arr[5:8].copy()  
 
 
 ###使用整数序列###
@@ -206,6 +272,14 @@ Python的字符串实际上是字节序列，每个字符占一个字节
 
 ##多维数组##
 
+	>>> arr=np.array([[1,2,3],[4,5,6],[7,8,9]])
+	>>> arr[2]
+	array([7, 8, 9])
+
+	>>> arr[2,0]
+	7
+	>>> arr[2][0]
+	7
 
 ##结构数组##
 
@@ -231,13 +305,13 @@ f:32bit的单精度浮点数类型
 
 可以获得结构元素的某个字段
 
-##多维数组对象ndarray##
 
->利用Python进行数据分析:第四章  
 
-array对象和list对象的区别是array对象的每一个元素都是数值，而list保存的是每个元素对象的指针  
 
-ndarray是一个通用的同构数据多维容器  
+
+
+
+
 
 
 
@@ -255,4 +329,5 @@ ndarray是一个通用的同构数据多维容器
 - [SciPy.org](http://www.scipy.org/install.html)
 - [Numpy User Guide Quickestart tutorial](https://docs.scipy.org/doc/numpy-dev/user/quickstart.html)
 - [ndarray对象](http://hyry.dip.jp/tech/book/page/scipy/numpy_ndarray.html)
-- 利用Python进行数据分析
+- 利用Python进行数据分析：第四章
+- [NumPy v1.11 Manual](https://docs.scipy.org/doc/numpy/index.html)

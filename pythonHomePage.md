@@ -5,7 +5,11 @@
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 
+##doing##
 
+- [Python 的十个自然语言处理工具](http://www.tuicool.com/articles/VvayMvm)
+
+NLTK
 
 ##函数##
 
@@ -15,6 +19,11 @@
 ##web框架##
 
 - django
+
+
+##自然语言处理##
+
+- [NLTK](https://github.com/juedaiyuer/researchNote/wiki/nltk)
 
 
 ##书籍##
