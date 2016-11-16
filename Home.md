@@ -22,6 +22,7 @@
 ##第二大脑##
 
 - Evernote
+- 为知笔记
 - Github(wiki)
 - [360doc](http://www.360doc.com/myindex.aspx)
 
@@ -80,9 +81,10 @@
 - [matlab]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
 
-##ai##
+##AI##
 
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
+- [深度学习个人主页](dlHomePage)
 
 
 ##服务器##
@@ -184,6 +186,7 @@
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [电驴](http://www.verycd.com/)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
+- [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
 
 ##杂谈##
 
