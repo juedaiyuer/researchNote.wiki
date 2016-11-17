@@ -199,14 +199,14 @@
 9.爬虫
 ====
 
- 1. 爬虫原理
- 2. 分布式架构
- 3. 通用爬虫
- 4. 主题爬虫
- 5. Nutch
- 6. Xpath
- 7. 网页去重
- 8. URL去重
+1. 爬虫原理
+2. 分布式架构
+3. 通用爬虫
+4. 主题爬虫
+5. Nutch
+6. Xpath
+7. 网页去重
+8. URL去重
 
 10.应用
 =====
@@ -242,61 +242,49 @@
 ----------
 
 
-**11.Github中的开源项目**
-===============
-[值得mark的11个开源机器学习项目](http://www.csdn.net/article/1970-01-01/2822967)
+##Github中的开源项目##
 
-
-----------
-
-
-1.[scikit-learn](http://scikit-learn.org/stable/)    Github:[scikit-learn ](https://github.com/scikit-learn/scikit-learn)
-2.[Shogun](http://www.shogun-toolbox.org/)              
-Github:[shogun ](https://github.com/shogun-toolbox/shogun)
-[Shogun(中文版)](http://www.shogun-toolbox.org/doc/cn/current/index.html)
-
-----------
-
-3.[Accord Framework/AForge.net](http://accord-framework.net/)
+- [值得mark的11个开源机器学习项目](http://www.csdn.net/article/1970-01-01/2822967)
+- [scikit-learn](http://scikit-learn.org/stable/)  [Github](https://github.com/scikit-learn/scikit-learn)
+- [Shogun](http://www.shogun-toolbox.org/) [Github](https://github.com/shogun-toolbox/shogun) [Shogun(中文版)](http://www.shogun-toolbox.org/doc/cn/current/index.html)
+- [Accord Framework/AForge.net](http://accord-framework.net/)
 Github:[Accord Framework/AForge.net](https://github.com/accord-net/framework/)
-4.[Mahout](https://mahout.apache.org/)
-5.[MLlib](https://spark.apache.org/mllib/)
-6.[H2O](http://h2o.ai/h2o/)
+- [Mahout](https://mahout.apache.org/)
+- [MLlib](https://spark.apache.org/mllib/)
+- [H2O](http://h2o.ai/h2o/)
 Github:[H2O](https://github.com/h2oai/h2o-2)
-7.[Cloudera Oryx](https://github.com/cloudera/oryx)
-8.[GoLearn](https://github.com/sjwhitworth/golearn)
-9.[Weka](http://www.cs.waikato.ac.nz/ml/weka/)
+- [Cloudera Oryx](https://github.com/cloudera/oryx)
+- [GoLearn](https://github.com/sjwhitworth/golearn)
+- [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
 10.CUDA-convnet
-11.[ConvNetJS](http://cs.stanford.edu/people/karpathy/convnetjs/)
+- [ConvNetJS](http://cs.stanford.edu/people/karpathy/convnetjs/)
 Github:[ConvNetJS](https://github.com/karpathy/convnetjs)
 
-12.个人收集网址
-=========
+##个人收集网址##
 
- - [Microsoft Research ](http://research.microsoft.com/apps/catalog/default.aspx?t=people&sb=az)
- - [机器学习温和指南](http://www.csdn.net/article/2015-09-08/2825647)
- - [从零实现来理解机器学习算法：书籍推荐及障碍的克服](http://www.csdn.net/article/2015-09-08/2825646)
- - [伯乐在线---机器学习](http://blog.jobbole.com/tag/machinelearning/)
- - [Coursera](https://www.coursera.org/)
- - 台湾机器学习课程
- - [机器学习之开源库大总结 ](http://blog.csdn.net/dj0379/article/details/43952071?ref=myread)
- - [推荐！国外程序员整理的机器学习资源大全](http://blog.jobbole.com/73806/ )
- - [机器学习经典书籍](http://suanfazu.com/t/topic/15 )
- - [机器学习经典论文/survey合集](http://suanfazu.com/t/ji-qi-xue-xi-jing-dian-lun-wen-slash-surveyhe-ji/14)
- - [人工智能和机器学习领域有哪些有趣的开源项目](http://code.csdn.net/news/2822818 "人工智能和机器学习领域有哪些有趣的开源项目")
- - [机器学习该怎么入门（知乎回答）](http://www.zhihu.com/question/20691338)
- - [整理：深度学习 vs 机器学习 vs 模式识别](http://www.csdn.net/article/1970-01-01/2824301)
- - [DataRefiner](http://datarefiner.com/)
- - [Github上有哪些有趣的关于NLP或者DL的项目](http://www.zhihu.com/question/36853910)
- - [25个Java机器学习工具&库](http://www.csdn.net/article/2015-12-25/2826560)
- - [49 Machine Learning Resources and Related Articles from Top Bloggers](http://www.datasciencecentral.com/profiles/blogs/49-machine-learning-resources-and-related-articles-from-top-blogg)
+- [Microsoft Research ](http://research.microsoft.com/apps/catalog/default.aspx?t=people&sb=az)
+- [机器学习温和指南](http://www.csdn.net/article/2015-09-08/2825647)
+- [从零实现来理解机器学习算法：书籍推荐及障碍的克服](http://www.csdn.net/article/2015-09-08/2825646)
+- [伯乐在线---机器学习](http://blog.jobbole.com/tag/machinelearning/)
+- [Coursera](https://www.coursera.org/)
+- 台湾机器学习课程
+- [机器学习之开源库大总结 ](http://blog.csdn.net/dj0379/article/details/43952071?ref=myread)
+- [推荐！国外程序员整理的机器学习资源大全](http://blog.jobbole.com/73806/ )
+- [机器学习经典书籍](http://suanfazu.com/t/topic/15 )
+- [机器学习经典论文/survey合集](http://suanfazu.com/t/ji-qi-xue-xi-jing-dian-lun-wen-slash-surveyhe-ji/14)
+- [人工智能和机器学习领域有哪些有趣的开源项目](http://code.csdn.net/news/2822818 "人工智能和机器学习领域有哪些有趣的开源项目")
+- [机器学习该怎么入门（知乎回答）](http://www.zhihu.com/question/20691338)
+- [整理：深度学习 vs 机器学习 vs 模式识别](http://www.csdn.net/article/1970-01-01/2824301)
+- [DataRefiner](http://datarefiner.com/)
+- [Github上有哪些有趣的关于NLP或者DL的项目](http://www.zhihu.com/question/36853910)
+- [25个Java机器学习工具&库](http://www.csdn.net/article/2015-12-25/2826560)
+- [49 Machine Learning Resources and Related Articles from Top Bloggers](http://www.datasciencecentral.com/profiles/blogs/49-machine-learning-resources-and-related-articles-from-top-blogg)
 
-13.机器学习需要了解的人物
-==============
-1.[吴恩达](http://baike.baidu.com/link?url=_ZQiJpPdx4yPDAxnHR6aSmQr311RQ-7MoOorcRC306eAJ_CSTvZvrb4NObPurqZoB4nQAMT2wDTKkbuklv-Eja)
+##机器学习需要了解的人物##
 
-2.中国大牛组
--------
+- [吴恩达](http://baike.baidu.com/link?url=_ZQiJpPdx4yPDAxnHR6aSmQr311RQ-7MoOorcRC306eAJ_CSTvZvrb4NObPurqZoB4nQAMT2wDTKkbuklv-Eja)
+
+###中国大牛组###
 
  - 周志华
 [个人主页](http://cs.nju.edu.cn/zhouzh/ )  
