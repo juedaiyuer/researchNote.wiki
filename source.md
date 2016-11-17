@@ -52,14 +52,7 @@
 - [Ruthless](http://home.cnblogs.com/u/linjiqin/)
 
 
----
 
-##写作工具##
-
-- [简书](http://www.jianshu.com/)
-- [在线processon](https://www.processon.com/)
-- visio
- 
 ---
 
 ##绘图软件##
@@ -70,23 +63,12 @@
 ##前端集合##
 - [codepen---前端](http://codepen.io/)
 
-##编辑器##
-
-- Vim
-- Sublime Text
-- Emacs
-- eclipse
-- Myeclipse
-
 ---
 
 ##使用工具##
 
-- github 
+
 - csdn 
-- evernote 
-- 为知笔记
-- 百度云(*****)
 - 360云盘
 - 腾讯云
 - [马克飞象](https://maxiang.io/) 
