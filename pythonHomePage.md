@@ -4,6 +4,7 @@
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
+- [pandas笔记]()
 
 ##doing##
 
@@ -14,6 +15,13 @@ NLTK
 ##函数##
 
 - [arange](https://github.com/juedaiyuer/researchNote/wiki/arange)
+
+
+##统计##
+
+正态分布
+
+- [正态分布](http://blog.csdn.net/rns521/article/details/6953591)
 
 
 ##web框架##
@@ -39,5 +47,7 @@ NLTK
 
 
 >虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。
+
+>需要学习统计学
 
 	

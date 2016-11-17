@@ -24,7 +24,7 @@
 - Evernote
 - 为知笔记
 - Github(wiki)
-- [360doc](http://www.360doc.com/myindex.aspx)
+
 
 ---
 
@@ -50,6 +50,7 @@
 
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
 - [编译原理]()
+- [架构]()
 
 
 ##招式##
@@ -60,11 +61,7 @@
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
-- [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
-- [大数据个人主页]()
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
-- [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
-- [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
@@ -74,17 +71,26 @@
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
 
+###神奇的C###
+
+- [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
+- [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
+
+
 
 ##Data##
 
+- [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
+- [大数据个人主页]()
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [matlab]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
 
 ##AI##
 
+- [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
-- [深度学习个人主页](dlHomePage)
+- [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
 
 
 ##服务器##
@@ -100,6 +106,7 @@
 
 ##工具记录##
 
+- [git使用笔记]()
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -131,6 +138,12 @@
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 
 
+##写作工具##
+
+- [简书](http://www.jianshu.com/)
+- [在线processon](https://www.processon.com/)绘图用的
+- visio
+
 
 ##设计##
 
@@ -145,26 +158,6 @@
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 
-
-##文化##
-
-- [文化笔记](https://github.com/juedaiyuer/researchNote/wiki/cultureNote)
-
-
-##健康##
-
-- [健康笔记](https://github.com/juedaiyuer/researchNote/wiki/HealthHomePage)
-
-**身体才是革命的本钱**
-
-##精致生活##
-
-- [钓鱼个人主页](https://github.com/juedaiyuer/researchNote/wiki/gofishingHomePage)
-- [玉石个人主页](https://github.com/juedaiyuer/researchNote/wiki/jadeHomePage)
-- [道法自然](https://github.com/juedaiyuer/researchNote/wiki/daoHomePage)
-
----
-
 ##书籍##
 
 - [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
@@ -172,6 +165,8 @@
 ##source##
 
 - [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
+- [360doc](http://www.360doc.com/myindex.aspx)
+- [百度云]()
 
 ##Blog##
 
@@ -184,6 +179,7 @@
 
 - [stackoverflow](http://stackoverflow.com/)
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
+- [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
@@ -248,4 +244,21 @@
 - Hadoop123
 - 测试架构师
 - 美团点评技术团队（meituantech）
+
+
+##文化##
+
+- [文化笔记](https://github.com/juedaiyuer/researchNote/wiki/cultureNote)
+
+
+##身体才是革命的本钱##
+
+- [健康笔记](https://github.com/juedaiyuer/researchNote/wiki/HealthHomePage)
+
+
+##精致生活##
+
+- [钓鱼个人主页](https://github.com/juedaiyuer/researchNote/wiki/gofishingHomePage)
+- [玉石个人主页](https://github.com/juedaiyuer/researchNote/wiki/jadeHomePage)
+- [道法自然](https://github.com/juedaiyuer/researchNote/wiki/daoHomePage)
 
