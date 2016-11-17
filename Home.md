@@ -55,6 +55,8 @@
 
 ##招式##
 
+>语言无所谓，重要的是你解决实际问题。要是霸气用汇编语言编写一个AI，那就无话可说了。  
+
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computer-system-architecture)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/Computer-composition-principle)
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
@@ -70,6 +72,9 @@
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
+- [CUDA]
+
+>异构运算，GPU....
 
 ###神奇的C###
 
@@ -97,6 +102,8 @@
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 - [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
+
+>Matlab这个也可以玩的...可以搜索豆瓣
 
 
 ##服务器##
@@ -160,7 +167,15 @@
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
 
 
+##UNTODO##
+
+- PLC
+- DSP
+
+
 ##能源##
+
+>互联网+能源  
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 

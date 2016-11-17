@@ -14,7 +14,10 @@ NLTK
 
 ##函数##
 
+###numpy###
+
 - [arange](https://github.com/juedaiyuer/researchNote/wiki/arange)
+- [reshape](https://github.com/juedaiyuer/researchNote/wiki/reshape)
 
 
 ##统计##
