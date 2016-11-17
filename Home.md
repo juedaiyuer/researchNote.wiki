@@ -75,6 +75,12 @@
 
 - [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
+- [cplusplus](http://www.cplusplus.com/)
+
+###动态语言###
+
+- [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
+- [Go个人主页](https://github.com/juedaiyuer/researchNote/wiki/goHomePage)
 
 
 
@@ -181,6 +187,8 @@
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)
+- [菜鸟要飞](http://www.newbiefly.com/)
+- [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
 
