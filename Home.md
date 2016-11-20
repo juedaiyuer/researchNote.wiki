@@ -55,7 +55,8 @@
 
 ##招式##
 
->语言无所谓，重要的是你解决实际问题。要是霸气用汇编语言编写一个AI，那就无话可说了。  
+>语言无所谓，重要的是你解决实际问题  
+>要是能够霸气用汇编语言编写一个AI，那就无话可说了  
 
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computer-system-architecture)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/Computer-composition-principle)
@@ -89,7 +90,7 @@
 
 ---
 
-##Data##
+##Data Sci##
 
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
@@ -102,8 +103,9 @@
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 - [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
+- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
 
->Matlab这个也可以玩的...可以搜索豆瓣
+>Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20
 
 
 ##服务器##
@@ -169,6 +171,8 @@
 
 ##UNTODO##
 
+- 搜索方向
+- 支付方向
 - PLC
 - DSP
 
@@ -203,6 +207,7 @@
 - [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)
 - [菜鸟要飞](http://www.newbiefly.com/)
+- [runoob](http://www.runoob.com/python/func-number-sqrt.html)里面有很多手册
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com

@@ -1,10 +1,16 @@
 #Python个人主页#
 
+
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
+
+##Data##
+
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [pandas笔记]()
+- [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
+- [scipy]()
 
 ##doing##
 
@@ -39,8 +45,9 @@ NLTK
 
 ##书籍##
 
-- 利用Python进行数据分析 Wes McKinney 唐学韬等译
+- 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
 - 数据科学实战
+- 数据可视化实战
 
 
 ##source##
