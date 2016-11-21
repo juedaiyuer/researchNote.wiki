@@ -160,6 +160,12 @@
 - visio
 
 
+##绘图软件##
+
+- Inkscape(矢量图形编辑软件,linux平台可用)
+- GIMP(linux平台可用)
+
+
 ##设计##
 
 - [设计首页](https://github.com/juedaiyuer/researchNote/wiki/DesignHomePage)
@@ -192,6 +198,16 @@
 - [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
 - [360doc](http://www.360doc.com/myindex.aspx)
 - [百度云]()
+- [W3school](http://www.w3school.com.cn/)
+- [PHP手册(中文版)](http://php.net/manual/zh/)
+- [伯乐在线文档](https://github.com/jobbole)
+- [计算机编程类中文书籍](https://github.com/juedaiyuer/free-programming-books-zh_CN)
+- [Java在线中文API](http://www.yq1012.com/api/)
+- [在线工具-程序员的工具箱](http://tool.lu/)
+- [在线工具-aTool](http://www.atool.org/)
+- [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
+- [runoob资源](http://www.runoob.com/)
+
 
 ##Blog##
 
@@ -199,6 +215,16 @@
 - [廖雪峰的官方网站](http://www.liaoxuefeng.com/)
 - [运维生存时间](https://www.ttlsa.com/)
 - [EmanLee](http://www.cnblogs.com/emanlee/)
+- [秋水Thinking](http://www.cnblogs.com/hnrainll/category/234345.html) 
+- [廖雪峰](http://www.liaoxuefeng.com/) 
+- [守望者-Watchmen](http://watchmen.cn/portal.php) 
+- [竹子-博客](http://www.cnblogs.com/peida/)
+- [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
+- [平凡的世界](http://www.ccvita.com/)
+- [Ruthless](http://home.cnblogs.com/u/linjiqin/)
+
+
+---
 
 ##website##
 
@@ -211,6 +237,22 @@
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
+- [网易云课堂](http://study.163.com/)
+- [慕课网](http://www.imooc.com/)
+- [实验楼](https://www.shiyanlou.com/)
+- [csdn](http://www.csdn.net/)
+- [博客园](http://www.cnblogs.com/)
+- [Quora](https://www.quora.com/)
+- [HackerNews](https://news.ycombinator.com/)
+- [Reddit](https://www.reddit.com/)
+- [谷歌社区](https://plus.google.com/communities)
+- [脚本之家](http://www.jb51.net/)
+- [infoQ](http://www.infoq.com/cn/)
+- [伯乐在线](http://hao.jobbole.com/)
+- [电子发烧友](http://www.elecfans.com/)
+- [并发编程网](http://ifeve.com/)
+
+---
 
 ##杂谈##
 
@@ -268,7 +310,7 @@
 - RedHadoop顶级程序员
 - Python开发者
 - CPP开发者
-- 机器之心
+- 机器之心 ml,dl方向,doing
 - Hadoop123
 - 测试架构师
 - 美团点评技术团队（meituantech）
@@ -277,6 +319,7 @@
 ##文化##
 
 - [文化笔记](https://github.com/juedaiyuer/researchNote/wiki/cultureNote)
+- [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 
 
 ##身体才是革命的本钱##

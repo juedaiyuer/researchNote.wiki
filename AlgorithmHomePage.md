@@ -54,9 +54,12 @@
 
 - 剑指offer
 - 面试宝典
-- 程序员代码面试指南（佐程云）
+- 程序员代码面试指南（佐程云）***[源代码](https://github.com/juedaiyuer/codeworkplace/tree/master/Interview)
 - 算法导论
+- 算法设计与分析基础 Anany Levitin
+- 数据结构与算法分析-C语言描述 Mark Allen Weiss***[源代码](https://github.com/juedaiyuer/researchNote/tree/master/DataStructuresAndAlgorithmAnalysisInC)
 
 ##source##
 
 - [沈世军---ssjssh](https://github.com/ssjssh/algorithm)
+- [动画展示各种路径搜索算法](http://netsmell.com/post/pathfinding.html)
