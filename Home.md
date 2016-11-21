@@ -36,7 +36,6 @@
 ##个人资源##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
-- [个人常用资源集合](https://github.com/juedaiyuer/researchNote/wiki/source)正逐步移除，转到Home,及HomePage
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/researchNote/blob/master/note/linux_header_note.csv)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
@@ -52,10 +51,14 @@
 - [编译原理]()
 - [架构]()
 
+##OS##
+
+- [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
+- [Window个人主页]()
 
 ##招式##
 
->语言无所谓，重要的是你解决实际问题  
+>语言无所谓，重要的是**解决实际问题**  
 >要是能够霸气用汇编语言编写一个AI，那就无话可说了  
 
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computer-system-architecture)
@@ -66,7 +69,6 @@
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
-- [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/researchNote/wiki/performanceTestHomePage)
@@ -96,6 +98,7 @@
 - [大数据个人主页]()
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [matlab]()
+- [R个人主页]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
 
 ##AI##
@@ -104,8 +107,10 @@
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 - [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
 - [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
+- [神经网络]()
+- [蚁群]()
 
->Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20
+>Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
 
 
 ##服务器##

@@ -4,11 +4,12 @@
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
+- [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
 
 ##Data##
 
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
-- [pandas笔记]()
+- [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [scipy]()
 
@@ -48,9 +49,12 @@ NLTK
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
 - 数据科学实战
 - 数据可视化实战
+- python绝技
 
 
 ##source##
+
+###Blog###
 
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
 - [Python](http://hyry.dip.jp/tech/default/userpage)
