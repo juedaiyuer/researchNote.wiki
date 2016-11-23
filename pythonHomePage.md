@@ -6,12 +6,24 @@
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
 
+---
+
 ##Data##
 
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [scipy]()
+
+
+
+###参考source###
+
+- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+- 利用python进行数据分析
+
+
+---
 
 ##doing##
 
@@ -50,6 +62,10 @@ NLTK
 - 数据科学实战
 - 数据可视化实战
 - python绝技
+- 复杂性思考
+- 集体智慧编程
+- python金融大数据分析
+- 数据之魅：基于开源工具的数据分析
 
 
 ##source##

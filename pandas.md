@@ -67,6 +67,255 @@
 	Texas     71000
 	Utah       500
 
+如果只传入一个字典，则结果Series中的索引就是原字典的键  
+
+sdate中跟states索引相匹配，按照传入的states顺序进行排列
+
+	>>> states=['California','Ohio','Oregon','Texas']
+	>>> obj4=Series(sdata,index=states)
+	>>> obj4
+	California        NaN
+	Ohio          35000.0
+	Oregon        16000.0
+	Texas         71000.0
+	dtype: float64
+
+pandas的isnull和notnull函数用于检查缺失数据
+
+	>>> pd.isnull(obj4)
+	California     True
+	Ohio          False
+	Oregon        False
+	Texas         False
+	dtype: bool
+
+Series也有类似的实例方法
+
+	>>> obj4.isnull()
+	California     True
+	Ohio          False
+	Oregon        False
+	Texas         False
+	dtype: bool
+
+Series最重要的功能是---算术运算中会自动对齐不同索引的数据；数据对齐功能
+
+	>>> obj3+obj4
+	California         NaN
+	Ohio           70000.0
+	Oregon         32000.0
+	Texas         142000.0
+	Utah               NaN
+	dtype: float64
+
+Series对象本身及其索引都有一个name属性
+
+	>>> obj4.name='population'
+	>>> obj4.index.name='state'
+	>>> obj4
+	state
+	California        NaN
+	Ohio          35000.0
+	Oregon        16000.0
+	Texas         71000.0
+	Name: population, dtype: float64
+
+Series的索引可以通过赋值的方式就地修改
+
+	>>> obj.index=['Bob','Steve','Jeff','Ryan']
+	>>> obj
+	Bob      4
+	Steve    7
+	Jeff    -5
+	Ryan     3
+	dtype: int64
+
+
+##DataFrame##
+
+构建DataFrame，直接传入一个由等长列表或Numpy数组组成的字典  
+
+自动加上索引，且全部列会被有序排列
+
+	>>> data={'state':['Ohio','Ohio','Ohio','Nevada','Nevada'],'year':[2000,2001,2002,2001,2002],'pop':[1.5,1.7,3.6,2.4,2.9]}
+	>>> frame=DataFrame(data)
+	>>> frame
+	   pop   state  year
+	0  1.5    Ohio  2000
+	1  1.7    Ohio  2001
+	2  3.6    Ohio  2002
+	3  2.4  Nevada  2001
+	4  2.9  Nevada  2002
+
+
+如果指定了列序列，则DataFrame的列就会按照指定顺序进行排列
+
+	>>> DataFrame(data,columns=['year','state','pop'])
+	   year   state  pop
+	0  2000    Ohio  1.5
+	1  2001    Ohio  1.7
+	2  2002    Ohio  3.6
+	3  2001  Nevada  2.4
+	4  2002  Nevada  2.9
+
+跟Series一样，如果传入的列在数据中找不到，就会产生NA值
+
+	>>> frame2=DataFrame(data,columns=['year','state','pop','debt'],index=['one','two','three','four','five'])
+	>>> frame2
+		   year   state  pop debt
+	one    2000    Ohio  1.5  NaN
+	two    2001    Ohio  1.7  NaN
+	three  2002    Ohio  3.6  NaN
+	four   2001  Nevada  2.4  NaN
+	five   2002  Nevada  2.9  NaN
+
+	>>> frame2.columns
+	Index([u'year', u'state', u'pop', u'debt'], dtype='object')
+
+
+通过类似字典标记的方式或属性，可以将DataFrame的列获取为一个Series,拥有原DataFrame相同的索引，其name属性已经被相应地设置好
+
+	>>> frame2['state']
+	one        Ohio
+	two        Ohio
+	three      Ohio
+	four     Nevada
+	five     Nevada
+	Name: state, dtype: object
+
+	>>> frame2.year
+	one      2000
+	two      2001
+	three    2002
+	four     2001
+	five     2002
+	Name: year, dtype: int64
+
+行也可以通过位置或名称的方式进行获取，比如用索引字段ix
+
+	>>> frame2.ix['three']
+	year     2002
+	state    Ohio
+	pop       3.6
+	debt      NaN
+	Name: three, dtype: object
+
+列可以通过赋值的方式进行修改
+
+	>>> frame2['debt']=16.5
+
+	>>> frame2['debt']=np.arange(5.)
+	>>> frame2
+		   year   state  pop  debt
+	one    2000    Ohio  1.5   0.0
+	two    2001    Ohio  1.7   1.0
+	three  2002    Ohio  3.6   2.0
+	four   2001  Nevada  2.4   3.0
+	five   2002  Nevada  2.9   4.0
+
+将列表或数组赋值给某个列时，长度必须跟DataFrame的长度相匹配  
+
+如果赋值的是一个Series，就会精确匹配DataFrame的索引，所有的空位都将被填上缺省值
+
+	>>> val=Series([-1.2,-1.5,-1.7],index=['two','four','five'])
+	>>> frame2['debt']=val
+	>>> frame2
+		   year   state  pop  debt
+	one    2000    Ohio  1.5   NaN
+	two    2001    Ohio  1.7  -1.2
+	three  2002    Ohio  3.6   NaN
+	four   2001  Nevada  2.4  -1.5
+	five   2002  Nevada  2.9  -1.7
+
+为不存在的列赋值会创建出一个新列
+
+	>>> frame2['eastern']=frame2.state == 'Ohio'
+	>>> frame2
+		   year   state  pop  debt eastern
+	one    2000    Ohio  1.5   NaN    True
+	two    2001    Ohio  1.7  -1.2    True
+	three  2002    Ohio  3.6   NaN    True
+	four   2001  Nevada  2.4  -1.5   False
+	five   2002  Nevada  2.9  -1.7   False
+
+关键字del用于删除列
+
+	>>> del frame2['eastern']
+	>>> frame2
+		   year   state  pop  debt
+	one    2000    Ohio  1.5   NaN
+	two    2001    Ohio  1.7  -1.2
+	three  2002    Ohio  3.6   NaN
+	four   2001  Nevada  2.4  -1.5
+	five   2002  Nevada  2.9  -1.7
+
+
+通过索引方式返回的列只是相应数据的视图而已，并不是副本。对返回的Series所做的任何就地修改全部会反映到源DataFrame上  
+
+另一个常见的数据形式是嵌套字典（字典的字典）  
+
+外层字典的键作为列，内层键则作为行索引
+
+	>>> pop={'Nevada':{2001:2.4,2002:2.9},
+	...     'Ohio':{2000:1.5,2001:1.7,2002:3.6}}
+	>>> frame3=DataFrame(pop)
+	>>> frame3
+		  Nevada  Ohio
+	2000     NaN   1.5
+	2001     2.4   1.7
+	2002     2.9   3.6
+
+对结果进行转置
+
+	>>> frame3.T
+		    2000  2001  2002
+	Nevada   NaN   2.4   2.9
+	Ohio     1.5   1.7   3.6
+
+内层字典的键会被合并，排序以形成最终的索引
+
+	>>> DataFrame(pop,index=[2001,2002,2003])
+		  Nevada  Ohio
+	2001     2.4   1.7
+	2002     2.9   3.6
+	2003     NaN   NaN
+
+设置DataFrame的index和columns的name属性
+
+	>>> frame3.index.name='year';frame3.columns.name='state'
+	>>> frame3
+	state  Nevada  Ohio
+	year
+	2000      NaN   1.5
+	2001      2.4   1.7
+	2002      2.9   3.6
+
+跟Series一样，values属性也会以二维ndarray的形式返回DataFrame中的数据
+
+	>>> frame3.values
+	array([[ nan,  1.5],
+		   [ 2.4,  1.7],
+		   [ 2.9,  3.6]])
+
+如果DataFrame各列的数据类型不同，则值数组的数据类型就会选用兼容所有列的数据的数据类型
+
+	>>> frame2.values
+	array([[2000, 'Ohio', 1.5, nan],
+		   [2001, 'Ohio', 1.7, -1.2],
+		   [2002, 'Ohio', 3.6, nan],
+		   [2001, 'Nevada', 2.4, -1.5],
+		   [2002, 'Nevada', 2.9, -1.7]], dtype=object)
+
+
+
+##索引对象##
+
+负责管理轴标签和其它元数据。构建Series或DataFrame时，所用到的任何数组或其它序列的标签都会被转换成一个Index
+
+
+
+
+
 
 ##source##
 

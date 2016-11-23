@@ -28,7 +28,9 @@
 
 ---
 
-若有链接失效，由于C_Research_Note修改为researchNote,需要修改
+若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
+
+进BAT就难...  
 
 ---
 
@@ -48,8 +50,10 @@
 ##内功##
 
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
-- [编译原理]()
-- [架构]()
+- [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
+- [架构个人主页](https://github.com/juedaiyuer/researchNote/wiki/architectureHomePage)
+- [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
+- [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
 
 ##OS##
 
@@ -61,13 +65,11 @@
 >语言无所谓，重要的是**解决实际问题**  
 >要是能够霸气用汇编语言编写一个AI，那就无话可说了  
 
-- [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computer-system-architecture)
-- [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/Computer-composition-principle)
+
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
-- [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
@@ -100,6 +102,17 @@
 - [matlab]()
 - [R个人主页]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+
+
+---
+
+##虚拟##
+
+- [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
+
+
+---
 
 ##AI##
 
@@ -158,6 +171,12 @@
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 
 
+##移动##
+
+- [Android个人主页]()
+- [IOS个人主页]()
+
+
 ##写作工具##
 
 - [简书](http://www.jianshu.com/)
@@ -190,7 +209,7 @@
 
 ##能源##
 
->互联网+能源  
+**互联网+能源**
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 
@@ -256,6 +275,7 @@
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
 - [并发编程网](http://ifeve.com/)
+- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 
 ---
 
@@ -267,6 +287,8 @@
 ##个人书单##
 
 - 数据科学实战 Rachel Schutt
+- 复杂性思考
+- 集体智慧编程
 
 ##大牛们的公众号##
 
