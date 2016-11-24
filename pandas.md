@@ -357,6 +357,142 @@ Index对象是不可修改的(immutable),使index对象在多个数据结构之�
 	dtype: float64
 
 
+对于时间序列这样的有序数据，重新索引时可以需要做一些插值处理  
+
+method选项  
+
+	>>> obj3=Series(['blue','purple','yellow'],index=[0,2,4])
+
+reindex的插值method选项  
+
+ffill或pad；前向填充或搬运值
+
+	>>> obj3.reindex(range(6),method='ffill')
+	0      blue
+	1      blue
+	2    purple
+	3    purple
+	4    yellow
+	5    yellow
+	dtype: object
+
+对于DataFrame，reindex可以修改行索引，列，或两个都修改。如果仅传入一个序列，则会重新索引行
+
+	>>> frame=DataFrame(np.arange(9).reshape((3,3)),index=['a','c','d'],columns=['Ohio','Texas','California'])
+	>>> frame
+	   Ohio  Texas  California
+	a     0      1           2
+	c     3      4           5
+	d     6      7           8
+
+
+	>>> frame2=frame.reindex(['a','b','c','d'])
+	>>> frame2
+	   Ohio  Texas  California
+	a   0.0    1.0         2.0
+	b   NaN    NaN         NaN
+	c   3.0    4.0         5.0
+	d   6.0    7.0         8.0
+
+
+使用columns关键字即可重新索引列
+
+	>>> states=['Texas','Utah','California']
+	>>> frame.reindex(columns=states)
+	   Texas  Utah  California
+	a      1   NaN           2
+	c      4   NaN           5
+	d      7   NaN           8
+
+可以同时对行和列进行重新索引，而插值则只能按行应用
+
+	>>> frame.reindex(index=['a','b','c','d'],method='ffill',columns=states)
+	   Texas  Utah  California
+	a      1   NaN           2
+	b      1   NaN           2
+	c      4   NaN           5
+	d      7   NaN           8
+
+
+利用ix的标签索引功能，重新索引任务可以变得更简洁
+
+	>>> frame.ix[['a','b','c','d'],states]
+	   Texas  Utah  California
+	a    1.0   NaN         2.0
+	b    NaN   NaN         NaN
+	c    4.0   NaN         5.0
+	d    7.0   NaN         8.0
+
+
+###reindex函数的参数###
+
+	index		索引的新序列
+	method		插值填充方式
+	fill_value	在重新索引的过程中，需要引入缺失值时使用的替代值
+	limit		前向或后向填充时的最大填充量
+	level		在MultiIndex的指定级别上匹配简单索引，否则选取其子集
+	copy		默认为true,无论如何都复制
+
+
+##丢弃指定轴上的项##
+
+	>>> obj=Series(np.arange(5.),index=['a','b','c','d','e'])
+	>>> obj
+	a    0.0
+	b    1.0
+	c    2.0
+	d    3.0
+	e    4.0
+	dtype: float64
+
+	>>> new_obj=obj.drop('c')
+	>>> new_obj
+	a    0.0
+	b    1.0
+	d    3.0
+	e    4.0
+	dtype: float64
+
+对于DataFrame，可以删除任意轴上的索引值
+
+	>>> data=DataFrame(np.arange(16).reshape((4,4)),index=['Ohio','Colorado','Utah','New York'],columns=['one','two','three','four'])
+	>>> data
+		      one  two  three  four
+	Ohio        0    1      2     3
+	Colorado    4    5      6     7
+	Utah        8    9     10    11
+	New York   12   13     14    15	
+
+
+	>>> data.drop(['Colorado','Ohio'])
+		      one  two  three  four
+	Utah        8    9     10    11
+	New York   12   13     14    15
+
+
+	>>> data.drop('two',axis=1)
+		      one  three  four
+	Ohio        0      2     3
+	Colorado    4      6     7
+	Utah        8     10    11
+	New York   12     14    15
+
+	>>> data.drop(['two','four'],axis=1)
+		      one  three
+	Ohio        0      2
+	Colorado    4      6
+	Utah        8     10
+	New York   12     14
+
+
+##索引，选取和过滤##
+
+类似于Numpy数组的索引，只不过Series的索引值不只是整数
+
+
+
+
+
 
 ##source##
 

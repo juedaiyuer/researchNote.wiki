@@ -30,7 +30,13 @@
 
 若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
 
-进BAT就难...  
+进BAT是难...  
+
+方向，很多，非常多  
+
+技术，很多，非常多  
+
+书籍，很多，非常多  
 
 ---
 
@@ -159,6 +165,12 @@
 
 ##极客##
 
+**安全与反安全，永恒的硝烟**
+
+**孰强孰弱**
+
+**安全公司**
+
 - [Norse](http://map.norsecorp.com/#/)
 - [极客个人主页](https://github.com/juedaiyuer/researchNote/wiki/geekerHomePage)
 
@@ -212,6 +224,10 @@
 **互联网+能源**
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
+
+##医学##
+
+**互联网+医学**
 
 ##书籍##
 
@@ -341,6 +357,11 @@
 - Hadoop123
 - 测试架构师
 - 美团点评技术团队（meituantech）
+
+##技术影视##
+
+- 超体
+- 黑客帝国
 
 
 ##文化##
