@@ -310,10 +310,51 @@ Series的索引可以通过赋值的方式就地修改
 
 ##索引对象##
 
+pandas数据模型的重要组成部分  
+
 负责管理轴标签和其它元数据。构建Series或DataFrame时，所用到的任何数组或其它序列的标签都会被转换成一个Index
 
 
+	>>> obj=Series(range(3),index=['a','b','c'])
+	>>> index=obj.index
+	>>> index
+	Index([u'a', u'b', u'c'], dtype='object')
 
+
+Index对象是不可修改的(immutable),使index对象在多个数据结构之间安全共享  
+
+
+##重新索引##
+
+	>>> obj=Series([4.5,7.2,-5.3,3.6],index=['d','b','a','c'])
+	>>> obj
+	d    4.5
+	b    7.2
+	a   -5.3
+	c    3.6
+	dtype: float64
+
+调用该Series的reindex将会根据新索引进行重排，索引值不存在引入缺失值
+
+	>>> obj2=obj.reindex(['a','b','c','d','e'])
+	>>> obj2
+	a   -5.3
+	b    7.2
+	c    3.6
+	d    4.5
+	e    NaN
+	dtype: float64
+
+设定默认的缺失值
+
+	>>> obj2=obj.reindex(['a','b','c','d','e'],fill_value=0)
+	>>> obj2
+	a   -5.3
+	b    7.2
+	c    3.6
+	d    4.5
+	e    0.0
+	dtype: float64
 
 
 
