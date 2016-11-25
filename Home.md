@@ -210,6 +210,7 @@
 - [coreldraw个人主页](https://github.com/juedaiyuer/researchNote/wiki/coreldrawHomePage)
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
 
+---
 
 ##UNTODO##
 
@@ -217,6 +218,11 @@
 - 支付方向
 - PLC
 - DSP
+
+
+##工控机##
+
+- 工控主板：研祥
 
 
 ##能源##
@@ -262,6 +268,7 @@
 - [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
 - [平凡的世界](http://www.ccvita.com/)
 - [Ruthless](http://home.cnblogs.com/u/linjiqin/)
+- [邪恶十六进制](http://www.evil0x.com/)
 
 
 ---
@@ -290,21 +297,27 @@
 - [infoQ](http://www.infoq.com/cn/)
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
-- [并发编程网](http://ifeve.com/)
 - [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+- [优达学城](https://cn.udacity.com/)
 
 ---
 
 ##杂谈##
 
-- [编程箴言](https://github.com/juedaiyuer/researchNote/wiki/zhenyan)
-
+- [箴言](https://github.com/juedaiyuer/researchNote/wiki/zhenyan)
+- [CMU](https://github.com/juedaiyuer/researchNote/wiki/cmuNote)
 
 ##个人书单##
+
+>豆瓣书单法
 
 - 数据科学实战 Rachel Schutt
 - 复杂性思考
 - 集体智慧编程
+- 深入理解计算机系统（CSAPP）
+- SRE Google运维解密（英文：Site Reliability Engineering）
+- 大规模分布式存储系统：原理解析与架构实战
+- 逆向工程核心原理
 
 ##大牛们的公众号##
 

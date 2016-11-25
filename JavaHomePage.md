@@ -141,7 +141,7 @@
 - [java中文在线API](http://www.yq1012.com/api/)
 - [java中文在线API---在线工具](http://tool.oschina.net/apidocs/apidoc?api=jdk-zh)
 
-###博客系列###
+###Blog###
 
 - [Ruthless博客园java博文](http://www.cnblogs.com/linjiqin/category/499574.html)
 - [并发编程网](http://ifeve.com/)

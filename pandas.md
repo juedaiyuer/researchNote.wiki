@@ -487,7 +487,634 @@ ffill或pad；前向填充或搬运值
 
 ##索引，选取和过滤##
 
-类似于Numpy数组的索引，只不过Series的索引值不只是整数
+类似于Numpy数组的索引，只不过Series的索引值不只是整数  
+
+Series利用标签的切片运算与普通的python切片运算不同，其末端是包含的  
+
+	>>> data=DataFrame(np.arange(16).reshape((4,4)),index=['Ohio','Colorado','Utah','New York'],columns=['one','two','three','four'])
+	>>> data
+		      one  two  three  four
+	Ohio        0    1      2     3
+	Colorado    4    5      6     7
+	Utah        8    9     10    11
+	New York   12   13     14    15
+
+DataFrame的切片
+
+	>>> data[:2]
+		      one  two  three  four
+	Ohio        0    1      2     3
+	Colorado    4    5      6     7
+
+
+
+	>>> data<5
+		        one    two  three   four
+	Ohio       True   True   True   True
+	Colorado   True  False  False  False
+	Utah      False  False  False  False
+	New York  False  False  False  False
+
+	>>> data[data<5]=0
+	>>> data
+		      one  two  three  four
+	Ohio        0    0      0     0
+	Colorado    0    5      6     7
+	Utah        8    9     10    11
+	New York   12   13     14    15
+
+	>>> data.ix['Colorado',['two','three']]
+	two      5
+	three    6
+	Name: Colorado, dtype: int64
+
+	>>> data.ix[['Colorado','Utah'],[3,0,1]]
+		      four  one  two
+	Colorado     7    0    5
+	Utah        11    8    9
+
+	>>> data.ix[2]
+	one       8
+	two       9
+	three    10
+	four     11
+	Name: Utah, dtype: int64
+
+	>>> data.ix[:'Utah','two']
+	Ohio        0
+	Colorado    5
+	Utah        9
+	Name: two, dtype: int64
+
+
+
+##算术对齐和数据对齐##
+
+自动的数据对齐操作在不重叠的索引处引入NA值  
+
+对于DataFrame，对齐操作会同时发生在行和列上  
+
+使用add方法，传入加数以及一个fill_value参数：obj.add(obj2,fill_value=0)
+
+
+##DataFrame和Series之间的运算##
+
+	>>> arr=np.arange(12.).reshape((3,4))
+	>>> arr
+	array([[  0.,   1.,   2.,   3.],
+		   [  4.,   5.,   6.,   7.],
+		   [  8.,   9.,  10.,  11.]])
+	>>> arr[0]
+	array([ 0.,  1.,  2.,  3.])
+	>>> arr-arr[0]
+	array([[ 0.,  0.,  0.,  0.],
+		   [ 4.,  4.,  4.,  4.],
+		   [ 8.,  8.,  8.,  8.]])
+
+
+这叫做广播（broadcasting）
+
+	>>> frame=DataFrame(np.arange(12.).reshape((4,3)),columns=list('bde'),index=['Utah','Ohio','Texas','Oregon'])
+	>>> series=frame.ix[0]
+	>>> frame
+		      b     d     e
+	Utah    0.0   1.0   2.0
+	Ohio    3.0   4.0   5.0
+	Texas   6.0   7.0   8.0
+	Oregon  9.0  10.0  11.0
+	>>> series
+	b    0.0
+	d    1.0
+	e    2.0
+	Name: Utah, dtype: float64
+
+默认情况下，DataFrame和Series之间的算术运算会将Series的索引匹配到DataFrame的行，然后沿着行一直向下广播
+
+	>>> frame-series
+		      b    d    e
+	Utah    0.0  0.0  0.0
+	Ohio    3.0  3.0  3.0
+	Texas   6.0  6.0  6.0
+	Oregon  9.0  9.0  9.0
+
+如果某个索引值在DataFrame的列或Series的索引中找不到，则参与运算的两个对象被重新索引以形成并集
+
+	>>> series2=Series(range(3),index=['b','e','f'])
+	>>> series2
+	b    0
+	e    1
+	f    2
+	dtype: int64
+
+	>>> frame+series2
+		      b   d     e   f
+	Utah    0.0 NaN   3.0 NaN
+	Ohio    3.0 NaN   6.0 NaN
+	Texas   6.0 NaN   9.0 NaN
+	Oregon  9.0 NaN  12.0 NaN
+
+匹配行且在列上广播，则必须使用算术运算方法
+
+	>>> frame.sub(series3,axis=0)
+		      b    d    e
+	Utah   -1.0  0.0  1.0
+	Ohio   -1.0  0.0  1.0
+	Texas  -1.0  0.0  1.0
+	Oregon -1.0  0.0  1.0
+
+
+##函数应用和映射##
+
+许多最为常见的数组统计功能都被实现成DataFrame的方法  
+
+
+	>>> frame=DataFrame(np.random.randn(4,3),columns=list('bde'),index=['Utah','Ohio','Texas','Oregon'])
+	>>> frame
+		           b         d         e
+	Utah   -1.120701 -0.772813 -1.183221
+	Ohio   -0.690566  0.610834  0.382371
+	Texas   0.287303 -0.001705 -1.055101
+	Oregon  1.149945  1.056177 -0.178909
+
+	>>> def f(x):
+	...     return Series([x.min(),x.max()],index=['min','max'])
+	... 
+	>>> frame.apply(f)
+		        b         d         e
+	min -1.120701 -0.772813 -1.183221
+	max  1.149945  1.056177  0.382371
+
+
+frame中各个浮点值的格式化字符串
+
+	>>> format=lambda x:'%.2f' % x
+	>>> frame.applymap(format)
+		        b      d      e
+	Utah    -1.12  -0.77  -1.18
+	Ohio    -0.69   0.61   0.38
+	Texas    0.29  -0.00  -1.06
+	Oregon   1.15   1.06  -0.18
+
+Series有一个用于元素级函数的map方法
+
+	>>> frame['e'].map(format)
+	Utah      -1.18
+	Ohio       0.38
+	Texas     -1.06
+	Oregon    -0.18
+	Name: e, dtype: object
+
+
+##排序和排名##
+
+	>>> obj=Series(range(4),index=['d','a','b','c'])
+	>>> obj.sort_index()
+	a    1
+	b    2
+	c    3
+	d    0
+	dtype: int64
+
+对于DataFrame，则可以根据任意一个轴上的索引进行排序  
+
+数据默认是按升序排列的，但也可以降序排列
+
+	>>> frame=DataFrame(np.arange(8).reshape((2,4)),index=['three','one'],columns=['d','a','b','c'])
+	>>> frame.sort_index(axis=1)
+		   a  b  c  d
+	three  1  2  3  0
+	one    5  6  7  4
+	>>> frame.sort_index(axis=1,ascending=False)
+		   d  c  b  a
+	three  0  3  2  1
+	one    4  7  6  5
+
+按值对Series进行排序，可使用其order方法
+
+	>>> obj=Series([4,7,-3,2])
+	>>> obj.order()
+
+	>>> obj.sort_values()
+	2   -3
+	3    2
+	0    4
+	1    7
+	dtype: int64
+
+在排序时，任何缺失值默认都会被放到Series的末尾
+
+	>>> frame=DataFrame({'b':[4,7,-3,2],'a':[0,1,0,1]})
+	>>> frame
+	   a  b
+	0  0  4
+	1  1  7
+	2  0 -3
+	3  1  2
+
+	>>> frame.sort_values(by='b')
+	   a  b
+	2  0 -3
+	3  1  2
+	0  0  4
+	1  1  7
+
+
+###排名###
+
+根据某种规则破坏平级关系
+
+	>>> obj=Series([7,-5,7,4,2,0,4])
+	>>> obj
+	0    7
+	1   -5
+	2    7
+	3    4
+	4    2
+	5    0
+	6    4
+	dtype: int64
+	>>> obj.rank()
+	0    6.5
+	1    1.0
+	2    6.5
+	3    4.5
+	4    3.0
+	5    2.0
+	6    4.5
+	dtype: float64
+
+排名时用于破坏平级关系的method选项
+
+	average	默认，在相等分组中，为各个值分配平均排名
+	min		使用整个分组的最小排名
+	max		使用整个分组的最大排名
+	first	按值在原始数据中的出现顺序分配排名
+
+
+##带有重复值的轴索引##
+
+许多pandas函数（eg:reindex）都要求标签唯一，但并不是强制性  
+
+索引的is_unique属性
+
+	>>> obj.index.is_unique
+	False
+
+某个索引对应多个值，则返回一个Series
+
+	>>> obj['a']
+	a    0
+	a    1
+	dtype: int64
+
+对应单值，返回一个标量值
+
+	>>> obj['c']
+	4
+
+
+##汇总和计算描述统计##
+
+sum求和，传入axis=1将会按行进行求和运算  
+
+NA值会自动被排除，除非整个切片（行或列）都是NA  
+
+通过skipna选项可以禁用该功能,df.mean(axis=1,skipna=False)  
+
+describe，用于一次性产生多个汇总统计  
+
+
+##相关系数与协方差##
+
+
+
+##唯一值，值计数以及成员资格##
+
+可以从一维Series的值中抽取信息
+
+	>>> obj=Series(['c','a','d','a','a','b','b','c','c'])
+	>>> uniques=obj.unique()
+	>>> uniques
+	array(['c', 'a', 'd', 'b'], dtype=object)
+
+计算一个Series中各值出现的频率
+
+	>>> obj.value_counts()
+	c    3
+	a    3
+	b    2
+	d    1
+	dtype: int64
+
+矢量化集合的成员资格，可用于选取Series中或DataFrame列中数据的子集
+
+	>>> mask=obj.isin(['b','c'])
+	>>> mask
+	0     True
+	1    False
+	2    False
+	3    False
+	4    False
+	5     True
+	6     True
+	7     True
+	8     True
+	dtype: bool
+
+	>>> obj[mask]
+	0    c
+	5    b
+	6    b
+	7    c
+	8    c
+	dtype: object
+
+##处理缺失数据##
+
+missing data在大部分数据分析应用中都很常见，pandas的设计目标是让缺失数据的处理任务尽量轻松  
+
+python内置的None值也会被当做NA处理  
+
+
+###滤除缺失数据###
+
+	>>> from numpy import nan as NA
+	>>> data=Series([1,NA,3.5,NA,7])
+	>>> data
+	0    1.0
+	1    NaN
+	2    3.5
+	3    NaN
+	4    7.0
+	dtype: float64
+	>>> data.dropna()
+	0    1.0
+	2    3.5
+	4    7.0
+	dtype: float64
+
+
+通过布尔型索引
+
+	>>> data[data.notnull()]
+	0    1.0
+	2    3.5
+	4    7.0
+	dtype: float64
+
+对于DataFrame,dropna默认丢弃任何含有缺失值的行
+
+传入how='all'将会丢弃全为NA的那些行
+
+	>>> data=DataFrame([[1.,6.5,3.],[1.,NA,NA],[NA,NA,NA],[NA,6.5,3.]])
+	>>> data
+		 0    1    2
+	0  1.0  6.5  3.0
+	1  1.0  NaN  NaN
+	2  NaN  NaN  NaN
+	3  NaN  6.5  3.0
+	>>> data.dropna(how='all')
+		 0    1    2
+	0  1.0  6.5  3.0
+	1  1.0  NaN  NaN
+	3  NaN  6.5  3.0
+
+
+	>>> data[4]=NA
+	>>> data
+		 0    1    2   4
+	0  1.0  6.5  3.0 NaN
+	1  1.0  NaN  NaN NaN
+	2  NaN  NaN  NaN NaN
+	3  NaN  6.5  3.0 NaN
+
+	>>> data.dropna(axis=1,how='all')
+		 0    1    2
+	0  1.0  6.5  3.0
+	1  1.0  NaN  NaN
+	2  NaN  NaN  NaN
+	3  NaN  6.5  3.0
+
+
+时间序列数据，只想留下一部分观测数据
+
+	>>> df=DataFrame(np.random.randn(7,3))
+	>>> df
+		      0         1         2
+	0  1.367974 -0.556556  0.679336
+	1 -0.480919 -1.535185 -0.299710
+	2  0.230583  0.140626  0.604209
+	3  0.437830 -0.467286 -0.859989
+	4 -0.254706 -0.227431 -0.956299
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+	>>> df.ix[:4,1]=NA
+	>>> df.ix[:2,2]
+
+	>>> df
+		      0         1         2
+	0  1.367974       NaN       NaN
+	1 -0.480919       NaN       NaN
+	2  0.230583       NaN       NaN
+	3  0.437830       NaN -0.859989
+	4 -0.254706       NaN -0.956299
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+一行中至少有3个非NA值将其保留
+
+	>>> df.dropna(thresh=3)
+		      0         1         2
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+
+###填充缺失数据###
+
+fillna方法是最主要的函数
+
+	>>> df.fillna(0)
+		      0         1         2
+	0  1.367974  0.000000  0.000000
+	1 -0.480919  0.000000  0.000000
+	2  0.230583  0.000000  0.000000
+	3  0.437830  0.000000 -0.859989
+	4 -0.254706  0.000000 -0.956299
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+一个字典调用fillna，就可以实现对不同列填充不同的值
+
+	>>> df.fillna({1:0.5,3:-1})
+		      0         1         2
+	0  1.367974  0.500000       NaN
+	1 -0.480919  0.500000       NaN
+	2  0.230583  0.500000       NaN
+	3  0.437830  0.500000 -0.859989
+	4 -0.254706  0.500000 -0.956299
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+fillna默认会返回新对象，但也可以对现有对象进行就地修改  
+
+返回被填充对象的引用
+
+	>>> _=df.fillna(0,inplace=True)
+	>>> df
+		      0         1         2
+	0  1.367974  0.000000  0.000000
+	1 -0.480919  0.000000  0.000000
+	2  0.230583  0.000000  0.000000
+	3  0.437830  0.000000 -0.859989
+	4 -0.254706  0.000000 -0.956299
+	5  0.966204 -2.010860 -0.010693
+	6 -0.673721  1.497827 -0.257273
+
+对reindex有效的那些插值方法也可以用fillna
+
+	>>> df=DataFrame(np.random.randn(6,3))
+	>>> df.ix[2:,1]=NA;df.ix[4:,2]=NA
+	>>> df
+		      0         1         2
+	0  0.647866  0.891312 -0.211922
+	1 -1.455856 -0.629213 -1.043685
+	2  2.078467       NaN -0.067846
+	3 -0.223047       NaN  0.513800
+	4  0.306559       NaN       NaN
+	5  0.404265       NaN       NaN
+
+填充最靠近行的数值填充，列行为
+
+	>>> df.fillna(method='ffill')
+		      0         1         2
+	0  0.647866  0.891312 -0.211922
+	1 -1.455856 -0.629213 -1.043685
+	2  2.078467 -0.629213 -0.067846
+	3 -0.223047 -0.629213  0.513800
+	4  0.306559 -0.629213  0.513800
+	5  0.404265 -0.629213  0.513800
+
+	>>> df.fillna(method='ffill',limit=2)
+		      0         1         2
+	0  0.647866  0.891312 -0.211922
+	1 -1.455856 -0.629213 -1.043685
+	2  2.078467 -0.629213 -0.067846
+	3 -0.223047 -0.629213  0.513800
+	4  0.306559       NaN  0.513800
+	5  0.404265       NaN  0.513800
+
+
+##层次化索引##
+
+hierachical indexing  
+
+一个轴上拥有多个（两个以上）索引级别
+
+	>>> data=Series(np.random.randn(10),index=[['a','a','a','b','b','b','c','c','d','d'],[1,2,3,1,2,3,1,2,2,3]])
+	>>> data
+	a  1   -0.521370
+	   2    0.658209
+	   3    0.841101
+	b  1    0.354237
+	   2   -0.426983
+	   3    0.835357
+	c  1   -0.246308
+	   2    0.709859
+	d  2   -1.215098
+	   3    0.400793
+	dtype: float64
+
+这就是带有MultiIndex索引的Series的格式化输出形式
+
+	>>> data.index
+	MultiIndex(levels=[[u'a', u'b', u'c', u'd'], [1, 2, 3]],
+		       labels=[[0, 0, 0, 1, 1, 1, 2, 2, 3, 3], [0, 1, 2, 0, 1, 2, 0, 1, 1, 2]])
+
+
+	>>> data['b']
+	1    0.354237
+	2   -0.426983
+	3    0.835357
+	dtype: float64
+
+内层进行选取
+
+	>>> data[:,2]
+	a    0.658209
+	b   -0.426983
+	c    0.709859
+	d   -1.215098
+	dtype: float64
+
+层次化索引在数据重塑和基于分组的操作（如透视表生成）扮演重要的角色
+
+	>>> data.unstack()
+		      1         2         3
+	a -0.521370  0.658209  0.841101
+	b  0.354237 -0.426983  0.835357
+	c -0.246308  0.709859       NaN
+	d       NaN -1.215098  0.400793
+
+
+unstack的逆运算是stack  
+
+对于DataFrame，每条轴都可以有分层索引
+
+	>>> frame=DataFrame(np.arange(12).reshape((4,3)),index=[['a','a','b','b'],[1,2,1,2]],columns=[['Ohio','Ohio','Colorado'],['Green','Red','Green']])
+	>>> frame
+		 Ohio     Colorado
+		Green Red    Green
+	a 1     0   1        2
+	  2     3   4        5
+	b 1     6   7        8
+	  2     9  10       11
+
+
+各层都可以有名字（可以是字符串，也可以是别的python对象）
+
+	>>> frame.index.names=['key1','key2']
+	>>> frame
+		       Ohio     Colorado
+		      Green Red    Green
+	key1 key2 
+	a    1        0   1        2
+		 2        3   4        5
+	b    1        6   7        8
+		 2        9  10       11
+
+
+	>>> frame.columns.names=['state','color']
+	>>> frame
+	state      Ohio     Colorado
+	color     Green Red    Green
+	key1 key2
+	a    1        0   1        2
+		 2        3   4        5
+	b    1        6   7        8
+		 2        9  10       11
+
+
+有了分部的列索引，可以轻松选取列分组
+
+可以单独创建MultiIndex然后复用
+
+	>>> MultiIndex.from_arrays([['Ohio','Ohio','Colorado'],['Green','Red','Green']],names=['state','color'])
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
