@@ -14,6 +14,7 @@
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [scipy]()
+- [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
 
 
 
@@ -56,7 +57,7 @@ NLTK
 - [NLTK](https://github.com/juedaiyuer/researchNote/wiki/nltk)
 
 
-##书籍##
+##book##
 
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
 - 数据科学实战

@@ -218,11 +218,15 @@
 - 支付方向
 - PLC
 - DSP
+- 单片机
+- 大疆
+- robot
 
 
 ##工控机##
 
 - 工控主板：研祥
+
 
 
 ##能源##
@@ -231,9 +235,11 @@
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 
-##医学##
+##Github Link##
 
-**互联网+医学**
+- [NASA](https://github.com/nasa)
+- [Facebook](https://github.com/facebook)
+
 
 ##书籍##
 
@@ -287,8 +293,8 @@
 - [网易云课堂](http://study.163.com/)
 - [慕课网](http://www.imooc.com/)
 - [实验楼](https://www.shiyanlou.com/)
-- [csdn](http://www.csdn.net/)
-- [博客园](http://www.cnblogs.com/)
+- [CSDN](http://www.csdn.net/)******
+- [博客园](http://www.cnblogs.com/)******
 - [Quora](https://www.quora.com/)
 - [HackerNews](https://news.ycombinator.com/)
 - [Reddit](https://www.reddit.com/)

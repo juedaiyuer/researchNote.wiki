@@ -1102,23 +1102,133 @@ unstack的逆运算是stack
 	>>> MultiIndex.from_arrays([['Ohio','Ohio','Colorado'],['Green','Red','Green']],names=['state','color'])
 
 
+##重排分级顺序##
+
+swaplevel接受两个级别编号或名称，并返回一个互换了级别的新对象
+
+	>>> frame.swaplevel('key1','key2')
+	state      Ohio     Colorado
+	color     Green Red    Green
+	key2 key1
+	1    a        0   1        2
+	2    a        3   4        5
+	1    b        6   7        8
+	2    b        9  10       11
+
+sortlevel则根据单个级别中的值对数据进行排序
+
+	>>> frame
+	state      Ohio     Colorado
+	color     Green Red    Green
+	key1 key2 
+	a    1        0   1        2
+		 2        3   4        5
+	b    1        6   7        8
+		 2        9  10       11
+
+	>>> frame.sortlevel(1)
+	state      Ohio     Colorado
+	color     Green Red    Green
+	key1 key2
+	a    1        0   1        2
+	b    1        6   7        8
+	a    2        3   4        5
+	b    2        9  10       11
+
+	>>> frame.swaplevel(0,1).sortlevel(0)
+	state      Ohio     Colorado
+	color     Green Red    Green
+	key2 key1
+	1    a        0   1        2
+		 b        6   7        8
+	2    a        3   4        5
+		 b        9  10       11
 
 
+在层次化索引的对象上，如果索引是按字典方式从外向内排序，即调用sortlevel(0)或sort_index()的结果，数据选取操作的性能要好的多
 
 
+##根据级别汇总统计##
+
+许多对DataFrame和Series的描述和汇总统计都有一个level选项，用于指定在某条轴上求和的级别
+
+	>>> frame.sum(level='key2')
+	state  Ohio     Colorado
+	color Green Red    Green
+	key2
+	1         6   8       10
+	2        12  14       16
+
+	>>> frame.sum(level='color',axis=1)
+	color      Green  Red
+	key1 key2
+	a    1         2    1
+		 2         8    4
+	b    1        14    7
+		 2        20   10
 
 
+##使用DataFrame的列##
+
+想要将DataFrame的一个或多个列当做行索引来用，或者将行索引当成DataFrame的列
+
+	>>> frame=DataFrame({'a':range(7),'b':range(7,0,-1),'c':['one','one','one','two','two','two','two'],'d':[0,1,2,0,1,2,3]})
+	>>> frame
+	   a  b    c  d
+	0  0  7  one  0
+	1  1  6  one  1
+	2  2  5  one  2
+	3  3  4  two  0
+	4  4  3  two  1
+	5  5  2  two  2
+	6  6  1  two  3
+
+set_index()函数会将其一个或多个列转换为行索引，并创建一个新的DataFrame
+
+	>>> frame2=frame.set_index(['c','d'])
+	>>> frame2
+		   a  b
+	c   d
+	one 0  0  7
+		1  1  6
+		2  2  5
+	two 0  3  4
+		1  4  3
+		2  5  2
+		3  6  1
+
+默认情况下，那些列会从DataFrame中移除，但也可以将其保留下来	
+
+	>>> frame.set_index(['c','d'],drop=False)
+		   a  b    c  d
+	c   d
+	one 0  0  7  one  0
+		1  1  6  one  1
+		2  2  5  one  2
+	two 0  3  4  two  0
+		1  4  3  two  1
+		2  5  2  two  2
+		3  6  1  two  3
+
+reset_index的功能相反，层次化索引的级别会被转移到列里面
+
+	>>> frame2.reset_index()
+		 c  d  a  b
+	0  one  0  0  7
+	1  one  1  1  6
+	2  one  2  2  5
+	3  two  0  3  4
+	4  two  1  4  3
+	5  two  2  5  2
+	6  two  3  6  1
 
 
+##整数索引##
 
 
+##面板数据##
 
-
-
-
-
-
-
+	import pandas.io.data as web
 
 
 ##source##
