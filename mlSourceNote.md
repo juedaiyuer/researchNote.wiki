@@ -241,24 +241,23 @@
 
 ----------
 
-
 ##Github中的开源项目##
 
 - [值得mark的11个开源机器学习项目](http://www.csdn.net/article/1970-01-01/2822967)
-- [scikit-learn](http://scikit-learn.org/stable/)  [Github](https://github.com/scikit-learn/scikit-learn)
-- [Shogun](http://www.shogun-toolbox.org/) [Github](https://github.com/shogun-toolbox/shogun) [Shogun(中文版)](http://www.shogun-toolbox.org/doc/cn/current/index.html)
-- [Accord Framework/AForge.net](http://accord-framework.net/)
-Github:[Accord Framework/AForge.net](https://github.com/accord-net/framework/)
+- [scikit-learn](http://scikit-learn.org/stable/)------[Github](https://github.com/scikit-learn/scikit-learn)------一种基于 NumPy、SciPy和matplotlib的用于数据挖掘和数据分析的工具
+- [Shogun](http://www.shogun-toolbox.org/)---[Github](https://github.com/shogun-toolbox/shogun)---[Shogun(中文版)](http://www.shogun-toolbox.org/doc/cn/current/index.html)
+- [Accord Framework/AForge.net](http://accord-framework.net/)---[Github](https://github.com/accord-net/framework/)
 - [Mahout](https://mahout.apache.org/)
 - [MLlib](https://spark.apache.org/mllib/)
-- [H2O](http://h2o.ai/h2o/)
-Github:[H2O](https://github.com/h2oai/h2o-2)
+- [H2O](http://h2o.ai/h2o/)---[Github](https://github.com/h2oai/h2o-2)
 - [Cloudera Oryx](https://github.com/cloudera/oryx)
 - [GoLearn](https://github.com/sjwhitworth/golearn)
 - [Weka](http://www.cs.waikato.ac.nz/ml/weka/)
-10.CUDA-convnet
-- [ConvNetJS](http://cs.stanford.edu/people/karpathy/convnetjs/)
-Github:[ConvNetJS](https://github.com/karpathy/convnetjs)
+- CUDA-convnet
+- [ConvNetJS](http://cs.stanford.edu/people/karpathy/convnetjs/)---[Github](https://github.com/karpathy/convnetjs)
+- [TensorFlow]()
+- [Theano]()更加高效地定义、优化和评估涉及多维数组的数学表达式
+- [caffe]()一个由伯克利视觉与学习中心（BVLC）和社区贡献者开发的深度学习框架，它兼具表现力和速度，还有模块化的优点
 
 ##个人收集网址##
 
@@ -280,35 +279,28 @@ Github:[ConvNetJS](https://github.com/karpathy/convnetjs)
 - [25个Java机器学习工具&库](http://www.csdn.net/article/2015-12-25/2826560)
 - [49 Machine Learning Resources and Related Articles from Top Bloggers](http://www.datasciencecentral.com/profiles/blogs/49-machine-learning-resources-and-related-articles-from-top-blogg)
 
+
+---
+
 ##机器学习需要了解的人物##
 
 - [吴恩达](http://baike.baidu.com/link?url=_ZQiJpPdx4yPDAxnHR6aSmQr311RQ-7MoOorcRC306eAJ_CSTvZvrb4NObPurqZoB4nQAMT2wDTKkbuklv-Eja)
 
 ###中国大牛组###
 
- - 周志华
-[个人主页](http://cs.nju.edu.cn/zhouzh/ )  
- - 杨强
- [个人主页](http://www.cse.ust.hk/~qyang/)  
- - 李建中 ---分布式数据库
- - 唐杰  ---图挖掘
-[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)  
- - 张钹
- - 刘铁岩
-[个人主页](http://research.microsoft.com/en-us/people/tyliu/)  
- - 王海峰 ---信息检索，NPL,机器翻译
-[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)  
- - 何晓飞 --- 多媒体处理，图像检索，流型学习 
-[个人主页](http://people.cs.uchicago.edu/~xiaofei/)  
- - 朱军
- - 吴军
-[个人主页](http://www.cs.jhu.edu/~junwu/)  
- - 张栋
-[个人主页](http://weibo.com/machinelearning)  
- - 戴文渊
-[个人主页](http://apex.sjtu.edu.cn/apex_wiki/Wenyuan_Dai)  
- - 李航---华为诺亚方舟实验室
-[华为诺亚方舟实验室](http://www.noahlab.com.hk/)
+- 周志华[个人主页](http://cs.nju.edu.cn/zhouzh/)
+- 杨强[个人主页](http://www.cse.ust.hk/~qyang/)
+- 李建中 ---分布式数据库
+- 唐杰  ---图挖掘[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)
+- 张钹
+- 刘铁岩[个人主页](http://research.microsoft.com/en-us/people/tyliu/)
+- 王海峰 ---信息检索，NPL,机器翻译[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)
+- 何晓飞 --- 多媒体处理，图像检索，流型学习[个人主页](http://people.cs.uchicago.edu/~xiaofei/)
+- 朱军
+- 吴军[个人主页](http://www.cs.jhu.edu/~junwu/)
+- 张栋[个人主页](http://weibo.com/machinelearning)
+- 戴文渊[个人主页](http://apex.sjtu.edu.cn/apex_wiki/Wenyuan_Dai)
+- 李航---华为诺亚方舟实验室[华为诺亚方舟实验室](http://www.noahlab.com.hk/)
 
 ----------
 《中国大牛组》资源来源于小木虫  
