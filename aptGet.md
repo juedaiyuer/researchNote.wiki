@@ -46,6 +46,50 @@
 
 - [PPA](https://github.com/juedaiyuer/C_Research_note/wiki/ppa)
 
+##add-apt-repository##
+
+add-apt-repository 是由 python-software-properties 这个工具包提供的  
+
+所以要先安装python-software-properties 才能使用 add-apt-repository  
+
+安装方法：apt-get install python-software-properties  
+
+###PPA###
+
+PPA为Personal Package Archives个人软件包档案，Ubuntu Launchpad网站提供的一项服务，当然不仅限于Launchpad。相对于通过Deb包安装来说，使用PPA的好处是，一旦软件有更新，通过sudo apt-get upgrade这样命令就可以直接升级到新版本。
+
+
+###安装软件##
+
+
+####搜索源####
+
+- 搜索一些常用软件的PPA源
+- launchpad.net上搜索
+
+####添加
+
+	sudo apt-add-repository PPA源		添加到Source List中
+
+
+###界面GUI
+
+Ubuntu-Tweak 
+
+
+
+
+###source.list
+
+	/etc/apt/source.list	位置
+	sources.list.d文件		第三方软件的源
+
+
+
+
+
+
+
 
 ##source##
 

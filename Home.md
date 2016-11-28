@@ -1,7 +1,5 @@
 #Wiki#
 
->CA,CE  
-
 >Lantern  
 
 ---
@@ -22,21 +20,22 @@
 ##第二大脑##
 
 - Evernote
-- 为知笔记
+- 为知笔记（有Linux客户端^^）
 - Github(wiki)
 
+>个人wiki搜索^^;检索解决方案
 
 ---
 
 若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
-
 进BAT是难...  
-
 方向，很多，非常多  
-
 技术，很多，非常多  
-
 书籍，很多，非常多  
+
+---
+
+中医爱好者（start:2016年中）
 
 ---
 
@@ -142,6 +141,8 @@
 
 - [游戏引擎](https://github.com/juedaiyuer/researchNote/wiki/gameEngineHomePage)
 
+---
+
 ##Tools##
 
 - [git使用笔记]()
@@ -152,6 +153,13 @@
 - [intellij ideal](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
+
+---
+
+>Evernote,为知笔记，有道  
+>为知笔记---有Linux版^^  
+
+---
 
 ##数据库##
 

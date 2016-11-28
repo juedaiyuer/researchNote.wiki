@@ -3,6 +3,7 @@
 ##命令##
 
 	git rm			删除
+	git add . 		一次性添加未提交的文件
 
 
 ###如何查看远程库与本地库之间的改动##
@@ -46,10 +47,20 @@
 	--local 查看仓库级的config
 
 
+##git checkout##
 
-##git技巧##
+创建分支和切换分支  
 
-	git add .  一次性添加未提交的文件
+	git branch name		创建新分支
+	git checkout name	切换到新分支
+	git checkout -b name	前两个命令的总和
+
+
+###HEAD是checkout的灵魂###
+
+
+
+
 
 
 ##自己使用的.gitignore##
@@ -79,3 +90,10 @@
 雪峰大大博客上已经详细讲述...
 
 [廖雪峰](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
+
+
+
+##source##
+
+- [git checkout 命令详解](http://www.tuicool.com/articles/A3Mn6f)
+- [10个迅速提升你Git水平的提示](https://www.oschina.net/translate/10-tips-git-next-level)

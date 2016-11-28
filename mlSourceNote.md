@@ -244,7 +244,7 @@
 ##Github中的开源项目##
 
 - [值得mark的11个开源机器学习项目](http://www.csdn.net/article/1970-01-01/2822967)
-- [scikit-learn](http://scikit-learn.org/stable/)------[Github](https://github.com/scikit-learn/scikit-learn)------一种基于 NumPy、SciPy和matplotlib的用于数据挖掘和数据分析的工具
+- [scikit-learn](http://scikit-learn.org/stable/)[Github](https://github.com/scikit-learn/scikit-learn)------一种基于 NumPy、SciPy和matplotlib的用于数据挖掘和数据分析的工具
 - [Shogun](http://www.shogun-toolbox.org/)---[Github](https://github.com/shogun-toolbox/shogun)---[Shogun(中文版)](http://www.shogun-toolbox.org/doc/cn/current/index.html)
 - [Accord Framework/AForge.net](http://accord-framework.net/)---[Github](https://github.com/accord-net/framework/)
 - [Mahout](https://mahout.apache.org/)

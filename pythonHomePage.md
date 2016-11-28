@@ -21,7 +21,7 @@
 ###参考source###
 
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
-- 利用python进行数据分析
+- 利用python进行数据分析 doing
 
 
 ---

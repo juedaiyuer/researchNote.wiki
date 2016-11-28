@@ -27,11 +27,13 @@
 	dayfirst		当解析有歧义的日期时，将其看做国际格式，默认False
 	date_parser		用于解析日期的函数
 	nrows			需要读取的行数
-	iterator		
-	
-
-
-
+	iterator		返回一个TextParser以便逐块读取文件
+	chunksize		文件块的大小
+	skip_footer		需要忽略的行数
+	verbose			打印各种解析器输出信息
+	encoding		用于unicode的文本编码格式
+	squeeze			如果数据经解析后仅含一列，则返回Series
+	thousands		千分位分隔符
 
 
 ###测试###	
@@ -165,6 +167,36 @@ na_values可以接受一组用于表示缺失值的字符串，pd.read_csv（'te
 	0       one  1   2   3   4     NaN
 	1       NaN  5   6   7   8   world
 	2     three  9  10  11  12     NaN
+
+
+
+##逐块读取文本文件##
+
+Page:179
+
+
+##将数据写出到文本格式##
+
+数据也可以输出为分隔符格式的文本
+
+	>>> data=pd.read_csv('test/test5.csv')
+	>>> data
+	  something  a   b   c   d message
+	0       one  1   2   3   4     NaN
+	1       two  5   6   7   8   world
+	2     three  9  10  11  12     foo
+
+利用DataFrame的to_csv方法，可以将数据写到一个以逗号分割的文件中
+
+	>>> data.to_csv('test/out.csv')
+
+直接写出到sys.stdout,仅仅是打印结果
+
+	>>> data.to_csv(sys.stdout,sep='|')
+
+
+
+
 
 
 
