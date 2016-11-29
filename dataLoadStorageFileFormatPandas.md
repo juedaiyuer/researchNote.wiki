@@ -194,8 +194,17 @@ Page:179
 
 	>>> data.to_csv(sys.stdout,sep='|')
 
+缺失值在输出结果中会被表示为空字符串，别的标记值
+	
+	>>> data=pd.read_csv('test/out.csv',na_rep='NULL')
 
+如果没有设置其它选项，则会写出行和列的标签，当然，它们也都可以被禁用
 
+	>>> data=pd.read_csv('test/out.csv',index=False,header=False)
+
+只写出一部分的列，并以你指定的顺序排列
+
+	>>> data=pd.read_csv('test/out.csv',index=False,cols=['a','b','c'])
 
 
 
