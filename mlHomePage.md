@@ -1,6 +1,8 @@
 #机器学习个人主页#
 
-- [机器学习](https://github.com/juedaiyuer/ML_Research/blob/master/ML_Note.md)
+- [机器学习](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
+
+- [k近邻算法](https://github.com/juedaiyuer/researchNote/wiki/KNN)
 
 
 ##doing##

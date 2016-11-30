@@ -13,8 +13,9 @@
  8. 高斯概率密度函数
  9. 中心极限定理
 
-2.机器学习
-======
+##机器学习##
+
+
 [Java 机器学习 工具 & 库](http://info.9iphp.com/java-machine-learning-tools-libraries/)
 
 
@@ -24,47 +25,47 @@
 
 ----------
 
- - SVD
+- SVD
 
- - 最小二乘法
- - [梯度下降法](http://blog.csdn.net/alive2012/article/details/48573681)
- - [局部加权回归](http://blog.csdn.net/alive2012/article/details/48623929)
+- 最小二乘法
+- [梯度下降法](http://blog.csdn.net/alive2012/article/details/48573681)
+- [局部加权回归](http://blog.csdn.net/alive2012/article/details/48623929)
 >1.最大似然估计
 >2.logistic回归
 >3.感知器的初步---logistic的简化情节
 
- - [牛顿法](http://blog.csdn.net/alive2012/article/details/48714285)
+- [牛顿法](http://blog.csdn.net/alive2012/article/details/48714285)
 >1.介绍了牛顿方法
 >2.广义线性模型
 >3.多项式分布，softmax回归
 
- - [高斯判别分析](http://blog.csdn.net/alive2012/article/details/48750535)
+- [高斯判别分析](http://blog.csdn.net/alive2012/article/details/48750535)
 >1.高斯判别
 >2.朴素贝叶斯
 
- - EM
- - 隐马尔可夫模型
- - 决策树向量机
+- EM
+- 隐马尔可夫模型
+- 决策树向量机
 
 > [决策树算法介绍及应用](http://www.ibm.com/developerworks/cn/analytics/library/ba-1507-decisiontree-algorithm/index)
 
- - K近邻
- - 支持向量机
- - PageRank
- - 强化学习
- - LDA
- - PCA
- - pLSA
- - LSI
- - ICA
- - 最大熵模型
- - 条件随机场
- - 最大熵隐马尔可夫模型
- - Gradient Boosting
- - K-Means
- - 贝叶斯逻辑斯蒂克回归
- - 关联规则挖掘
- - 随机森林
+- [K近邻](https://github.com/juedaiyuer/researchNote/wiki/KNN)
+- 支持向量机
+- PageRank
+- 强化学习
+- LDA
+- PCA
+- pLSA
+- LSI
+- ICA
+- 最大熵模型
+- 条件随机场
+- 最大熵隐马尔可夫模型
+- Gradient Boosting
+- K-Means
+- 贝叶斯逻辑斯蒂克回归
+- 关联规则挖掘
+- 随机森林
  
 
 3.信息论

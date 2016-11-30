@@ -41,6 +41,19 @@ Python的替代版本尚未被update-alternatives命令识别，更新替代列�
 
 	#列出python可以替换的版本	
 	update-alternatives --list python
+
+##import指定文件夹下的模块##
+
+	import sys
+	sys.path.append("file/loc")
+	import 模块
+
+
+##sys.path##
+
+python的搜索模块的路径集，是一个list  
+
+可以在python环境下使用sys.path.append(path)添加相关的路径，但是在退出python环境后自己添加的路径会自动消失  
 	
 
 ##source##

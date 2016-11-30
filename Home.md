@@ -33,6 +33,8 @@
 技术，很多，非常多  
 书籍，很多，非常多  
 
+知乎：有哪些软件堪称「神器」，却不为大众所知？ 转起来很Hai...
+
 ---
 
 中医爱好者（start:2016年中）
@@ -217,6 +219,11 @@
 - [coreldraw个人主页](https://github.com/juedaiyuer/researchNote/wiki/coreldrawHomePage)
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
 
+
+##weapon##
+
+- [weapon](weaponHomePage)
+
 ---
 
 ##UNTODO##
@@ -246,6 +253,8 @@
 
 - [NASA](https://github.com/nasa)
 - [Facebook](https://github.com/facebook)
+- [Microsoft](https://github.com/Microsoft)
+- [Alibaba](https://github.com/alibaba)
 
 
 ##书籍##

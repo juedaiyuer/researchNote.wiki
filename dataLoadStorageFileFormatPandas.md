@@ -207,6 +207,35 @@ Page:179
 	>>> data=pd.read_csv('test/out.csv',index=False,cols=['a','b','c'])
 
 
+Series的to_csv方法
+
+
+##手工处理分隔符格式
+
+大部分存储在磁盘上的表格型数据都能用pandas.read_table进行加载
+
+简单的CSV文件
+
+	"a","b","c"
+	"1","2","3"
+	"1","2","3","4"
+	
+对于任何单字符分隔符文件，可以直接使用Python内置的csv模块，将任意已打开的文件或文件型对象传给csv.reader
+
+	>>> import csv
+	>>> f=open('test/test6.csv')
+	>>> reader=csv.reader(f)
+	>>> for line in reader:
+	...     print line
+	... 
+	['a', 'b', 'c']
+	['1', '2', '3']
+	['1', '2', '3', '4']
+
+
+
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
-- [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)
+- [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)-python的初步使用
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
 
@@ -15,6 +15,13 @@
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [scipy]()
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
+
+
+###绘图和可视化
+
+d3.js Web应用构建交互式图像
+
+- [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
 
 
