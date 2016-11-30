@@ -24,18 +24,12 @@ d3.js Web应用构建交互式图像
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
 
-
-###参考source###
-
-- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
-- 利用python进行数据分析 doing
-
-
 ---
+
 
 ##doing##
 
-- [Python 的十个自然语言处理工具](http://www.tuicool.com/articles/VvayMvm)
+- [Python的十个自然语言处理工具](http://www.tuicool.com/articles/VvayMvm)
 
 NLTK
 
@@ -79,12 +73,9 @@ NLTK
 - Python编程快速上手让繁琐工作自动化
 - 真实世界的Python仪器监控 数据采集与控制系统自动化
 
+##Blog##
 
-##source##
-
-###Blog###
-
-- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)
+- [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)---doing
 - [Python](http://hyry.dip.jp/tech/default/userpage)
 
 

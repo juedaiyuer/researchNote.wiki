@@ -62,6 +62,17 @@
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
 
+##AI##
+
+- [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
+- [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
+- [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
+- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
+- [神经网络]()...
+- [蚁群]()
+
+>Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
+
 ##OS##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
@@ -121,17 +132,6 @@
 
 ---
 
-##AI##
-
-- [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
-- [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
-- [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
-- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
-- [神经网络]()
-- [蚁群]()
-
->Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
-
 
 ##服务器##
 
@@ -147,7 +147,7 @@
 
 ##Tools##
 
-- [git使用笔记]()
+- [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -222,7 +222,7 @@
 
 ##weapon##
 
-- [weapon](weaponHomePage)
+- [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
 
 ---
 
@@ -240,7 +240,6 @@
 ##工控机##
 
 - 工控主板：研祥
-
 
 
 ##能源##
@@ -321,6 +320,7 @@
 - [电子发烧友](http://www.elecfans.com/)
 - [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 - [优达学城](https://cn.udacity.com/)
+- [segmentfault](https://segmentfault.com/)
 
 ---
 
