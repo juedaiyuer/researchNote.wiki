@@ -1,5 +1,29 @@
 #matplotlib#
 
+##安装python-dev##
+
+安装这个包，以后安装各种python扩展包，可以省很多事情
+
+	sudo apt-get install python-dev
+
+
+##使用apt-get安装##
+
+	sudo apt-get install python-numpy
+	sudo apt-get install python-scipy
+	sudo apt-get install python-matplotlib
+
+
+##使用pip安装##
+
+需要安装编译所需库
+
+	sudo apt-get build-dep python-numpy
+	sudo apt-get build-dep python-scipy
+
+---
+
+
 [matplotlib](http://matplotlib.org/)  
 
 [Gallery页面](http://matplotlib.org/gallery.html)中有上百幅缩略图，打开之后都有源程序，需要绘制某种类型的图，copy一下  
@@ -52,7 +76,16 @@ k--是一个线型选项，绘制黑色虚线图
 	_=ax1.hist(randn(100),bins=20,color='k',alpha=0.3)
 	ax2.scatter(np.arange(30),np.arange(30)+3*randn(30))
 
-![matplotlibDemo3](https://github.com/juedaiyuer/my_images/blob/master/python/matplotlibDemo1.png)
+![matplotlibDemo2](https://github.com/juedaiyuer/my_images/blob/master/python/matplotlibDemo2.png)
+
+
+##调整subplot周围的间距##
+
+Figure的subplots_adjust方法可以轻而易举地修改间距，它也是顶级函数
+
+
+
+
 
 ##Figure选项##
 
