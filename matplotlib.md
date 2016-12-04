@@ -48,9 +48,28 @@
 	plt.legend()
 	plt.show()
 
+
 matplotlib中的快速绘图的函数库载入
 
 	import matplotlib.pyplot as plt
+
+figsize，确保当图片保存到磁盘时具有一定的大小和纵横比；单位是英寸  
+
+查看格式化字符串的详细配置  
+
+ylim:设置Y轴的范围  
+
+
+##配置属性##
+
+	>>> import numpy as np
+	>>> import matplotlib.pyplot as plt
+	>>> x = np.arange(0, 5, 0.1)
+	>>> line, = plt.plot(x, x*x)
+
+
+
+
 
 ##Figure的Subplot##
 
@@ -88,14 +107,110 @@ wspace和hspace用于控制宽度和高度的百分比，可以用做subplot之�
 
 ##颜色，标记和线型##
 
+plot函数接受一组X和Y坐标，还可以接受一个表示颜色和线型的字符串缩写
+	
+	ax.plot(x,y,'g--')
+	ax.plot(x,y,linestyle='--',color='g')
+
+常见的颜色都有一个缩写词，也可以通过RGB值指定
+
+
+##刻度，标签和图例##
+
+对于大多数的图表装饰项，其主要实现方式  
+
+- 使用过程型的pyplot接口（MATLAB用户非常熟悉）
+- 面向对象的原生matplotlib API
+
+
+##设置标题，轴标签，刻度以及刻度标签##
+
+创建一个简单的图像并绘制一段随机漫步  
+
+
+	fig=plt.figure();ax=fig.add_subplot(1,1,1)
+	ax.plot(np.random.randn(1000).cumsum())
+	plt.show()
+
+![matplotlibDemo3](https://github.com/juedaiyuer/my_images/blob/master/python/matplotlibDemo3.png)
+
+修改X轴的刻度，最简单的方法是使用set_xticks和set_xticklabels
+
+	ticks=ax.set_xticks([0,250,500,750,1000])
+	labels=ax.set_xticklabels(['one','two','three','four','five'],rotation=30,fontsize='small')
+
+设置一个标题
+
+	ax.set_title('matplotlib test')
+
+X轴设置一个名称
+
+	ax.set_xlabel('Stages')
+
+
+![matplotlibDemo4](https://github.com/juedaiyuer/my_images/blob/master/python/matplotlibDemo4.png)
+
+
+##添加图例##
+
+	fig=plt.figure();ax=fig.add_subplot(1,1,1)
+	ax.plot(np.random.randn(1000).cumsum(),'k',label='one')
+	ax.plot(np.random.randn(1000).cumsum(),'k--',label='two')
+	ax.plot(np.random.randn(1000).cumsum(),'k.',label='three')
+	ax.legend(loc='best')
+
+![matplotlibDemo5](https://github.com/juedaiyuer/my_images/blob/master/python/matplotlibDemo5.png)
+
+
+##注解以及在subplot上绘图##
+
+注解可以通过text,arrow,annotate等函数进行添加  
+
+matplotlib有一些表示常见图形的对象，这些对象被称之为块(patch),matplotlib.pyplot中找到(如Rectangle和Circle),但完整的集合位于matplotlib.patches  
+
+
+##将图标保存到文件##
+
+	plt.savefig('figure.svg')
+
+dpi控制每英寸点数分辨率，bbox_inches可以裁剪当前图表周围的空白部分
+
+	plt.savefig('figure.png',dpi=400,bbox_inches='tight')
+
+savefig并非写入磁盘，也可以写入任何文件型的对象，eg:StringIO,在Web上提供动态图片
+
+	form io import StringIO
+	buffer=StringIO()
+	plt.savefig(buffer)
+	plot_data=buffer.getvalue()
+
+
+##matplotlib配置##
+
+###Python编程方式###
+
+rc方法，第一个参数为自定义对象，如figure,axes,xtick,ytick,grid,legend...  
+
+	plt.rc('figure',figsize=(10,10))
+
+最简单的方式是将这些选项写成一个字典
+
+	font_options={'family':'monospace',
+				  'weight':'bold'	
+				  'size':'small'	
+	}
+	plt.rc('font',**font_options)
+
+全部的自定义选项，matplotlib的配置文件matplotlibrc(位于matplotlib/mpl-data目录中)
+
+查看配置
+
+	import matplotlib
+	matplotlib.rcParams
 
 
 
 
-
-##Figure选项##
-
-figsize，确保当图片保存到磁盘时具有一定的大小和纵横比
 
 
 

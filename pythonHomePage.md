@@ -21,6 +21,7 @@
 
 d3.js Web应用构建交互式图像
 
+- [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
 
@@ -46,6 +47,8 @@ NLTK
 正态分布
 
 - [正态分布](http://blog.csdn.net/rns521/article/details/6953591)
+
+累积和CUSUM
 
 
 ##web框架##

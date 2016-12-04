@@ -1,8 +1,12 @@
 #机器学习个人主页#
 
-- [机器学习](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
-
 - [k近邻算法](https://github.com/juedaiyuer/researchNote/wiki/KNN)
+
+
+
+##scikit-learn笔记##
+
+- [scikit-learn](http://scikit-learn.org/stable/)
 
 
 ##doing##

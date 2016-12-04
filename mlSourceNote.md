@@ -303,20 +303,55 @@
 - 戴文渊[个人主页](http://apex.sjtu.edu.cn/apex_wiki/Wenyuan_Dai)
 - 李航---华为诺亚方舟实验室[华为诺亚方舟实验室](http://www.noahlab.com.hk/)
 
-----------
-《中国大牛组》资源来源于小木虫  
-[小木虫  ](http://emuch.net/html/201209/4842092.html)
+《中国大牛组》资源来源于[小木虫](http://emuch.net/html/201209/4842092.html)
 
-----------
+###世界大牛组###
+
+>大拿们都有其链接(LinkedIn/Twitter)
+
+- 李飞飞，李佳
+- Geoffrey Hinton---[个人主页](http://www.cs.toronto.edu/~hinton/)
+- Yann Lecun---[个人主页](http://yann.lecun.com/)
+- Yoshua Bengio---[个人主页](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)
+- Jurgen Schmidhuber---[个人主页](http://people.idsia.ch/~juergen/)
+- Alex “Sandy” Pentland---[个人主页](http://web.media.mit.edu/~sandy/)
+- Peter Norvig---[个人主页](http://norvig.com/)
+- Corinna Cortes---[个人主页]()
+- Micheal I Jordan---[个人主页](https://people.eecs.berkeley.edu/~jordan/)
+- Andrew Ng---[个人主页](http://www.andrewng.org/)
+- Daphne Koller---[个人主页](http://ai.stanford.edu/users/koller/)
+- Hilary Mason---[个人主页]()---[LinkedIn](http://www.linkedin.com/in/hilarymason)
+- Sebastian Thrun---[个人主页](http://robots.stanford.edu/)
+- Jeff Hammerbacher---[个人主页](https://www.crunchbase.com/person/jeff-hammerbacher)
+- Jeremy Achin---[个人主页]()---[kaggle](https://www.kaggle.com/9441-jeremy-achin)
+- Carla Gentry---[个人主页]()---[LinkedIn](http://www.linkedin.com/in/datanerd13) 
+- DJ Patil 
+- Adam Coates 
+- Monica Rogati 
+- Oliver Grisel 
+- Owen Zhang 
+- Sergey Yurgenson 
+- Stanislav Semenov 
+- Gilberto Titericz Jr. 
+- Kirk Borne 
+- Doug Cutting 
 
 
-14.会议论文收集
-=========
+---
 
-15.书籍
-=====
-1.PRML---Pattern Recognition And Machine Learning
-[豆瓣](http://book.douban.com/subject/2061116/)
+##会议论文收集##
 
 
-----------
+##书籍
+
+- PRML---Pattern Recognition And Machine Learning[豆瓣](http://book.douban.com/subject/2061116/)
+
+##competition##
+
+- [天池大数据]()
+- [Kaggle](https://www.kaggle.com/)
+
+
+
+- [Kaggle个人主页](https://github.com/juedaiyuer/researchNote/wiki/kaggleHomePage)
+

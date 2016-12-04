@@ -39,6 +39,8 @@
 
 中医爱好者（start:2016年中）
 
+三玄（start:2016年中）
+
 ---
 
 
@@ -62,6 +64,8 @@
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
 
+---
+
 ##AI##
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
@@ -70,8 +74,23 @@
 - [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
 - [神经网络]()...
 - [蚁群]()
+- [CUDA]
 
 >Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
+
+>GPU平台...NVIDA,图形芯片向深度学习的转向
+
+##Data Sci##
+
+- [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
+- [大数据个人主页]()
+- [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
+- [matlab]()
+- [R个人主页]()
+- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+
+---
 
 ##OS##
 
@@ -95,7 +114,8 @@
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
-- [CUDA]
+- [quantum](https://github.com/juedaiyuer/researchNote/wiki/quantumHomePage)
+
 
 >异构运算，GPU....
 
@@ -110,17 +130,7 @@
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [Go个人主页](https://github.com/juedaiyuer/researchNote/wiki/goHomePage)
 
----
 
-##Data Sci##
-
-- [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
-- [大数据个人主页]()
-- [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
-- [matlab]()
-- [R个人主页]()
-- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
-- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 
 
 ---
@@ -247,6 +257,7 @@
 **互联网+能源**
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
+- [全球电气资源](http://www.ourger.com/)---微信公众号
 
 ##Github Link##
 
@@ -254,7 +265,10 @@
 - [Facebook](https://github.com/facebook)
 - [Microsoft](https://github.com/Microsoft)
 - [Alibaba](https://github.com/alibaba)
-
+- [google](https://github.com/google)
+- [IBM](https://github.com/IBM)
+- [Airbnb](https://github.com/airbnb)
+- [uber](https://github.com/uber)
 
 ##书籍##
 
@@ -321,6 +335,14 @@
 - [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 - [优达学城](https://cn.udacity.com/)
 - [segmentfault](https://segmentfault.com/)
+- [ChinaByte比特网](http://www.chinabyte.com/)
+- [简书](http://www.jianshu.com/)
+- [CDC](http://www.cdc.gov/)
+- [MIT]()
+- [MCU]()
+- [Stanford]
+- 
+
 
 ---
 
