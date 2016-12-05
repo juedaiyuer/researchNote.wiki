@@ -15,6 +15,7 @@
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [scipy]()
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
+- [数据聚合与分组运算](https://github.com/juedaiyuer/researchNote/wiki/pandasDataAggregationGroup)
 
 
 ###绘图和可视化
