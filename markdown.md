@@ -34,6 +34,7 @@
 - [Linux上10个最好的Markdown编辑器(英文版)](http://www.tecmint.com/best-markdown-editors-for-linux/)
 - [markdown数学公式MathJax](https://www.mathjax.org/)
 - [MathJax basic tutorial and quick reference](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
+- [数学公式生成器](http://www.ruanyifeng.com/blog/2011/07/formula_online_generator.html)
 
 ###私人仓库###
 
