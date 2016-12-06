@@ -9,6 +9,6 @@
 
 ##source##
 
-- [Git & GitHub 不完全指南](https://segmentfault.com/bookmark/1230000003102652)
+- [Git&GitHub不完全指南](https://segmentfault.com/bookmark/1230000003102652)
 
 

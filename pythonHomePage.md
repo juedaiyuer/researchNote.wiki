@@ -65,7 +65,7 @@ NLTK
 ##book##
 
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
-- 数据科学实战
+- 数据科学实战---doing
 - 数据可视化实战
 - python绝技
 - 复杂性思考

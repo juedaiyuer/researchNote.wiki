@@ -1,5 +1,11 @@
 #数据聚合与分组运算#
 
+##导入##
+
+	>>> from pandas import Series,DataFrame
+	>>> import pandas as pd
+	>>> import numpy as np
+
 	>>> df=DataFrame({'key1':['a','a','b','b','a'],
 	...             'key2':['one','two','one','two','one'],
 	...             'data1':np.random.randn(5),
@@ -46,7 +52,25 @@
 	b     1.046638  0.771500	
 
 
-分组
+分组键可以是任何长度适当的数组
+
+	>>> states=np.array(['Ohio','California','California','Ohio','Ohio'])
+	>>> years=np.array([2005,2005,2006,2005,2006])
+
+	>>> df['data1'].groupby([states,years]).mean()
+	California  2005    1.596126
+		        2006   -0.828750
+	Ohio        2005    0.373009
+		        2006    1.012563
+	Name: data1, dtype: float64
+
+列名(可以是字符串，数字或其它python对象)用作分组键
+
+	>>> df.groupby('key1').mean()
+		     data1     data2
+	key1
+	a     0.821883  0.274269
+	b     0.030154 -0.010252
 
 
 
