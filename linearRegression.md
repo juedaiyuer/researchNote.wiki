@@ -4,6 +4,6 @@
 
 假设两个变量之间的关系是线性的，因此模型的形式可以表示为：
 
-<script type="text/javascript" src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=default">$$y=(\beta)_0+((\beta)_1)x$$</script>
+<img src="http://www.forkosh.com/mathtex.cgi? $$y=(\beta)_0+((\beta)_1)x$$">
 
 
