@@ -8,6 +8,7 @@
 ##scikit-learn笔记##
 
 - [scikit-learn](http://scikit-learn.org/stable/)
+- [scikit-learn安装](https://github.com/juedaiyuer/researchNote/wiki/installScikitLearn)
 
 
 ##doing##

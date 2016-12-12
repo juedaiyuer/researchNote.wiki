@@ -85,10 +85,16 @@
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页]()
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
-- [matlab]()
+- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [R个人主页]()
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
-- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+
+###Link###
+
+- [天池](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+- [Kaggle]()
+- [DataCastle]()
+
 
 ---
 
@@ -424,6 +430,16 @@
 - 超体
 - 黑客帝国
 
+---
+
+##期刊杂志##
+
+###电气动力领域###
+
+- 中国电机工程学报
+- 电工技术学报
+
+---
 
 ##文化##
 

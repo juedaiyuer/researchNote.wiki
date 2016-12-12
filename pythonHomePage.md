@@ -13,7 +13,7 @@
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
-- [scipy]()
+- [scipy](https://github.com/juedaiyuer/researchNote/wiki/scipy)
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
 - [数据聚合与分组运算](https://github.com/juedaiyuer/researchNote/wiki/pandasDataAggregationGroup)
 

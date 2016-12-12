@@ -4,6 +4,15 @@
 
 假设两个变量之间的关系是线性的，因此模型的形式可以表示为：
 
-<img src="http://chart.googleapis.com/chart?cht=tx&chl= $$y=(\beta)_0+((\beta)_1)x$$" style="border:none;"> 
+$$y=(\beta)_0+((\beta)_1)x$$
+
+线性模型矩阵表示
+
+$$y=x(\beta)$$
+
+最小二乘估计法
 
 
+##source##
+
+- 数据科学实战 第3章

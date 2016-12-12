@@ -2,7 +2,7 @@
 
 ##简介##
 
->高级包装工具（英语：Advanced Packaging Tools,简称：APT）是Debian及其衍生发行版（如：ubuntu）的软件包管理器。APT可以自动下载，配置，安装二进制或者源代码格式的软 件包，因此简化了 Unix系统上管理软件的过程,apt-get命令一般需要root权限执行，所以一般跟着sudo命令
+>高级包装工具（英语：Advanced Packaging Tools,简称：APT）是Debian及其衍生发行版（如：ubuntu）的软件包管理器。APT可以自动下载，配置，安装二进制或者源代码格式的软件包，因此简化了Unix系统上管理软件的过程,apt-get命令一般需要root权限执行，所以一般跟着sudo命令
 
 	#更新设置到最新系统
 	apt-get update
@@ -10,18 +10,18 @@
 
 ##选项##
 
-	-h 本帮助文件。 
-	-q 输出到日志 - 无进展指示 
-	-qq 不输出信息，错误除外 
-	-d 仅下载 - 不安装或解压归档文件 
-	-s 不实际安装。模拟执行命令
-	-y 假定对所有的询问选是，不提示 
-	-f 尝试修正系统依赖损坏处 
-	-m 如果归档无法定位，尝试继续
-	-u 同时显示更新软件包的列表 
-	-b 获取源码包后编译 -V 显示详细的版本号
-	-c=? 阅读此配置文件
-	-o=? 设置自定的配置选项，如 -o dir::cache=/tmp
+	-h		本帮助文件
+	-q		输出到日志 - 无进展指示 
+	-qq		不输出信息，错误除外 
+	-d		仅下载 - 不安装或解压归档文件 
+	-s		不实际安装。模拟执行命令
+	-y		假定对所有的询问选是，不提示 
+	-f		尝试修正系统依赖损坏处 
+	-m		如果归档无法定位，尝试继续
+	-u		同时显示更新软件包的列表 
+	-b		获取源码包后编译 -V 显示详细的版本号
+	-c=?	阅读此配置文件
+	-o=?	设置自定的配置选项，如 -o dir::cache=/tmp
 
 ##常用实例##
 
@@ -48,9 +48,9 @@
 
 ##add-apt-repository##
 
-add-apt-repository 是由 python-software-properties 这个工具包提供的  
+add-apt-repository是由python-software-properties这个工具包提供的  
 
-所以要先安装python-software-properties 才能使用 add-apt-repository  
+所以要先安装python-software-properties才能使用add-apt-repository  
 
 安装方法：apt-get install python-software-properties  
 
