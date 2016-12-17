@@ -20,7 +20,7 @@
 ##第二大脑##
 
 - Evernote
-- 为知笔记（有Linux客户端^^）
+- [为知笔记](http://www.wiz.cn/)---有Linux客户端^^
 - Github(wiki)
 
 >个人wiki搜索^^;检索解决方案
@@ -29,17 +29,7 @@
 
 若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
 进BAT是难...  
-方向，很多，非常多  
-技术，很多，非常多  
-书籍，很多，非常多  
-
 知乎：有哪些软件堪称「神器」，却不为大众所知？ 转起来很Hai...
-
----
-
-中医爱好者（start:2016年中）
-
-三玄（start:2016年中）
 
 ---
 
@@ -269,6 +259,8 @@
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 - [全球电气资源](http://www.ourger.com/)---微信公众号
 
+---
+
 ##Github Link##
 
 - [NASA](https://github.com/nasa)
@@ -279,6 +271,22 @@
 - [IBM](https://github.com/IBM)
 - [Airbnb](https://github.com/airbnb)
 - [uber](https://github.com/uber)
+
+###个人###
+
+- [代码家](https://github.com/daimajia)
+- [阮一峰](https://github.com/ruanyf)
+- [Trinea](https://github.com/Trinea)
+- [JacksonTian](https://github.com/JacksonTian)
+- [司徒正美](https://github.com/RubyLouvre)
+- [迷渡](https://github.com/justjavac)
+- [wintercn](https://github.com/wintercn)
+- [ChenYilong](https://github.com/ChenYilong)
+- [fouber](https://github.com/fouber/blog)
+- [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
+
+
+---
 
 ##书籍##
 
@@ -299,6 +307,7 @@
 - [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
 - [runoob资源](http://www.runoob.com/)
 
+---
 
 ##Blog##
 
@@ -307,18 +316,52 @@
 - [运维生存时间](https://www.ttlsa.com/)
 - [EmanLee](http://www.cnblogs.com/emanlee/)
 - [秋水Thinking](http://www.cnblogs.com/hnrainll/category/234345.html) 
-- [廖雪峰](http://www.liaoxuefeng.com/) 
 - [守望者-Watchmen](http://watchmen.cn/portal.php) 
 - [竹子-博客](http://www.cnblogs.com/peida/)
 - [博客园-孤傲苍狼](http://www.cnblogs.com/xdp-gacl/)
 - [平凡的世界](http://www.ccvita.com/)
 - [Ruthless](http://home.cnblogs.com/u/linjiqin/)
 - [邪恶十六进制](http://www.evil0x.com/)
+- [代码家](http://daimajia.com/)
+- [阮一峰](http://www.ruanyifeng.com/home.html)
+- [Trinea](http://www.trinea.cn/)
+- [JacksonTian]()
+- [cloudwu](http://blog.codingnow.com/)
+- [lifesinger]()
+- [laruence](http://www.laruence.com/)
+- [ibireme](http://blog.ibireme.com/)
+- [Evan You](http://evanyou.me/)
+- [sofish](https://sofi.sh/)
+- [stormzhang](http://stormzhang.com/)
+- [tangqiaoboy](http://blog.devtang.com/)
+- [RubyLouvre](http://www.cnblogs.com/rubylouvre/)
+- [justjavac](http://justjavac.com/)
+- [lepture](http://lepture.com/)
+- [phodal](https://www.phodal.com/)
+- [JeffreyZhao](http://blog.zhaojie.me/)---赵劼
+- [vczh]()---陈梓瀚,轮子哥
+- [huacnlee](http://huacnlee.com/)---李华顺
+- [chloerei](http://chloerei.com/)
+- [hzlzh](http://hzlzh.io/)
+- Milo Yip---游戏程序员、《游戏引擎架构》译者
+- 刘未鹏
+- 陈皓(左耳朵耗子)
+- 云风
+- 陈硕
+- 王垠
+- byvoid
+- 伞哥
+- tombkeeper
+- 刺总（吴翰清）
 
+
+###博客园###
+
+- [winter-cn](http://winter-cn.cnblogs.com/)---程劭非
 
 ---
 
-##website##
+##web##
 
 - [stackoverflow](http://stackoverflow.com/)
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
@@ -348,10 +391,12 @@
 - [ChinaByte比特网](http://www.chinabyte.com/)
 - [简书](http://www.jianshu.com/)
 - [CDC](http://www.cdc.gov/)
-- [MIT]()
+- [MIT](http://web.mit.edu/)
 - [MCU]()
-- [Stanford]
-- 
+- [Stanford]()
+- [DARPA](http://www.darpa.mil/)
+- [字幕组](http://www.zimuzu.tv/eresourcelist/)
+- [知乎](https://www.zhihu.com/)
 
 
 ---
@@ -438,6 +483,18 @@
 
 - 中国电机工程学报
 - 电工技术学报
+
+---
+
+中医爱好者（start:2016年中）
+
+三玄（start:2016年中）
+
+---
+
+- 方向，很多，非常多
+- 技术，很多，非常多
+- 书籍，很多，非常多
 
 ---
 

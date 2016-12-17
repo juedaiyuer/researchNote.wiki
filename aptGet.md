@@ -48,11 +48,10 @@
 
 ##add-apt-repository##
 
-add-apt-repository是由python-software-properties这个工具包提供的  
+add-apt-repository是由python-software-properties这个工具包提供的，所以要先安装python-software-properties才能使用add-apt-repository
 
-所以要先安装python-software-properties才能使用add-apt-repository  
+	apt-get install python-software-properties
 
-安装方法：apt-get install python-software-properties  
 
 ###PPA###
 
@@ -65,7 +64,7 @@ PPA为Personal Package Archives个人软件包档案，Ubuntu Launchpad网站提
 ####搜索源####
 
 - 搜索一些常用软件的PPA源
-- launchpad.net上搜索
+- [launchpad.net](https://launchpad.net/)
 
 ####添加
 
