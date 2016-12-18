@@ -1,6 +1,10 @@
 #游戏引擎#
 
 
+##source##
+
+- [游戏程序员的学习之路（中文版）---知乎](https://zhuanlan.zhihu.com/p/24424967)
+
 
 ##Book##
 

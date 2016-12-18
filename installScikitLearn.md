@@ -7,4 +7,4 @@
 
 ##pip安装##
 
-	pip install -U scikit-learn
+	sudo pip install -U scikit-learn

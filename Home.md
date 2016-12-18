@@ -284,6 +284,7 @@
 - [ChenYilong](https://github.com/ChenYilong)
 - [fouber](https://github.com/fouber/blog)
 - [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
+- [Milo Yip](https://github.com/miloyip)
 
 
 ---
@@ -344,7 +345,7 @@
 - [chloerei](http://chloerei.com/)
 - [hzlzh](http://hzlzh.io/)
 - Milo Yip---游戏程序员、《游戏引擎架构》译者
-- 刘未鹏
+- [刘未鹏](http://mindhacks.cn/)---《暗时间》作者---[他的豆瓣](https://www.douban.com/people/pongba/)---[他的知乎](https://www.zhihu.com/people/pongba/answers)
 - 陈皓(左耳朵耗子)
 - 云风
 - 陈硕
@@ -397,6 +398,7 @@
 - [DARPA](http://www.darpa.mil/)
 - [字幕组](http://www.zimuzu.tv/eresourcelist/)
 - [知乎](https://www.zhihu.com/)
+- [数盟](http://dataunion.org/)
 
 
 ---
