@@ -10,8 +10,9 @@
 - [scikit-learn](http://scikit-learn.org/stable/)
 - [scikit-learn安装](https://github.com/juedaiyuer/researchNote/wiki/installScikitLearn)
 - [Plotting Cross-Validated Predictions](https://github.com/juedaiyuer/researchNote/wiki/PlotCrossValidatedPredictionScikitLearn)
+- [Generalized Linear Models](https://github.com/juedaiyuer/researchNote/wiki/GeneralizedLinearModelScikitLearn)
 
->Examples例子
+>Examples例子，User Guide
 
 ##doing##
 
