@@ -14,6 +14,7 @@
 
 ##笔记篇##
 
+- [Linux安装](https://github.com/juedaiyuer/researchNote/wiki/installLinux)
 - [Linux命令使用笔记](https://github.com/juedaiyuer/researchNote/wiki/LinuxShellNote)
 - [shell笔记](https://github.com/juedaiyuer/researchNote/wiki/shellNote)
 - [Linux基础](https://github.com/juedaiyuer/researchNote/wiki/LinuxBaseResearch)

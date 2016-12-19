@@ -19,8 +19,8 @@
 
 ##第二大脑##
 
-- Evernote
-- [为知笔记](http://www.wiz.cn/)---有Linux客户端^^
+- Evernote---收藏与笔记混用
+- [为知笔记](http://www.wiz.cn/)---纯笔记---有Linux客户端^^
 - Github(wiki)
 
 >个人wiki搜索^^;检索解决方案
@@ -48,11 +48,13 @@
 
 ##内功##
 
-- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
+- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)---战略级
 - [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
 - [架构个人主页](https://github.com/juedaiyuer/researchNote/wiki/architectureHomePage)
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
+
+>系统级别，架构级别
 
 ---
 
@@ -376,7 +378,7 @@
 - [网易云课堂](http://study.163.com/)
 - [慕课网](http://www.imooc.com/)
 - [实验楼](https://www.shiyanlou.com/)
-- [CSDN](http://www.csdn.net/)******
+- [CSDN](http://www.csdn.net/)---知识库很有意思
 - [博客园](http://www.cnblogs.com/)******
 - [Quora](https://www.quora.com/)
 - [HackerNews](https://news.ycombinator.com/)

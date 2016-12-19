@@ -1,6 +1,9 @@
 #机器学习个人主页#
 
+##回归##
+
 - [线性回归](https://github.com/juedaiyuer/researchNote/wiki/linearRegression)
+- [岭回归](https://github.com/juedaiyuer/researchNote/wiki/ridgeRegression)
 - [k近邻算法](https://github.com/juedaiyuer/researchNote/wiki/KNN)
 
 
