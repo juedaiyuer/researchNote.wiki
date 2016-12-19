@@ -5,6 +5,7 @@
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)-python的初步使用
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
+- [当前工作目录](https://github.com/juedaiyuer/researchNote/wiki/pythonCurrentWorkingDirectory)
 
 ---
 

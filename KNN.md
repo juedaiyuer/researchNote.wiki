@@ -15,6 +15,10 @@ KNN.py文件
 	sys.path.append("file/loc")
 	import 模块
 
+	#自己使用的路径
+	sys.path.append("/home/juedaiyuer/mycode/researchNote/machinelearning/Ch02")
+	
+
 导入kNN.py文件
 	
 	>>> import kNN
@@ -35,7 +39,7 @@ label每个数据点的标签信息，包含的元素个数等于group矩阵行�
 	['A', 'A', 'B', 'B']
 
 
-##文本文件中解析数据##
+##文本文件中解析数据（分类器）##
 
 
 	'''
@@ -73,8 +77,6 @@ label每个数据点的标签信息，包含的元素个数等于group矩阵行�
 	>>> kNN.classify0([0,0],group,labels,3)
 	'B'
 
-构造了一个分类器  
-
 测试分类器的效果，使用已知答案的数据，检验分类器给出的结果是否符合预期结果，错误率是常用的评估方法
 
 
@@ -82,31 +84,43 @@ label每个数据点的标签信息，包含的元素个数等于group矩阵行�
 
 ###准备数据###
 
-从文本文件中解析数据
+从文本文件中解析数据dataTestSet2.txt  
+
+将待处理数据的格式改变为分类器可以接受的格式  
 	
+	def file2matrix(filename):
+		fr = open(filename)
+		numberOfLines = len(fr.readlines())         #get the number of lines in the file
+		returnMat = zeros((numberOfLines,3))        #prepare matrix to return
+		classLabelVector = []                       #prepare labels return   
+		fr = open(filename)
+		index = 0
+		for line in fr.readlines():
+		    line = line.strip()						#截取掉所有的回车字符
+		    listFromLine = line.split('\t')
+		    returnMat[index,:] = listFromLine[0:3]
+		    classLabelVector.append(int(listFromLine[-1]))
+		    index += 1
+		return returnMat,classLabelVector
 
 
-##命令行下的调试##
+输入命令
 
-	>>> from numpy import *
-	>>> import operator
-	>>> from os import listdir
-	>>> def createDataSet():
-	...     group = array([[1.0,1.1],[1.0,1.0],[0,0],[0,0.1]])
-	...     labels = ['A','A','B','B']
-	...     return group, labels
-	... 
-	>>> createDataSet()
-	(array([[ 1. ,  1.1],
-		   [ 1. ,  1. ],
-		   [ 0. ,  0. ],
-		   [ 0. ,  0.1]]), ['A', 'A', 'B', 'B'])
-	>>> dataSet=createDataSet()
-	>>> dataSet
-	(array([[ 1. ,  1.1],
-		   [ 1. ,  1. ],
-		   [ 0. ,  0. ],
-		   [ 0. ,  0.1]]), ['A', 'A', 'B', 'B'])
+	>>> reload(kNN)
+	>>> dataingDataMat,datingLabels=kNN.file2matrix('datingTestSet2.txt')
+
+成功导入文件中的数据后，可以简单检查一下数据内容
+
+	>>> datingDataMat
+	array([[  4.09200000e+04,   8.32697600e+00,   9.53952000e-01],
+		   [  1.44880000e+04,   7.15346900e+00,   1.67390400e+00],
+		   [  2.60520000e+04,   1.44187100e+00,   8.05124000e-01],
+		   ..., 
+		   [  2.65750000e+04,   1.06501020e+01,   8.66627000e-01],
+		   [  4.81110000e+04,   9.13452800e+00,   7.28045000e-01],
+		   [  4.37570000e+04,   7.88260100e+00,   1.33244600e+00]])
+	>>> datingLabels[0:20]
+	[3, 2, 1, 1, 1, 1, 3, 3, 1, 3, 1, 1, 2, 1, 1, 1, 1, 1, 2, 3]
 
 
 ##source##
