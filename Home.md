@@ -366,7 +366,16 @@
 
 ##web##
 
+###公众###
+
 - [stackoverflow](http://stackoverflow.com/)
+- [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
+- [HackerNews](https://news.ycombinator.com/)
+- [Quora](https://www.quora.com/)
+
+
+###私人收藏###
+
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)
@@ -380,8 +389,6 @@
 - [实验楼](https://www.shiyanlou.com/)
 - [CSDN](http://www.csdn.net/)---知识库很有意思
 - [博客园](http://www.cnblogs.com/)******
-- [Quora](https://www.quora.com/)
-- [HackerNews](https://news.ycombinator.com/)
 - [Reddit](https://www.reddit.com/)
 - [谷歌社区](https://plus.google.com/communities)
 - [脚本之家](http://www.jb51.net/)
@@ -407,7 +414,7 @@
 
 ##杂谈##
 
-- [箴言](https://github.com/juedaiyuer/researchNote/wiki/zhenyan)
+
 - [CMU](https://github.com/juedaiyuer/researchNote/wiki/cmuNote)
 
 ##个人书单##
@@ -490,34 +497,22 @@
 
 ---
 
-中医爱好者（start:2016年中）
-
-三玄（start:2016年中）
-
-
-
----
-
-- 方向，很多，非常多
-- 技术，很多，非常多
-- 书籍，很多，非常多
-
----
 
 ##文化##
 
-- [文化笔记](https://github.com/juedaiyuer/researchNote/wiki/cultureNote)
 - [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 
+##三玄##
 
-##身体才是革命的本钱##
+- [道家阴符派博客](http://blog.yinfupai.com/category/dfxl)
 
-- [健康笔记](https://github.com/juedaiyuer/researchNote/wiki/HealthHomePage)
+##中医##
 
+- [中医古籍](http://www.tcm100.com/ZhongYiGuJi.aspx)
+- [太平圣惠方]（http://www.tcm100.com/user/tpshf/）
 
 ##精致生活##
 
-- [钓鱼个人主页](https://github.com/juedaiyuer/researchNote/wiki/gofishingHomePage)
-- [玉石个人主页](https://github.com/juedaiyuer/researchNote/wiki/jadeHomePage)
-- [道法自然](https://github.com/juedaiyuer/researchNote/wiki/daoHomePage)
+- [中国钓鱼网](http://www.18023.com/)
+
 

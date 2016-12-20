@@ -13,6 +13,8 @@
  8. 高斯概率密度函数
  9. 中心极限定理
 
+---
+
 ##机器学习##
 
 
@@ -67,15 +69,15 @@
 - 关联规则挖掘
 - 随机森林
  
+---
 
-3.信息论
-=====
+##信息论
 
- 1. 压缩率很高的数据结构
- 2. 信息熵与信息增益
- 3. 数据压缩原理
- 4. 香农游戏
- 5. 二维码原理
+- 压缩率很高的数据结构
+- 信息熵与信息增益
+- 数据压缩原理
+- 香农游戏
+- 二维码原理
 
 4.深度学习
 ======
@@ -150,13 +152,9 @@
  21. CTR点击预测
  22. 架构
 
-7.自然语言处理
-========
+##自然语言处理##
 
-
-----------
-
- - [NLTK](http://www.nltk.org/)
+- [NLTK](http://www.nltk.org/)
 
 ----------
 
@@ -281,6 +279,11 @@
 - [49 Machine Learning Resources and Related Articles from Top Bloggers](http://www.datasciencecentral.com/profiles/blogs/49-machine-learning-resources-and-related-articles-from-top-blogg)
 
 
+##机器之心##
+
+>微信公众号
+
+
 ---
 
 ##机器学习需要了解的人物##
@@ -339,7 +342,25 @@
 
 ---
 
-##会议论文收集##
+##会议##
+
+- [AAAI]()
+- [IJCAI]()
+
+>ML两大顶会
+
+- [NIPS](https://nips.cc/)
+- [ICML](https://2017.icml.cc/)
+
+>顶级计算机视觉会议
+
+- [CVPR]()
+- [ICCV]()
+- [ECCV]()
+
+---
+
+##论文收集##
 
 
 ##书籍
