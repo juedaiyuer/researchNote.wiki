@@ -1,56 +1,43 @@
 **逐步完善中...**
 
-1.数学
-====
+##数学##
 
- 1. 偏差与方差
- 2. 拉格朗日
- 3. 核函数
- 4. 凸优化
- 5. 协方差矩阵
- 6. Hessian矩阵
- 7. CDF（累计分布函数）
- 8. 高斯概率密度函数
- 9. 中心极限定理
+
+- 偏差与方差
+- 拉格朗日
+- 核函数
+- 凸优化
+- 协方差矩阵
+- Hessian矩阵
+- CDF（累计分布函数）
+- 高斯概率密度函数
+- 中心极限定理
 
 ---
 
 ##机器学习##
 
 
-[Java 机器学习 工具 & 库](http://info.9iphp.com/java-machine-learning-tools-libraries/)
+- [Java 机器学习工具&库](http://info.9iphp.com/java-machine-learning-tools-libraries/)
+- [决策树算法介绍及应用](http://www.ibm.com/developerworks/cn/analytics/library/ba-1507-decisiontree-algorithm/index)
 
 
 ----------
+
 1.处理小数据效果好
 2.深度学习---大数据，超过500w；图像，语言方面效果奇好
 
 ----------
 
 - SVD
-
 - 最小二乘法
 - [梯度下降法](http://blog.csdn.net/alive2012/article/details/48573681)
 - [局部加权回归](http://blog.csdn.net/alive2012/article/details/48623929)
->1.最大似然估计
->2.logistic回归
->3.感知器的初步---logistic的简化情节
-
 - [牛顿法](http://blog.csdn.net/alive2012/article/details/48714285)
->1.介绍了牛顿方法
->2.广义线性模型
->3.多项式分布，softmax回归
-
 - [高斯判别分析](http://blog.csdn.net/alive2012/article/details/48750535)
->1.高斯判别
->2.朴素贝叶斯
-
 - EM
 - 隐马尔可夫模型
 - 决策树向量机
-
-> [决策树算法介绍及应用](http://www.ibm.com/developerworks/cn/analytics/library/ba-1507-decisiontree-algorithm/index)
-
 - [K近邻](https://github.com/juedaiyuer/researchNote/wiki/KNN)
 - 支持向量机
 - PageRank
@@ -79,78 +66,81 @@
 - 香农游戏
 - 二维码原理
 
-4.深度学习
-======
-机器学习的一个分支
-[各种编程语言的深度学习库整理](http://www.csdn.net/article/2015-09-15/2825714)
-[深度学习如何入门（知乎）](http://www.zhihu.com/question/26006703/answer/64186320?group_id=628977258887700480)
-[Elephas：Apache Spark上的Keras深度学习框架](https://github.com/maxpumperla/elephas)
-[Google开源新一代深度学习系统TensorFlow](http://geek.csdn.net/news/detail/42978)
-[TensorFlow](http://tensorflow.org/)
+---
+
+##深度学习
+
+
+- [各种编程语言的深度学习库整理](http://www.csdn.net/article/2015-09-15/2825714)
+- [深度学习如何入门（知乎）](http://www.zhihu.com/question/26006703/answer/64186320?group_id=628977258887700480)
+- [Elephas：Apache Spark上的Keras深度学习框架](https://github.com/maxpumperla/elephas)
+- [Google开源新一代深度学习系统TensorFlow](http://geek.csdn.net/news/detail/42978)
+- [TensorFlow](http://tensorflow.org/)
 
 
 ----------
 
 
- 1. 感知器
- 2. 反向传播算法
- 3. 自动编码器
- 4. 栈式自编码器
- 5. 微调多层自编码算法
- 6. 深度信息网络
- 7. softmax回归
- 8. 白化
- 9. 池化
- 10. 受限玻尔兹曼机
- 11. 稀疏编码
- 12. 递归神经网络
- 13. 卷积神经网络---图像识别，语音识别,,.
- 14. 前馈神经网络
+- 感知器
+- 反向传播算法
+- 自动编码器
+- 栈式自编码器
+- 微调多层自编码算法
+- 深度信息网络
+- softmax回归
+- 白化
+- 池化
+- 受限玻尔兹曼机
+- 稀疏编码
+- 递归神经网络
+- 卷积神经网络---图像识别，语音识别,,.
+- 前馈神经网络
 
-5.全文检索
-======
 
- 1. 搜索建索引过程
- 2. 搜索评分过程
- 3. 搜索查询分析器
- 4. Rocchio相关反馈算法
- 5. 向量空间模型
- 6. BM25基于概率的搜索评分
- 7. Lucene源码分析
- 8. solrcloud
- 9. Solr空间搜索原理
- 10. GeoHash算法
- 11. 地理空间距离计算原理
- 12. WAND检索算法
- 13. 智能化信息检索模型
- 14. Kullback-Leibler距离/相关熵
- 15. 交叉熵
+##全文检索
 
-6.计算广告
-======
 
- 1. 正文广告
- 2. 上下文广告
- 3. 显示广告
- 4. 合约广告
- 5. 竞价广告
- 6. 搜索广告
- 7. 受众定向
- 8. 竞价广告的定价机制
- 9. eCPM估计
- 10. 广义第二高价
- 11. 精准人群定向
- 12. 实时竞价
- 13. 广告交易平台
- 14. 需求方平台(DSP)程序购买
- 15. 广告有效性原理
- 16. 二部图匹配算法
- 17. HWM算法
- 18. 点击流挖掘
- 19. 广告系统的一些商业模式
- 20. 实时反作弊
- 21. CTR点击预测
- 22. 架构
+- 搜索建索引过程
+- 搜索评分过程
+- 搜索查询分析器
+- Rocchio相关反馈算法
+- 向量空间模型
+- BM25基于概率的搜索评分
+- Lucene源码分析
+- solrcloud
+- Solr空间搜索原理
+- GeoHash算法
+- 地理空间距离计算原理
+- WAND检索算法
+- 智能化信息检索模型
+- Kullback-Leibler距离/相关熵
+- 交叉熵
+
+##计算广告##
+
+
+- 正文广告
+- 上下文广告
+- 显示广告
+- 合约广告
+- 竞价广告
+- 搜索广告
+- 受众定向
+- 竞价广告的定价机制
+- eCPM估计
+- 广义第二高价
+- 精准人群定向
+- 实时竞价
+- 广告交易平台
+- 需求方平台(DSP)程序购买
+- 广告有效性原理
+- 二部图匹配算法
+- HWM算法
+- 点击流挖掘
+- 广告系统的一些商业模式
+- 实时反作弊
+- CTR点击预测
+- 架构
 
 ##自然语言处理##
 
@@ -159,78 +149,77 @@
 ----------
 
 
- 1. N-gram语言模型
- 2. 词共现/TFIDF
- 3. 噪声信道模型
- 4. 统计分类模型
- 5. 语义相关性
- 6. 基于HMM的词性标注
- 7. 统计语言模型的评价方法
- 8. 扩充转移网络
- 9. 动态规划算法
- 10. 最小编辑距离
- 11. 浅层句法分析技术
- 12. 知识库的构建
- 13. 命名实体识别
- 14. 未登陆词识别
- 15. 语言模型结构设计
- 16. 树邻近语法
- 17. 文本建模
- 18. 随机上下文无关文法
- 19. 概率上下文文法
- 20. 同义词自动构建（词共现，基于浅层语法分析）
- 21. 文本分类技术
+- N-gram语言模型
+- 词共现/TFIDF
+- 噪声信道模型
+- 统计分类模型
+- 语义相关性
+- 基于HMM的词性标注
+- 统计语言模型的评价方法
+- 扩充转移网络
+- 动态规划算法
+- 最小编辑距离
+- 浅层句法分析技术
+- 知识库的构建
+- 命名实体识别
+- 未登陆词识别
+- 语言模型结构设计
+- 树邻近语法
+- 文本建模
+- 随机上下文无关文法
+- 概率上下文文法
+- 同义词自动构建（词共现，基于浅层语法分析）
+- 文本分类技术
 
-8.架构
-====
+##架构
 
- 1. OOP
- 2. 聊天系统/实时高效信息系统架构与源码
- 3. Bloom Filter 过滤器
- 4. 分布式时钟（逻辑时钟） 同步技术
- 5. SCALA
- 6. Netty
- 7. Jetty
- 8. 一致性Hash
- 9. 分布式基本组建
- 10. 原子广播
+- OOP
+- 聊天系统/实时高效信息系统架构与源码
+- Bloom Filter 过滤器
+- 分布式时钟（逻辑时钟） 同步技术
+- SCALA
+- Netty
+- Jetty
+- 一致性Hash
+- 分布式基本组建
+- 原子广播
 
-9.爬虫
-====
+##爬虫##
 
-1. 爬虫原理
-2. 分布式架构
-3. 通用爬虫
-4. 主题爬虫
-5. Nutch
-6. Xpath
-7. 网页去重
-8. URL去重
 
-10.应用
-=====
+- 爬虫原理
+- 分布式架构
+- 通用爬虫
+- 主题爬虫
+- Nutch
+- Xpath
+- 网页去重
+- URL去重
 
- 1. 人脸识别
- 2. 垃圾邮件分类
- 3. 文本聚类
- 4. 语音合成（分解）
- 5. 语音识别
- 6. 手写识别
- 7. 推荐系统
- 8. 文档主题分析
- 9. 二进制权限系统
- 10. 搜索引擎关键字智能提示
- 11. 最小敏感局部hash算法
- 12. Simrank
- 13. 手写输入法
- 14. 为文本生成关键词和摘要
- 15. 拼音缩写提取
- 16. 汉字转拼音/拼音转汉字
- 17. 机器翻译
- 18. 自动提取标签
- 19. 图片提取标题
- 20. 文字生成图像
- 21. 问答系统
+##应用##
+
+
+- 人脸识别
+- 垃圾邮件分类
+- 文本聚类
+- 语音合成（分解）
+- 语音识别
+- 手写识别
+- 推荐系统
+- 文档主题分析
+- 二进制权限系统
+- 搜索引擎关键字智能提示
+- 最小敏感局部hash算法
+- Simrank
+- 手写输入法
+- 为文本生成关键词和摘要
+- 拼音缩写提取
+- 汉字转拼音/拼音转汉字
+- 机器翻译
+- 自动提取标签
+- 图片提取标题
+- 文字生成图像
+- 问答系统
 ...
 
 
@@ -260,7 +249,7 @@
 
 ##个人收集网址##
 
-- [Microsoft Research ](http://research.microsoft.com/apps/catalog/default.aspx?t=people&sb=az)
+- [Microsoft Research](http://research.microsoft.com/apps/catalog/default.aspx?t=people&sb=az)
 - [机器学习温和指南](http://www.csdn.net/article/2015-09-08/2825647)
 - [从零实现来理解机器学习算法：书籍推荐及障碍的克服](http://www.csdn.net/article/2015-09-08/2825646)
 - [伯乐在线---机器学习](http://blog.jobbole.com/tag/machinelearning/)
@@ -338,6 +327,11 @@
 - Gilberto Titericz Jr. 
 - Kirk Borne 
 - Doug Cutting 
+
+
+##web##
+
+- [DeepMind](https://deepmind.com/)
 
 
 ---

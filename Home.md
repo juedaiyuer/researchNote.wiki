@@ -28,7 +28,7 @@
 ---
 
 若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
-进BAT是难...  
+
 知乎：有哪些软件堪称「神器」，却不为大众所知？ 转起来很Hai...
 
 ---
@@ -70,7 +70,9 @@
 
 >Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
 
->GPU平台...NVIDA,图形芯片向深度学习的转向
+>GPU平台...NVIDA,图形芯片向深度学习的转向  
+
+>自己的资源整理与个人主页同步进行，内容趋向同步  
 
 ##Data Sci##
 
@@ -366,16 +368,11 @@
 
 ##web##
 
-###公众###
-
 - [stackoverflow](http://stackoverflow.com/)
 - [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
 - [HackerNews](https://news.ycombinator.com/)
 - [Quora](https://www.quora.com/)
-
-
-###私人收藏###
-
+- [IEEE](http://ieeexplore.ieee.org/Xplore/home.jsp)
 - [tutorialspoint](https://www.tutorialspoint.com/index.htm)
 - [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)

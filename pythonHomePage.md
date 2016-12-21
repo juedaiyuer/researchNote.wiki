@@ -17,6 +17,7 @@
 - [scipy](https://github.com/juedaiyuer/researchNote/wiki/scipy)
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
 - [数据聚合与分组运算](https://github.com/juedaiyuer/researchNote/wiki/pandasDataAggregationGroup)
+- [两个变量---建立关系](https://github.com/juedaiyuer/researchNote/wiki/twoVariablesBuildRelationships)
 
 
 ###绘图和可视化
@@ -72,7 +73,7 @@ NLTK
 - 复杂性思考
 - 集体智慧编程
 - python金融大数据分析
-- 数据之魅：基于开源工具的数据分析
+- 数据之魅：基于开源工具的数据分析---doing
 - 社交网站的数据挖掘与分析
 - 像计算机科学家一样思考Python
 - Python编程快速上手让繁琐工作自动化

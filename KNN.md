@@ -107,7 +107,7 @@ label每个数据点的标签信息，包含的元素个数等于group矩阵行�
 输入命令
 
 	>>> reload(kNN)
-	>>> dataingDataMat,datingLabels=kNN.file2matrix('datingTestSet2.txt')
+	>>> datingDataMat,datingLabels=kNN.file2matrix('datingTestSet2.txt')
 
 成功导入文件中的数据后，可以简单检查一下数据内容
 
@@ -121,6 +121,31 @@ label每个数据点的标签信息，包含的元素个数等于group矩阵行�
 		   [  4.37570000e+04,   7.88260100e+00,   1.33244600e+00]])
 	>>> datingLabels[0:20]
 	[3, 2, 1, 1, 1, 1, 3, 3, 1, 3, 1, 1, 2, 1, 1, 1, 1, 1, 2, 3]
+
+
+###创建散点图###
+
+使用matplotlib制作原始数据的散点图
+
+	>>> import matplotlib
+	>>> import matplotlib.pyplot as plt
+	>>> fig=plt.figure()
+	>>> ax=fig.add_subplot(111)
+	>>> ax.scatter(datingDataMat[:,1],datingDataMat[:,2])
+	<matplotlib.collections.PathCollection object at 0x7f9dc05aedd0>
+	>>> plt.show()
+
+散点图使用datingDataMat矩阵的第二，三列数据  
+
+没有使用样本分类的特征值，难以辨别图中的点究竟属于哪个样本分类  
+
+Matplotlib库提供的scatter函数支持个性化标记散点图的点  
+
+![KnnDemo1.png](https://github.com/juedaiyuer/my_images/blob/master/ml/KnnDemo1.png)
+
+
+
+
 
 
 ##source##
