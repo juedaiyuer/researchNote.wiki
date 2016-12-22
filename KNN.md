@@ -144,7 +144,42 @@ Matplotlib库提供的scatter函数支持个性化标记散点图的点
 ![KnnDemo1.png](https://github.com/juedaiyuer/my_images/blob/master/ml/KnnDemo1.png)
 
 
+###准备数据###
 
+归一化数值
+
+	newValue=(oldValue-min)/(max-min)
+
+
+
+代码如下
+
+	def autoNorm(dataSet):
+		#每列选取最小值，参数0可以使函数从列中选取最小值
+		minVals = dataSet.min(0)		
+		maxVals = dataSet.max(0)
+		ranges = maxVals - minVals
+		normDataSet = zeros(shape(dataSet))
+		m = dataSet.shape[0]
+		normDataSet = dataSet - tile(minVals, (m,1))
+		normDataSet = normDataSet/tile(ranges, (m,1))   #element wise divide
+		return normDataSet, ranges, minVals
+
+重新加载kNN.py模块
+
+	>>> normMat,ranges,minVals=kNN.autoNorm(datingDataMat)
+	>>> normMat
+	array([[ 0.44832535,  0.39805139,  0.56233353],
+		   [ 0.15873259,  0.34195467,  0.98724416],
+		   [ 0.28542943,  0.06892523,  0.47449629],
+		   ..., 
+		   [ 0.29115949,  0.50910294,  0.51079493],
+		   [ 0.52711097,  0.43665451,  0.4290048 ],
+		   [ 0.47940793,  0.3768091 ,  0.78571804]])
+	>>> ranges
+	array([  9.12730000e+04,   2.09193490e+01,   1.69436100e+00])
+	>>> minVals
+	array([ 0.      ,  0.      ,  0.001156])
 
 
 

@@ -80,8 +80,9 @@
 - [大数据个人主页]()
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
-- [R个人主页]()
+- [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)
 
 ###Link###
 
@@ -491,6 +492,14 @@
 
 - 中国电机工程学报
 - 电工技术学报
+
+---
+
+##机械极致##
+
+- [car](https://github.com/juedaiyuer/researchNote/wiki/carHomePage)
+
+
 
 ---
 
