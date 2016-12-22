@@ -87,8 +87,11 @@
 ###Link###
 
 - [天池](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
-- [Kaggle]()
+- [Kaggle](https://www.kaggle.com/)
 - [DataCastle]()
+- [KDD-CUP](http://www.kdd.org/kdd-cup)
+- [滴滴研究院](http://research.xiaojukeji.com/index.html)
+- [Byte Cup](http://www.saikr.com/bytecup/2016)---今日头条
 
 
 ---

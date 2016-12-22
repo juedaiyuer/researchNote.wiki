@@ -167,6 +167,7 @@ Matplotlib库提供的scatter函数支持个性化标记散点图的点
 
 重新加载kNN.py模块
 
+	>>> reload(kNN)
 	>>> normMat,ranges,minVals=kNN.autoNorm(datingDataMat)
 	>>> normMat
 	array([[ 0.44832535,  0.39805139,  0.56233353],
@@ -182,6 +183,36 @@ Matplotlib库提供的scatter函数支持个性化标记散点图的点
 	array([ 0.      ,  0.      ,  0.001156])
 
 
+###测试：验证分类器###
+
+分类器针对约会网站的测试代码
+
+	def datingClassTest():
+		hoRatio = 0.50      #hold out 10%
+		datingDataMat,datingLabels = file2matrix('datingTestSet2.txt')       #load data setfrom file
+		normMat, ranges, minVals = autoNorm(datingDataMat)
+		m = normMat.shape[0]
+		numTestVecs = int(m*hoRatio)
+		errorCount = 0.0
+		for i in range(numTestVecs):
+		    classifierResult = classify0(normMat[i,:],normMat[numTestVecs:m,:],datingLabels[numTestVecs:m],3)
+		    print "the classifier came back with: %d, the real answer is: %d" % (classifierResult, datingLabels[i])
+		    if (classifierResult != datingLabels[i]): errorCount += 1.0
+		print "the total error rate is: %f" % (errorCount/float(numTestVecs))
+		print errorCount
+
+
+---
+
+##手写识别系统##
+
+
+
+
+
+
+
+---
 
 ##source##
 
