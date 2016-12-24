@@ -281,19 +281,19 @@
 
 ###中国大牛组###
 
-- 周志华[个人主页](http://cs.nju.edu.cn/zhouzh/)
-- 杨强[个人主页](http://www.cse.ust.hk/~qyang/)
-- 李建中 ---分布式数据库
-- 唐杰  ---图挖掘[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)
+- 周志华---[个人主页](http://cs.nju.edu.cn/zhouzh/)
+- 杨强---[个人主页](http://www.cse.ust.hk/~qyang/)
+- 李建中---分布式数据库
+- 唐杰---[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)图挖掘
 - 张钹
-- 刘铁岩[个人主页](http://research.microsoft.com/en-us/people/tyliu/)
-- 王海峰 ---信息检索，NPL,机器翻译[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)
-- 何晓飞 --- 多媒体处理，图像检索，流型学习[个人主页](http://people.cs.uchicago.edu/~xiaofei/)
+- 刘铁岩---[个人主页](http://research.microsoft.com/en-us/people/tyliu/)
+- 王海峰---[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)信息检索，NPL,机器翻译
+- 何晓飞---[个人主页](http://people.cs.uchicago.edu/~xiaofei/)多媒体处理，图像检索，流型学习
 - 朱军
-- 吴军[个人主页](http://www.cs.jhu.edu/~junwu/)
-- 张栋[个人主页](http://weibo.com/machinelearning)
-- 戴文渊[个人主页](http://apex.sjtu.edu.cn/apex_wiki/Wenyuan_Dai)
-- 李航---华为诺亚方舟实验室[华为诺亚方舟实验室](http://www.noahlab.com.hk/)
+- 吴军---[个人主页](http://www.cs.jhu.edu/~junwu/)
+- 张栋---[个人主页](http://weibo.com/machinelearning)
+- 戴文渊---[个人主页](http://apex.sjtu.edu.cn/apex_wiki/Wenyuan_Dai)
+- 李航---[华为诺亚方舟实验室](http://www.noahlab.com.hk/)
 
 《中国大牛组》资源来源于[小木虫](http://emuch.net/html/201209/4842092.html)
 
@@ -301,10 +301,12 @@
 
 >大拿们都有其链接(LinkedIn/Twitter)
 
-- 李飞飞，李佳
+- 李飞飞---[ImageNet](http://www.image-net.org/)
+- 李佳
+- Jeff Dean
 - Geoffrey Hinton---[个人主页](http://www.cs.toronto.edu/~hinton/)
-- Yann Lecun---[个人主页](http://yann.lecun.com/)
-- Yoshua Bengio---[个人主页](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)
+- Yann Lecun---[个人主页](http://yann.lecun.com/)---Yann Lecun
+- Yoshua Bengio---[个人主页](http://www.iro.umontreal.ca/~bengioy/yoshua_en/index.html)---[MILA]()
 - Jurgen Schmidhuber---[个人主页](http://people.idsia.ch/~juergen/)
 - Alex “Sandy” Pentland---[个人主页](http://web.media.mit.edu/~sandy/)
 - Peter Norvig---[个人主页](http://norvig.com/)
@@ -328,11 +330,18 @@
 - Kirk Borne 
 - Doug Cutting 
 - karpathy---[Github](https://github.com/karpathy)---李飞飞高徒
+- DemisHassabis---Deepmind
+- David Silver---Deepmind
+- Piotr Dollar---[个人主页](http://www.mmp.rwth-aachen.de/)---Facebook人工智能研究室
+- 田渊栋---Facebook人工智能研究室
+- 贾扬清---Caffe作者---Facebook
 
 ##web##
 
 - [DeepMind](https://deepmind.com/)
-
+- [Google Brain]()
+- [Facebook人工智能实验室（FAIR）]()
+- [百度大脑]()
 
 ---
 

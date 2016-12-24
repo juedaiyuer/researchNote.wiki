@@ -4,13 +4,19 @@
 
 专家系统经常使用决策树  
 
-ID3算法划分数据集  
-
 ##信息增益##
+
+首先来两个英文术语：
+
+- 信息增益 information gain 
+- 熵 entropy
+
+如何度量数据集的无序程度
 
 计算给定数据集的香农熵
 
 	def calcShannonEnt(dataSet):
+		#计算数据集中实例的总数
 		numEntries = len(dataSet)
 		labelCounts = {}
 		for featVec in dataSet: #the the number of unique elements and their occurance
@@ -51,9 +57,15 @@ ID3算法划分数据集
 
 ##划分数据集##
 
-按照给定特征划分数据集
+ID3算法划分数据集  
 
+按照给定特征划分数据集
 	
+	'''
+		dataSet	待划分的数据集	
+		axis	划分数据集的特征
+		value	特征的返回值
+	'''	
 	def splitDataSet(dataSet, axis, value):
 		retDataSet = []
 		for featVec in dataSet:

@@ -409,6 +409,8 @@
 - [字幕组](http://www.zimuzu.tv/eresourcelist/)
 - [知乎](https://www.zhihu.com/)
 - [数盟](http://dataunion.org/)
+- [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
+- [极验](http://www.geetest.com/)
 
 
 ---
