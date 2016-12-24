@@ -11,10 +11,11 @@
 ##link##
 
 - [PaddlePaddle](http://www.paddlepaddle.org/)
-- [TensorFlow](https://www.tensorflow.org/)
-- [CAFFE](http://caffe.berkeleyvision.org/)
+- [TensorFlow](https://www.tensorflow.org/)---doing
+- [CAFFE](http://caffe.berkeleyvision.org/)---doing
 - [Theano](http://deeplearning.net/software/theano/)
 - [Deeplearning4j](https://deeplearning4j.org/)
+- [torch]()
 
 ![dl](https://github.com/juedaiyuer/my_images/blob/master/dl/dl.png)
 

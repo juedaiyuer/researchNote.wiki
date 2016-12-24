@@ -333,8 +333,8 @@
 - DemisHassabis---Deepmind
 - David Silver---Deepmind
 - Piotr Dollar---[个人主页](http://www.mmp.rwth-aachen.de/)---Facebook人工智能研究室
-- 田渊栋---Facebook人工智能研究室
-- 贾扬清---Caffe作者---Facebook
+- 田渊栋---Facebook人工智能研究室---[知乎](https://www.zhihu.com/people/tian-yuan-dong/answers)
+- 贾扬清---Caffe作者---Facebook---[知乎](https://www.zhihu.com/people/jiayangqing/answers)
 
 ##web##
 
