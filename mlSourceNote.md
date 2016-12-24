@@ -327,7 +327,7 @@
 - Gilberto Titericz Jr. 
 - Kirk Borne 
 - Doug Cutting 
-
+- karpathy---[Github](https://github.com/karpathy)---李飞飞高徒
 
 ##web##
 
