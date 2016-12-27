@@ -77,7 +77,7 @@
 ##Data Sci##
 
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
-- [大数据个人主页]()
+- [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
@@ -250,6 +250,7 @@
 - DSP
 - 单片机
 - robot
+- 3D打印
 
 
 ##工控机##
