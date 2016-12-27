@@ -1,0 +1,6 @@
+#RSS#
+
+##ubuntu##
+
+- RSSOwl
+- Liferea

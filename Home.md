@@ -169,6 +169,8 @@
 - [intellij ideal](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
+- [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
+- 
 
 ---
 
@@ -402,9 +404,6 @@
 - [ChinaByte比特网](http://www.chinabyte.com/)
 - [简书](http://www.jianshu.com/)
 - [CDC](http://www.cdc.gov/)
-- [MIT](http://web.mit.edu/)
-- [MCU]()
-- [Stanford]()
 - [DARPA](http://www.darpa.mil/)
 - [字幕组](http://www.zimuzu.tv/eresourcelist/)
 - [知乎](https://www.zhihu.com/)
@@ -412,6 +411,12 @@
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)
 
+
+###大学组###
+
+- [MIT](http://web.mit.edu/)
+- [MCU]()
+- [Stanford]()
 
 ---
 

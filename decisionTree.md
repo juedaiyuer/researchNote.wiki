@@ -31,7 +31,9 @@
 
 更改工作目录，系统路径
 
+	>>> import os	
 	>>> os.chdir("/home/juedaiyuer/mycode/researchNote/machinelearning/Ch03")
+	>>> import sys
 	>>> sys.path.append("/home/juedaiyuer/mycode/researchNote/machinelearning/Ch03")
 
 测试
@@ -99,7 +101,46 @@ extend()和append()的区别
 	>>> trees.splitDataSet(myDat,0,0)
 	[[1, 'no'], [1, 'no']]
 
+选择最好的数据集划分方式
+
+	'''
+		调用数据满足一定的要求：
+		1.数据必须是一种列表元素组成的列表，所有的列表元素都要具有相同的数据长度
+		2.数据的最后一列或者每个实例的最后一个元素是当前实例的类别标签	
 	
+	'''
+	def chooseBestFeatureToSplit(dataSet):
+		numFeatures = len(dataSet[0]) - 1      #the last column is used for the labels
+		baseEntropy = calcShannonEnt(dataSet)
+		bestInfoGain = 0.0; bestFeature = -1
+		for i in range(numFeatures):        #iterate over all the features
+		    featList = [example[i] for example in dataSet]	#create a list of all the examples of this feature
+		    uniqueVals = set(featList)       #get a set of unique values
+		    newEntropy = 0.0
+		    for value in uniqueVals:		#遍历当前特征中的所有唯一属性值
+		        subDataSet = splitDataSet(dataSet, i, value)
+		        prob = len(subDataSet)/float(len(dataSet))
+		        newEntropy += prob * calcShannonEnt(subDataSet)
+		    infoGain = baseEntropy - newEntropy     #calculate the info gain; ie reduction in entropy
+		    if (infoGain > bestInfoGain):       #compare this to the best gain so far
+		        bestInfoGain = infoGain         #if better than current best, set to best
+		        bestFeature = i
+		return bestFeature                      #returns an integer
+
+
+测试
+
+	>>>	reload(trees)
+	>>> myDat,labels=trees.createDataSet()
+	>>> trees.chooseBestFeatureToSplit(myDat)
+	0
+	>>> myDat
+	[[1, 1, 'yes'], [1, 1, 'yes'], [1, 0, 'no'], [0, 1, 'no'], [0, 1, 'no']]
+
+	
+##递归构建决策树##
+
+
 
 
 

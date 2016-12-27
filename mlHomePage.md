@@ -6,6 +6,7 @@
 - [岭回归](https://github.com/juedaiyuer/researchNote/wiki/ridgeRegression)
 - [k近邻算法](https://github.com/juedaiyuer/researchNote/wiki/KNN)
 - [决策树](https://github.com/juedaiyuer/researchNote/wiki/decisionTree)
+- [朴素贝叶斯](https://github.com/juedaiyuer/researchNote/wiki/naiveBayes)
 
 
 
