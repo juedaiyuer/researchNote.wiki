@@ -79,9 +79,9 @@
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
-- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
-- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)
+- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
+- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)matlab的对手，并开源
 - [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)
 
 ###Link###
@@ -251,6 +251,7 @@
 - 单片机
 - robot
 - 3D打印
+- 树霉派
 
 
 ##工控机##

@@ -4,6 +4,10 @@
 
 
 
+##TensorFlow##
+
+- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall)
+
 
 
 ---
