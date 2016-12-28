@@ -81,8 +81,8 @@
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
-- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)matlab的对手，并开源
-- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)
+- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)matlab的对手，并且开源
+- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)办公软件集锦
 
 ###Link###
 
