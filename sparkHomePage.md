@@ -1,4 +1,5 @@
 #spark个人主页#
 
-- [spark安装](https://github.com/juedaiyuer/researchNote/wiki/installSpark)
-- [官网Examples](https://github.com/juedaiyuer/researchNote/wiki/sparkOfficeWebsite)
+- [spark运行](https://github.com/juedaiyuer/researchNote/wiki/runSpark)
+- [word count](https://github.com/juedaiyuer/researchNote/wiki/sparkWordCount)
+- [官网Examples](https://github.com/juedaiyuer/researchNote/wiki/sparkOfficeWebsite)第一次尝试运行，time:2016.12.28
