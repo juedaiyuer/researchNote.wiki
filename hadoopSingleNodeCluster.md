@@ -10,9 +10,23 @@ edit the file etc/hadoop/hadoop-env.sh to define some parameters as follows:
 This will display the usage documentation for the hadoop script.
 
 
+##官网示例##
+
+By default, Hadoop is configured to run in a non-distributed mode, as a single Java process. This is useful for debugging.
+
+The following example copies the unpacked conf directory to use as input and then finds and displays every match of the given regular expression. Output is written to the given output directory.
+
+	$ mkdir input
+	$ cp etc/hadoop/*.xml input
+	$ bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.7.2.jar grep input output 'dfs[a-z.]+'
+	$ cat output/*
+
+
+
+
 ##创建本地的示例数据文件##
 
-在hadoop文件下创建一个文件夹mytest,可以是任意位置，根据自身情况而定  
+在hadoop文件下创建一个文件夹mytest,可以是任意位置，根据自身情况而定；用来存储本地原始数据  
 
 mytest.txt
 
@@ -29,6 +43,8 @@ mytest.txt
 查看文件是否正确传入到HDFS的文件目录下
 
 	$ bin/hadoop fs -ls /hdfsInput 
+	
+	$ bin/hadoop fs -cat /hdfsInput/*
 
 
 

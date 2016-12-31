@@ -7,6 +7,7 @@
 ##jar包##
 - [maven中央仓库](http://mvnrepository.com/)
 - [jarfire](http://cn.jarfire.org/)
+- [jar笔记与命令](https://github.com/juedaiyuer/researchNote/wiki/jarNote)
 
 ##工具篇##
 
