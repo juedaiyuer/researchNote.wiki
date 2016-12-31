@@ -18,8 +18,11 @@ The following example copies the unpacked conf directory to use as input and the
 
 	$ mkdir input
 	$ cp etc/hadoop/*.xml input
+	# 正则表达式，寻找dfs开头的，后面跟1个或1个以上的字母
 	$ bin/hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.7.2.jar grep input output 'dfs[a-z.]+'
 	$ cat output/*
+
+
 
 
 

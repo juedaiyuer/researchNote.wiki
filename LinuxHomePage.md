@@ -29,6 +29,7 @@
 - [LVM](https://github.com/juedaiyuer/researchNote/wiki/LVM)
 - [Linux壁纸](https://github.com/juedaiyuer/researchNote/wiki/linuxWallpaper)
 - [](https://github.com/juedaiyuer/researchNote/wiki/directoryStructure)
+- [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
 
 
 

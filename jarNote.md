@@ -31,3 +31,8 @@
 	-C  表示转到相应的目录下执行jar命令,相当于cd到那个目录，然后不带-C执行jar命令
 
 
+##source##
+
+- [JAR命令&JAR包详解](http://blog.chinaunix.net/uid-692788-id-2681136.html)
+
+
