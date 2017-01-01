@@ -23,7 +23,8 @@
 - [为知笔记](http://www.wiz.cn/)---纯笔记---有Linux客户端^^
 - Github(wiki)
 
->个人wiki搜索^^;检索解决方案
+>个人wiki搜索^^  
+>检索解决方案  
 
 ---
 
@@ -63,7 +64,7 @@
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 - [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
-- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabAI)
+- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [神经网络]()...
 - [蚁群]()
 - [CUDA]
@@ -72,6 +73,8 @@
 
 >GPU平台...NVIDA,图形芯片向深度学习的转向  
 
+>FPGA,专用集成电路（ASIC）  
+
 >自己的资源整理与个人主页同步进行，内容趋向同步  
 
 ##Data Sci##
@@ -79,10 +82,11 @@
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
+- [爬虫个人主页](https://github.com/juedaiyuer/researchNote/wiki/webCrawlerHomePage)
 - [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
-- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)matlab的对手，并且开源
-- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)办公软件集锦
+- [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)---matlab的对手，并且开源
+- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列
 
 ###Link###
 
@@ -105,6 +109,7 @@
 
 >语言无所谓，重要的是**解决实际问题**  
 >要是能够霸气用汇编语言编写一个AI，那就无话可说了  
+>《超体》的露西倒是成功了，可惜那还是科幻
 
 
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
@@ -253,6 +258,10 @@
 - 3D打印
 - 树霉派
 
+>将来有时间了，一定玩玩仿真，都没有继续深入  
+
+>军事技术  
+
 
 ##工控机##
 
@@ -385,6 +394,7 @@
 - [About云](http://www.aboutyun.com/)
 - [电驴](http://www.verycd.com/)
 - [菜鸟要飞](http://www.newbiefly.com/)
+- [大疆](http://www.dji.com/cn)
 - [runoob](http://www.runoob.com/python/func-number-sqrt.html)里面有很多手册
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
@@ -495,6 +505,8 @@
 
 - 超体
 - 黑客帝国
+- 钢铁侠
+- 复仇者联盟
 
 ---
 
