@@ -24,7 +24,13 @@
 - Github(wiki)
 
 >个人wiki搜索^^  
+
 >检索解决方案  
+
+###自己的博客###
+
+- [CSDN博客](http://blog.csdn.net/alive2012)
+- [博客园](http://www.cnblogs.com/juedaiyuer/)
 
 ---
 
@@ -375,6 +381,7 @@
 - 伞哥
 - tombkeeper
 - 刺总（吴翰清）
+- [翟博客](http://www.zhaizhouwei.cn/)---Hadoop核心技术
 
 
 ###博客园###

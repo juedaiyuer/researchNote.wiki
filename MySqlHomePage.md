@@ -75,12 +75,14 @@
 
 ##书单##
 
-#MySQL个人书单#
-
 - 深入浅出MySQL:数据库开发、优化与管理维护
 - MySQL技术内幕:InnoDB存储引擎
 - 高性能MySQL
 - MySQL数据库开发，优化与管理维护
+
+##Link##
+
+- [扛得住的MySQL数据库架构---imooc](http://coding.imooc.com/learn/list/49.html)
 
 
 

@@ -1,7 +1,19 @@
 #hadoop个人主页#
 
-- [hadoop环境变量](hadoopEnvironmentVariables)
+- [hadoop环境变量与配置](https://github.com/juedaiyuer/researchNote/wiki/hadoopEnvironmentVariables)
 - [hadoop单节点运行](https://github.com/juedaiyuer/researchNote/wiki/hadoopSingleNodeCluster)
+- [hadoop伪分布运行](https://github.com/juedaiyuer/researchNote/wiki/hadoopPseudoDistributedOperation)
 
+##HDFS##
+
+
+
+
+##YARN##
+
+
+
+
+##source##
 
 - [Hadoop Wiki](https://wiki.apache.org/hadoop/)

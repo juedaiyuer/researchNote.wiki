@@ -110,9 +110,16 @@ Hadoop命令会启动一个JVM来运行这个MapReduce程序，并自动获得Ha
 
 	$ hadoop jar share/hadoop/mapreduce/hadoop-mapreduce-examples-2.7.3.jar wordcount hdfsInput hdfsOutput
 
+执行jar的时候需要的是绝对路径,需要设置classpath
+
+
+
+
+
 
 ##source##
 
 - [Hadoop: Setting up a Single Node Cluster](https://hadoop.apache.org/docs/stable/hadoop-project-dist/hadoop-common/SingleCluster.html)
 - [Hadoop下面WordCount运行详解](http://www.cnblogs.com/madyina/p/3708153.html)
 - [Hadoop2.7.1运行wordcount](http://jingyan.baidu.com/article/ce09321b7a2e052bff858fd9.html)
+- [Hadoop入门进阶步步高（三）-配置Hadoop](http://blog.csdn.net/fenglibing/article/details/31051225)
