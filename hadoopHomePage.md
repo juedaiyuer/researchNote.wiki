@@ -6,7 +6,7 @@
 
 ##HDFS##
 
-
+- [hdfs命令](https://github.com/juedaiyuer/researchNote/wiki/hdfsCommand)---私人版
 
 
 ##YARN##

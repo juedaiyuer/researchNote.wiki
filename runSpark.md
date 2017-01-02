@@ -1,4 +1,4 @@
-#spark安装#
+#spark运行#
 
 ##Interactive Python Shell##
 
@@ -21,7 +21,7 @@ Spark（和PySpark）的执行可以特别详细，很多INFO日志消息都会�
 
 	cp log4j.properties.template log4j.properties
 
-编辑新文件，用WARN替换代码中出现的INFO。
+**编辑新文件，用WARN替换代码中出现的INFO**
 
 
 ##source##

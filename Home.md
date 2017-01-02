@@ -92,7 +92,7 @@
 - [R个人主页](https://github.com/juedaiyuer/researchNote/wiki/RHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)---matlab的对手，并且开源
-- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列
+- [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列---wps有Linux版本
 
 ###Link###
 
@@ -408,6 +408,7 @@
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
 - [网易云课堂](http://study.163.com/)
 - [慕课网](http://www.imooc.com/)
+- [coursera](https://www.coursera.org/)
 - [实验楼](https://www.shiyanlou.com/)
 - [CSDN](http://www.csdn.net/)---知识库很有意思
 - [博客园](http://www.cnblogs.com/)******
@@ -418,7 +419,7 @@
 - [伯乐在线](http://hao.jobbole.com/)
 - [电子发烧友](http://www.elecfans.com/)
 - [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
-- [优达学城](https://cn.udacity.com/)
+- [优达学城](https://cn.udacity.com/)---coursera
 - [segmentfault](https://segmentfault.com/)
 - [ChinaByte比特网](http://www.chinabyte.com/)
 - [简书](http://www.jianshu.com/)

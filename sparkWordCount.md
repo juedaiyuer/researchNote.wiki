@@ -9,14 +9,24 @@
 
 	./bin/pyspark -master local[4] -py-files yourfile.py
 
-使用本地文件系统的路径
+##读取本地文件测试##
 
-	textFile = sc.textFile("yourpath/yourfile")
 
-spark默认从HDFS中读取数据  
+
 
 登录hadoop主节点将文件上传到HDFS上，然后再从HDFS中读入数据
 
 	hadoop fs -put /yourpath/yourfile input
 
 	textFile=sc.textFile("hdfs://...")
+
+##spark读取文件##
+
+- 默认是从hdfs读取文件，也可以指定sc.textFile("路径").在路径前面加上hdfs://表示从hdfs文件系统上读
+- 本地文件读取 sc.textFile("路径").在路径前面加上file:// 表示从本地文件系统读，如file:///home/user/spark/README.md
+
+
+
+##source##
+
+- [Apache Spark Examples](http://spark.apache.org/examples.html)
