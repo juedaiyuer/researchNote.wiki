@@ -29,11 +29,13 @@ Format the filesystem:
 
 	$ hdfs namenode -format
 
-跳出的一堆运行参数，先不用管它，以后会逐渐深入；注意不要出现Error相关的提示就好
+跳出的一堆运行参数，先不用管它，以后会逐渐深入；注意不要出现Error相关的提示就好  
 
-Start NameNode daemon and DataNode daemon:
+Start NameNode daemon and DataNode daemon(**运行**)
 
 	$ sbin/start-dfs.sh 
+
+命令窗口出现starting namenode和starting datanode  
 
 The hadoop daemon log output is written to the $HADOOP_LOG_DIR directory (defaults to $HADOOP_HOME/logs).  
 

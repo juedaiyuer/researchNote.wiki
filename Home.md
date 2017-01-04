@@ -197,6 +197,7 @@
 - [Oracle个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/oracleHomePage)
 - [Redis个人笔记篇]()
 - [Memached]()
+- [Cassandra个人主页](https://github.com/juedaiyuer/researchNote/wiki/CassandraHomePage)
 - [SQL注入]()
 
 ##极客##
@@ -404,6 +405,7 @@
 - [菜鸟要飞](http://www.newbiefly.com/)
 - [大疆](http://www.dji.com/cn)
 - [runoob](http://www.runoob.com/python/func-number-sqrt.html)里面有很多手册
+- [百度大脑](http://ai.baidu.com/)
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com

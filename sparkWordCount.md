@@ -28,14 +28,25 @@
 	>>> counts.saveAsTextFile("file:///home/juedaiyuer/opensource/hadoop-2.7.3/mytest/sparktest")
 
 
-
-
+##读取HDFS文件##
 
 登录hadoop主节点将文件上传到HDFS上，然后再从HDFS中读入数据
 
+	$ hadoop fs -mkdir /input
+
 	hadoop fs -put /yourpath/yourfile input
 
-	textFile=sc.textFile("hdfs://...")
+实际测试
+
+	>>> textFile=sc.textFile("hdfs:///input/mytest.txt")
+	>>> counts = text_file.flatMap(lambda line: line.split(" ")) \
+	...                      .map(lambda word: (word, 1)) \
+	...                      .reduceByKey(lambda a, b: a + b)
+
+
+
+
+	
 
 ##spark读取文件##
 

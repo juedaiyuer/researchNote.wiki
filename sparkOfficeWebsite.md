@@ -2,29 +2,10 @@
 
 These examples give a quick overview of the Spark API. Spark is built on the concept of distributed datasets, which contain arbitrary(任意的) Java or Python objects. You create a dataset from external data, then apply parallel operations to it. The building block of the Spark API is its RDD API. In the RDD API, there are two types of operations: transformations, which define a new dataset based on previous ones, and actions, which kick off（开始） a job to execute on a cluster. On top of Spark’s RDD API, high level APIs are provided, e.g. DataFrame API and Machine Learning API. These high level APIs provide a concise way to conduct certain data operations. In this page, we will show examples using RDD API as well as examples using high level APIs.
 
+##RDD API Examples##
 
-##Word Count##
+- [Word Count](https://github.com/juedaiyuer/researchNote/wiki/sparkWordCount)
 
-配置master参数，使用n个workder进程本地化运行spark;local[k]应该根据运行机器的CPU核数确定
-
-	./bin/pyspark -master local[4]
-
-
-指定文件到search path,便于import
-
-	./bin/pyspark -master local[4] -py-files yourfile.py
-
-使用本地文件系统的路径
-
-	textFile = sc.textFile("yourpath/yourfile")
-
-spark默认从HDFS中读取数据  
-
-登录hadoop主节点将文件上传到HDFS上，然后再从HDFS中读入数据
-
-	hadoop fs -put /yourpath/yourfile input
-
-	textFile=sc.textFile("hdfs://...")
 
 
 ###参数###

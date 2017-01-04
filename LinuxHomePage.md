@@ -28,7 +28,7 @@
 - [Ubuntu快捷键](https://github.com/juedaiyuer/researchNote/wiki/ubuntuShortcut)
 - [LVM](https://github.com/juedaiyuer/researchNote/wiki/LVM)
 - [Linux壁纸](https://github.com/juedaiyuer/researchNote/wiki/linuxWallpaper)
-- [](https://github.com/juedaiyuer/researchNote/wiki/directoryStructure)
+- [Linux目录结构](https://github.com/juedaiyuer/researchNote/wiki/directoryStructure)
 - [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
 
 
@@ -55,6 +55,7 @@
 - [make](https://github.com/juedaiyuer/researchNote/wiki/make)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/researchNote/wiki/MulticoreCPUAccelerationCommand)
 - [ftp](https://github.com/juedaiyuer/researchNote/wiki/ftp)
+- [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
 
 
 ###磁盘管理###

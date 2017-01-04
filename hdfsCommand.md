@@ -1,8 +1,11 @@
 #hdfs命令#
 
+##fs##
+
 	hadoop fs														查看Hadoop HDFS支持的所有命令
 	hadoop fs –ls													列出目录及文件信息 
 	hadoop fs –lsr													循环列出目录、子目录及文件信息
+	hadoop fs –mkdir <path>											在指定位置创建目录
 	hadoop fs –put test.txt /user/juedaiyuer						将本地文件系统的test.txt复制到HDFS文件系统的/user/juedaiyuer目录下 
 	hadoop fs –get 	/user/juedaiyuer/test.txt .						将HDFS中的test.txt复制到本地文件系统中，与-put命令相反 
 	hadoop fs –cat 	/user/juedaiyuer/test.txt 						查看HDFS文件系统里test.txt的内容
@@ -27,3 +30,19 @@
 																	-d 是否为目录，如果PATH为目录，返回0，否则返回1 
  	hadoop fs –text PATH 											显示文件的内容，当文件为文本文件时，等同于cat，文件为压缩格式（gzip以及hadoop的二进制序列文件格式）时，会先解压缩 
  	hadoop fs –help ls 												查看某个[ls]命令的帮助文档
+
+
+
+##dfs##
+
+
+##使用例子##
+
+创建一个目录
+
+	$ hadoop fs -mkdir /usr
+
+
+
+
+
