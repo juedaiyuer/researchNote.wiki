@@ -9,7 +9,24 @@
 
 	./bin/pyspark -master local[4] -py-files yourfile.py
 
+
+##官方文档上的测试##
+
+	text_file = sc.textFile("hdfs://...")
+	counts = text_file.flatMap(lambda line: line.split(" ")) \
+		         .map(lambda word: (word, 1)) \
+		         .reduceByKey(lambda a, b: a + b)
+	counts.saveAsTextFile("hdfs://...")
+
+
 ##读取本地文件测试##
+
+	>>> text_file = sc.textFile("file:///home/juedaiyuer/opensource/hadoop-2.7.3/mytest/mytest.txt")
+	>>> counts = text_file.flatMap(lambda line: line.split(" ")) \
+	...                      .map(lambda word: (word, 1)) \
+	...                      .reduceByKey(lambda a, b: a + b)
+	>>> counts.saveAsTextFile("file:///home/juedaiyuer/opensource/hadoop-2.7.3/mytest/sparktest")
+
 
 
 
