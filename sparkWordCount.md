@@ -36,21 +36,19 @@
 
 	hadoop fs -put /yourpath/yourfile input
 
-实际测试
+实际测试，想要把测试后的文件保存在HDFS上，而不是本机位置；输出的位置建立一个新的空文件夹
 
-	>>> textFile=sc.textFile("hdfs:///input/mytest.txt")
+	>>> text_file=sc.textFile("hdfs://localhost:9000/input/mytest.txt")
 	>>> counts = text_file.flatMap(lambda line: line.split(" ")) \
-	...                      .map(lambda word: (word, 1)) \
-	...                      .reduceByKey(lambda a, b: a + b)
+	...              .map(lambda word: (word, 1)) \
+	...              .reduceByKey(lambda a, b: a + b)
+	>>> counts.saveAsTextFile("hdfs://localhost:9000/input/testout")
 
-
-
-
-	
 
 ##spark读取文件##
 
 - 默认是从hdfs读取文件，也可以指定sc.textFile("路径").在路径前面加上hdfs://表示从hdfs文件系统上读
+- hdfs默认工作目录为/user/$USER,$USER是当前的登录用户名
 - 本地文件读取 sc.textFile("路径").在路径前面加上file:// 表示从本地文件系统读，如file:///home/user/spark/README.md
 
 
