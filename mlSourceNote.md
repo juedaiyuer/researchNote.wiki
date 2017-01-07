@@ -267,10 +267,10 @@
 - [25个Java机器学习工具&库](http://www.csdn.net/article/2015-12-25/2826560)
 - [49 Machine Learning Resources and Related Articles from Top Bloggers](http://www.datasciencecentral.com/profiles/blogs/49-machine-learning-resources-and-related-articles-from-top-blogg)
 
+##微信公众号##
 
-##机器之心##
-
->微信公众号
+- 机器之心
+- 新智元
 
 
 ---

@@ -7,6 +7,7 @@
 ##HDFS##
 
 - [hdfs命令](https://github.com/juedaiyuer/researchNote/wiki/hdfsCommand)---私人版
+- [HDFS创建文件](https://github.com/juedaiyuer/researchNote/wiki/hdfsCreateFile)
 
 
 ##YARN##
