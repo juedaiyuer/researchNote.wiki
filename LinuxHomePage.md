@@ -56,6 +56,7 @@
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/researchNote/wiki/MulticoreCPUAccelerationCommand)
 - [ftp](https://github.com/juedaiyuer/researchNote/wiki/ftp)
 - [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
+- [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
 
 
 ###磁盘管理###

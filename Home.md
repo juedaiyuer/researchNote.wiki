@@ -281,7 +281,7 @@
 
 >将来有时间了，一定玩玩仿真，都没有继续深入  
 
->上学的时候忙于考试，压力太大；大学的时候比较厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
+>上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 
 ##工控机##
@@ -423,6 +423,7 @@
 - [我要自学网](http://www.51zxw.net/default.aspx)
 - [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
 - [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
+- [豆瓣](https://www.douban.com/)
 - [网易云课堂](http://study.163.com/)
 - [慕课网](http://www.imooc.com/)
 - [coursera](https://www.coursera.org/)
