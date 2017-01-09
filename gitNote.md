@@ -6,6 +6,11 @@
 	git add . 		一次性添加未提交的文件
 
 
+###命令流程图###
+
+![git.png](https://github.com/juedaiyuer/my_images/blob/master/git/git.png)
+
+
 ###如何查看远程库与本地库之间的改动##
 
 远程主机的版本库有了更新(git术语为commit),需要将这些更新取回本地；  
@@ -118,3 +123,4 @@ Alt+F2，输入git gui来运行
 
 - [git checkout 命令详解](http://www.tuicool.com/articles/A3Mn6f)
 - [10个迅速提升你Git水平的提示](https://www.oschina.net/translate/10-tips-git-next-level)
+- [git有哪些好用的图形化客户端？目前用的最多的是？---知乎](https://www.zhihu.com/question/22932048?sort=created)
