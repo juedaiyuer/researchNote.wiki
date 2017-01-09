@@ -92,6 +92,27 @@
 [廖雪峰](http://www.liaoxuefeng.com/wiki/0013739516305929606dd18361248578c67b8067c8c017b000)
 
 
+---
+
+##图形化客户端##
+
+>方便每次的push操作
+
+- SmartGit
+- git gui
+
+
+###Git Gui###
+
+	sudo apt-get install git-gui
+
+Alt+F2，输入git gui来运行
+
+
+
+
+
+---
 
 ##source##
 

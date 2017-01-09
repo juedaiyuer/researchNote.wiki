@@ -89,4 +89,7 @@ NLTK
 
 >需要学习统计学
 
+##Tool##
+
+- pycharm
 	
