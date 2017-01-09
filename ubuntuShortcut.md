@@ -1,11 +1,15 @@
 #Ubuntu快捷键#
 
+	ALT+F2					打开命令运行框，类似于WIN下的win+R,无需打开终端
+	CTRL+ALT+F2～F6			桌面切换到命令行
+	CTRL+ALT+F7				命令行切换到桌面
+
 ##Terminal终端##
 
 	CTRL+ALT+T		打开终端
 	TAB				自动补全命令或文件名
 	CTRL+SHIFT+V	粘贴（Linux中不需要复制的动作，文本被选择就自动被复制）
-	CTRL+SHIFT+T	新建标签页
+	CTRL+SHIFT+T	新建标签页，在Terminal下
 	CTRL+D			关闭标签页
 	CTRL+L			清除屏幕
 	CTRL+R+文本		在输入历史中搜索

@@ -154,6 +154,8 @@
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
 - [cplusplus](http://www.cplusplus.com/)
 
+>C++让人欢喜，让人忧愁  
+
 ###动态语言###
 
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
@@ -186,6 +188,8 @@
 
 ##Tools##
 
+>使用工具
+
 - [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
@@ -195,12 +199,9 @@
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
 - [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
-- 
+- [secureRCT]()
 
----
 
->Evernote,为知笔记，有道  
->为知笔记---有Linux版^^  
 
 ---
 
