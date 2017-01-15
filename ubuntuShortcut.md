@@ -6,19 +6,19 @@
 
 ##Terminal终端##
 
-	CTRL+ALT+T		打开终端
-	TAB				自动补全命令或文件名
-	CTRL+SHIFT+V	粘贴（Linux中不需要复制的动作，文本被选择就自动被复制）
-	CTRL+SHIFT+T	新建标签页，在Terminal下
-	CTRL+D			关闭标签页
-	CTRL+L			清除屏幕
-	CTRL+R+文本		在输入历史中搜索
-	CTRL+A			移动到行首
-	CTRL+E			移动到行末
-	CTRL+C			终止当前任务
-	CTRL+Z			把当前任务放到后台运行（相当于运行命令时后面加&）
-	~				表示用户目录路径
-	alt+1|2...		标签页切换
+	CTRL+ALT+T				打开终端
+	TAB						自动补全命令或文件名
+	CTRL+SHIFT+V			粘贴（Linux中不需要复制的动作，文本被选择就自动被复制）
+	CTRL+SHIFT+T			新建标签页，在Terminal下
+	CTRL+D					关闭标签页
+	CTRL+L					清除屏幕
+	CTRL+R+文本				在输入历史中搜索
+	CTRL+A					移动到行首
+	CTRL+E					移动到行末
+	CTRL+C					终止当前任务
+	CTRL+Z					把当前任务放到后台运行（相当于运行命令时后面加&）
+	~						表示用户目录路径
+	alt+1|2...				标签页切换
 
 ##Nautilus文件管理器##
 

@@ -103,7 +103,8 @@
 
 >方便每次的push操作
 
-- SmartGit
+- SmartGit（跨平台）
+- SourceTree(跨平台)
 - git gui
 
 
