@@ -6,6 +6,7 @@
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
 - [当前工作目录](https://github.com/juedaiyuer/researchNote/wiki/pythonCurrentWorkingDirectory)
+- [lambda笔记](https://github.com/juedaiyuer/researchNote/wiki/lambda)
 
 ---
 

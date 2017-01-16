@@ -34,6 +34,7 @@
 >Haroopad不仅仅是一款markdown编辑器，还有所见即所得的绘图功能  
 
 
+[Haroopad](http://pad.haroopress.com/user.html#intro-carousel) 
 
 ---
 

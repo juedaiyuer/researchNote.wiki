@@ -105,7 +105,7 @@
 
 - SmartGit（跨平台）
 - SourceTree(跨平台)
-- git gui
+- git gui---using
 
 
 ###Git Gui###
