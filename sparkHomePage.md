@@ -3,6 +3,7 @@
 - [spark运行](https://github.com/juedaiyuer/researchNote/wiki/runSpark)---spark的第一次
 - [spark初步笔记](https://github.com/juedaiyuer/researchNote/wiki/sparkNote)
 - [word count](https://github.com/juedaiyuer/researchNote/wiki/sparkWordCount)
+- [第一次Spark应用](https://github.com/juedaiyuer/researchNote/wiki/firstSparkApp)
 - [EC2上使用Spark]()---集群
 - [官网Examples](https://github.com/juedaiyuer/researchNote/wiki/sparkOfficeWebsite)---第一次尝试运行，time:2016.12.28
 - [RDD](https://github.com/juedaiyuer/researchNote/wiki/sparkRDD)
@@ -25,6 +26,11 @@
 ##source##
 
 - [Spark编程指南(Python版)---CODE123.cc](http://www.code123.cc/1499.html)
+
+##book##
+
+- 学习Spark
+- 使用Spark进行高级分析
 
 
 

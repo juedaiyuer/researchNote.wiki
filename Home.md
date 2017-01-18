@@ -73,6 +73,7 @@
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
 
+
 >系统级别，架构级别
 
 ---
@@ -143,6 +144,7 @@
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
 - [负载均衡]()
+- [NET个人主页]()---UNTODO
 - [quantum](https://github.com/juedaiyuer/researchNote/wiki/quantumHomePage)
 
 
@@ -576,6 +578,7 @@
 ---
 
 - 造轮子，调用轮子，调用API
+- 开源代码轮子opensource目录，个人代码mycode目录
 
 
 
