@@ -29,7 +29,10 @@ d3.js Web应用构建交互式图像
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
 
----
+##NLTK##
+
+- [NLTK：一个先进的用来处理自然语言数据的Python程序](http://hao.jobbole.com/nltk/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
+
 
 
 ##doing##

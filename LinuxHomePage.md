@@ -57,6 +57,10 @@
 - [ftp](https://github.com/juedaiyuer/researchNote/wiki/ftp)
 - [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
 - [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
+- [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
+
+
+
 
 
 ###磁盘管理###
@@ -132,3 +136,8 @@
 - [鸟哥的Linux私房菜-官网](http://cn.linux.vbird.org/)
 - [Linux命令大全](http://man.linuxde.net/)
 - [Linux开源中文社区](https://linux.cn/)
+
+
+##web##
+
+- [Linux公社](http://www.linuxidc.com/)

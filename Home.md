@@ -139,7 +139,6 @@
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
-- [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/researchNote/wiki/performanceTestHomePage)
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)
@@ -155,6 +154,7 @@
 - [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
 - [cplusplus](http://www.cplusplus.com/)
+- [gcc&&g++笔记](https://github.com/juedaiyuer/researchNote/wiki/gcc)
 
 >C++让人欢喜，让人忧愁  
 
@@ -185,6 +185,11 @@
 ##玩转引擎##
 
 - [游戏引擎](https://github.com/juedaiyuer/researchNote/wiki/gameEngineHomePage)
+
+
+##前端##
+
+- [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 
 ---
 
@@ -297,7 +302,12 @@
 
 - 大疆
 
----
+##电子设计##
+
+
+##嵌入式##
+
+
 
 ##能源##
 
@@ -334,11 +344,6 @@
 - [Milo Yip](https://github.com/miloyip)
 
 
----
-
-##书籍##
-
-- [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
 
 ##source##
 
@@ -355,7 +360,6 @@
 - [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
 - [runoob资源](http://www.runoob.com/)
 
----
 
 ##Blog##
 
@@ -372,6 +376,9 @@
 - [邪恶十六进制](http://www.evil0x.com/)
 - [代码家](http://daimajia.com/)
 - [阮一峰](http://www.ruanyifeng.com/home.html)
+- [崔庆才的个人博客](http://cuiqingcai.com/)
+- [月光博客](http://www.williamlong.info/)
+- [思诚之道](http://www.bjhee.com/)
 - [Trinea](http://www.trinea.cn/)
 - [JacksonTian]()
 - [cloudwu](http://blog.codingnow.com/)
@@ -408,7 +415,7 @@
 
 - [winter-cn](http://winter-cn.cnblogs.com/)---程劭非
 
----
+
 
 ##web##
 
@@ -433,7 +440,7 @@
 - [coursera](https://www.coursera.org/)
 - [实验楼](https://www.shiyanlou.com/)
 - [CSDN](http://www.csdn.net/)---知识库很有意思
-- [博客园](http://www.cnblogs.com/)******
+- [博客园](http://www.cnblogs.com/)
 - [Reddit](https://www.reddit.com/)
 - [谷歌社区](https://plus.google.com/communities)
 - [脚本之家](http://www.jb51.net/)
@@ -452,6 +459,7 @@
 - [数盟](http://dataunion.org/)
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)
+- [极客学院](http://www.jikexueyuan.com/)
 
 
 ###大学组###
@@ -460,12 +468,12 @@
 - [MCU]()
 - [Stanford]()
 
----
 
 ##杂谈##
 
-
 - [CMU](https://github.com/juedaiyuer/researchNote/wiki/cmuNote)
+
+
 
 ##个人书单##
 
@@ -478,6 +486,12 @@
 - SRE Google运维解密（英文：Site Reliability Engineering）
 - 大规模分布式存储系统：原理解析与架构实战
 - 逆向工程核心原理
+
+##书籍---Book##
+
+- [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
+- [编程技术书---伯乐在线](http://blog.jobbole.com/106093/)
+
 
 ##大牛们的公众号##
 
