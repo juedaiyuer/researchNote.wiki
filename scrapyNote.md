@@ -20,6 +20,19 @@
 
     2 directories, 7 files
 
+##文件目录说明##
+
+    scrapy.cfg				# deploy configuration file
+
+    my_crawler/				# project's Python module, you'll import your code from here
+    	__init__.py
+		items.py 			# project items definition file
+    	pipelines.py 		# project pipelines file
+    	settings.py 		# project settings file
+    	spiders/
+    		__init__.py		# a directory where you'll later put your spiders
+
+
 ##设置待抓取内容的字段##
 
 修改items.py文件，在MyCrawlerItem类中加上如下代码
@@ -70,6 +83,14 @@
                 item['summary'] = article.xpath('div[2]/p/text()').extract()[0]
                 yield item
 
+###官方文档的解释###
+
+name:identifies the Spider. It must be unique within a project, that is, you can’t set the same name for different
+Spiders.  
+
+
+
+
 对于XPath不熟悉
 
 ##测试爬虫效果##
@@ -89,3 +110,4 @@
 
 - [使用Scrapy构建一个网络爬虫](http://python.jobbole.com/87243/)
 - [Scrapy 中文指南](http://wiki.jikexueyuan.com/project/scrapy/)
+- scrapy.pdf 官方文档 已归档

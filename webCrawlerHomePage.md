@@ -12,7 +12,9 @@
 
 ##scrapy##
 
-- [scrapy初步笔记](https://github.com/juedaiyuer/researchNote/wiki/scrapyNote)
+![scrapy.png](https://github.com/juedaiyuer/my_images/blob/master/scrapy/scrapy.png)
+
+- [scrapy初步笔记](https://github.com/juedaiyuer/researchNote/wiki/scrapyNote)-scrpy的初步测试与笔记
 - [scrapy](https://scrapy.org/)
 
 
@@ -31,6 +33,7 @@
 ##blog##
 
 - [Scrapy 轻松定制网络爬虫](http://blog.pluskid.org/?p=366)
+- [开源爬虫框架各有什么优缺点-知乎](https://www.zhihu.com/question/27042168)
 
 
 ##Book##
