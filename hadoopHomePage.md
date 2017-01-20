@@ -12,8 +12,20 @@
 
 ##YARN##
 
+##HBase##
+
+数据库
 
 
+##Hive##
+
+面向批处理的数据仓库架构
+
+##Pig##
+
+##Sqoop##
+
+非Hadoop数据
 
 ##source##
 

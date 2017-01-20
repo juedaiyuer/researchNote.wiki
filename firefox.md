@@ -1,0 +1,9 @@
+#firefox笔记#
+
+浏览器地址栏输入about：config,进入浏览器配置界面
+
+	xpinstall.signatures.required=false
+
+##source##
+
+- [火狐浏览器详细设置（about:config）](http://www.cnblogs.com/lvxiuquan/archive/2012/11/21/2781082.html)

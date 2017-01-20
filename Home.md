@@ -145,6 +145,7 @@
 - [负载均衡]()
 - [NET个人主页]()---UNTODO
 - [quantum](https://github.com/juedaiyuer/researchNote/wiki/quantumHomePage)
+- [firefox笔记](https://github.com/juedaiyuer/researchNote/wiki/firefox)
 
 
 >异构运算，GPU....
@@ -191,7 +192,10 @@
 
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 
----
+
+##分布式##
+
+
 
 ##Tools##
 
