@@ -50,7 +50,7 @@
 - [抓包工具---tcpdump]()
 - [cut](https://github.com/juedaiyuer/researchNote/wiki/cut)
 - [tar](https://github.com/juedaiyuer/researchNote/wiki/tar)
-- [任务管理器---top](https://github.com/juedaiyuer/researchNote/wiki/top)
+- [任务管理器---top&htop](https://github.com/juedaiyuer/researchNote/wiki/top)
 - [cp](https://github.com/juedaiyuer/researchNote/wiki/cp)
 - [make](https://github.com/juedaiyuer/researchNote/wiki/make)
 - [多核CPU加速Linux命令](https://github.com/juedaiyuer/researchNote/wiki/MulticoreCPUAccelerationCommand)
@@ -58,6 +58,7 @@
 - [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
 - [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
 - [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
+
 
 
 

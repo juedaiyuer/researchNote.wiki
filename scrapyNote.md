@@ -24,7 +24,7 @@
 
     scrapy.cfg				# deploy configuration file
 
-    my_crawler/				# project's Python module, you'll import your code from here
+    my_crawler/			    # project's Python module, you'll import your code from here
     	__init__.py
 		items.py 			# project items definition file
     	pipelines.py 		# project pipelines file
@@ -83,10 +83,13 @@
                 item['summary'] = article.xpath('div[2]/p/text()').extract()[0]
                 yield item
 
+
+
+
 ###官方文档的解释###
 
-name:identifies the Spider. It must be unique within a project, that is, you can’t set the same name for different
-Spiders.  
+**name**
+identifies the Spider. It must be unique within a project, that is, you can’t set the same name for different Spiders.  
 
 
 
@@ -102,6 +105,8 @@ Spiders.
 	$ scrapy crawl my_crawler -o my_crawler.json -t json
 
 在当前目录下，找到文件my_crawler.json，里面保存的就是我们要抓取的字段信息
+
+
 
 
 

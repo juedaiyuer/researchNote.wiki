@@ -35,6 +35,7 @@
 
 ##Collection集合##
 
+- [集合笔记](https://github.com/juedaiyuer/researchNote/wiki/javaCollectionNote)
 - [Java中Map的用法笔记](https://github.com/juedaiyuer/researchNote/wiki/javaMap)
 - [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap)
 
