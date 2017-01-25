@@ -6,13 +6,45 @@
 
 ##TensorFlow##
 
-- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall)
+>建立多个高级API，例如Keras和SkFlow
+
+- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall)-第一次运行记录
+- [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
+>Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
+
+- [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
+
+
+##Chainer##
+
+##CNTK##
+
+
+##Deeplearning4j##
+
+>专注于神经网络的Java库,可扩展并集成 Spark，Hadoop和其他基于Java的分布式集成软件  
+
+
+##Torch##
+
+
+##Python##
+
+###Nervana Neo###
+
+
+
+
+###Theano###
+
+
+
 
 
 
 ---
 
-##link##
+##source##
 
 - [PaddlePaddle](http://www.paddlepaddle.org/)
 - [TensorFlow](https://www.tensorflow.org/)---doing---[Github](https://github.com/BVLC/caffe)

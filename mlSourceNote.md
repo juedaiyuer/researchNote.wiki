@@ -341,7 +341,7 @@
 - [DeepMind](https://deepmind.com/)
 - [Google Brain]()
 - [Facebook人工智能实验室（FAIR）]()
-- [百度大脑]()
+- [百度大脑](http://ai.baidu.com/tech/ar)
 
 ---
 

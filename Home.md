@@ -212,6 +212,8 @@
 - [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
 - [secureRCT]()
 - [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
+- [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
+- [Jenkins]()
 
 
 
@@ -384,6 +386,7 @@
 - [崔庆才的个人博客](http://cuiqingcai.com/)
 - [月光博客](http://www.williamlong.info/)
 - [思诚之道](http://www.bjhee.com/)
+- [字节技术](http://www.4byte.cn/)
 - [Trinea](http://www.trinea.cn/)
 - [JacksonTian]()
 - [cloudwu](http://blog.codingnow.com/)

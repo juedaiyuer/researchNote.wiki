@@ -19,9 +19,17 @@
 
 >Examples例子，User Guide
 
+##SVM##
+
+LIBSVM
+
 
 ##CNN##
 
+
+##Note##
+
+- [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
 
 
 ##doing##

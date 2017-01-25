@@ -103,7 +103,7 @@
 
 >方便每次的push操作
 
-- SmartGit（跨平台）
+- SmartGit（跨平台）-using
 - SourceTree(跨平台)
 - git gui---using
 
@@ -114,7 +114,9 @@
 
 Alt+F2，输入git gui来运行
 
+###SmartGit###
 
+- [SmartGit](http://www.syntevo.com/smartgit/)
 
 
 
