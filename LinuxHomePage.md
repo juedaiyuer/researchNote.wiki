@@ -41,6 +41,7 @@
 
 ##命令行##
 
+- [有趣shell命令笔记](https://github.com/juedaiyuer/researchNote/wiki/funShellNote)
 - [磁盘使用情况](https://github.com/juedaiyuer/researchNote/wiki/diskUsage)
 - [系统资源查看](https://github.com/juedaiyuer/researchNote/systemResource)
 - [scp](https://github.com/juedaiyuer/researchNote/wiki/scp)

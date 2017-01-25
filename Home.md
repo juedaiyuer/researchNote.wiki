@@ -84,6 +84,7 @@
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
 - [深度学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/dlHomePage)
 - [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
+- [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [神经网络]()...
 - [蚁群]()
 - [CUDA]
