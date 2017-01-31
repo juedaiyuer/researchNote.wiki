@@ -3,10 +3,11 @@
 
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)-python的初步使用
-- [Python包管理工具pip](https://github.com/juedaiyuer，所以它比其他的工具库要多敲一些命令来做出一个好看的曲线。另外一方面，你可以使用 matplotlib 几乎做出任何的曲线，这是因为它十分的灵活，而灵活的代价就是非常难于使用。/researchNote/wiki/pip)
+- [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
 - [条件表达式](https://github.com/juedaiyuer/researchNote/wiki/ConditionalExpressionPy)
 - [当前工作目录](https://github.com/juedaiyuer/researchNote/wiki/pythonCurrentWorkingDirectory)
 - [lambda笔记](https://github.com/juedaiyuer/researchNote/wiki/lambda)
+- [ravel和flatten](https://github.com/juedaiyuer/researchNote/wiki/ravelflatten)
 
 ---
 
@@ -15,7 +16,7 @@
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
-- [scipy](https://github.com/juedaiyuer/researchNote/wiki/scipy)
+
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
 - [数据聚合与分组运算](https://github.com/juedaiyuer/researchNote/wiki/pandasDataAggregationGroup)
 - [两个变量---建立关系](https://github.com/juedaiyuer/researchNote/wiki/twoVariablesBuildRelationships)
@@ -27,6 +28,12 @@ d3.js Web应用构建交互式图像
 
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
+
+
+##scipy##
+
+- [scipy](https://github.com/juedaiyuer/researchNote/wiki/scipy)
+- [scipy.org-Manual](https://docs.scipy.org/doc/numpy/reference/routines.html)
 
 
 ##NLTK##

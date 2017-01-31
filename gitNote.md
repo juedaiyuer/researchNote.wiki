@@ -118,7 +118,8 @@ Alt+F2，输入git gui来运行
 
 - [SmartGit](http://www.syntevo.com/smartgit/)
 
-付费软件
+付费软件  
+目前运行进入文件目录，运行bin下的sh文件，个人习惯  
 
 
 ---
