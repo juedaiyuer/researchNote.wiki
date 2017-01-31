@@ -118,6 +118,7 @@ Alt+F2，输入git gui来运行
 
 - [SmartGit](http://www.syntevo.com/smartgit/)
 
+付费软件
 
 
 ---

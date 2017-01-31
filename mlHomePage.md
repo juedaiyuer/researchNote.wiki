@@ -1,5 +1,12 @@
 #机器学习个人主页#
 
+>Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
+
+##统计学##
+
+- [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
+
+
 ##回归##
 
 - [线性回归](https://github.com/juedaiyuer/researchNote/wiki/linearRegression)
@@ -16,6 +23,7 @@
 - [scikit-learn安装](https://github.com/juedaiyuer/researchNote/wiki/installScikitLearn)
 - [Plotting Cross-Validated Predictions](https://github.com/juedaiyuer/researchNote/wiki/PlotCrossValidatedPredictionScikitLearn)
 - [Generalized Linear Models](https://github.com/juedaiyuer/researchNote/wiki/GeneralizedLinearModelScikitLearn)
+- [Outlier detection on a real data set个人笔记](https://github.com/juedaiyuer/researchNote/wiki/OutlierDetection)-为知笔记-已归档
 
 >Examples例子，User Guide
 
@@ -42,6 +50,8 @@ LIBSVM
 ##source##
 
 - [如果不读博士，做深度学习能找到工作吗？还想学一下编程，C++和python，该怎么学习呢-知乎](https://www.zhihu.com/question/53940286)
+- [PyMC：马尔科夫链蒙特卡洛采样工具-知乎](http://hao.jobbole.com/pymc/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
+- [机器人相关资源大列表-Github](https://github.com/Kiloreux/awesome-robotics)
 
 
 ##book##
@@ -50,6 +60,7 @@ LIBSVM
 - 机器学习-周志华
 - 统计学习方法-李航
 - 数学之美
+- 终极算法：机器学习和人工智能如何重塑世界-佩德罗
 
 
 
