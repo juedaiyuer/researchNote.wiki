@@ -207,7 +207,6 @@
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
-- [intellij ideal](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
 - [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
@@ -216,7 +215,12 @@
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
 
+>JetBrain工具系列
 
+- [官方网站-JetBrain](https://www.jetbrains.com/)
+- [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
+- [phpstorm个人笔记]()
+- [pycharm个人笔记]()
 
 ---
 
@@ -252,7 +256,7 @@
 
 ##移动##
 
-- [Android个人主页]()
+- [Android个人主页](https://github.com/juedaiyuer/researchNote/wiki/androidHomePage)
 - [IOS个人主页]()
 
 
