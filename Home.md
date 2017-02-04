@@ -325,6 +325,14 @@
 
 ##智库##
 
+>全球智库报告
+
+- [布鲁金斯学会](https://www.brookings.edu/)
+- [英国皇家国际事务研究所](https://www.chathamhouse.org/)
+- [卡内基和平基金会](http://carnegieendowment.org/)
+- [兰德公司](http://www.rand.org/)
+- [美国国际战略研究中心](https://www.csis.org/)
+
 
 ---
 
@@ -473,6 +481,7 @@
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)
 - [极客学院](http://www.jikexueyuan.com/)
+- [新芽Newspeed](http://newseed.pedaily.cn/)
 
 
 ###大学组###
@@ -557,6 +566,12 @@
 - Hadoop123
 - 测试架构师
 - 美团点评技术团队（meituantech）
+
+
+##微博##
+
+- [爱可可-爱生活](http://weibo.com/u/1402400261?topnav=1&wvr=6&topsug=1&is_all=1)
+
 
 ##技术影视##
 
