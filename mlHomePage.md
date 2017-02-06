@@ -24,14 +24,20 @@
 - [Plotting Cross-Validated Predictions](https://github.com/juedaiyuer/researchNote/wiki/PlotCrossValidatedPredictionScikitLearn)
 - [Generalized Linear Models](https://github.com/juedaiyuer/researchNote/wiki/GeneralizedLinearModelScikitLearn)
 - [Outlier detection on a real data set个人笔记](https://github.com/juedaiyuer/researchNote/wiki/OutlierDetection)-孤立点检测-为知笔记-已归档
-- [scikit-learn里面的支持向量机]()
+- [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 
 >Examples例子，User Guide
 
 ##SVM##
 
+- [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
+
+
 LIBSVM
 
+##NLTK##
+
+- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
 
 ##CNN##
 
