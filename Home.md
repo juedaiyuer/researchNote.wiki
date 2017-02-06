@@ -126,6 +126,7 @@
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [Window个人主页]()
+- [Mac OS个人主页](macOS)
 
 ##招式##
 
@@ -365,6 +366,7 @@
 - [fouber](https://github.com/fouber/blog)
 - [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
 - [Milo Yip](https://github.com/miloyip)
+- [研究者July](https://github.com/julycoding)-七月在线创始人兼CEO
 
 
 
@@ -433,6 +435,7 @@
 - tombkeeper
 - 刺总（吴翰清）
 - [翟博客](http://www.zhaizhouwei.cn/)---Hadoop核心技术
+- [研究者July](http://weibo.com/julyweibo?is_hot=1&noscale_head=1#_0)-七月在线创始人兼CEO
 
 
 ###博客园###
