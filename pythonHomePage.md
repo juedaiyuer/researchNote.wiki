@@ -8,15 +8,14 @@
 - [当前工作目录](https://github.com/juedaiyuer/researchNote/wiki/pythonCurrentWorkingDirectory)
 - [lambda笔记](https://github.com/juedaiyuer/researchNote/wiki/lambda)
 - [ravel和flatten](https://github.com/juedaiyuer/researchNote/wiki/ravelflatten)
+- [virualenv](https://github.com/juedaiyuer/researchNote/wiki/virualenvNote)
 
 ---
 
 ##Data##
 
-- [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
-
 - [数据加载，存储与文件格式-pandas](https://github.com/juedaiyuer/researchNote/wiki/dataLoadStorageFileFormatPandas)
 - [数据聚合与分组运算](https://github.com/juedaiyuer/researchNote/wiki/pandasDataAggregationGroup)
 - [两个变量---建立关系](https://github.com/juedaiyuer/researchNote/wiki/twoVariablesBuildRelationships)
@@ -24,11 +23,14 @@
 
 ###绘图和可视化
 
-d3.js Web应用构建交互式图像
+>d3.js Web应用构建交互式图像
 
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
+##Numpy##
+
+- [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 
 ##scipy##
 
@@ -94,6 +96,7 @@ NLTK
 
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)---doing
 - [Python](http://hyry.dip.jp/tech/default/userpage)
+- [廖雪峰](http://www.liaoxuefeng.com/)
 
 
 >虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。
