@@ -19,6 +19,20 @@
 >如何确定这个超平面，从直观上而言，这个超平面应该是最适合分开两类数据的直线。而判定“最适合”的标准就是这条直线离直线两边的数据的间隔最大。所以，得寻找有着最大间隔的超平面。  
 
 
+###函数间隔Functional margin与几何间隔Geometrical margin###
+
+>几何间隔就是函数间隔除||w||
+
+
+###最大间隔分类器Maximum Margin Classifier的定义###
+
+**对一个数据点进行分类，当超平面离数据点的“间隔”越大，分类的确信度（confidence）也越大。**所以，为了使得分类的确信度尽量高，需要让所选择的超平面能够最大化这个“间隔”值。这个间隔就是下图中的Gap的一半。
+
+<div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/maximumMarginClassifier.jpeg"/></div>
+
+
+##深入SVM##
+
 
 
 
