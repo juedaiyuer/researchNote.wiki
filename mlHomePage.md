@@ -30,6 +30,7 @@
 
 ##SVM##
 
+- [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 
 
@@ -42,6 +43,9 @@ LIBSVM
 ##CNN##
 
 ##RNN##
+
+##卷积##
+
 
 ##Note##
 
