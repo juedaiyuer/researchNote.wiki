@@ -12,7 +12,7 @@
 
 >logistic函数，又称为sigmoid函数  
 
-![logistic.png](https://github.com/juedaiyuer/my_images/blob/master/ml/svm/logistic.png)
+<div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/logistic.png"/></div>
 
 ###线性分类的一个例子###
 
