@@ -16,6 +16,8 @@ svm优点
 
 ##参数##
 
+- [sklearn.svm.SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC)
+
 ###C###
 
 >float, optional (default=1.0),Penalty(惩罚) parameter C of the error term.  
@@ -33,16 +35,84 @@ svm优点
 >Degree of the polynomial kernel function (‘poly’). Ignored by all other kernels.
 
 
-SVM的起源是分类问题
+###gamma###
 
+>float, optional (default=’auto’)  
+
+>Kernel coefficient for ‘rbf’, ‘poly’ and ‘sigmoid’. If gamma is ‘auto’ then 1/n_features will be used instead.  
+
+###coef0###
+
+>float, optional (default=0.0)  
+
+>Independent term in kernel function. It is only significant in ‘poly’ and ‘sigmoid’.
+
+
+###probability###
+
+>boolean, optional (default=False)  
+
+>Whether to enable probability estimates(概率估计). This must be enabled prior to calling fit, and will slow down that method.
+
+###shrinking###
+
+>boolean, optional (default=True)  
+
+>Whether to use the shrinking heuristic.
+
+###tol###
+
+>float, optional (default=1e-3)  
+
+>Tolerance for stopping criterion.
+
+###cache_size### 
+
+>float, optional  
+
+>Specify the size of the kernel cache (in MB).
+
+###class_weight###
+
+>{dict, ‘balanced’}, optional   
+
+>Set the parameter C of class i to class_weight[i]*C for SVC. If not given, all classes are supposed to have weight one. The “balanced” mode uses the values of y to automatically adjust weights inversely proportional to class frequencies in the input data as n_samples / (n_classes * np.bincount(y))
+
+###verbose###
+
+>bool, default: False  
+
+>Enable verbose output. Note that this setting takes advantage of a per-process runtime setting in libsvm that, if enabled, may not work properly in a multithreaded context.
+
+###max_iter###
+
+>int, optional (default=-1)  
+
+>Hard limit on iterations within solver, or -1 for no limit.
+
+###decision_function_shape###
+
+>‘ovo’, ‘ovr’ or None, default=None  
+
+>Whether to return a one-vs-rest (‘ovr’) decision function of shape (n_samples, n_classes) as all other classifiers, or the original one-vs-one (‘ovo’) decision function of libsvm which has shape (n_samples, n_classes * (n_classes - 1) / 2). The default of None will currently behave as ‘ovo’ for backward compatibility and raise a deprecation warning, but will change ‘ovr’ in 0.19.  
+
+>New in version 0.17: decision_function_shape=’ovr’ is recommended.  
+
+>Changed in version 0.17: Deprecated decision_function_shape=’ovo’ and None.  
+
+###random_state###
+
+>int seed, RandomState instance, or None (default)  
+
+>The seed of the pseudo random number generator to use when shuffling the data for probability estimation.
 
 
 
 
 ##source##
 
-- [Support Vector Machines-scikit Learn](http://scikit-learn.org/stable/modules/svm.html#svm)
-- [sklearn.svm.SVC](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC)
+- [Support Vector Machines-scikit Learn-官方文档](http://scikit-learn.org/stable/modules/svm.html#svm)
+- [sklearn.svm.SVC-官方文档](http://scikit-learn.org/stable/modules/generated/sklearn.svm.SVC.html#sklearn.svm.SVC)
 - [支持向量机通俗导论（理解SVM的三层境界)](http://blog.csdn.net/v_july_v/article/details/7624837)
 - [手把手教你实现SVM算法（一）](http://blog.csdn.net/alvine008/article/details/9097105)
 - [支持向量机通俗导论（理解SVM的三层境界）-36](http://www.36dsj.com/archives/24596)

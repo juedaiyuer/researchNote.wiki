@@ -14,6 +14,12 @@
 
 <div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/logistic.png"/></div>
 
+其中x是n维特征向量，函数g就是logistic函数
+
+
+
+
+
 ###线性分类的一个例子###
 
 >如何确定这个超平面，从直观上而言，这个超平面应该是最适合分开两类数据的直线。而判定“最适合”的标准就是这条直线离直线两边的数据的间隔最大。所以，得寻找有着最大间隔的超平面。  
@@ -30,8 +36,15 @@
 
 <div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/maximumMarginClassifier.jpeg"/></div>
 
+虚线上的点便叫做支持向量Support Vector
+
+
+
 
 ##深入SVM##
+
+###线性可分到线性不可分###
+
 
 
 
@@ -39,7 +52,8 @@
 ##source##
 
 - [支持向量机通俗导论（理解SVM的三层境界）](http://blog.csdn.net/v_july_v/article/details/7624837)-为知笔记-已归档
-
+- [支持向量机（SVM）算法](http://www.cnblogs.com/end/p/3848740.html)
+- 浙江大学研究生课件—统计学习理论与支持向量机SVM(百度云盘-已归档)
 
 ##book##
 
