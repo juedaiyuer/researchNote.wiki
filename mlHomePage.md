@@ -25,6 +25,7 @@
 - [Generalized Linear Models](https://github.com/juedaiyuer/researchNote/wiki/GeneralizedLinearModelScikitLearn)
 - [Outlier detection on a real data set个人笔记](https://github.com/juedaiyuer/researchNote/wiki/OutlierDetection)-孤立点检测-为知笔记-已归档
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
+- [Maximum margin separating hyperplane-scikit learn](https://github.com/juedaiyuer/researchNote/wiki/MaximumMarginHyperplaneScikitLearn)
 
 >Examples例子，User Guide
 
@@ -44,7 +45,7 @@ LIBSVM
 
 ##RNN##
 
-##卷积##
+##卷积神经网络##
 
 
 ##Note##
