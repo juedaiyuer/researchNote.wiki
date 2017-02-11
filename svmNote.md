@@ -21,6 +21,13 @@
 <div align=center><img alt="logistic1.png"
 src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/logistic1.png"/></div>
 
+无穷映射到了（0,1），假设函数就是特征属于y=1的概率
+
+<div align=center><img alt="logistic1.png"
+src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/gzfuncProbility.png"/></div>
+
+当我们要判别一个新来的特征属于哪个类时，只需要求出P即可，P>0.5就是y=1的类  
+
 ###线性分类的一个例子###
 
 >如何确定这个超平面，从直观上而言，这个超平面应该是最适合分开两类数据的直线。而判定“最适合”的标准就是这条直线离直线两边的数据的间隔最大。所以，得寻找有着最大间隔的超平面。  
