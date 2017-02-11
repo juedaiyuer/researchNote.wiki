@@ -16,9 +16,10 @@
 
 其中x是n维特征向量，函数g就是logistic函数
 
+<div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/gzfunc.png"/></div>
 
-
-
+<div align=center><img alt="logistic1.png"
+src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/logistic1.png"/></div>
 
 ###线性分类的一个例子###
 
