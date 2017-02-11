@@ -203,8 +203,6 @@
 
 >使用工具
 
-- [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
-- [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
@@ -212,9 +210,15 @@
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
 - [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
 - [secureRCT]()
-- [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
+
+
+>代码托管
+
+- [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
+- [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
+- [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
 
 >JetBrain工具系列
 
@@ -222,6 +226,10 @@
 - [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [phpstorm个人笔记]()
 - [pycharm个人笔记]()
+
+>数学公式
+
+- [Latex个人笔记](https://github.com/juedaiyuer/researchNote/wiki/latex)
 
 ---
 

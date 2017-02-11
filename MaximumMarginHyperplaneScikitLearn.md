@@ -39,3 +39,20 @@
 
     plt.axis('tight')
     plt.show()
+
+
+##代码个人笔记##
+
+###获取超平面###
+
+    # get the separating hyperplane
+    w = clf.coef_[0]
+    a = -w[0] / w[1]
+    xx = np.linspace(-5, 5)
+    yy = a * xx - (clf.intercept_[0]) / w[1]
+
+超平面（w,a）
+
+
+##source##
+

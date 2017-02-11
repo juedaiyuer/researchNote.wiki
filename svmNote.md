@@ -30,7 +30,9 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/gzfuncProbility.
 
 ####变形####
 
-结果标签y=0和y=1替换为y=-1，y=1
+结果标签y=0和y=1替换为y=-1，y=1  
+
+
 
 
 ###线性分类的一个例子###
@@ -41,6 +43,13 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/gzfuncProbility.
 ###函数间隔Functional margin与几何间隔Geometrical margin###
 
 >几何间隔就是函数间隔除||w||
+
+超平面方程
+
+<div align=center><img alt="logistic1.png"
+src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.jpeg"/></div>
+
+
 
 
 ###最大间隔分类器Maximum Margin Classifier的定义###
