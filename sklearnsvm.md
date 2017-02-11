@@ -66,7 +66,7 @@ svm优点
 
 >Tolerance for stopping criterion.
 
-###cache_size### 
+###cache_size###
 
 >float, optional  
 
@@ -105,6 +105,10 @@ svm优点
 >int seed, RandomState instance, or None (default)  
 
 >The seed of the pseudo random number generator to use when shuffling the data for probability estimation.
+
+
+##分类##
+
 
 
 
