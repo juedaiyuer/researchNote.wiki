@@ -22,6 +22,8 @@ svm优点
 
 >float, optional (default=1.0),Penalty(惩罚) parameter C of the error term.  
 
+目标函数的惩罚系数，用来平衡分类间隔margin和错分样本
+
 ###kernel###
 
 >string, optional (default=’rbf’)  
@@ -34,6 +36,7 @@ svm优点
 
 >Degree of the polynomial kernel function (‘poly’). Ignored by all other kernels.
 
+degree决定了多项式的最高次幂  
 
 ###gamma###
 
@@ -41,12 +44,15 @@ svm优点
 
 >Kernel coefficient for ‘rbf’, ‘poly’ and ‘sigmoid’. If gamma is ‘auto’ then 1/n_features will be used instead.  
 
+核函数的系数  
+
 ###coef0###
 
 >float, optional (default=0.0)  
 
 >Independent term in kernel function. It is only significant in ‘poly’ and ‘sigmoid’.
 
+核函数中的独立项  
 
 ###probability###
 
@@ -54,17 +60,23 @@ svm优点
 
 >Whether to enable probability estimates(概率估计). This must be enabled prior to calling fit, and will slow down that method.
 
+可能性估计是否使用  
+
 ###shrinking###
 
 >boolean, optional (default=True)  
 
 >Whether to use the shrinking heuristic.
 
+是否进行启发式  
+
 ###tol###
 
 >float, optional (default=1e-3)  
 
 >Tolerance for stopping criterion.
+
+svm结束标准的精度  
 
 ###cache_size###
 
@@ -78,17 +90,23 @@ svm优点
 
 >Set the parameter C of class i to class_weight[i]*C for SVC. If not given, all classes are supposed to have weight one. The “balanced” mode uses the values of y to automatically adjust weights inversely proportional to class frequencies in the input data as n_samples / (n_classes * np.bincount(y))
 
+每个类所占据的权重，不同的类设置不同的惩罚参数C，缺省的话自适应  
+
 ###verbose###
 
 >bool, default: False  
 
 >Enable verbose output. Note that this setting takes advantage of a per-process runtime setting in libsvm that, if enabled, may not work properly in a multithreaded context.
 
+多线程有关  
+
 ###max_iter###
 
 >int, optional (default=-1)  
 
 >Hard limit on iterations within solver, or -1 for no limit.
+
+最大迭代次数  
 
 ###decision_function_shape###
 
@@ -111,6 +129,8 @@ svm优点
 
 SVC（C-Support Vector Classification）：支持向量分类，基于libsvm实现的，数据拟合的时间复杂度是数据样本的二次方，这使得他很难扩展到10000个数据集，当输入是多类别时（SVM最初是处理二分类问题的），通过一对一的方案解决，当然也有别的解决办法.  
 
+
+
 ###SVM解决多分类问题的方法###
 
 >SVM算法最初是为二值分类问题设计的，当处理多类问题时，就需要构造合适的多类分类器  
@@ -123,6 +143,41 @@ SVC（C-Support Vector Classification）：支持向量分类，基于libsvm实�
 
 ####间接法####
 
+主要是通过组合多个二分类器来实现多分类器的构造，常见的方法有one-against-one和one-against-all两种  
+
+####一对多法####
+
+>one-versus-rest，简称OVR SVMs  
+
+训练时依次把某个类别的样本归为一类,其他剩余的样本归为另一类，这样k个类别的样本就构造出了k个SVM。分类时将未知样本分类为具有最大分类函数值的那类  
+
+假如我有四类要划分（也就是4个Label），他们是A、B、C、D:  
+
+- A所对应的向量作为正集，B，C，D所对应的向量作为负集
+- B所对应的向量作为正集，A，C，D所对应的向量作为负集
+- C所对应的向量作为正集，A，B，D所对应的向量作为负集
+- D所对应的向量作为正集，A，B，C所对应的向量作为负集
+
+>这种方法有种缺陷,因为训练集是1:M,这种情况下存在biased.因而不是很实用。可以在抽取数据集的时候，从完整的负集中再抽取三分之一作为训练负集  
+
+####一对一法####
+
+>one-versus-one,简称OVO SVMs或者pairwise  
+
+
+其做法是在任意两类样本之间设计一个SVM，因此k个类别的样本就需要设计k(k-1)/2个SVM  
+
+当对一个未知样本进行分类时，最后得票最多的类别即为该未知样本的类别  
+
+Libsvm中的多类分类就是根据这个方法实现的  
+
+>这种方法虽然好,但是当类别很多的时候,model的个数是n*(n-1)/2,代价还是相当大的  
+
+####层次支持向量机####
+
+>H-SVMs  
+
+层次分类法首先将所有类别分成两个子类，再将子类进一步划分成两个次级子类，如此循环，直到得到一个单独的类别为止  
 
 
 ##source##
