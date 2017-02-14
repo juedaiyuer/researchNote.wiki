@@ -9,6 +9,7 @@
 - [lambda笔记](https://github.com/juedaiyuer/researchNote/wiki/lambda)
 - [ravel和flatten](https://github.com/juedaiyuer/researchNote/wiki/ravelflatten)
 - [virualenv](https://github.com/juedaiyuer/researchNote/wiki/virualenvNote)
+- [循环器](https://github.com/juedaiyuer/researchNote/wiki/pyitertool)
 
 ---
 

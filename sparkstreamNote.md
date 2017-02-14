@@ -64,3 +64,4 @@ flatMap is a one-to-many DStream operation that creates a new DStream by generat
 
 - [Spark Streaming Programming Guide](http://spark.apache.org/docs/latest/streaming-programming-guide.html)
 - [实时流计算Spark Streaming原理介绍---博客园---石山园](http://www.cnblogs.com/shishanyuan/p/4747735.html)
+- [SparkStream 使用](http://blog.csdn.net/escaflone/article/details/43341275)

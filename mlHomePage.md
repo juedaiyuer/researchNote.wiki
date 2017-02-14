@@ -26,6 +26,7 @@
 - [Outlier detection on a real data set个人笔记](https://github.com/juedaiyuer/researchNote/wiki/OutlierDetection)-孤立点检测-为知笔记-已归档
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 - [Maximum margin separating hyperplane-scikit learn](https://github.com/juedaiyuer/researchNote/wiki/MaximumMarginHyperplaneScikitLearn)
+- [scikit-learn测试rbf](https://github.com/juedaiyuer/researchNote/wiki/sklearnTestrbf)
 
 >Examples例子，User Guide
 
@@ -48,6 +49,8 @@ LIBSVM
 ##卷积神经网络##
 
 ##模式识别##
+
+##认知计算##
 
 ##Note##
 

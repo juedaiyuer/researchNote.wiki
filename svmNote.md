@@ -77,6 +77,7 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.j
 - [支持向量机（SVM）算法](http://www.cnblogs.com/end/p/3848740.html)
 - 浙江大学研究生课件—统计学习理论与支持向量机SVM(百度云盘-已归档)
 
+
 ##book##
 
-- 
+- 支持向量机导论

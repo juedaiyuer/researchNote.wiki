@@ -179,6 +179,34 @@ Libsvm中的多类分类就是根据这个方法实现的
 
 层次分类法首先将所有类别分成两个子类，再将子类进一步划分成两个次级子类，如此循环，直到得到一个单独的类别为止  
 
+>官方文档上的Multi-class classification
+
+##Multi-class classification##
+
+在多分类中SVC和NuSVC实现了一对一的方法（Knerr et al., 1990），类别的数量n_class，构造出n_class*(n_class-1)/2个分类器，训练数据来自于每两个类别；实现one-against-one分类器，参数选项为decison_function_shape='ovo'  
+
+**上面的描述在参数说明中即有**
+
+
+    >>> X = [[0], [1], [2], [3]]
+    >>> Y = [0, 1, 2, 3]
+    >>> clf = svm.SVC(decision_function_shape='ovo')
+    >>> clf.fit(X, Y) 
+    SVC(C=1.0, cache_size=200, class_weight=None, coef0=0.0,
+        decision_function_shape='ovo', degree=3, gamma='auto', kernel='rbf',
+        max_iter=-1, probability=False, random_state=None, shrinking=True,
+        tol=0.001, verbose=False)
+    >>> dec = clf.decision_function([[1]])
+    >>> dec.shape[1] # 4 classes: 4*3/2 = 6
+    6
+    >>> clf.decision_function_shape = "ovr"
+    >>> dec = clf.decision_function([[1]])
+    >>> dec.shape[1] # 4 classes
+    4
+
+LinearSVC实现了one-vs-the-rest多类别策略
+
+
 
 ##source##
 

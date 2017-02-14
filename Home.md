@@ -523,6 +523,7 @@
 - SRE Google运维解密（英文：Site Reliability Engineering）
 - 大规模分布式存储系统：原理解析与架构实战
 - 逆向工程核心原理
+- 未来简史
 
 ##书籍---Book##
 
@@ -585,7 +586,7 @@
 
 ##微博##
 
-- [爱可可-爱生活](http://weibo.com/u/1402400261?topnav=1&wvr=6&topsug=1&is_all=1)
+- [爱可可-爱生活](http://weibo.com/u/1402400261?topnav=1&wvr=6&topsug=1&is_all=1)-陈光老师
 
 
 ##技术影视##
