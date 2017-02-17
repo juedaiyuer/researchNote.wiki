@@ -204,6 +204,11 @@ Libsvm中的多类分类就是根据这个方法实现的
     >>> dec.shape[1] # 4 classes
     4
 
+
+LinearSVC实现了另一种的多分类策略，所谓的多分类SVM通过crammer和singer参数制定
+
+
+
 LinearSVC实现了one-vs-the-rest多类别策略
 
 
