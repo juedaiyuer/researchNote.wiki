@@ -4,7 +4,7 @@
 
 ##了解SVM##
 
-支持向量机，因其英文名为support vector machine，故一般简称SVM，通俗来讲，它是一种二类分类模型，其基本模型定义为特征空间上的间隔最大的线性分类器，其学习策略便是间隔最大化，最终可转化为一个凸二次规划问题的求解。
+支持向量机，因其英文名为support vector machine，故一般简称SVM，通俗来讲，它是一种二类分类模型，其基本模型定义为特征空间上的间隔最大的线性分类器，其学习策略便是间隔最大化，最终可转化为一个凸二次规划（convex quadratic programming）问题的求解,也等价于正则化的合页损失函数的最小化问题
 
 >二类分类模型  
 
@@ -49,7 +49,7 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/gzfuncProbility.
 <div align=center><img alt="logistic1.png"
 src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.jpeg"/></div>
 
-
+超平面由法向量w和截距b决定，法向量指向的一侧为正类，另一侧为负类  
 
 
 ###最大间隔分类器Maximum Margin Classifier的定义###
@@ -76,7 +76,7 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.j
 - [支持向量机通俗导论（理解SVM的三层境界）](http://blog.csdn.net/v_july_v/article/details/7624837)-为知笔记-已归档
 - [支持向量机（SVM）算法](http://www.cnblogs.com/end/p/3848740.html)
 - 浙江大学研究生课件—统计学习理论与支持向量机SVM(百度云盘-已归档)
-
+- 统计学习方法-李航 第7章 支持向量机（Page:111-已归档）
 
 ##book##
 
