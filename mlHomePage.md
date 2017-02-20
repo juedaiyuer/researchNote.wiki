@@ -26,6 +26,7 @@
 - [Outlier detection on a real data set个人笔记](https://github.com/juedaiyuer/researchNote/wiki/OutlierDetection)-孤立点检测-为知笔记-已归档
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 - [Maximum margin separating hyperplane-scikit learn](https://github.com/juedaiyuer/researchNote/wiki/MaximumMarginHyperplaneScikitLearn)
+- [Separating hyperplane for unbalanced classes](https://github.com/juedaiyuer/researchNote/wiki/svmSeparateHyperplaneUnbalancedClasses)
 - [scikit-learn测试rbf](https://github.com/juedaiyuer/researchNote/wiki/sklearnTestrbf)
 
 >Examples例子，User Guide
@@ -44,9 +45,13 @@ LIBSVM
 
 ##CNN##
 
+>卷积神经网络  
+
+
 ##RNN##
 
-##卷积神经网络##
+>循环射精网络  
+
 
 ##模式识别##
 
@@ -81,6 +86,7 @@ LIBSVM
 ##文档##
 
 - scikit-learn-docs.pdf（已归档）
+- 
 
 
 

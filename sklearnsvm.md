@@ -205,11 +205,15 @@ Libsvm中的多类分类就是根据这个方法实现的
     4
 
 
-LinearSVC实现了另一种的多分类策略，所谓的多分类SVM通过crammer和singer参数制定
+LinearSVC实现了另一种的多分类策略，所谓的多分类SVM通过crammer和singer参数制定,用multi_class='crammer_singer'这个选项。这个方法是连续的，对于one-vs-rest分类方法不是很正确，在实践中，one-vs-rest分类方法通常是首选，因为结果大多相似，但是运行时间明显减少  
+
+对one-vs-rest分类，LinearSVC的参数coef_和intercept_,分别对应模型[n_class,n_features].
+每一行的参数对应于众多的one-vs-rest分类器中n_class中的一个特征
 
 
 
-LinearSVC实现了one-vs-the-rest多类别策略
+
+
 
 
 

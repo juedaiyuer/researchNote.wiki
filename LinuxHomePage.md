@@ -35,6 +35,11 @@
 
 ##内核篇##
 
+##工具篇##
+
+- [kazam](https://github.com/juedaiyuer/researchNote/wiki/kazam)-屏幕录制
+- [视频制作](https://github.com/juedaiyuer/researchNote/wiki/videoProduction)
+
 
 ##日积月累##
 

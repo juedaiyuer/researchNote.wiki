@@ -284,11 +284,11 @@
 - 周志华---[个人主页](http://cs.nju.edu.cn/zhouzh/)
 - 杨强---[个人主页](http://www.cse.ust.hk/~qyang/)
 - 李建中---分布式数据库
-- 唐杰---[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)图挖掘
+- 唐杰---[个人主页](http://keg.cs.tsinghua.edu.cn/jietang/)-图挖掘
 - 张钹
 - 刘铁岩---[个人主页](http://research.microsoft.com/en-us/people/tyliu/)
-- 王海峰---[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)信息检索，NPL,机器翻译
-- 何晓飞---[个人主页](http://people.cs.uchicago.edu/~xiaofei/)多媒体处理，图像检索，流型学习
+- 王海峰---[个人主页](http://ir.hit.edu.cn/~wanghaifeng/)-信息检索，NPL,机器翻译
+- 何晓飞---[个人主页](http://people.cs.uchicago.edu/~xiaofei/)-多媒体处理，图像检索，流型学习
 - 朱军
 - 吴军---[个人主页](http://www.cs.jhu.edu/~junwu/)
 - 张栋---[个人主页](http://weibo.com/machinelearning)
@@ -342,6 +342,7 @@
 - [Google Brain]()
 - [Facebook人工智能实验室（FAIR）]()
 - [百度大脑](http://ai.baidu.com/tech/ar)
+- [openAI](http://open.ai/)
 
 ---
 
