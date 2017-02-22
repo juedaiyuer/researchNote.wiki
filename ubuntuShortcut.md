@@ -1,8 +1,9 @@
 #Ubuntu快捷键#
 
 	ALT+F2					打开命令运行框，类似于WIN下的win+R,无需打开终端
-	CTRL+ALT+F2～F6			桌面切换到命令行
+	CTRL+ALT+F2～F6		   桌面切换到命令行
 	CTRL+ALT+F7				命令行切换到桌面
+    shift+prtsc				区域屏幕截图
 
 ##Terminal终端##
 

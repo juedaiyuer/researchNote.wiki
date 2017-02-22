@@ -33,7 +33,7 @@
 
 ##SVM##
 
-- [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)
+- [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)-svm的个人起点
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 
 
