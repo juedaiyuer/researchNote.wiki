@@ -51,16 +51,32 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.j
 
 超平面由法向量w和截距b决定，法向量指向的一侧为正类，另一侧为负类  
 
+**函数间隔**
+
+>在超平面wx+b=0确定的情况下，|wx+b|能够相对地表示点x距离超平面的远近。wx+b的符号与类标记y的符号是否一致能够表示分类是否正确。所以可用变量y(wx+b)来表示分类的正确性及确信度-统计学习方法（李航）
+
+函数间隔可以表示分类预测的正确性及准确度，但是选择分类超平面时，只有函数间隔还不够，因为只要成比例地改变w和b,，比如说2w和2b,超平面并没有改变，但是函数间隔却称为原来的2倍
+
+**几何间隔**
+
+统计学习方法
+
+![geometricalMargin.png](https://github.com/juedaiyuer/my_images/blob/master/ml/svm/geometricalMargin.png)
+
 
 ###最大间隔分类器Maximum Margin Classifier的定义###
 
-**对一个数据点进行分类，当超平面离数据点的“间隔”越大，分类的确信度（confidence）也越大。**所以，为了使得分类的确信度尽量高，需要让所选择的超平面能够最大化这个“间隔”值。这个间隔就是下图中的Gap的一半。
+**对一个数据点进行分类，当超平面离数据点的“间隔”越大，分类的确信度（confidence）也越大。**所以，为了使得分类的确信度尽量高，需要让所选择的超平面能够最大化这个“间隔”值。这个间隔就是下图中的Gap的一半。  
+
+很喜欢统计学习方法中关于最大间隔的描述：
+
+>不仅将正负实例点分开，而且对最难分的实例点（离超平面最近的点）也有足够大的确信度将它们分开，这样的超平面应该对未知的新实例有很好的分类预测能力-统计学习方法
 
 <div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/maximumMarginClassifier.jpeg"/></div>
 
 虚线上的点便叫做支持向量Support Vector
 
-
+>统计学习方法Page:115定义
 
 
 ##深入SVM##
