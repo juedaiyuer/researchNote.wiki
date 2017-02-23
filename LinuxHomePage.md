@@ -39,7 +39,7 @@
 
 - [kazam](https://github.com/juedaiyuer/researchNote/wiki/kazam)-屏幕录制
 - [视频制作](https://github.com/juedaiyuer/researchNote/wiki/videoProduction)
-
+- [Blender](https://github.com/juedaiyuer/researchNote/wiki/blender)-三维动画制作软件
 
 ##日积月累##
 
