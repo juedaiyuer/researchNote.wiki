@@ -93,6 +93,18 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.j
 
 ##深入SVM##
 
+###学习的对偶算法###
+
+应用拉格郎日对偶性，通过求解对偶问题（dual problem）得到原始问题（primal problem）的最优解，这就是线性可分支持向量机的对偶算法（dual algorithm）,优点为对偶问题更容易求解，引入核函数，进而推广到非线性分类问题
+
+![lagrangemultiplier.png](https://github.com/juedaiyuer/my_images/blob/master/ml/svm/lagrangemultiplier.png)
+
+**求解步骤**
+
+将拉格郎日函数L（w,b,a）分别对w,b求偏导数并令其等于0  
+
+将以上的结果代入之前的L  
+
 ###线性可分到线性不可分###
 
 

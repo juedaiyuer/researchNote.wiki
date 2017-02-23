@@ -289,6 +289,8 @@
 - [ps个人主页](https://github.com/juedaiyuer/researchNote/wiki/psHomePage)
 - [coreldraw个人主页](https://github.com/juedaiyuer/researchNote/wiki/coreldrawHomePage)
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
+- [3D MAX]()
+- [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 
 
 ##weapon##

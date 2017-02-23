@@ -57,6 +57,8 @@ LIBSVM
 
 ##认知计算##
 
+##强化学习##
+
 ##Note##
 
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
