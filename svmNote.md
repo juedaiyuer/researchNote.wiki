@@ -74,7 +74,19 @@ src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/superplanefunc.j
 
 <div align=center><img alt="logistic.png" src="https://github.com/juedaiyuer/my_images/blob/master/ml/svm/maximumMarginClassifier.jpeg"/></div>
 
-虚线上的点便叫做支持向量Support Vector
+统计学习方法中关于最大间隔法
+
+![MaximumMarginClassifieAlgorithmnr.png](https://github.com/juedaiyuer/my_images/blob/master/ml/svm/MaximumMarginClassifieAlgorithmnr.png)
+
+
+虚线上的点便叫做支持向量Support Vector，在线性可分情况下，训练数据集的样本点中与分离超平面最近的样本点的实例  
+
+满足公式：y(wx+b)-1=0
+
+![supportvector.png](https://github.com/juedaiyuer/my_images/blob/master/ml/svm/supportvector.png)
+
+在决定分离超平面时只有支持向量起作用
+
 
 >统计学习方法Page:115定义
 
