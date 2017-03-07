@@ -42,6 +42,11 @@
 - [Blender](https://github.com/juedaiyuer/researchNote/wiki/blender)-三维动画制作软件
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 
+
+**PDF阅读器**
+
+- okular（KDE程序）
+
 ##日积月累##
 
 - [Linux---root](su.md)

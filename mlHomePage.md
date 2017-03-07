@@ -28,6 +28,7 @@
 - [Maximum margin separating hyperplane-scikit learn](https://github.com/juedaiyuer/researchNote/wiki/MaximumMarginHyperplaneScikitLearn)
 - [Separating hyperplane for unbalanced classes](https://github.com/juedaiyuer/researchNote/wiki/svmSeparateHyperplaneUnbalancedClasses)
 - [scikit-learn测试rbf](https://github.com/juedaiyuer/researchNote/wiki/sklearnTestrbf)
+- [sklearn的特征选择](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)
 
 >Examples例子，User Guide
 

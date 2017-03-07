@@ -29,6 +29,13 @@
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
+
+##Matplotlib##
+
+- [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
+- [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
+
+
 ##Numpy##
 
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)

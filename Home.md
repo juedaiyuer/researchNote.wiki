@@ -125,7 +125,7 @@
 ##OS##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
-- [Window个人主页]()
+- [Window个人主页](https://github.com/juedaiyuer/researchNote/wiki/windowHomePage)
 - [Mac OS个人主页](macOS)
 
 ##招式##
@@ -292,6 +292,8 @@
 - [3D MAX]()
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 
+
+- Pixabay
 
 ##weapon##
 
@@ -499,6 +501,7 @@
 - [极验](http://www.geetest.com/)
 - [极客学院](http://www.jikexueyuan.com/)
 - [新芽Newspeed](http://newseed.pedaily.cn/)
+- [优设](http://www.uisdc.com/)
 
 
 ###大学组###

@@ -44,3 +44,15 @@
     plt.axis('tight')
     plt.show()
 
+##个人笔记##
+
+超平面参数w和a  
+
+scatter函数为matplotlib散点图的函数  
+
+使用 np.random.RandomState() 获取随机数生成器  
+
+
+##source##
+
+- [np.random.rand、np.random.random、np.random_sample ](http://blog.csdn.net/lanchunhui/article/details/50405670)

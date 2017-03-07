@@ -114,6 +114,13 @@
 
 Alt+F2，输入git gui来运行
 
+
+
+
+
+
+* * *
+
 ###SmartGit###
 
 - [SmartGit](http://www.syntevo.com/smartgit/)
@@ -121,8 +128,26 @@ Alt+F2，输入git gui来运行
 付费软件  
 目前运行进入文件目录，运行bin下的sh文件，个人习惯  
 
+**授权文件**
 
----
+    Windows： %APPDATA%\syntevo\SmartGit\
+    OS X：    ~/Library/Preferences/SmartGit/
+    Unix/Linux：  ~/.smartgit/
+
+and remove the file settings.xml
+
+
+**命令行下载**
+
+    sudo add-apt-repository ppa:eugenesan/ppa
+    sudo apt-get update
+    sudo apt-get install smartgithg
+
+
+* * *
+
+
+
 
 ##source##
 
