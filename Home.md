@@ -291,7 +291,7 @@
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
 - [3D MAX]()
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
-
+- [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
 - Pixabay
 
@@ -583,7 +583,7 @@
 - RedHadoop顶级程序员
 - Python开发者
 - CPP开发者
-- 机器之心 ml,dl方向,doing
+- 机器之心-（ml,dl方向, **doing**）
 - Hadoop123
 - 测试架构师
 - 美团点评技术团队（meituantech）
