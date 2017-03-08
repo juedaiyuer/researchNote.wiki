@@ -60,6 +60,7 @@
 ##source##
 
 - [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
+- [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
 
 
 

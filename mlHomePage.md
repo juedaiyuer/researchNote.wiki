@@ -60,6 +60,12 @@ LIBSVM
 
 ##强化学习##
 
+
+##KG##
+
+>知识图谱
+
+
 ##Note##
 
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
