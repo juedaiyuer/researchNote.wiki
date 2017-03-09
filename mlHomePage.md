@@ -5,6 +5,7 @@
 ##统计学##
 
 - [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
+- [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
 
 
 ##回归##
@@ -92,6 +93,7 @@ LIBSVM
 - 统计学习方法-李航
 - 数学之美
 - 终极算法：机器学习和人工智能如何重塑世界-佩德罗
+- 数据挖掘导论（已归档-AI文件夹）
 
 ##文档##
 

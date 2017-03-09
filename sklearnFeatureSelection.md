@@ -5,7 +5,9 @@
 - 减少特征数量、降维，使模型泛化能力更强，减少过拟合
 - 增强对特征和特征值之间的理解
 
-拿到数据集，一个特征选择方法，往往很难同时完成这两个目的。通常情况下，我们经常不管三七二十一，选择一种自己最熟悉或者最方便的特征选择方法（往往目的是降维，而忽略了对特征和数据理解的目的）。
+拿到数据集，一个特征选择方法，往往很难同时完成这两个目的。通常情况下，我们经常不管三七二十一，选择一种自己最熟悉或者最方便的特征选择方法（往往目的是降维，而忽略了对特征和数据理解的目的）  
+
+
 
 ##sklearn特征选择模块-feature_selection##
 
@@ -44,7 +46,19 @@
 
 Pearson Correlation速度快、易于计算，经常在拿到数据(经过清洗和特征提取之后的)之后第一时间就执行。Scipy的pearsonr方法能够同时计算相关系数和p-value  
 
->当噪音比较小的时候，相关性很强，p-value很低  
+    import numpy as np
+    from scipy.stats import pearsonr
+
+    np.random.seed(0)
+    size = 300
+    x = np.random.normal(0, 1, size)
+    print "Lower noise", pearsonr(x, x + np.random.normal(0, 1, size))
+    print "Higher noise", pearsonr(x, x + np.random.normal(0, 10, size))
+
+结果如下，当噪音比较小的时候，相关性很强，p-value很低
+
+    Lower noise (0.71824836862138408, 7.3240173129983507e-49)
+    Higher noise (0.057964292079338155, 0.31700993885324752)
 
 Scikit-learn提供的f_regrssion方法能够批量计算特征的p-value，非常方便，参考sklearn的pipeline  
 
@@ -56,7 +70,14 @@ Scikit-learn提供的f_regrssion方法能够批量计算特征的p-value，非�
 
 >Mutual information and maximal information coefficient(MIC)
 
-minepy提供了MIC功能  
+互信息直接用于特征选择其实不是太方便
+
+1. 它不属于度量方式，也没有办法归一化，在不同数据及上的结果无法做比较
+2. 对于连续变量的计算不是很方便（X和Y都是集合，x，y都是离散的取值），通常变量需要先离散化，而互信息的结果对离散化的方式很敏感
+
+最大信息系数克服了这两个问题。它首先寻找一种最优的离散化方式，然后把互信息取值转换成一种度量方式，取值区间在[0，1]。minepy提供了MIC功能。  
+
+
 
 ###距离相关系数##
 
