@@ -59,6 +59,7 @@
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/researchNote/blob/master/note/linux_header_note.csv)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
+- [工作要求](https://github.com/juedaiyuer/researchNote/wiki/jobRequirements)
 
 
 ##技能图谱##
@@ -212,6 +213,7 @@
 - [secureRCT]()
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
+- [VS Code-微软](vsCode)
 
 
 >代码托管
@@ -502,6 +504,7 @@
 - [极客学院](http://www.jikexueyuan.com/)
 - [新芽Newspeed](http://newseed.pedaily.cn/)
 - [优设](http://www.uisdc.com/)
+- [nasa免费资源库](https://software.nasa.gov/)
 
 
 ###大学组###

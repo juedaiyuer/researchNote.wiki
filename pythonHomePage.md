@@ -39,6 +39,7 @@
 ##Numpy##
 
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
+- [Numpy随机数](https://github.com/juedaiyuer/researchNote/wiki/nprandom)
 
 ##scipy##
 

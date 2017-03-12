@@ -6,6 +6,8 @@
 
 - [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
 - [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
+- [基尼不纯度](https://github.com/juedaiyuer/researchNote/wiki/giniImpurity)
+- [minepy包-基于最大信息的非参数估计](https://github.com/juedaiyuer/researchNote/wiki/mic)-特征选择use
 
 
 ##回归##
@@ -29,8 +31,9 @@
 - [Maximum margin separating hyperplane-scikit learn](https://github.com/juedaiyuer/researchNote/wiki/MaximumMarginHyperplaneScikitLearn)
 - [Separating hyperplane for unbalanced classes](https://github.com/juedaiyuer/researchNote/wiki/svmSeparateHyperplaneUnbalancedClasses)
 - [scikit-learn测试rbf](https://github.com/juedaiyuer/researchNote/wiki/sklearnTestrbf)
-- [sklearn的特征选择](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)
-- [sklearn正则化](https://github.com/juedaiyuer/researchNote/wiki/sklearnNormalization)
+- [sklearn数据预处理](https://github.com/juedaiyuer/researchNote/wiki/sklearnDataPreprocessing)
+- [sklearn的特征选择](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)-正则化，
+- [sklearn正则化](https://github.com/juedaiyuer/researchNote/wiki/sklearnNormalization)-里面有范数的相关笔记
 
 >Examples例子，User Guide
 
@@ -67,6 +70,9 @@ LIBSVM
 
 >知识图谱
 
+##CNTK##
+
+
 
 ##Note##
 
@@ -84,6 +90,8 @@ LIBSVM
 - [如果不读博士，做深度学习能找到工作吗？还想学一下编程，C++和python，该怎么学习呢-知乎](https://www.zhihu.com/question/53940286)
 - [PyMC：马尔科夫链蒙特卡洛采样工具-知乎](http://hao.jobbole.com/pymc/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
 - [机器人相关资源大列表-Github](https://github.com/Kiloreux/awesome-robotics)
+- [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
+- [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 
 
 ##book##

@@ -85,7 +85,12 @@
 
 **正则化模型**
 
-正则化就是把额外的约束或者惩罚项加到已有模型（损失函数）上，以防止过拟合并提高泛化能力。损失函数由原来的E(X,Y)变为E(X,Y)+alpha||w||，w是模型系数组成的向量（有些地方也叫参数parameter，coefficients），||·||一般是L1或者L2范数，alpha是一个可调的参数，控制着正则化的强度。当用在线性模型上时，L1正则化和L2正则化也称为Lasso和Ridge
+正则化就是把额外的约束或者惩罚项加到已有模型（损失函数）上，以防止过拟合并提高泛化能力。损失函数由原来的E(X,Y)变为E(X,Y)+alpha||w||，w是模型系数组成的向量（有些地方也叫参数parameter，coefficients），||·||一般是L1或者L2范数，alpha是一个可调的参数，控制着正则化的强度。alpha过大容易欠拟合，alpha过小容易过拟合。当用在线性模型上时，L1正则化和L2正则化也称为Lasso和Ridge  
+
+L1：向量中各个元素的绝对值之和 =》非零元素较少 =》 稀疏化  
+
+L2：向量中各个元素的平方和的开放 =》每个元素都很小 =》防止过拟合  
+
 
 **线性模型**
 
@@ -101,12 +106,145 @@ L0范数是指向量中非0的元素的个数。如果我们用L0范数来规则
 **L1范数和L0范数可以实现稀疏，L1因具有比L0更好的优化求解特性而被广泛应用**
 
 
+###线性模型时-Lasso###
+
+L1正则化将系数w的l1范数作为惩罚项加到损失函数上，由于正则项非零，这就迫使那些弱的特征所对应的系数变成0。因此L1正则化往往会使学到的模型很稀疏（系数w经常为0），这个特性使得L1正则化成为一种很好的特征选择方法。  
+
+Scikit-learn为线性回归提供了Lasso，为分类提供了L1逻辑回归。  
+
+    from sklearn.linear_model import Lasso
+    from sklearn.preprocessing import StandardScaler
+    from sklearn.datasets import load_boston
+    import numpy as np
+
+    boston = load_boston()
+    scaler = StandardScaler()
+    X = scaler.fit_transform(boston["data"])
+    Y = boston["target"]
+    names = boston["feature_names"]
+
+    lr = Lasso(alpha=.3)
+    lr.fit(X, Y)
+
+
+    #A helper method for pretty-printing linear models
+    def pretty_print_linear(coefs, names = None, sort = False):
+      if names == None:
+        names = ["X%s" % x for x in range(len(coefs))]
+      lst = zip(coefs, names)
+      if sort:
+        lst = sorted(lst,  key = lambda x:-np.abs(x[0]))
+      return " + ".join("%s * %s" % (round(coef, 3), name)
+                       for coef, name in lst)
+
+    print "Lasso model: ", pretty_print_linear(lr.coef_, names, sort = True)
+
+运行结果
+
+    Lasso model:  -3.707 * LSTAT + 2.992 * RM + -1.757 * PTRATIO + -1.081 * DIS + -0.7 * NOX + 0.631 * B + 0.54 * CHAS + -0.236 * CRIM + 0.081 * ZN + -0.0 * INDUS + -0.0 * AGE + 0.0 * RAD + -0.0 * TAX
+
+可以看出，很多特征的系数都是0.如果继续增加alpha的值，得到的模型就会越来越稀疏，即越来越多的特征系数会变成0。  
+
+比如说，alpha=.7之后，得到的结果如下  
+
+    Lasso model:  -3.589 * LSTAT + 2.879 * RM + -1.497 * PTRATIO + 0.403 * B + 0.252 * CHAS + -0.0 * CRIM + 0.0 * ZN + -0.0 * INDUS + -0.0 * NOX + -0.0 * AGE + -0.0 * DIS + -0.0 * RAD + -0.0 * TAX
+
+然而，L1正则化像非正则化线性模型一样也是不稳定的，如果特征集合中具有相关联的特征，当数据发生细微变化时也有可能导致很大的模型差异。  
+
 
 ##L2范数##
 
 除了L1范数，还有一种更受宠幸的规则化范数是L2范数: ||W||2。它也不逊于L1范数，它有两个美称，在回归里面，有人把有它的回归叫“岭回归”（Ridge Regression），有人也叫它“权值衰减weight decay”。这用的很多吧，因为它的强大功效是改善机器学习里面一个非常重要的问题：过拟合。至于过拟合是什么，上面也解释了，就是模型训练时候的误差很小，但在测试的时候误差很大，也就是我们的模型复杂到可以拟合到我们的所有训练样本了，但在实际预测新的样本的时候，糟糕的一塌糊涂。通俗的讲就是应试能力很强，实际应用能力很差。擅长背诵知识，却不懂得灵活利用知识  
 
+###线性模型时-Ridge regression###
 
+L2正则化将系数向量的L2范数添加到了损失函数中。由于L2惩罚项中系数是二次方的，这使得L2和L1有着诸多差异，最明显的一点就是，L2正则化会让系数的取值变得平均。对于关联特征，这意味着他们能够获得更相近的对应系数。还是以Y=X1+X2为例，假设X1和X2具有很强的关联，如果用L1正则化，不论学到的模型是Y=X1+X2还是Y=2X1，惩罚都是一样的，都是2alpha。但是对于L2来说，第一个模型的惩罚项是2alpha，但第二个模型的是4*alpha。可以看出，系数之和为常数时，各系数相等时惩罚是最小的，所以才有了L2会让各个系数趋于相同的特点。  
+
+可以看出，L2正则化对于特征选择来说一种稳定的模型，不像L1正则化那样，系数会因为细微的数据变化而波动。所以L2正则化和L1正则化提供的价值是不同的，L2正则化对于特征理解来说更加有用：表示能力强的特征对应的系数是非零。  
+
+
+    from sklearn.linear_model import Ridge
+    from sklearn.metrics import r2_score
+    from sklearn.linear_model import LinearRegression
+    import numpy as np
+    size = 100
+
+
+    #A helper method for pretty-printing linear models
+    def pretty_print_linear(coefs, names = None, sort = False):
+      if names == None:
+        names = ["X%s" % x for x in range(len(coefs))]
+      lst = zip(coefs, names)
+      if sort:
+        lst = sorted(lst,  key = lambda x:-np.abs(x[0]))
+      return " + ".join("%s * %s" % (round(coef, 3), name)
+                       for coef, name in lst)
+
+
+    #We run the method 10 times with different random seeds
+    for i in range(10):
+        print "Random seed %s" % i
+        np.random.seed(seed=i)
+        X_seed = np.random.normal(0, 1, size)
+        X1 = X_seed + np.random.normal(0, .1, size)
+        X2 = X_seed + np.random.normal(0, .1, size)
+        X3 = X_seed + np.random.normal(0, .1, size)
+        Y = X1 + X2 + X3 + np.random.normal(0, 1, size)
+        X = np.array([X1, X2, X3]).T
+
+
+        lr = LinearRegression()
+        lr.fit(X,Y)
+        print "Linear model:", pretty_print_linear(lr.coef_)
+
+        ridge = Ridge(alpha=10)
+        ridge.fit(X,Y)
+        print "Ridge model:", pretty_print_linear(ridge.coef_)
+        print
+
+运行结果
+
+    Random seed 0
+    Linear model: 0.728 * X0 + 2.309 * X1 + -0.082 * X2
+    Ridge model: 0.938 * X0 + 1.059 * X1 + 0.877 * X2
+
+    Random seed 1
+    Linear model: 1.152 * X0 + 2.366 * X1 + -0.599 * X2
+    Ridge model: 0.984 * X0 + 1.068 * X1 + 0.759 * X2
+
+    Random seed 2
+    Linear model: 0.697 * X0 + 0.322 * X1 + 2.086 * X2
+    Ridge model: 0.972 * X0 + 0.943 * X1 + 1.085 * X2
+
+    Random seed 3
+    Linear model: 0.287 * X0 + 1.254 * X1 + 1.491 * X2
+    Ridge model: 0.919 * X0 + 1.005 * X1 + 1.033 * X2
+
+    Random seed 4
+    Linear model: 0.187 * X0 + 0.772 * X1 + 2.189 * X2
+    Ridge model: 0.964 * X0 + 0.982 * X1 + 1.098 * X2
+
+    Random seed 5
+    Linear model: -1.291 * X0 + 1.591 * X1 + 2.747 * X2
+    Ridge model: 0.758 * X0 + 1.011 * X1 + 1.139 * X2
+
+    Random seed 6
+    Linear model: 1.199 * X0 + -0.031 * X1 + 1.915 * X2
+    Ridge model: 1.016 * X0 + 0.89 * X1 + 1.091 * X2
+
+    Random seed 7
+    Linear model: 1.474 * X0 + 1.762 * X1 + -0.151 * X2
+    Ridge model: 1.018 * X0 + 1.039 * X1 + 0.901 * X2
+
+    Random seed 8
+    Linear model: 0.084 * X0 + 1.88 * X1 + 1.107 * X2
+    Ridge model: 0.907 * X0 + 1.071 * X1 + 1.008 * X2
+
+    Random seed 9
+    Linear model: 0.714 * X0 + 0.776 * X1 + 1.364 * X2
+    Ridge model: 0.896 * X0 + 0.903 * X1 + 0.98 * X2
+
+不同的数据上线性回归得到的模型（系数）相差甚远，但对于L2正则化模型来说，结果中的系数非常的稳定，差别较小，都比较接近1,能够反映出数据的内在结构  
 
 
 ##稀疏的好处##
