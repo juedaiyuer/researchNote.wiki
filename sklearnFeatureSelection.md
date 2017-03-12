@@ -9,15 +9,6 @@
 
 结合[scikit learn Feature selection 官方文档](http://scikit-learn.org/stable/modules/feature_selection.html#univariate-feature-selection)所做的日志  
 
-
-##sklearn特征选择模块-feature_selection##
-
-###SelectKBest###
-
-选择排名排在前n个变量
-
-
-
 ##去掉取值变化小的特征##
 
 >Removing features with low variance
@@ -41,6 +32,25 @@ Page:863-16.6
 常用的手段是计算**皮尔森系数**和**互信息系数**，皮尔森系数只能衡量线性相关性而互信息系数能够很好地度量各种相关性，但是计算相对复杂些
 
 ---
+
+scikit-learn中提到的方法如下
+
+
+    SelectKBest (removes all but the k highest scoring features) 保留排名前k的特征
+
+    SelectPercentile （removes all but a user-specified highest scoring percentage of features） 保留前百分之多少的特征
+
+    using common univariate statistical tests for each feature: false positive rate SelectFpr, false discovery rate SelectFdr, or family wise error SelectFwe.
+
+    GenericUnivariateSelect allows to perform univariate feature selection with a configurable strategy. This allows to select the best univariate selection strategy with hyper-parameter search estimator.
+
+提供了SelectKBest和SelectPercentile将各个特征进行评分，根据什么进行评分？  
+
+对于回归：f_regression, mutual_info_regression  
+
+对于分类：chi2, f_classif, mutual_info_classif  
+
+###文档中的例子###
 
 
 
