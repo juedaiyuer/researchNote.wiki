@@ -204,6 +204,8 @@ Scikit-learn为线性回归提供了Lasso，为分类提供了L1逻辑回归。
 
 ###过拟合###
 
+Linear regression的一个例子（房价问题）
+
 ![ml/20150227164609242.png](https://github.com/juedaiyuer/my_images/blob/master/ml/20150227164609242.png)
 
 欠拟合（underfitting High-bias）  
@@ -211,6 +213,32 @@ Scikit-learn为线性回归提供了Lasso，为分类提供了L1逻辑回归。
 过拟合（overfitting High-variance）  
 
 如果模型复杂（可以拟合任意的复杂函数），它可以让我们的模型拟合所有的数据点，也就是基本上没有误差。对于回归来说，就是我们的函数曲线通过了所有的数据点  
+
+过度拟合的问题通常发生在变量（特征）过多的时候，这种情况下训练出的方程总是能很好的拟合训练数据，也就是说，我们的代价函数可能非常接近于0或者就为0。  
+
+但是，这样的曲线千方百计的去拟合训练数据，这样会导致它无法泛化到新的数据样本中，以至于无法预测新样本价格。在这里，术语"泛化"指的是一个假设模型能够应用到新样本的能力。新样本数据是指没有出现在训练集中的数据。  
+
+类似的情况也适用于逻辑回归
+
+![ml/logisticRegressionOverfit.png)](https://github.com/juedaiyuer/my_images/blob/master/ml/logisticRegressionOverfit.png)
+
+过多的变量（特征），同时只有非常少的训练数据，会导致出现过度拟合的问题  
+
+**过拟合的处理**
+
+
+
+
+
+**为什么L2范数可以防止过拟合**
+
+L2范数是指向量各元素的平方和然后求平方根。我们让L2范数的规则项||W||2最小，可以使得W的每个元素都很小，都接近于0，但与L1范数不同，它不会让它等于0，而是接近于0。而越小的参数说明模型越简单，越简单的模型则越不容易产生过拟合现象  
+
+**为什么越小的参数说明模型越简单？**
+
+个人理解可能是：限制了参数很小，实际上就限制了多项式某些分量的影响很小（看上面线性回归的模型的那个拟合的图），这样就相当于减少参数个数。
+
+**为什么过拟合的时候系数会很大？**
 
 
 
@@ -329,3 +357,12 @@ L2正则化将系数向量的L2范数添加到了损失函数中。由于L2惩�
 - [最优化方法：范数和规则化regularization](http://blog.csdn.net/pipisorry/article/details/52108040)
 - [浅谈机器学习中的规则化范数（转）](http://www.cnblogs.com/hxsyl/p/5071434.html)
 - [Machine Learning - VII. Regularization规格化 (Week 3)](http://blog.csdn.net/pipisorry/article/details/43966361)
+- [机器学习中引入L2范数的意义是什么？-知乎](https://www.zhihu.com/question/35508851)
+- [机器学习中使用「正则化来防止过拟合」到底是一个什么原理？为什么正则化项就可以防止过拟合？-知乎](https://www.zhihu.com/question/20700829)
+
+
+##知乎上的评论##
+
+- [机器学习中使用「正则化来防止过拟合」到底是一个什么原理？为什么正则化项就可以防止过拟合？](https://www.zhihu.com/question/20700829)
+
+邓子明
