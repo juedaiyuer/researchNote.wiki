@@ -1,5 +1,15 @@
 #sklearn的特征选择#
 
+![ml/FeatureProject.png](https://github.com/juedaiyuer/my_images/blob/master/ml/FeatureProject.png)
+
+**关于数据集**
+
+- [IRIS（鸢尾花）数据集](http://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html#sklearn.datasets.load_iris)
+
+IRIS数据集由Fisher在1936年整理，包含4个特征（Sepal.Length（花萼长度）、Sepal.Width（花萼宽度）、Petal.Length（花瓣长度）、Petal.Width（花瓣宽度）），特征值都为正浮点数，单位为厘米。目标值为鸢尾花的分类（Iris Setosa（山鸢尾）、Iris Versicolour（杂色鸢尾），Iris Virginica（维吉尼亚鸢尾））  
+
+****
+
 特征选择主要有两个功能：
 
 - 减少特征数量、降维，使模型泛化能力更强，减少过拟合
@@ -52,6 +62,60 @@ scikit-learn中提到的方法如下
 
 ###文档中的例子###
 
+- [Univariate Feature Selection-scikit learn](http://scikit-learn.org/stable/auto_examples/feature_selection/plot_feature_selection.html#sphx-glr-auto-examples-feature-selection-plot-feature-selection-py)
+
+单变量特征选择采用F-test方法为每一个特征评分  
+
+    selector = SelectPercentile(f_classif, percentile=10)
+
+查询每一个特征的评分的初始数据
+
+    >>> selector.pvalues_
+    array([  1.66966919e-31,   1.32791652e-16,   3.05197580e-91,
+             4.37695696e-85,   9.59923284e-01,   6.89032244e-02,
+             8.81648912e-01,   7.33827233e-01,   6.23166180e-02,
+             9.50786144e-01,   5.35978280e-01,   2.14614838e-01,
+             1.76290884e-02,   6.77969031e-01,   9.73266367e-01,
+             1.04193245e-01,   5.06356821e-01,   4.27006672e-01,
+             8.09127248e-01,   6.49633825e-01,   4.63253850e-01,
+             3.78660855e-01,   7.43712803e-01,   8.58168975e-01])
+
+评分的最终数据
+
+    >>> scores
+    array([  3.40023500e-01,   1.75404693e-01,   1.00000000e+00,
+             9.31982956e-01,   1.96248043e-04,   1.28349453e-02,
+             6.04364703e-04,   1.48489812e-03,   1.33170253e-02,
+             2.42137266e-04,   2.99233890e-03,   7.38371720e-03,
+             1.93753746e-02,   1.86476675e-03,   1.30014138e-04,
+             1.08507528e-02,   3.26511592e-03,   4.08289928e-03,
+             1.01621552e-03,   2.06960729e-03,   3.69197830e-03,
+             4.65942261e-03,   1.42069433e-03,   7.33877072e-04])
+
+描绘柱状图
+
+    plt.bar(X_indices - .45, scores, width=.2,
+            label=r'Univariate score ($-Log(p_{value})$)', color='darkorange')
+
+    matplotlib.pyplot.bar(left, height, width=0.8, bottom=None, hold=None, data=None, **kwargs)
+
+	left 参数
+    the x coordinates of the left sides of the bars
+
+	X_indices - .45
+    每一个柱状图偏移了一下，便于观察
+
+svm特征选取
+
+    clf = svm.SVC(kernel='linear')
+    clf.fit(X, y)
+
+sum函数，axis=1表示按行相加 , axis=0表示按列相加;svm的权重数据获取
+
+    svm_weights = (clf.coef_ ** 2).sum(axis=0)
+    svm_weights /= svm_weights.max()
+
+F-test选取的特征，让SVM选取
 
 
 
@@ -344,6 +408,7 @@ Sklearn提供了[RFE包](http://scikit-learn.org/stable/modules/generated/sklear
 - [Python scikit-learn机器学习工具包学习笔记：feature_selection模块](http://blog.sina.com.cn/s/blog_6a90ae320101a5h8.html)
 - [大数据比赛（2）-特征那点儿事](http://blog.csdn.net/qjc937044867/article/details/51220979)
 - [scikit learn Feature selection 官方文档](http://scikit-learn.org/stable/modules/feature_selection.html#univariate-feature-selection)
+- [使用sklearn做单机特征工程](http://www.cnblogs.com/jasonfreak/p/5448385.html)
 - scikit-learn-docs（个人笔记版）.pdf
 
 

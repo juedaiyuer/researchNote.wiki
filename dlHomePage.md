@@ -13,6 +13,7 @@
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 
 - [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
+- [TensorFlow 资源大全中文版](http://blog.jobbole.com/110558/)
 
 
 ##Chainer##

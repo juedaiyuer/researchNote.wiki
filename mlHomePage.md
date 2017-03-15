@@ -8,6 +8,7 @@
 - [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
 - [基尼不纯度](https://github.com/juedaiyuer/researchNote/wiki/giniImpurity)
 - [minepy包-基于最大信息的非参数估计](https://github.com/juedaiyuer/researchNote/wiki/mic)-特征选择use
+- [统计学中的test](https://github.com/juedaiyuer/researchNote/wiki/statisticsTest):F-test,
 
 
 ##回归##
@@ -32,7 +33,7 @@
 - [Separating hyperplane for unbalanced classes](https://github.com/juedaiyuer/researchNote/wiki/svmSeparateHyperplaneUnbalancedClasses)
 - [scikit-learn测试rbf](https://github.com/juedaiyuer/researchNote/wiki/sklearnTestrbf)
 - [sklearn数据预处理](https://github.com/juedaiyuer/researchNote/wiki/sklearnDataPreprocessing)
-- [sklearn的特征选择](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)-正则化，
+- [sklearn的特征选择](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)-正则化，特征工程
 - [sklearn正则化](https://github.com/juedaiyuer/researchNote/wiki/sklearnNormalization)-里面有范数的相关笔记
 
 >Examples例子，User Guide

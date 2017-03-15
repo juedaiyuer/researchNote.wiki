@@ -47,6 +47,11 @@
 
 - okular（KDE程序）
 
+**百度云网盘**
+
+- [Bcloud](https://github.com/LiuLang/bcloud)-百度网盘的linux桌面客户端 
+
+
 ##日积月累##
 
 - [Linux---root](su.md)
