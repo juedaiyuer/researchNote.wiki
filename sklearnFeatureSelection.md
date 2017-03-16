@@ -19,6 +19,8 @@ IRIS数据集由Fisher在1936年整理，包含4个特征（Sepal.Length（花�
 
 结合[scikit learn Feature selection 官方文档](http://scikit-learn.org/stable/modules/feature_selection.html#univariate-feature-selection)所做的日志  
 
+****
+
 ##去掉取值变化小的特征##
 
 >Removing features with low variance
