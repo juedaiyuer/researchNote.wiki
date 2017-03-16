@@ -1,5 +1,7 @@
 #sklearn特征工程#
 
+****
+
 ##数据预处理##
 
 **sklearn.preproccessing**
@@ -25,6 +27,8 @@
 
 Page:1836  
 
+---
+
 ###区间缩放法###
 
 区间缩放法的思路有多种，常见的一种为利用两个最值进行缩放，公式表达为：
@@ -48,7 +52,7 @@ Page:1836
     #归一化，返回值为归一化后的数据
     Normalizer().fit_transform(iris.data)
 
-##对定量特征二值化##
+###对定量特征二值化###
 
 定量特征二值化的核心在于设定一个阈值，大于阈值的赋值为1，小于等于阈值的赋值为0，公式表达如下：
 
@@ -56,10 +60,23 @@ Page:1836
 
 使用preproccessing库的Binarizer类对数据进行二值化  
 
-##对定性特征哑编码##
+###对定性特征哑编码###
 
 由于IRIS数据集的特征皆为定量特征，故使用其目标值进行哑编码（实际上是不需要的）。使用preproccessing库的OneHotEncoder类对数据进行哑编码
 
+###缺失值计算###
+
+使用preproccessing库的Imputer类对数据进行缺失值计算  
+
+###数据变换###
+
+常见的数据变换有基于多项式的、基于指数函数的、基于对数函数的  
+
+使用preproccessing库的PolynomialFeatures类对数据进行多项式转换  
+
+基于单变元函数的数据变换可以使用一个统一的方式完成，使用preproccessing库FunctionTransformer对数据进行对数函数转换  
+
+****
 
 
 ##特征过滤##
