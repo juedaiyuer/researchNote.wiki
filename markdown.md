@@ -1,9 +1,21 @@
 #markdown使用笔记#
 
+****
+
 ##列表##
 
 使用1. 2. 3.表示有序列表，使用*或-或+表示无序列表
 
+****
+
+##表格##
+
+	|   col1	|   col2  	|   col3   	|
+    |  -------- |  -----:   |  :----:	|
+	|			|			|			|
+    |			|			|			|
+
+****
 
 ##工具篇##
 
@@ -45,6 +57,7 @@
 - [markdown数学公式MathJax](https://www.mathjax.org/)
 - [MathJax basic tutorial and quick reference](http://meta.math.stackexchange.com/questions/5020/mathjax-basic-tutorial-and-quick-reference)
 - [数学公式生成器](http://www.ruanyifeng.com/blog/2011/07/formula_online_generator.html)
+
 
 ###私人仓库###
 
