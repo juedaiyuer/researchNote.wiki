@@ -4,6 +4,7 @@
 
 [gollum](https://github.com/gollum/gollum)  
 
+gollum 是github的使用的一个基于markdown的 wiki系统的构造工具，简单实用。gollum直接和git集成不需要数据库，你可以选择在Web页面撰写文档，也可以用你喜欢的markdown工具编辑文档在命令行进行提交。 “markdown+git = wiki” 这对程序员来讲绝对是最优(zhe)雅(teng)的方式  
 
 ##gem安装方法##
 
@@ -24,8 +25,13 @@
 	$ git init 
 	$ gollum
 
+	# 启动之后，报出相关的运行信息
+    [2017-03-17 10:37:08] INFO  WEBrick::HTTPServer#start: pid=4457 port=4567
+
 	#浏览器访问
 	http://localhost:4567/
 
 
+##source##
 
+- [gollum:给wiki插上git的翅膀](http://www.jianshu.com/p/9c35812b9bae)

@@ -2,7 +2,7 @@
 
 ****
 
-##数据预处理##
+##2 数据预处理##
 
 **sklearn.preproccessing**
 
@@ -89,6 +89,124 @@ Page:1836
 
 ****
 
+##3 特征选择##
+
+| 类| 所属方式 |说明|
+|--------|--------|
+|VarianceThreshold|Filter|方差选择法|
+|SelectKBest|Filter|可选关联系数、卡方校验、最大信息系数作为得分计算的方法|
+|RFE|Wrapper|递归地训练基模型，将权值系数较小的特征从特征集合中消除|
+|SelectFromModel|Embedded|训练基模型，选择权值系数较高的特征|
+
+**sklearn.feature_selection**
+
+当数据预处理完成后，我们需要选择有意义的特征输入机器学习的算法和模型进行训练。通常来说，从两个方面考虑来选择特征：
+
+- 特征是否发散：如果一个特征不发散，例如方差接近于0，也就是说样本在这个特征上基本上没有差异，这个特征对于样本的区分并没有什么用
+- 特征与目标的相关性：这点比较显见，与目标相关性高的特征，应当优选选择。除方差法外，本文介绍的其他方法均从相关性考虑
+
+根据特征选择的形式又可以将特征选择方法分为3种：
+
+- Filter：过滤法，按照发散性或者相关性对各个特征进行评分，设定阈值或者待选择阈值的个数，选择特征
+- Wrapper：包装法，根据目标函数（通常是预测效果评分），每次选择若干特征，或者排除若干特征
+- Embedded：嵌入法，先使用某些机器学习的算法和模型进行训练，得到各个特征的权值系数，根据系数从大到小选择特征。类似于Filter方法，但是是通过训练来确定特征的优劣
+
+###3.1 Filter###
+
+####3.1.1 方差选择法####
+
+使用方差选择法，先要计算各个特征的方差，然后根据阈值，选择方差大于阈值的特征。使用feature_selection库的VarianceThreshold类来选择特征  
+
+####3.1.2 相关系数法####
+
+使用相关系数法，先要计算各个特征对目标值的相关系数以及相关系数的P值。用feature_selection库的SelectKBest类结合相关系数来选择特征
+
+    from sklearn.feature_selection import SelectKBest
+    from scipy.stats import pearsonr
+
+    #选择K个最好的特征，返回选择特征后的数据
+    #第一个参数为计算评估特征是否好的函数，该函数输入特征矩阵和目标向量，输出二元组（评分，P值）的数组，数组第i项为第i个特征的评分和P值。在此定义为计算相关系数
+    #参数k为选择的特征个数
+    SelectKBest(lambda X, Y: array(map(lambda x:pearsonr(x, Y), X.T)).T, k=2).fit_transform(iris.data, iris.target)
+
+####3.1.3 卡方检验####
+
+- [卡方检验](http://wiki.mbalib.com/wiki/%E5%8D%A1%E6%96%B9%E6%A3%80%E9%AA%8C)
+
+经典的卡方检验是检验定性自变量对定性因变量的相关性。假设自变量有N种取值，因变量有M种取值，考虑自变量等于i且因变量等于j的样本频数的观察值与期望的差距，构建统计量：
+
+![ml/ChiSquareTest.png](https://github.com/juedaiyuer/my_images/blob/master/ml/ChiSquareTest.png)
+
+　这个统计量的含义简而言之就是自变量对因变量的相关性。用feature_selection库的SelectKBest类结合卡方检验来选择特征的代码如下：
+
+    from sklearn.feature_selection import SelectKBest
+    from sklearn.feature_selection import chi2
+
+    #选择K个最好的特征，返回选择特征后的数据
+    SelectKBest(chi2, k=2).fit_transform(iris.data, iris.target)
+
+####3.1.4 互信息法####
+
+经典的互信息也是评价定性自变量对定性因变量的相关性的，互信息计算公式如下：
+
+![ml/mic.png](https://github.com/juedaiyuer/my_images/blob/master/ml/mic.png)
+
+###3.2 Wrapper###
+
+####3.2.1 递归特征消除法####
+
+递归消除特征法使用一个基模型来进行多轮训练，每轮训练后，消除若干权值系数的特征，再基于新的特征集进行下一轮训练。使用feature_selection库的RFE类来选择特征的代码如下：
+
+    from sklearn.feature_selection import RFE
+    from sklearn.linear_model import LogisticRegression
+
+    #递归特征消除法，返回特征选择后的数据
+    #参数estimator为基模型
+    #参数n_features_to_select为选择的特征个数
+    RFE(estimator=LogisticRegression(), n_features_to_select=2).fit_transform(iris.data, iris.target)
+
+###3.3 Embedded###
+
+####3.3.1 基于惩罚项的特征选择法####
+
+使用带惩罚项的基模型，除了筛选出特征外，同时也进行了降维。使用feature_selection库的SelectFromModel类结合带L1惩罚项的逻辑回归模型，来选择特征的代码如下：
+
+    from sklearn.feature_selection import SelectFromModel
+    from sklearn.linear_model import LogisticRegression
+
+    #带L1惩罚项的逻辑回归作为基模型的特征选择
+    SelectFromModel(LogisticRegression(penalty="l1", C=0.1)).fit_transform(iris.data, iris.target)
+
+##4 降维##
+
+当特征选择完成后，可以直接训练模型了，但是可能由于特征矩阵过大，导致计算量大，训练时间长的问题，因此降低特征矩阵维度也是必不可少的。常见的降维方法除了以上提到的基于L1惩罚项的模型以外，另外还有主成分分析法（PCA）和线性判别分析（LDA），线性判别分析本身也是一个分类模型。PCA和LDA有很多的相似点，其本质是要将原始的样本映射到维度更低的样本空间中，但是PCA和LDA的映射目标不一样：PCA是为了让映射后的样本具有最大的发散性；而LDA是为了让映射后的样本有最好的分类性能。所以说PCA是一种无监督的降维方法，而LDA是一种有监督的降维方法。  
+
+| 类| 所属方式 |说明|
+|--------|--------|
+|        |        |
+
+###4.1 主成分分析法（PCA）###
+
+使用decomposition库的PCA类选择特征的代码如下：
+
+    from sklearn.decomposition import PCA
+
+    #主成分分析法，返回降维后的数据
+    #参数n_components为主成分数目
+    PCA(n_components=2).fit_transform(iris.data)
+
+###4.2 线性判别分析法（LDA）###
+
+使用lda库的LDA类选择特征的代码如下：
+
+    from sklearn.lda import LDA
+
+    #线性判别分析法，返回降维后的数据
+    #参数n_components为降维后的维数
+    LDA(n_components=2).fit_transform(iris.data, iris.target)
+
+
+****
 
 ##特征过滤##
 
@@ -126,5 +244,7 @@ Page:1836
 
 - [使用sklearn做单机特征工程](http://www.cnblogs.com/jasonfreak/p/5448385.html)
 - [机器学习中，有哪些特征选择的工程方法？-知乎](https://www.zhihu.com/question/28641663?sort=created)
+- [特征工程到底是什么？-知乎](https://www.zhihu.com/question/29316149)
 - [特征选择简明指南](https://zhuanlan.zhihu.com/p/24720951)
+- [机器学习中的数学(4)-线性判别分析（LDA）, 主成分分析(PCA)](http://www.cnblogs.com/LeftNotEasy/archive/2011/01/08/lda-and-pca-machine-learning.html)
 - scikit-learn-docs（个人笔记版）.pdf（Page:1808）

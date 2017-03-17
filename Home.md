@@ -204,7 +204,7 @@
 
 >使用工具
 
-- [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)
+- [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
@@ -302,6 +302,10 @@
 ##weapon##
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
+
+##硬件##
+
+- [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
 ---
 
@@ -506,8 +510,8 @@
 - [极客学院](http://www.jikexueyuan.com/)
 - [新芽Newspeed](http://newseed.pedaily.cn/)
 - [优设](http://www.uisdc.com/)
-- [nasa免费资源库](https://software.nasa.gov/)
-
+- [nasa免费资源软件库](https://software.nasa.gov/)
+- [MBA智库](http://www.mbalib.com/)
 
 ###大学组###
 

@@ -74,7 +74,9 @@ LIBSVM
 
 ##CNTK##
 
+##硬件##
 
+- [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
 ##Note##
 
@@ -94,6 +96,10 @@ LIBSVM
 - [机器人相关资源大列表-Github](https://github.com/Kiloreux/awesome-robotics)
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
+
+##web##
+
+- [kaggle](https://www.kaggle.com/)
 
 
 ##book##

@@ -27,6 +27,7 @@
 
 - [Spark编程指南(Python版)---CODE123.cc](http://www.code123.cc/1499.html)
 - [Spark入门实战系列](http://www.cnblogs.com/shishanyuan/p/4699644.html)
+- [spark官方文档](http://spark.apache.org/docs/latest/index.html)
 
 ##book##
 
