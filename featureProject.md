@@ -111,11 +111,15 @@ Page:1836
 - Wrapper：包装法，根据目标函数（通常是预测效果评分），每次选择若干特征，或者排除若干特征
 - Embedded：嵌入法，先使用某些机器学习的算法和模型进行训练，得到各个特征的权值系数，根据系数从大到小选择特征。类似于Filter方法，但是是通过训练来确定特征的优劣
 
+- [sklearnFeatureSelection](https://github.com/juedaiyuer/researchNote/wiki/sklearnFeatureSelection)个人wiki版本
+
 ### 3.1 Filter ###
 
 #### 3.1.1 方差选择法 ####
 
 使用方差选择法，先要计算各个特征的方差，然后根据阈值，选择方差大于阈值的特征。使用feature_selection库的VarianceThreshold类来选择特征  
+
+
 
 #### 3.1.2 相关系数法 ####
 
@@ -131,7 +135,12 @@ Page:1836
 
 #### 3.1.3 卡方检验 ####
 
+基于单变量假设检验的特征选择，是检测两变量是否相关的常用手段，，那么就可以很自然的利用chi-square值来做降维，保留相关程度大的变量  
+
+>Univariate feature selection works by selecting the best features based on univariate statistical tests. It can be seen as a preprocessing step to an estimator. 
+
 - [卡方检验](http://wiki.mbalib.com/wiki/%E5%8D%A1%E6%96%B9%E6%A3%80%E9%AA%8C)
+- [卡方检验原理及应用](https://segmentfault.com/a/1190000003719712)
 
 经典的卡方检验是检验定性自变量对定性因变量的相关性。假设自变量有N种取值，因变量有M种取值，考虑自变量等于i且因变量等于j的样本频数的观察值与期望的差距，构建统计量：
 
@@ -152,6 +161,8 @@ Page:1836
 ![ml/mic.png](https://github.com/juedaiyuer/my_images/blob/master/ml/mic.png)
 
 ### 3.2 Wrapper ###
+
+包装筛选往往利用一些在训练过程中可以计算各个特征对应权重的算法来达到选择特征的目的。在sklearn中有一个专门的模块 SelectFromModel 来帮助我们实现这个过程。
 
 #### 3.2.1 递归特征消除法 ####
 
@@ -177,6 +188,16 @@ Page:1836
     #带L1惩罚项的逻辑回归作为基模型的特征选择
     SelectFromModel(LogisticRegression(penalty="l1", C=0.1)).fit_transform(iris.data, iris.target)
 
+#### 3.3.2 基于树模型的特征选择法 ####
+
+树模型中GBDT也可用来作为基模型进行特征选择，使用feature_selection库的SelectFromModel类结合GBDT模型，来选择特征的代码如下：
+
+    from sklearn.feature_selection import SelectFromModel
+    from sklearn.ensemble import GradientBoostingClassifier
+
+    #GBDT作为基模型的特征选择
+    SelectFromModel(GradientBoostingClassifier()).fit_transform(iris.data, iris.target)
+
 ## 4 降维 ##
 
 当特征选择完成后，可以直接训练模型了，但是可能由于特征矩阵过大，导致计算量大，训练时间长的问题，因此降低特征矩阵维度也是必不可少的。常见的降维方法除了以上提到的基于L1惩罚项的模型以外，另外还有主成分分析法（PCA）和线性判别分析（LDA），线性判别分析本身也是一个分类模型。PCA和LDA有很多的相似点，其本质是要将原始的样本映射到维度更低的样本空间中，但是PCA和LDA的映射目标不一样：PCA是为了让映射后的样本具有最大的发散性；而LDA是为了让映射后的样本有最好的分类性能。所以说PCA是一种无监督的降维方法，而LDA是一种有监督的降维方法。  
@@ -186,7 +207,9 @@ Page:1836
 |decomposition|PCA|主成分分析法|
 |lda|LDA|线性判别分析法|
 
-###4.1 主成分分析法（PCA）###
+[机器学习中的数学(4)-线性判别分析（LDA）, 主成分分析(PCA)](http://www.cnblogs.com/LeftNotEasy/archive/2011/01/08/lda-and-pca-machine-learning.html)
+
+### 4.1 主成分分析法（PCA） ###
 
 使用decomposition库的PCA类选择特征的代码如下：
 
@@ -205,6 +228,8 @@ Page:1836
     #线性判别分析法，返回降维后的数据
     #参数n_components为降维后的维数
     LDA(n_components=2).fit_transform(iris.data, iris.target)
+
+
 
 
 ****
@@ -248,4 +273,5 @@ Page:1836
 - [特征工程到底是什么？-知乎](https://www.zhihu.com/question/29316149)
 - [特征选择简明指南](https://zhuanlan.zhihu.com/p/24720951)
 - [机器学习中的数学(4)-线性判别分析（LDA）, 主成分分析(PCA)](http://www.cnblogs.com/LeftNotEasy/archive/2011/01/08/lda-and-pca-machine-learning.html)
+- [1.13. Feature selection-scikit learn官方文档](http://scikit-learn.org/stable/modules/feature_selection.html#univariate-feature-selection)
 - scikit-learn-docs（个人笔记版）.pdf（Page:1808）

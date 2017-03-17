@@ -1,8 +1,11 @@
-#机器学习个人主页#
+# 机器学习个人主页 #
 
 >Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
 
-##统计学##
+- [核函数](https://github.com/juedaiyuer/researchNote/wiki/mlkernel)
+- [描述性统计](https://github.com/juedaiyuer/researchNote/wiki/descriptiveStatistics)
+
+## 统计学 ##
 
 - [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
 - [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
@@ -11,7 +14,7 @@
 - [统计学中的test](https://github.com/juedaiyuer/researchNote/wiki/statisticsTest):F-test,
 
 
-##回归##
+## 回归 ##
 
 - [线性回归](https://github.com/juedaiyuer/researchNote/wiki/linearRegression)
 - [岭回归](https://github.com/juedaiyuer/researchNote/wiki/ridgeRegression)
@@ -21,7 +24,7 @@
 
 
 
-##scikit-learn笔记##
+## scikit-learn笔记 ##
 
 - [scikit-learn](http://scikit-learn.org/stable/)
 - [scikit-learn安装](https://github.com/juedaiyuer/researchNote/wiki/installScikitLearn)
@@ -39,7 +42,7 @@
 
 >Examples例子，User Guide
 
-##SVM##
+## SVM ##
 
 - [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)-svm的个人起点
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
@@ -47,49 +50,49 @@
 
 LIBSVM
 
-##NLTK##
+## NLTK ##
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
 
-##CNN##
+## CNN ##
 
 >卷积神经网络  
 
 
-##RNN##
+## RNN ##
 
 >循环射精网络  
 
 
-##模式识别##
+## 模式识别 ##
 
-##认知计算##
+## 认知计算 ##
 
-##强化学习##
+## 强化学习 ##
 
 
-##KG##
+## KG ##
 
 >知识图谱
 
-##CNTK##
+## CNTK ##
 
-##硬件##
+## 硬件 ##
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
-##Note##
+## Note ##
 
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
 
 
-##doing##
+## doing ##
 
 - [轻松看懂机器学习十大常用算法 ](http://mp.weixin.qq.com/s?__biz=MzA5ODUxOTA5Mg==&mid=2652550465&idx=1&sn=897766f19c692251b460b74bbb0e2ec1&chksm=8b7e441abc09cd0cbf1e6b01e54a243dbf99c77b4df0999e32d05a74d18d7d72cccdea89ffb2&mpshare=1&scene=1&srcid=1107l0IxDeBGuxjEzW7I35So#rd)
 - [机器学习(Machine Learning)&深度学习(Deep Learning)资料(Chapter1)](https://github.com/ty4z2008/Qix/blob/master/dl.md)---Qix---
 - [优达学城]()
 
-##source##
+## source ##
 
 - [如果不读博士，做深度学习能找到工作吗？还想学一下编程，C++和python，该怎么学习呢-知乎](https://www.zhihu.com/question/53940286)
 - [PyMC：马尔科夫链蒙特卡洛采样工具-知乎](http://hao.jobbole.com/pymc/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
@@ -97,12 +100,17 @@ LIBSVM
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 
-##web##
+## blog ##
+
+- [LeftNotEasy - Wangda Tan](http://www.cnblogs.com/LeftNotEasy/)
+- [jasonfreak ](https://home.cnblogs.com/u/jasonfreak/)
+
+## web ##
 
 - [kaggle](https://www.kaggle.com/)
 
 
-##book##
+## book ##
 
 - 机器学习实战---doing
 - 机器学习-周志华
@@ -111,7 +119,7 @@ LIBSVM
 - 终极算法：机器学习和人工智能如何重塑世界-佩德罗
 - 数据挖掘导论（已归档-AI文件夹）
 
-##文档##
+## 文档 ##
 
 - scikit-learn-docs.pdf（已归档）
 - 
