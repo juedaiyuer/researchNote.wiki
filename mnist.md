@@ -6,6 +6,10 @@ MNIST是一个入门级的计算机视觉数据集，它包含**各种手写数�
 
 ## MNIST数据集 ##
 
+MNIST，是不是听起来特高端大气，不知道这个是什么东西？  
+
+== 手写数字分类问题所要用到的（经典）MNIST数据集 ==
+
 MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnist/)
 
 自动下载和安装这个数据集的python代码
@@ -28,7 +32,14 @@ MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnis
 导入项目
 
     import tensorflow.examples.tutorials.mnist.input_data
+    import input_data
     mnist = input_data.read_data_sets("MNIST_data/", one_hot=True)
+
+
+## 运行TensorFlow的InteractiveSession ##
+
+
+
 
 ## 实现回归模型 ##
 
@@ -36,16 +47,30 @@ MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnis
 
 	import tensorflow as tf
 
+**占位符**
+
+我们通过为输入图像 x 和目标输出类别 y_ 创建节点，来开始构建计算图  
+
 我们通过操作符号变量来描述这些可交互的操作单元，可以用下面的方式创建一个：
 
-	x = tf.placeholder(tf.float32, [None, 784])
+	x = tf.placeholder("float", shape=[None, 784])
+    y_ = tf.placeholder("float", shape=[None, 10])
 
 x不是一个特定的值，而是一个占位符placeholder，我们在TensorFlow运行计算时输入这个值。我们希望能够输入任意数量的MNIST图像，每一张图展平成784维的向量。我们用2维的浮点数张量来表示这些图，这个张量的形状是[None，784 ]。（这里的None表示此张量的第一个维度可以是任何长度的。）  
+
+输出类别值y_也是一个2维张量，其中每一行为一个10维的one-hot向量,用于代表对应某一MNIST图片的类别。  
+
+虽然placeholder的shape参数是可选的，但有了它，TensorFlow能够自动捕捉因数据维度不一致导致的错误。  
+
+**变量**
 
 我们的模型也需要**权重值**和**偏置量**，当然我们可以把它们当做是另外的输入（使用占位符），但TensorFlow有一个更好的方法来表示它们：Variable 。 一个Variable代表一个可修改的张量，存在在TensorFlow的用于描述交互性操作的图中。它们可以用于计算输入值，也可以在计算中被修改。对于各种机器学习应用，一般都会有模型参数，可以用Variable表示。  
 
     W = tf.Variable(tf.zeros([784,10]))
     b = tf.Variable(tf.zeros([10]))
+
+我们在调用tf.Variable的时候传入初始值。在这个例子里，我们把W和b都初始化为零向量。W是一个784x10的矩阵（因为我们有784个特征和10个输出值）。b是一个10维的向量（因为我们有10个分类）  
+
 
 现在，我们可以实现我们的模型啦。只需要一行代码！
 
@@ -127,4 +152,5 @@ TensorFlow在这里实际上所做的是，它会在后台给描述你的计算�
 
 ## source ##
 
-- [MNIST机器学习入门](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/mnist_beginners.html?plg_nld=1&plg_uin=1&plg_auth=1&plg_nld=1&plg_usr=1&plg_vkey=1&plg_dev=1)
+- [MNIST机器学习入门-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/mnist_beginners.html?plg_nld=1&plg_uin=1&plg_auth=1&plg_nld=1&plg_usr=1&plg_vkey=1&plg_dev=1)
+- [tensorflow mnist官方文档-github](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples/tutorials/mnist)
