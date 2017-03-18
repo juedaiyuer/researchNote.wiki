@@ -1,20 +1,20 @@
-#matplotlib#
+# matplotlib #
 
-##安装python-dev##
+## 安装python-dev ##
 
 安装这个包，以后安装各种python扩展包，可以省很多事情
 
 	sudo apt-get install python-dev
 
 
-##使用apt-get安装##
+## 使用apt-get安装 ##
 
 	sudo apt-get install python-numpy
 	sudo apt-get install python-scipy
 	sudo apt-get install python-matplotlib
 
 
-##使用pip安装##
+## 使用pip安装 ##
 
 需要安装编译所需库
 
@@ -29,7 +29,7 @@
 [Gallery页面](http://matplotlib.org/gallery.html)中有上百幅缩略图，打开之后都有源程序，需要绘制某种类型的图，copy一下  
 
 
-##简单的例子##
+## 简单的例子 ##
 
 	import numpy as np
 	import matplotlib.pyplot as plt
@@ -71,7 +71,7 @@ ylim:设置Y轴的范围
 
 
 
-##Figure的Subplot##
+## Figure的Subplot ##
 
 matplotlib的图像都位于Figure对象中  
 

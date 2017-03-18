@@ -11,6 +11,8 @@
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall)-第一次运行记录
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
+- [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
+- [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 
 - [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
 - [TensorFlow 资源大全中文版](http://blog.jobbole.com/110558/)
@@ -39,7 +41,7 @@
 ### Theano ###
 
 
-
+## MxNet ##
 
 
 
