@@ -508,6 +508,7 @@
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)
 - [极客学院](http://www.jikexueyuan.com/)
+- [极客学院wiki](http://wiki.jikexueyuan.com/)
 - [新芽Newspeed](http://newseed.pedaily.cn/)
 - [优设](http://www.uisdc.com/)
 - [nasa免费资源软件库](https://software.nasa.gov/)

@@ -12,10 +12,13 @@
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
+- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 
 - [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
-- [TensorFlow 资源大全中文版](http://blog.jobbole.com/110558/)
+- [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
+- [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
+- [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
 
 
 ## Chainer ##

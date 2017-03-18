@@ -1,11 +1,11 @@
-#IntellijIDEA个人笔记#
+# IntellijIDEA个人笔记 #
 
-##安装##
+## 安装 ##
 
 	sudo ./idea.sh
 
 
-##获取注册码##
+## 获取注册码 ##
 
 - [服务器注册](http://idea.qinxi1992.cn/)
 - [IntelliJ IDEA 注册码](http://idea.qinxi1992.cn/)
@@ -13,7 +13,7 @@
 >百度搜索：IntelliJ IDEA 注册码；可以检索到上面的地址链接  
 
 
-##快捷键##
+## 快捷键 ##
 
 	alt+F12			intellij的命令行模式
 	ctrl+shift+A	查找所有intellij的命令
@@ -24,18 +24,18 @@
 	ctrl+o			override
 
 
-###位置定位###
+### 位置定位 ###
 
 	F12				定位错误
 
 
-##智能提示##
+## 智能提示 ##
 
 	ctrl+shift+space	智能提示
 	ctrl+shift+enter	完成当前语句
 	
 
-##类，方法，文件定位##
+## 类，方法，文件定位 ##
 
 	ctrl+Q			查看方法，类的doc
 	ctrl+b			跳到类和方法的声明
@@ -44,12 +44,12 @@
 	ctrl+H			查看类的继承结构
 	ctrl+u			定位到类的父类，接口
 
-##Git使用##
+## Git使用 ##
 
 	菜单栏---VCS---Git
 
 
-##调试##
+## 调试 ##
 
 1. step over 		进入下一步，如果是方法，那就直接跳过 F8
 2. step into 		进入下一步，方法内部，但不会进入jdk封装的方法 F7
@@ -58,13 +58,13 @@
 5. Run to Cursor	运行到光标处 (Alt+F9)
 
 
-##with maven##
+## with maven ##
 
 
 
 
 
-##source##
+## source ##
 
 - [插件的使用-极客学院](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/plugins-settings.html)
 - [IntelliJ IDEA 快捷键和设置](http://www.cnblogs.com/bluestorm/archive/2013/05/20/3087889.html)
@@ -72,6 +72,7 @@
 - [十大Intellij IDEA快捷键](http://blog.csdn.net/dc_726/article/details/42784275)
 - [ Intellij IDEA 使用技巧一](http://blog.csdn.net/wfp458113181wfp/article/details/24579781)
 - [Intellij IDEA调试功能使用总结](http://www.cnblogs.com/Bowu/p/4026117.html)
+- [IntelliJ IDEA 使用教程-极客学院wiki](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/)
 
 
 >使用技巧目前正在浏览器中，随时查看
