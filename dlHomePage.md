@@ -1,10 +1,10 @@
-#深度学习个人主页#
+# 深度学习个人主页 #
 
-##Caffe##
+## Caffe ##
 
 
 
-##TensorFlow##
+## TensorFlow ##
 
 >建立多个高级API，例如Keras和SkFlow
 
@@ -16,27 +16,27 @@
 - [TensorFlow 资源大全中文版](http://blog.jobbole.com/110558/)
 
 
-##Chainer##
+## Chainer ##
 
-##CNTK##
+## CNTK ##
 
 
-##Deeplearning4j##
+## Deeplearning4j ##
 
 >专注于神经网络的Java库,可扩展并集成 Spark，Hadoop和其他基于Java的分布式集成软件  
 
 
-##Torch##
-
-
-##Python##
-
-###Nervana Neo###
+## Torch ##
 
 
 
 
-###Theano###
+### Nervana Neo ###
+
+
+
+
+### Theano ###
 
 
 
