@@ -38,14 +38,23 @@ MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnis
 
 ## 运行TensorFlow的InteractiveSession ##
 
+使用TensorFlow之前，首先导入它：
 
+    import tensorflow as tf
+    sess = tf.InteractiveSession()
+
+### 计算图 ###
+
+为了在Python中进行高效的数值计算，我们通常会使用像NumPy一类的库，将一些诸如矩阵乘法的耗时操作在Python环境的外部来计算，这些计算通常会通过其它语言并用更为高效的代码来实现。  
+
+但遗憾的是，每一个操作切换回Python环境时仍需要不小的开销。如果你想在GPU或者分布式环境中计算时，这一开销更加可怖，这一开销主要可能是用来进行数据迁移。  
+
+TensorFlow也是在Python外部完成其主要工作，但是进行了改进以避免这种开销。其并没有采用在Python外部独立运行某个耗时操作的方式，而是先让我们描述一个交互操作图，然后完全将其运行在Python外部。这与Theano或Torch的做法类似。  
+
+因此Python代码的目的是用来构建这个可以在外部运行的计算图，以及安排计算图的哪一部分应该被运行。详情请查看基本用法中的计算图表一节。  
 
 
 ## 实现回归模型 ##
-
-使用TensorFlow之前，首先导入它：
-
-	import tensorflow as tf
 
 **占位符**
 
@@ -71,9 +80,15 @@ x不是一个特定的值，而是一个占位符placeholder，我们在TensorFl
 
 我们在调用tf.Variable的时候传入初始值。在这个例子里，我们把W和b都初始化为零向量。W是一个784x10的矩阵（因为我们有784个特征和10个输出值）。b是一个10维的向量（因为我们有10个分类）  
 
+变量需要通过seesion初始化后，才能在session中使用。这一初始化步骤为，为初始值指定具体值（本例当中是全为零），并将其分配给每个变量,可以一次性为所有变量完成此操作。  
+
+	sess.run(tf.initialize_all_variables())
+
+
+
 ## 类别预测 ##
 
-现在，我们可以实现我们的模型啦。只需要一行代码！
+现在，我们可以实现我们的模型啦。只需要一行代码！计算每个分类的softmax概率值  
 
 	y = tf.nn.softmax(tf.matmul(x,W) + b)
 
@@ -89,7 +104,7 @@ tf.matmul(​​X，W)表示x乘以W，对应之前等式里面的Wx,这里x是�
 
 - [交叉熵](http://colah.github.io/posts/2015-09-Visual-Information/)
 
-根据公式计算交叉熵
+根据公式计算交叉熵，可以很容易的为训练过程指定最小化误差用的损失函数，我们的损失函数是目标类别和预测类别之间的交叉熵  
 
 	cross_entropy = -tf.reduce_sum(y_*tf.log(y))
 
@@ -105,20 +120,17 @@ tf.matmul(​​X，W)表示x乘以W，对应之前等式里面的Wx,这里x是�
 
 TensorFlow在这里实际上所做的是，它会在后台给描述你的计算的那张图里面增加一系列新的计算操作单元用于实现反向传播算法和梯度下降算法。然后，它返回给你的只是一个单一的操作，当运行这个操作时，它用梯度下降算法训练你的模型，微调你的变量，不断减少成本。  
 
-现在，我们已经设置好了我们的模型。在运行计算之前，我们需要添加一个操作来初始化我们创建的变量：
-
-	init = tf.initialize_all_variables()
-
-现在我们可以在一个Session里面启动我们的模型，并且初始化变量：
-
-    sess = tf.Session()
-    sess.run(init)
-
 然后开始训练模型，这里我们让模型循环训练1000次！
 
     for i in range(1000):
-      batch_xs, batch_ys = mnist.train.next_batch(100)
+      batch_xs, batch_ys = mnist.train.next_batch(50)
       sess.run(train_step, feed_dict={x: batch_xs, y_: batch_ys})
+
+另一种代码写法
+
+    for i in range(1000):
+      batch = mnist.train.next_batch(50)
+      train_step.run(feed_dict={x: batch[0], y_: batch[1]})
 
 该循环的每个步骤中，我们都会随机抓取训练数据中的100个批处理数据点，然后我们用这些数据点作为参数替换之前的占位符来运行train_step。  
 
@@ -139,7 +151,10 @@ TensorFlow在这里实际上所做的是，它会在后台给描述你的计算�
 
 	print sess.run(accuracy, feed_dict={x: mnist.test.images, y_: mnist.test.labels})
 
+    #输出结果
+	0.9092
 
+## 构建一个多层卷积网络 ##
 
 
 

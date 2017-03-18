@@ -1,6 +1,6 @@
 # 深度学习个人主页 #
 
-- ImageNet数据库
+- ImageNet数据库 
 
 ## Caffe ##
 
@@ -15,7 +15,11 @@
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist)
+- [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
+
+
+---
 
 - [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
 - [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
