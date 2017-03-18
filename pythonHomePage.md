@@ -1,4 +1,4 @@
-#Python个人主页#
+# Python个人主页 #
 
 
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
@@ -14,7 +14,7 @@
 
 ---
 
-##Data##
+## Data ##
 
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
@@ -23,7 +23,7 @@
 - [两个变量---建立关系](https://github.com/juedaiyuer/researchNote/wiki/twoVariablesBuildRelationships)
 - [Python数据图表工具比较](https://github.com/juedaiyuer/researchNote/wiki/pythonDataChartToolNote)---飞机航班分析
 
-###绘图和可视化
+### 绘图和可视化 ###
 
 >d3.js Web应用构建交互式图像
 
@@ -31,44 +31,41 @@
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 
 
-##Matplotlib##
+### Matplotlib ###
 
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
 - [MatplotLib](https://github.com/juedaiyuer/researchNote/wiki/MatplotLib)
+- [绘制多个子图-subplot](https://github.com/juedaiyuer/researchNote/wiki/subplot)
 
 
-##Numpy##
+## Numpy ##
 
 - [Numpy笔记](https://github.com/juedaiyuer/researchNote/wiki/numpy)
 - [Numpy随机数](https://github.com/juedaiyuer/researchNote/wiki/nprandom)
+- [arange](https://github.com/juedaiyuer/researchNote/wiki/arange)
+- [reshape](https://github.com/juedaiyuer/researchNote/wiki/reshape)
 
-##scipy##
+## scipy ##
 
 - [scipy](https://github.com/juedaiyuer/researchNote/wiki/scipy)
 - [scipy.org-Manual](https://docs.scipy.org/doc/numpy/reference/routines.html)
 
 
-##NLTK##
+## NLTK ##
 
 - [NLTK：一个先进的用来处理自然语言数据的Python程序](http://hao.jobbole.com/nltk/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
 
 
 
-##doing##
+## doing ##
 
 - [Python的十个自然语言处理工具](http://www.tuicool.com/articles/VvayMvm)
 
 NLTK
 
-##函数##
+## 函数 ##
 
-###numpy###
-
-- [arange](https://github.com/juedaiyuer/researchNote/wiki/arange)
-- [reshape](https://github.com/juedaiyuer/researchNote/wiki/reshape)
-
-
-##统计##
+## 统计 ##
 
 正态分布
 

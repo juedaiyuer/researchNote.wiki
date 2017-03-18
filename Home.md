@@ -1,4 +1,4 @@
-#Wiki#
+# Wiki #
 
 >Lantern  
 
@@ -14,24 +14,24 @@
 
 - 个人知识体系
 - 树状图
+- 知识图谱（个人版本）
 
 ---
 
-##第二大脑##
+## 第二大脑 ##
 
-###Evernote###
+### Evernote ###
 
 收藏与笔记混用
 
-###为知笔记###
+### 为知笔记 ###
 
 - [它的链接](http://www.wiz.cn/)
-
 - 纯笔记
-- 有Linux客户端^^
+- 有Linux客户端 ^ ^
 - firefox网页裁剪
 
-###Github###
+### Github ###
 
 - Github(wiki)
 
@@ -39,7 +39,7 @@
 
 >检索解决方案  
 
-###自己的博客###
+### 自己的博客 ###
 
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
@@ -53,7 +53,7 @@
 ---
 
 
-##个人资源##
+## 个人资源 ##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
@@ -62,11 +62,11 @@
 - [工作要求](https://github.com/juedaiyuer/researchNote/wiki/jobRequirements)
 
 
-##技能图谱##
+## 技能图谱 ##
 
 - [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 
-##内功##
+## 内功 ##
 
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)---战略级
 - [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
@@ -79,7 +79,7 @@
 
 ---
 
-##AI##
+## AI ##
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage)
@@ -100,7 +100,7 @@
 
 >所做出的分支有利于个人整理与学习进行
 
-##Data Sci##
+## Data Sci ##
 
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
@@ -111,7 +111,7 @@
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)---matlab的对手，并且开源
 - [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列---wps有Linux版本
 
-###Link###
+### Link ###
 
 - [天池](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 - [Kaggle](https://www.kaggle.com/)
@@ -123,13 +123,13 @@
 
 ---
 
-##OS##
+## OS ##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [Window个人主页](https://github.com/juedaiyuer/researchNote/wiki/windowHomePage)
 - [Mac OS个人主页](macOS)
 
-##招式##
+## 招式 ##
 
 >语言无所谓，重要的是**解决实际问题**  
 >要是能够霸气用汇编语言编写一个AI，那就无话可说了  
@@ -153,7 +153,7 @@
 
 >异构运算，GPU....
 
-###神奇的C###
+### 神奇的C ###
 
 - [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
@@ -162,7 +162,7 @@
 
 >C++让人欢喜，让人忧愁  
 
-###动态语言###
+### 动态语言 ###
 
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [Go个人主页](https://github.com/juedaiyuer/researchNote/wiki/goHomePage)
@@ -172,7 +172,7 @@
 
 ---
 
-##虚拟##
+## 虚拟 ##
 
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
 
@@ -180,27 +180,27 @@
 ---
 
 
-##服务器##
+## 服务器 ##
 
 - [Apache个人主页](https://github.com/juedaiyuer/researchNote/wiki/apacheHomePage)
 - [生产环境服务器笔记](https://github.com/juedaiyuer/researchNote/wiki/serverNote)
 
 
-##玩转引擎##
+## 玩转引擎 ##
 
 - [游戏个人主页](https://github.com/juedaiyuer/researchNote/wiki/gameHomePage)
 
 
-##前端##
+## 前端 ##
 
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 
 
-##分布式##
+## 分布式 ##
 
 
 
-##Tools##
+## Tools ##
 
 >使用工具
 
@@ -235,7 +235,7 @@
 
 ---
 
-##数据库##
+## 数据库 ##
 
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/MySqlHomePage)
 - [MongoDB个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mongdbHomePage)
@@ -245,7 +245,7 @@
 - [Cassandra个人主页](https://github.com/juedaiyuer/researchNote/wiki/CassandraHomePage)
 - [SQL注入]()
 
-##极客##
+## 极客 ##
 
 **安全与反安全，永恒的硝烟**
 
@@ -256,7 +256,7 @@
 - [Norse](http://map.norsecorp.com/#/)
 - [极客个人主页](https://github.com/juedaiyuer/researchNote/wiki/geekerHomePage)
 
-##项目##
+## 项目 ##
 
 - [网络编程](https://github.com/juedaiyuer/researchNote/wiki/SocketHomePage)
 - [数据分析个人主页---笔记篇]()
@@ -265,26 +265,26 @@
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 
 
-##移动##
+## 移动 ##
 
 - [Android个人主页](https://github.com/juedaiyuer/researchNote/wiki/androidHomePage)
 - [IOS个人主页]()
 
 
-##写作工具##
+## 写作工具 ##
 
 - [简书](http://www.jianshu.com/)
 - [在线processon](https://www.processon.com/)绘图用的
 - visio
 
 
-##绘图软件##
+## 绘图软件 ##
 
 - Inkscape(矢量图形编辑软件,linux平台可用)
 - GIMP(linux平台可用)
 
 
-##设计##
+## 设计 ##
 
 - [设计首页](https://github.com/juedaiyuer/researchNote/wiki/DesignHomePage)
 - [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
@@ -635,6 +635,7 @@
 - [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 - [起点中文网]()
 - [红袖添香]()
+- [潇湘书院](http://www.xxsy.net/)
 
 
 ##三玄##
