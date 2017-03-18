@@ -200,9 +200,9 @@
 
 
 
-## Tools ##
+## Tools 工具 ##
 
->使用工具
+### 使用工具 ###
 
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -216,20 +216,20 @@
 - [VS Code-微软](vsCode)
 
 
->代码托管
+### 代码托管 ###
 
 - [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
 
->JetBrain工具系列
+### JetBrain工具系列 ###
 
 - [官方网站-JetBrain](https://www.jetbrains.com/)
 - [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [phpstorm个人笔记]()
 - [pycharm个人笔记]()
 
->数学公式
+### 数学公式 ###
 
 - [Latex个人笔记](https://github.com/juedaiyuer/researchNote/wiki/latex)
 
@@ -295,21 +295,21 @@
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
-###图库###
+### 图库 ###
 
 - Pixabay
 
-##weapon##
+## weapon ##
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
 
-##硬件##
+## 硬件 ##
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
 ---
 
-##UNTODO##
+## UNTODO ##
 
 - 搜索方向
 - 支付方向
@@ -325,30 +325,30 @@
 >上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 
-##工控机##
+## 工控机 ##
 
 - 工控主板：研祥
 
 
-##无人机##
+## 无人机 ##
 
 - 大疆
 
-##电子设计##
+## 电子设计 ##
 
 
-##嵌入式##
+## 嵌入式 ##
 
 
 
-##能源##
+## 能源 ##
 
 **互联网+能源**
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 - [全球电气资源](http://www.ourger.com/)---微信公众号
 
-##智库##
+## 智库 ##
 
 >全球智库报告
 
@@ -361,7 +361,7 @@
 
 ---
 
-##Github Link##
+## Github Link ##
 
 - [NASA](https://github.com/nasa)
 - [Facebook](https://github.com/facebook)
@@ -373,7 +373,7 @@
 - [uber](https://github.com/uber)
 - [The Apache Software Foundation](https://github.com/apache)
 
-###个人###
+### 个人 ###
 
 - [代码家](https://github.com/daimajia)
 - [阮一峰](https://github.com/ruanyf)
@@ -390,7 +390,7 @@
 
 
 
-##source##
+## source ##
 
 - [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
 - [360doc](http://www.360doc.com/myindex.aspx)
@@ -406,7 +406,7 @@
 - [runoob资源](http://www.runoob.com/)
 
 
-##Blog##
+## Blog ##
 
 - [点滴之间 聚沙成金](https://www.path8.net/tn/archives/category/linux) 关注于web开发,linux,安全.etc
 - [廖雪峰的官方网站](http://www.liaoxuefeng.com/)
@@ -458,13 +458,13 @@
 - [研究者July](http://weibo.com/julyweibo?is_hot=1&noscale_head=1#_0)-七月在线创始人兼CEO
 
 
-###博客园###
+### 博客园 ###
 
 - [winter-cn](http://winter-cn.cnblogs.com/)---程劭非
 
 
 
-##web##
+# #web ##
 
 - [stackoverflow](http://stackoverflow.com/)
 - [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
@@ -513,20 +513,20 @@
 - [nasa免费资源软件库](https://software.nasa.gov/)
 - [MBA智库](http://www.mbalib.com/)
 
-###大学组###
+### 大学组 ###
 
 - [MIT](http://web.mit.edu/)
 - [MCU]()
 - [Stanford]()
 
 
-##杂谈##
+## 杂谈 ##
 
 - [CMU](https://github.com/juedaiyuer/researchNote/wiki/cmuNote)
 
 
 
-##个人书单##
+## 个人书单 ##
 
 >豆瓣书单法
 
@@ -539,13 +539,13 @@
 - 逆向工程核心原理
 - 未来简史
 
-##书籍---Book##
+## 书籍---Book ##
 
 - [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
 - [编程技术书---伯乐在线](http://blog.jobbole.com/106093/)
 
 
-##大牛们的公众号##
+## 大牛们的公众号 ##
 
 - 嘀嗒嘀嗒（安姐，朱贇）
 - 精进学堂（InfoQ China 创始人写的公众号，我哥的，上次居然漏了……）
@@ -598,12 +598,12 @@
 - 美团点评技术团队（meituantech）
 
 
-##微博##
+## 微博 ##
 
 - [爱可可-爱生活](http://weibo.com/u/1402400261?topnav=1&wvr=6&topsug=1&is_all=1)-陈光老师
 
 
-##技术影视##
+## 技术影视 ##
 
 - 超体
 - 黑客帝国
@@ -612,16 +612,16 @@
 
 ---
 
-##期刊杂志##
+## 期刊杂志 ##
 
-###电气动力领域###
+### 电气动力领域 ###
 
 - 中国电机工程学报
 - 电工技术学报
 
 ---
 
-##机械极致##
+## 机械极致 ##
 
 - [car](https://github.com/juedaiyuer/researchNote/wiki/carHomePage)
 
@@ -630,7 +630,7 @@
 ---
 
 
-##文化##
+## 文化 ##
 
 - [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 - [起点中文网]()
@@ -638,16 +638,16 @@
 - [潇湘书院](http://www.xxsy.net/)
 
 
-##三玄##
+## 三玄 ##
 
 - [道家阴符派博客](http://blog.yinfupai.com/category/dfxl)
 
-##中医##
+## 中医 ##
 
 - [中医古籍](http://www.tcm100.com/ZhongYiGuJi.aspx)
 - [太平圣惠方]（http://www.tcm100.com/user/tpshf/）
 
-##精致生活##
+## 精致生活 ##
 
 - [中国钓鱼网](http://www.18023.com/)
 
