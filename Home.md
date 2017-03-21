@@ -464,7 +464,7 @@
 
 
 
-# #web ##
+## web ##
 
 - [stackoverflow](http://stackoverflow.com/)
 - [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
@@ -513,6 +513,7 @@
 - [优设](http://www.uisdc.com/)
 - [nasa免费资源软件库](https://software.nasa.gov/)
 - [MBA智库](http://www.mbalib.com/)
+- [AI100](http://forum.ai100.com.cn/) 机器学习日报
 
 ### 大学组 ###
 
@@ -638,6 +639,14 @@
 - [红袖添香]()
 - [潇湘书院](http://www.xxsy.net/)
 - [晋江]()
+
+
+### 网络文学 ###
+
+>一看收不住，没日没夜的看，除了看啥也不想干  
+
+- 天下归元
+- [烽火戏诸侯](https://github.com/juedaiyuer/researchNote/wiki/fh)
 
 
 ## 三玄 ##

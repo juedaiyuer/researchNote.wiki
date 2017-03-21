@@ -108,6 +108,7 @@ LIBSVM
 ## web ##
 
 - [kaggle](https://www.kaggle.com/)
+- [AI100](http://forum.ai100.com.cn/) 机器学习日报
 
 
 ## book ##

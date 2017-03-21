@@ -15,6 +15,7 @@
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist)
+- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 
@@ -79,3 +80,4 @@
 ##website##
 
 - [About云](http://www.aboutyun.com/)
+- [AI100](http://forum.ai100.com.cn/) 机器学习日报
