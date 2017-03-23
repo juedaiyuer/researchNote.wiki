@@ -1,22 +1,22 @@
-#java个人首页#
+# java个人首页 #
 
-##doing#
+## doing #
 
 - [我来告诉你，草根程序员如何进入BAT](http://blog.jobbole.com/107224/)
 
-##jar包##
+## jar包 ##
 - [maven中央仓库](http://mvnrepository.com/)
 - [jarfire](http://cn.jarfire.org/)
 - [jar笔记与命令](https://github.com/juedaiyuer/researchNote/wiki/jarNote)
 
-##工具篇##
+## 工具篇 ##
 
 - [eclipse笔记](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 
 
 
-##基础篇##
+## 基础篇 ##
 
 - [JDK的具体安装](https://github.com/juedaiyuer/researchNote/wiki/jdk)
 - [java笔记](https://github.com/juedaiyuer/researchNote/wiki/javaNote)
@@ -28,25 +28,25 @@
 - [final关键字](https://github.com/juedaiyuer/researchNote/wiki/javafinal)
 
 
-##文档汇集##
+## 文档汇集 ##
 
 - [java的Comparable<T>接口](https://github.com/juedaiyuer/researchNote/wiki/javaComparableInterface)
 
 
-##Collection集合##
+## Collection集合 ##
 
 - [集合笔记](https://github.com/juedaiyuer/researchNote/wiki/javaCollectionNote)
 - [Java中Map的用法笔记](https://github.com/juedaiyuer/researchNote/wiki/javaMap)
 - [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap)
 
 
-##IO##
+## IO ##
 
 - [FileInputStream](https://github.com/juedaiyuer/researchNote/wiki/javaIOFileInputStream)
 
 
 
-##NIO##
+## NIO ##
 
 
 - [java-NIO](https://github.com/juedaiyuer/researchNote/wiki/javaNIO) 
@@ -57,7 +57,7 @@
 
 
 
-##java多线程##
+## java多线程 ##
 
 - [java---volatile关键字](https://github.com/juedaiyuer/researchNote/wiki/javaVolatile)
 - [java并发编程实战(Brian Goetz)---读书笔记](https://github.com/juedaiyuer/researchNote/wiki/concurrencyJava)
@@ -71,18 +71,18 @@
 - [concurrentHashMap](https://github.com/juedaiyuer/researchNote/wiki/concurrentHashMap)
 
 
-##JVM##
+## JVM ##
 
 - [Java虚拟机学习(1):体系结构内存模型ImportNew](http://www.importnew.com/22217.html)
 - [JVM笔记](https://github.com/juedaiyuer/researchNote/wiki/JVMNote)
 
 
-##日志##
+## 日志 ##
 
 
 
 
-##Spring篇##
+## Spring篇 ##
 
 - [spring构建---maven](https://github.com/juedaiyuer/researchNotewiki/springBuildMaven)
 - [Maven在Eclipse中的配置](https://github.com/juedaiyuer/researchNote/wiki/MavenEclipse)
@@ -94,7 +94,7 @@
 - [源码分析]()
 
 
-##javaEE##
+## javaEE ##
 
 - [jsp](https://github.com/juedaiyuer/researchNote/wiki/jspNote)
 - [servlet](https://github.com/juedaiyuer/researchNote/wiki/servletNote)
@@ -102,13 +102,13 @@
 - [监听器](https://github.com/juedaiyuer/researchNote/wiki/monitor)
 - [HQL笔记](https://github.com/juedaiyuer/researchNote/wiki/HQL)
 
-##Hibernate##
+## Hibernate ##
 
 - [Hibernate笔记(一)](https://github.com/juedaiyuer/researchNote/wiki/hibernateNote)
 - [Hibernate笔记(二)](https://github.com/juedaiyuer/researchNote/wiki/hibernateNote2)
 
 
-##MyBatis##
+## MyBatis ##
 
 - [IntelliJ ideal---mybatis插件安装](https://github.com/juedaiyuer/researchNote/wiki/myBatisWithIntelliJideal)
 - [mybatis笔记(一)](https://github.com/juedaiyuer/researchNote/wiki/myBatisNote)
@@ -119,13 +119,13 @@
 
 ---
 
-##Netty分析##
+## Netty分析 ##
 
 
 
 ---
 
-##Lucene##
+## Lucene ##
 
 全文检索工具包
 
@@ -136,41 +136,42 @@
 ---
 
 
-##项目##
+## 项目 ##
 
-###秒杀系统###
+### 秒杀系统 ###
 - [创建项目及依赖](https://github.com/juedaiyuer/researchNote/wiki/secKillCreate)
 - [数据库设计](https://github.com/juedaiyuer/researchNote/wiki/secKillDataBase)
 - [秒杀系统---DAO](https://github.com/juedaiyuer/researchNote/wiki/secKillDao)
 
 ---
 
-##source##
+## source ##
 
-###API###
+### API ###
+
 - [java中文在线API](http://www.yq1012.com/api/)
 - [java中文在线API---在线工具](http://tool.oschina.net/apidocs/apidoc?api=jdk-zh)
 
-###Blog###
+### Blog ###
 
 - [Ruthless博客园java博文](http://www.cnblogs.com/linjiqin/category/499574.html)
 - [并发编程网](http://ifeve.com/)
 - [java并发编程实战(Brian Goetz)](http://jcip.net/)
 - [Runoob.com Java](http://www.runoob.com/)
-
+- [极客学院java-wiki](http://wiki.jikexueyuan.com/list/java/)
 
 ---
 
-##博客##
+## 博客 ##
 
 - [海子](http://www.cnblogs.com/dolphin0520/)
 
-###微信公众号###
+### 微信公众号 ###
 
 - java那些事
 
 
-##书籍##
+## 书籍 ##
 
 - java核心技术
 - 深入理解Java虚拟机
