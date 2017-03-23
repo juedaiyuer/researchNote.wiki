@@ -54,10 +54,6 @@ LIBSVM
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
 
-## CNN ##
-
->卷积神经网络  
-
 
 ## RNN ##
 
@@ -74,6 +70,12 @@ LIBSVM
 ## KG ##
 
 >知识图谱
+
+- [KG个人笔记](https://github.com/juedaiyuer/researchNote/wiki/kgNote)
+
+---
+
+- [openKG](http://openkg.cn/home)
 
 ## CNTK ##
 
