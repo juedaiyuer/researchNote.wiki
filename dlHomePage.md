@@ -16,9 +16,15 @@
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
+- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn)
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 
+---
+
+### blog ###
+
+- [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
 
 ---
 
