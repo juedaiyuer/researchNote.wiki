@@ -14,7 +14,7 @@
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
-- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist)
+- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
@@ -70,14 +70,16 @@
 
 
 
-##source##
+## source ##
 
 - [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
 - [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
 
+## Blog ##
 
+- [ zouxy09-CSDN](http://blog.csdn.net/zouxy09/article/details/14222605)
 
-##website##
+## website ##
 
 - [About云](http://www.aboutyun.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报

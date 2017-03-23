@@ -36,8 +36,28 @@
 
 比如100个卷积核×每种卷积核共享100个参数=100×100=10K，也就是1万个参数
 
+![dl/cnn/1365562217_2880.jpg](https://github.com/juedaiyuer/my_images/blob/master/dl/cnn/1365562217_2880.jpg)
 
-## 卷积 ##
+### Down-pooling ###
+
+- [池化](http://deeplearning.stanford.edu/wiki/index.php/%E6%B1%A0%E5%8C%96)
+
+>池化：空间或特征类型的聚合  
+
+下图显示池化如何应用于一个图像的四块不重合区域  
+
+![dl/cnn/downpool.gif](https://github.com/juedaiyuer/my_images/blob/master/dl/cnn/downpool.gif)
+
+在通过卷积获得了特征 (features) 之后，下一步我们希望利用这些特征去做分类。理论上讲，人们可以用所有提取得到的特征去训练分类器，例如 softmax 分类器，但这样做面临计算量的挑战  
+
+例如：对于一个 96X96 像素的图像，假设我们已经学习得到了400个定义在8X8输入上的特征，每一个特征和图像卷积都会得到一个 (96 − 8 + 1) * (96 − 8 + 1) = 7921 维的卷积特征，由于有 400 个特征，所以每个样例 (example) 都会得到一个 892 * 400 = 3,168,400 维的卷积特征向量。学习一个拥有超过 3 百万特征输入的分类器十分不便，并且容易出现过拟合 (over-fitting)。  
+
+
+
+### 多层卷积 ###
+
+在实际应用中，往往使用多层卷积，然后再使用全连接层进行训练，多层卷积的目的是一层卷积学到的特征往往是局部的，层数越高，学到的特征就越全局化  
+
 
 
 
@@ -51,3 +71,4 @@
 - [技术向：一文读懂卷积神经网络](http://www.36dsj.com/archives/24006)
 - [了解CNN这一篇就够了：卷积神经网络技术及发展](http://news.hexun.com/2016-08-08/185382572.html)
 - [Deep Learning（深度学习）学习笔记整理系列之（七）](http://blog.csdn.net/zouxy09/article/details/8781543/)
+- [UFLDL教程](http://deeplearning.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
