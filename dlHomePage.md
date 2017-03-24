@@ -4,7 +4,7 @@
 
 ## Caffe ##
 
-
+## Theano ##
 
 ## TensorFlow ##
 
@@ -20,11 +20,18 @@
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 
+## keras ##
+
+- [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试
+- [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
+
+
 ---
 
 ### blog ###
 
 - [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
+- [如何高效的学习 TensorFlow 代码?-知乎](https://www.zhihu.com/question/41667903?from=profile_question_card)
 
 ---
 
@@ -32,6 +39,8 @@
 - [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
 - [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
 - [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
+- [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
+
 
 
 ## Chainer ##
@@ -54,7 +63,7 @@
 
 
 
-### Theano ###
+
 
 
 ## MxNet ##

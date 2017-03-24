@@ -283,6 +283,12 @@ We then convolve x_image with the weight tensor, add the bias, apply the ReLU fu
     print "test accuracy %g"%accuracy.eval(feed_dict={
         x: mnist.test.images, y_: mnist.test.labels, keep_prob: 1.0})
 
+
+## 官方文件中的代码 ##
+
+
+
+
 ## source ##
 
 - [MNIST机器学习入门-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/mnist_beginners.html?plg_nld=1&plg_uin=1&plg_auth=1&plg_nld=1&plg_usr=1&plg_vkey=1&plg_dev=1)
