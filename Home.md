@@ -60,6 +60,7 @@
 - [linux系统-头文件笔记-CSV格式](https://github.com/juedaiyuer/researchNote/blob/master/note/linux_header_note.csv)
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
 - [工作要求](https://github.com/juedaiyuer/researchNote/wiki/jobRequirements)
+- [翻墙](https://github.com/juedaiyuer/researchNote/wiki/fanqiang)
 
 
 ## 技能图谱 ##
@@ -665,7 +666,7 @@
 ---
 
 - 造轮子，调用轮子，调用API
-- 学会使用调用非常不错的轮子，使用现成的工具库
+- 学会使用调用非常不错的轮子，使用现成的工具库toolkit
 - 开源代码轮子opensource目录，个人代码mycode目录
 
 

@@ -4,9 +4,15 @@
 
 ## Caffe ##
 
+>代码已归档opensource  
+
 ## Theano ##
 
+>代码已归档opensource  
+
 ## TensorFlow ##
+
+>代码已归档opensource  
 
 >建立多个高级API，例如Keras和SkFlow
 
@@ -22,7 +28,7 @@
 
 ## keras ##
 
-- [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试
+- [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
 
 

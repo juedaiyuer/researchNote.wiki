@@ -24,26 +24,9 @@ To install Keras, cd to the Keras folder and run the install command:
 基本上现在的梯度下降都是基于mini-batch的，所以Keras的模块中经常会出现batch_size，就是指这个  
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## 官方代码 ##
+
+这里运行需要解决一下全局代理，终端下翻墙  
 
 **keras/examples/mnist_cnn.py**
 
@@ -114,6 +97,11 @@ To install Keras, cd to the Keras folder and run the install command:
     print('Test loss:', score[0])
     print('Test accuracy:', score[1])
 
+## 代码注解 ##
+
+keras的后端，调用tf,theno...进行相关符号操作
+
+	from keras import backend as K
 
 ## source ##
 
