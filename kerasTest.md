@@ -103,6 +103,19 @@ keras的后端，调用tf,theno...进行相关符号操作
 
 	from keras import backend as K
 
+amazonaws屏蔽問題
+
+     File "/usr/local/lib/python2.7/dist-packages/Keras-2.0.2-py2.7.egg/keras/datasets/mnist.py", line 15, in load_data
+     path = get_file(path, origin='https://s3.amazonaws.com/img-datasets/mnist.npz')
+
+修改獲取的源
+
+    path = get_file(path, origin='https://github.com/juedaiyuer/codeworkplace/blob/master/data/mnist.npz')
+
+读取数据问题  
+
+**mnist_cnn_my.py**
+
 ## source ##
 
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/getting_started/concepts/)
