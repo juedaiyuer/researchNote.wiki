@@ -112,7 +112,36 @@ amazonaws屏蔽問題
 
     path = get_file(path, origin='https://github.com/juedaiyuer/codeworkplace/blob/master/data/mnist.npz')
 
-读取数据问题  
+读取数据问题，未解决  
+
+下载之后的包在 ~/.keras/datasets/  
+
+### 遇到问题 ###
+
+	socket.error: [Errno 104] Connection reset by peer
+
+无论是否FQ下载都很慢，下载数据到本地解压出pkl文件
+
+    import gzip
+    import sys
+    from six.moves import cPickle
+    def load_data(path='mnist.pkl.gz'):
+    #    path = get_file(path, origin='https://s3.amazonaws.com/img-datasets/mnist.pkl.gz')
+        path = r'/home/wh/mnist.pkl'
+
+        if path.endswith('.gz'):
+            f = gzip.open(path, 'rb')
+        else:
+            f = open(path, 'rb')
+        f = open(path, 'rb')  
+        data = cPickle.load(f)
+        f.close()
+        return data  # (X_train, y_train), (X_test, y_test)
+
+    # the data, shuffled and split between train and test sets
+    #(X_train, y_train), (X_test, y_test) = mnist.load_data()
+    (X_train, y_train), (X_test, y_test) = load_data()
+
 
 **mnist_cnn_my.py**
 

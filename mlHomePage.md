@@ -2,6 +2,7 @@
 
 >Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
 
+- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
 - [核函数](https://github.com/juedaiyuer/researchNote/wiki/mlkernel)
 - [描述性统计](https://github.com/juedaiyuer/researchNote/wiki/descriptiveStatistics)
 
@@ -60,11 +61,20 @@ LIBSVM
 >循环射精网络  
 
 
+
 ## 模式识别 ##
 
 ## 认知计算 ##
 
 ## 强化学习 ##
+
+## 对抗网络 ##
+
+## NLP ##
+
+>自然语言处理  
+
+- [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
 
 
 ## KG ##
@@ -111,6 +121,7 @@ LIBSVM
 
 - [kaggle](https://www.kaggle.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
+- [openai]()
 
 
 ## book ##

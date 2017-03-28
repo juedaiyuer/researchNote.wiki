@@ -22,7 +22,7 @@ apt-get安装
 
 ## shadowsocks ##
 
-
+- [科学上网工具shadowsocks翻墙工具使用方法及资料汇总](http://www.ixirong.com/2015/01/19/shadowsocks-md/)
 
 ## greenvpn ##
 
@@ -40,8 +40,13 @@ apt-get安裝
 
 >iphone翻墙  
 
+## Green ##
 
+- [Green](https://www.greenjsq.me/index.php)
 
+>iphone正在使用  
+
+>电脑正在使用
 
 ## source ##
 

@@ -2,6 +2,8 @@
 
 - ImageNet数据库 
 
+- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
+
 ## Caffe ##
 
 >代码已归档opensource  

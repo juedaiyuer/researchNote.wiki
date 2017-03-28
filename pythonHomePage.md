@@ -11,6 +11,15 @@
 - [virualenv](https://github.com/juedaiyuer/researchNote/wiki/virualenvNote)
 - [循环器](https://github.com/juedaiyuer/researchNote/wiki/pyitertool)
 - [sum使用笔记](https://github.com/juedaiyuer/researchNote/wiki/pysum)
+- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
+
+## 文件读取 ##
+
+- [mnist文件读取程序笔记](https://github.com/juedaiyuer/researchNote/wiki/mnistpyfile) 读取pkl文件
+
+## 函数 ##
+
+- [cPickle](https://github.com/juedaiyuer/researchNote/wiki/cPickle)
 
 ---
 
@@ -63,7 +72,7 @@
 
 NLTK
 
-## 函数 ##
+
 
 ## 统计 ##
 

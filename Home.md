@@ -515,6 +515,11 @@
 - [nasa免费资源软件库](https://software.nasa.gov/)
 - [MBA智库](http://www.mbalib.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
+- [turnoff.us](http://turnoff.us/) 技术漫画站
+
+### 镜像网站 ###
+
+- [清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
 
 ### 大学组 ###
 
