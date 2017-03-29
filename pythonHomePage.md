@@ -34,7 +34,9 @@
 
 ### 绘图和可视化 ###
 
->d3.js Web应用构建交互式图像
+>d3.js Web应用构建交互式图像  
+
+>neo4j,echart
 
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)

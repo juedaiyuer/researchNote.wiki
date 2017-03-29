@@ -459,13 +459,14 @@
 - [研究者July](http://weibo.com/julyweibo?is_hot=1&noscale_head=1#_0)-七月在线创始人兼CEO
 
 
+
 ### 博客园 ###
 
 - [winter-cn](http://winter-cn.cnblogs.com/)---程劭非
+- [rgvb178](http://www.cnblogs.com/rgvb178/)
 
 
-
-## web ##
+## web && 网站 ##
 
 - [stackoverflow](http://stackoverflow.com/)
 - [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
@@ -509,17 +510,23 @@
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)
 - [极客学院](http://www.jikexueyuan.com/)
-- [极客学院wiki](http://wiki.jikexueyuan.com/)
 - [新芽Newspeed](http://newseed.pedaily.cn/)
 - [优设](http://www.uisdc.com/)
 - [nasa免费资源软件库](https://software.nasa.gov/)
 - [MBA智库](http://www.mbalib.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [turnoff.us](http://turnoff.us/) 技术漫画站
+- [第七城市](http://www.th7.cn/)
+
+### wiki ###
+
+- [极客学院wiki](http://wiki.jikexueyuan.com/)
+- [CSDN知识库](http://lib.csdn.net/)
 
 ### 镜像网站 ###
 
 - [清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
+- [2016年国内开源镜像站点汇总](http://www.cnblogs.com/jtlgb/p/5702713.html)
 
 ### 大学组 ###
 

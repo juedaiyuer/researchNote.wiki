@@ -3,6 +3,7 @@
 - ImageNet数据库 
 
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
+- [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
 
 ## Caffe ##
 
@@ -32,6 +33,7 @@
 
 - [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
+- [keras模型保存](https://github.com/juedaiyuer/researchNote/wiki/keraModelSave)
 
 
 ---
@@ -48,6 +50,7 @@
 - [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
 - [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
+- [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
 
 
 

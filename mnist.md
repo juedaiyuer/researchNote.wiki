@@ -295,3 +295,4 @@ We then convolve x_image with the weight tensor, add the bias, apply the ReLU fu
 - [tensorflow mnist官方文档-github](https://github.com/tensorflow/tensorflow/tree/master/tensorflow/examples/tutorials/mnist)
 - [tensorflow conv2d的padding解释以及参数解释](http://blog.csdn.net/lujiandong1/article/details/53728053)
 - [深度机器学习中的batch的大小对学习效果有何影响？-知乎](https://www.zhihu.com/question/32673260)
+- [深度学习笔记 (二) 在TensorFlow上训练一个多层卷积神经网络](http://www.cnblogs.com/rgvb178/p/6052541.html)

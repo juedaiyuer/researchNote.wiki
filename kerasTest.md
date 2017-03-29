@@ -76,12 +76,23 @@ To install Keras, cd to the Keras folder and run the install command:
     y_test = keras.utils.to_categorical(y_test, num_classes)
 
     model = Sequential()
+
+    #第一个卷积层，32个卷积核，每个卷积核大小3×3.
+    #input_shape中的1表示输入的图片的通道，灰度图为1通道；彩色图为3通道
+    #激活函数用relu
+    #还可以加上dropout的技巧：model.add(Dropout(0.5))
+    #border_mode可以是valid或者full
     model.add(Conv2D(32, kernel_size=(3, 3),
                      activation='relu',
                      input_shape=input_shape))
-    model.add(Conv2D(64, (3, 3), activation='relu'))
+	#第二个卷积层
+    #采用maxpooling,poolsize为（2,2）
+	model.add(Conv2D(64, (3, 3), activation='relu'))
     model.add(MaxPooling2D(pool_size=(2, 2)))
     model.add(Dropout(0.25))
+    #全连接层，现将前一层输出的二维特征图flatten为一维的
+    #Dense就是隐藏层
+    #全连接有128个神经元节点
     model.add(Flatten())
     model.add(Dense(128, activation='relu'))
     model.add(Dropout(0.5))
@@ -148,3 +159,4 @@ amazonaws屏蔽問題
 ## source ##
 
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/getting_started/concepts/)
+- [Keras深度学习框架Python Example:CNN/mnist](http://blog.csdn.net/eric_wilson/article/details/49849567)
