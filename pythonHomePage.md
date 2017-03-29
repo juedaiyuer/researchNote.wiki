@@ -12,10 +12,12 @@
 - [循环器](https://github.com/juedaiyuer/researchNote/wiki/pyitertool)
 - [sum使用笔记](https://github.com/juedaiyuer/researchNote/wiki/pysum)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
+- [元组Tuple](https://github.com/juedaiyuer/researchNote/wiki/pyTuple)
 
 ## 文件读取 ##
 
 - [mnist文件读取程序笔记](https://github.com/juedaiyuer/researchNote/wiki/mnistpyfile) 读取pkl文件
+- [数据存储h5py](https://github.com/juedaiyuer/researchNote/wiki/h5py) HDF5
 
 ## 函数 ##
 

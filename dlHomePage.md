@@ -19,7 +19,7 @@
 
 >建立多个高级API，例如Keras和SkFlow
 
-- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall)-第一次运行记录
+- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
