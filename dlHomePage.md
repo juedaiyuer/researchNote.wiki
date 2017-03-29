@@ -33,7 +33,6 @@
 
 - [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
-- [keras模型保存](https://github.com/juedaiyuer/researchNote/wiki/keraModelSave)
 - [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
 
 

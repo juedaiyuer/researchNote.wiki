@@ -1,5 +1,10 @@
 # keras模型 #
 
+## Sequential模型接口 ##
+
+Sequential是多个网络层的线性堆叠
+
+
 ## 模型的方法 ##
 
     model.summary()：打印出模型概况
@@ -33,10 +38,25 @@
     yaml_string = model.to_yaml()
     model = model_from_yaml(yaml_string)
 
-        model.save_weights(filepath)：将模型权重保存到指定路径，文件类型是HDF5（后缀是.h5）
+    model.save_weights(filepath)：将模型权重保存到指定路径，文件类型是HDF5（后缀是.h5）
 
-        model.load_weights(filepath, by_name=False)：从HDF5文件中加载权重到当前模型中, 默认情况下模型的结构将保持不变。如果想将权重载入不同的模型（有些层相同）中，则设置by_name=True，只有名字匹配的层才会载入权重
+    model.load_weights(filepath, by_name=False)：从HDF5文件中加载权重到当前模型中, 默认情况下模型的结构将保持不变。如果想将权重载入不同的模型（有些层相同）中，则设置by_name=True，只有名字匹配的层才会载入权重
 
+
+## 模型保存 ##
+
+使用model.save（filepath）将Keras模型和权重保存在一个HDF5文件中，该文件将包含：
+
+- 模型的结构，以便重构该模型
+- 模型的权重
+- 训练配置（损失函数，优化器等）
+- 优化器的状态，以便于从上次训练中断的地方开始
+
+使用keras.models.load_model(filepath)来重新实例化你的模型，如果文件中存储了训练配置的话，该函数还会同时完成模型的编译  
+
+比如keras的入门程序示例，可以将模型存储起来。将下面的代码添加到mnist_cnn.py程序的最后
+
+	model.save("/home/juedaiyuer/Downloads/MNIST_data/model/mnist_model")
 
 ## source ##
 
