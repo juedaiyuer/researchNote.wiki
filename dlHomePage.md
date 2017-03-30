@@ -1,7 +1,6 @@
 # 深度学习个人主页 #
 
-- ImageNet数据库 
-
+- [ImageNet数据库](http://www.image-net.org/)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
 
@@ -28,6 +27,8 @@
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn)
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
+
+>CS231N 用于计算机视觉的深度学习和神经网络  
 
 ## keras ##
 
@@ -80,6 +81,30 @@
 ## MxNet ##
 
 
+## CS231N ##
+
+>用于计算机视觉的深度学习和神经网络  
+
+- [网易云课堂 cs231n](http://study.163.com/course/courseMain.htm?courseId=1003223001) 大数据文摘提供（公共号）
+- cs231n-full.pdf(已归档 百度云)
+
+为知笔记：资源|李飞飞在斯坦福主讲的卷积神经网络课程 (附视频+PPT)  
+
+- [CS231n李飞飞：卷积神经网络（斯坦福2016.12）-1 腾讯视频 在线 无字幕](https://v.qq.com/x/page/n0388le3zen.html)
+- winter1516_lecture1.pdf（PPT 已归档 百度云）
+- [cs231n个人笔记](https://github.com/juedaiyuer/researchNote/wiki/cs231nNote)
+
+
+## CS224N ##
+
+>深度学习NLP课程  
+
+
+## 知识库问答KB-QA ##
+
+## Stanford 机器学习课程 吴恩达 ##
+
+- [网易公开课](http://open.163.com/special/opencourse/machinelearning.html)
 
 ---
 
