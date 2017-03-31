@@ -6,6 +6,32 @@
 
 >CNN是深度学习算法在图像处理领域的一个应用  
 
+**大家应该知道大名鼎鼎的傅里叶变换，即一个波形，可以有不同的正弦函数和余弦函数进行叠加完成，卷积神经网络也是一样，可以认为一张图片是由各种不同特征的图片叠加而成的，所以它的作用是用来提取特定的特征**
+
+## 神经网络 ##
+
+神经网络的每个单元如下：
+
+![dl/singleneural.png](https://github.com/juedaiyuer/my_images/blob/master/dl/singleneural.png)
+
+对应的公式
+
+![dl/singleneuralfunc.png](https://github.com/juedaiyuer/my_images/blob/master/dl/singleneuralfunc.png)
+
+其中，该单元也可以被称作是Logistic回归模型。当将多个单元组合起来并具有分层结构时，就形成了神经网络模型。下图展示了一个具有一个隐含层的神经网络
+
+![dl/neuralnetwork.png](https://github.com/juedaiyuer/my_images/blob/master/dl/neuralnetwork.png)
+
+对应的公式如下
+
+![dl/neuralnetworkfunc.png](https://github.com/juedaiyuer/my_images/blob/master/dl/neuralnetworkfunc.png)
+
+可以拓展到多个隐含层  
+
+神经网络的训练方法也同Logistic类似，不过由于其多层性，还需要利用链式求导法则对隐含层的节点进行求导，即梯度下降+链式求导法则，专业名称为反向传播  
+
+
+
 ## 简介 ##
 
 >20世纪60年代，Hubel和Wiesel在研究猫脑皮层中用于局部敏感和方向选择的神经元时发现其独特的网络结构可以有效地降低反馈神经网络的复杂性，继而提出了卷积神经网络（Convolutional Neural Networks-简称CNN）  
@@ -34,6 +60,22 @@
 ![dl/cnn/cnn.gif](https://github.com/juedaiyuer/my_images/blob/master/dl/cnn/cnn.gif)
 
 黄色部分矩阵就是我们的过滤器，用来提取特征（滤波器或者卷积核），让卷积核在输入矩阵进行从左到右，从上到下滑动
+
+#### 卷积 ####
+
+上面描述，卷积可以理解为一个过滤器，用于提取特征
+
+
+#### 卷积的边界处理-padding ####
+
+上图的右图convolved feature,卷积后的矩阵只有3×3,比原来的图片要小，因为边界没有了，需要考虑这个边界的问题；tensorflow中的conv2d的'padding'参数可以设为两个值SAME，VALID  
+
+对输入的矩阵，包裹n层0，然后再进行卷积，求n值：
+
+- FULL FULL: edge_row = kernel_row - 1;   edge_cols = kernel_cols - 1
+- SAME: edge_row = (kernel_row - 1) / 2;   edge_cols = (kernel_cols - 1) / 2
+- VALID:edge_row = edge_cols = 0
+
 
 ### 多卷积核 ###
 
