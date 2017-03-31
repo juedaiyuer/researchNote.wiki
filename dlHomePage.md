@@ -3,6 +3,8 @@
 - [ImageNet数据库](http://www.image-net.org/)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
+- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
+
 
 ## Caffe ##
 
@@ -24,9 +26,10 @@
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
-- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn)
+- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
+- [tensorflow保存和恢复机器学习模型](https://github.com/juedaiyuer/researchNote/wiki/tensorflowSaveRecovery)
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
@@ -52,6 +55,7 @@
 - [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
 - [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
+- [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
 
 
 
@@ -105,6 +109,21 @@
 ## Stanford 机器学习课程 吴恩达 ##
 
 - [网易公开课](http://open.163.com/special/opencourse/machinelearning.html)
+
+## 社交网络分析 ##
+
+
+## 残差网络 ##
+
+>MSRA的Kaiming He的残差网络绝对要算的上是2015年深度学习的大新闻了，深度残差网络将深度网络的层深拓展到一个不可思议的程度（152层），并在ImageNet竞赛中以绝对优势取得多个项目的冠军。后来，Kaiming He大神后来又把这一深度加到1000层的深度，能训练这么深的网络，残差网络的优势可见一斑。Kaiming He也因为这项工作获得了2016 CVPR的best paper award，这也是他获得的第二个CVPR best paper  
+
+- [使用Keras搭建深度残差网络](http://www.2cto.com/kf/201607/526863.html)
+
+
+## chatbot ##
+
+- [微软小冰]()
+- [Siri]()
 
 ---
 

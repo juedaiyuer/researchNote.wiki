@@ -13,4 +13,15 @@
 Larry Roberts,1963-Block world 计算机视觉的前驱（后来放弃了cv领域，进入了DA）
 
 
-cnn是
+cnn是端对端的  
+
+
+图像分类中近邻算法是一个即时的训练方法，但同时是一个昂贵的测试方法  
+
+
+
+
+
+## source ##
+
+- 干货|5大深度学习调参技巧 助你提高DL效率(已归档 为知笔记) 主要内容源于Stanford CS231n Convolutional Neural Networks for Visual Recognition课程
