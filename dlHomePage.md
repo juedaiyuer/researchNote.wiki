@@ -3,7 +3,8 @@
 - [ImageNet数据库](http://www.image-net.org/)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
-- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索
+- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
+- [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
 
 
 ## Caffe ##
@@ -120,6 +121,7 @@
 
 - [使用Keras搭建深度残差网络](http://www.2cto.com/kf/201607/526863.html)
 
+## 迁移学习 ##
 
 ## chatbot ##
 

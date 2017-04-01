@@ -89,7 +89,7 @@
 - [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [神经网络]()...
 - [蚁群]()
-- [CUDA]
+- [CUDA]()
 
 >Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
 
@@ -124,6 +124,10 @@
 
 ---
 
+## 搜索 ##
+
+- [Facebook faiss](https://github.com/facebookresearch/faiss)
+
 ## OS ##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
@@ -153,6 +157,8 @@
 
 
 >异构运算，GPU....
+
+
 
 ### 神奇的C ###
 
@@ -312,7 +318,6 @@
 
 ## UNTODO ##
 
-- 搜索方向
 - 支付方向
 - PLC
 - DSP
