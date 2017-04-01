@@ -51,7 +51,15 @@
 
 LIBSVM
 
+## NLP ##
+
+>自然语言处理  
+
+- [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
+
 ## NLTK ##
+
+>自然语言处理库
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
 
@@ -68,14 +76,6 @@ LIBSVM
 
 ## 强化学习 ##
 
-## 对抗网络 ##
-
-## NLP ##
-
->自然语言处理  
-
-- [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
-
 
 ## KG ##
 
@@ -86,8 +86,6 @@ LIBSVM
 ---
 
 - [openKG](http://openkg.cn/home)
-
-## CNTK ##
 
 ## 硬件 ##
 
@@ -163,6 +161,10 @@ LIBSVM
 
 ## CNTK ##
 
+>微软的深度学习工具包  
+
+>已归档opensource  
+
 
 ## Deeplearning4j ##
 
@@ -221,6 +223,10 @@ LIBSVM
 - [使用Keras搭建深度残差网络](http://www.2cto.com/kf/201607/526863.html)
 
 ## 迁移学习 ##
+
+## 对抗网络 ##
+
+- [GAN笔记](https://github.com/juedaiyuer/researchNote/wiki/ganNote)
 
 ## chatbot ##
 
