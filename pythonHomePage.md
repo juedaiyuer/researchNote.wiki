@@ -13,6 +13,9 @@
 - [sum使用笔记](https://github.com/juedaiyuer/researchNote/wiki/pysum)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
 - [元组Tuple](https://github.com/juedaiyuer/researchNote/wiki/pyTuple)
+- [Python括号笔记](https://github.com/juedaiyuer/researchNote/wiki/pybrackets)
+- [python字典](https://github.com/juedaiyuer/researchNote/wiki/pydict)
+- [python的Counter类](https://github.com/juedaiyuer/researchNote/wiki/pyCounter)
 
 ## 文件读取 ##
 
