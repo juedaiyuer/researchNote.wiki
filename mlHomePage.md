@@ -128,7 +128,7 @@ LIBSVM
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 - [tensorflow保存和恢复机器学习模型](https://github.com/juedaiyuer/researchNote/wiki/tensorflowSaveRecovery)
-- [字词的向量表示](wordembedding) word2vec模型
+- [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
