@@ -49,3 +49,7 @@
 
     data_index = 0
 
+获取出现单词出现的次数的列表，添加到counter列表上
+
+	count = [['UNK', -1]]
+    count.extend(collections.Counter(words).most_common(n_words - 1))
