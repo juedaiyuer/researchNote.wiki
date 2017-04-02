@@ -9,3 +9,4 @@
 ## source ##
 
 - [不到 200 行代码，教你如何用 Keras 搭建生成对抗网络（GAN） ](http://www.leiphone.com/news/201703/Y5vnDSV9uIJIQzQm.html)
+- [不要怂，就是GAN (生成式对抗网络) （一）： GAN 简介](http://www.cnblogs.com/Charles-Wan/p/6238033.html)
