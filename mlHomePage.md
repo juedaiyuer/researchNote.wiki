@@ -1,4 +1,4 @@
-# 机器学习个人主页 #
+# AI个人主页 #
 
 >Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
 
@@ -62,6 +62,7 @@ LIBSVM
 >自然语言处理库
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
+- [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
 
 
 ## RNN ##
@@ -95,7 +96,7 @@ LIBSVM
 
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
 
-# 深度学习个人主页 #
+---
 
 - [ImageNet数据库](http://www.image-net.org/)
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
