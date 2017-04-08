@@ -17,6 +17,8 @@
 
 ## 建立词典 ##
 
+![dl/word2vec/712028-beca102c0d97bfaa.png.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/712028-beca102c0d97bfaa.png.jpeg)
+
     # Step 2: Build the dictionary and replace rare words with UNK token.
     vocabulary_size = 50000
 
@@ -49,7 +51,39 @@
 
     data_index = 0
 
-获取出现单词出现的次数的列表，添加到counter列表上
+获取出现单词出现的次数的列表，添加到counter列表
 
 	count = [['UNK', -1]]
     count.extend(collections.Counter(words).most_common(n_words - 1))
+
+现在我们的词汇文本变成了用数字编号替代的格式以及词汇表和逆词汇表。逆词汇只是编号为key,词汇为value。  
+
+## 建立扫描器 ##
+
+skip-gram model
+
+目标单词，上下文;譬如（目标单词，左上下文），（目标单词，右上下文）
+
+扫描器函数
+
+	def generate_batch(batch_size, num_skips, skip_window):
+
+batch_size是指一次扫描多少块，skip_window为左右上下文取词的长短，num_skips输入数字的重用次数。假设我们的扫描器先扫这大段文字的前8个单词，左右各取1个单词，重用次数为2次。我们就会观察到如下结果:
+
+![dl/word2vec/712028-b2f6369819a63854.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/712028-b2f6369819a63854.jpeg)
+
+现在通过上面一步，我们构造出了input和label，就可以进行监督学习
+
+采用断言的方式进行条件判断，在错误条件下崩溃
+
+    assert batch_size % num_skips == 0
+    assert num_skips <= 2 * skip_window
+
+## 简易版的word2vec ##
+
+![dl/word2vec/word2vecdemo.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/word2vecdemo.jpeg)
+
+## source ##
+
+- [tensorflow 0.10 word2vec 源码解析](http://blog.csdn.net/u012436149/article/details/52848013)
+- [Tensorflow机器学习--图文理解Word2Vec](http://www.jianshu.com/p/f682066f0586) 简书 与狼同行

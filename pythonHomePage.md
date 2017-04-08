@@ -16,6 +16,8 @@
 - [Python括号笔记](https://github.com/juedaiyuer/researchNote/wiki/pybrackets)
 - [python字典](https://github.com/juedaiyuer/researchNote/wiki/pydict)
 - [python列表](https://github.com/juedaiyuer/researchNote/wiki/pyList)
+- [python For](https://github.com/juedaiyuer/researchNote/wiki/pyfor)
+- [python assert](https://github.com/juedaiyuer/researchNote/wiki/pyassert) 断言
 
 ## collections ##
 

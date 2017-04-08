@@ -103,6 +103,7 @@ LIBSVM
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
 - [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
+- [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
 
 
 ## Caffe ##
@@ -157,6 +158,7 @@ LIBSVM
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
 - [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
 - [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
+- [sonnet]() deepmind 可在tensorflow中快速构建神经网络
 
 
 
