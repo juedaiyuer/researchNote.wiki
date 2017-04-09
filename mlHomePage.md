@@ -120,6 +120,7 @@ LIBSVM
 
 >建立多个高级API，例如Keras和SkFlow
 
+- [tensorflow的目录结构](https://github.com/juedaiyuer/researchNote/wiki/tfdictionarystructure) 源代码
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
@@ -133,6 +134,7 @@ LIBSVM
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
+
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
