@@ -667,6 +667,7 @@
 - [烽火戏诸侯](https://github.com/juedaiyuer/researchNote/wiki/fh)
 - [周梅森](https://github.com/juedaiyuer/researchNote/wiki/zhoumeisen)
 - [柳下挥](https://github.com/juedaiyuer/researchNote/wiki/laoliu)
+- [官场小说笔记](https://github.com/juedaiyuer/researchNote/wiki/gc)
 
 
 ## 三玄 ##

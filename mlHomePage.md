@@ -132,6 +132,7 @@ LIBSVM
 - [tensorflow保存和恢复机器学习模型](https://github.com/juedaiyuer/researchNote/wiki/tensorflowSaveRecovery)
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记
+- [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
@@ -159,6 +160,8 @@ LIBSVM
 - [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
 - [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
 - [sonnet]() deepmind 可在tensorflow中快速构建神经网络
+- [TensorFlow 如何入门？-知乎](https://www.zhihu.com/question/49909565)
+- [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
 
 
 

@@ -19,6 +19,10 @@
 - [python For](https://github.com/juedaiyuer/researchNote/wiki/pyfor)
 - [python assert](https://github.com/juedaiyuer/researchNote/wiki/pyassert) 断言
 
+## 模块 ##
+
+- [urllib](https://github.com/juedaiyuer/researchNote/wiki/pyurllib)
+
 ## collections ##
 
 - [python的Counter类](https://github.com/juedaiyuer/researchNote/wiki/pyCounter)
