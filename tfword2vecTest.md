@@ -195,7 +195,7 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
         # 定义一个嵌套参数矩阵。我们用唯一的随机值来初始化这个大矩阵
         embeddings = tf.Variable(
             tf.random_uniform([vocabulary_size, embedding_size], -1.0, 1.0))
-        embed = tf.nn.embedding_lookup(embeddings, train_inputs)
+        embed = tf.nn.embedding_lookup(embeddings, train_inputs) #对批数据中的单词建立嵌套向量
 
         # Construct the variables for the NCE loss
         # 对噪声-比对的损失计算就使用一个逻辑回归模型。对此，我们需要对语料库中的每个单词定义一个权重值和偏差值。(也可称之为输出权重 与之对应的 输入嵌套值)。定义如下。
@@ -228,6 +228,11 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 
       # Add variable initializer.
     init = tf.global_variables_initializer()
+
+## NCE_LOSS ##
+
+
+
 
 ## 简易版的word2vec ##
 

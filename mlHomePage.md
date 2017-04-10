@@ -104,7 +104,7 @@ LIBSVM
 - [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
-
+- [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
 
 ## Caffe ##
 
@@ -121,6 +121,7 @@ LIBSVM
 >建立多个高级API，例如Keras和SkFlow
 
 - [tensorflow的目录结构](https://github.com/juedaiyuer/researchNote/wiki/tfdictionarystructure) 源代码
+- [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
@@ -135,6 +136,8 @@ LIBSVM
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
 - [tensorflow rnn]()
+- 
+
 
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
