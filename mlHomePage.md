@@ -132,8 +132,9 @@ LIBSVM
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 - [tensorflow保存和恢复机器学习模型](https://github.com/juedaiyuer/researchNote/wiki/tensorflowSaveRecovery)
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
-- [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记
+- [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
+- [tensorflow rnn]()
 
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
@@ -300,6 +301,9 @@ LIBSVM
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [openai]()
 
+## NVIDIA ##
+
+- 超算DGX-1
 
 ## book ##
 

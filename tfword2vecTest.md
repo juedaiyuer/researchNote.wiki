@@ -159,7 +159,75 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
     195 term -> 6 a
     195 term -> 2 of
 
+## 构建与训练模型skip-gram ##
 
+### 源代码 ###
+
+    # Step 4: Build and train a skip-gram model.
+	# 在本代码中，batch_size代表的是一个batch中，word的个数，而不是sentense的个数。
+    batch_size = 128
+    embedding_size = 128  # Dimension of the embedding vector.
+    skip_window = 1       # How many words to consider left and right.
+    num_skips = 2         # How many times to reuse an input to generate a label.
+
+    # We pick a random validation set（验证集） to sample nearest neighbors. Here we limit the
+    # validation samples to the words that have a low numeric ID, which by
+    # construction are also the most frequent.
+    valid_size = 16     # Random set of words to evaluate similarity on.
+    valid_window = 100  # Only pick dev samples in the head of the distribution.
+    valid_examples = np.random.choice(valid_window, valid_size, replace=False)
+    num_sampled = 64    # Number of negative examples to sample.
+
+    graph = tf.Graph()
+
+    with graph.as_default():
+
+      # Input data.
+      # 在这里，我们只输入word对应的id，假设batch_size是128,那么我们第一次就输入文本前128个word所对应的id
+      # labels和inputs是一样的， 只不过一个是行向量（tensor），一个是列向量（tensor）
+      train_inputs = tf.placeholder(tf.int32, shape=[batch_size])
+      train_labels = tf.placeholder(tf.int32, shape=[batch_size, 1])
+      valid_dataset = tf.constant(valid_examples, dtype=tf.int32)
+
+      # Ops and variables pinned to the CPU because of missing GPU implementation
+      with tf.device('/cpu:0'):
+        # Look up embeddings for inputs.
+        # 定义一个嵌套参数矩阵。我们用唯一的随机值来初始化这个大矩阵
+        embeddings = tf.Variable(
+            tf.random_uniform([vocabulary_size, embedding_size], -1.0, 1.0))
+        embed = tf.nn.embedding_lookup(embeddings, train_inputs)
+
+        # Construct the variables for the NCE loss
+        # 对噪声-比对的损失计算就使用一个逻辑回归模型。对此，我们需要对语料库中的每个单词定义一个权重值和偏差值。(也可称之为输出权重 与之对应的 输入嵌套值)。定义如下。
+        nce_weights = tf.Variable(
+            tf.truncated_normal([vocabulary_size, embedding_size],
+                                stddev=1.0 / math.sqrt(embedding_size)))
+        nce_biases = tf.Variable(tf.zeros([vocabulary_size]))
+
+      # Compute the average NCE loss for the batch.
+      # tf.nce_loss automatically draws a new sample of the negative labels each
+      # time we evaluate the loss.
+      loss = tf.reduce_mean(
+          tf.nn.nce_loss(weights=nce_weights,
+                         biases=nce_biases,
+                         labels=train_labels,
+                         inputs=embed,
+                         num_sampled=num_sampled,
+                         num_classes=vocabulary_size))
+
+      # Construct the SGD optimizer using a learning rate of 1.0.
+      optimizer = tf.train.GradientDescentOptimizer(1.0).minimize(loss)
+
+      # Compute the cosine similarity between minibatch examples and all embeddings.
+      norm = tf.sqrt(tf.reduce_sum(tf.square(embeddings), 1, keep_dims=True))
+      normalized_embeddings = embeddings / norm
+      valid_embeddings = tf.nn.embedding_lookup(
+          normalized_embeddings, valid_dataset)
+      similarity = tf.matmul(
+          valid_embeddings, normalized_embeddings, transpose_b=True)
+
+      # Add variable initializer.
+    init = tf.global_variables_initializer()
 
 ## 简易版的word2vec ##
 
@@ -174,3 +242,4 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 - [tensorflow 0.10 word2vec 源码解析](http://blog.csdn.net/u012436149/article/details/52848013) 博主有相关的tensorflow系列博文
 - [Tensorflow机器学习--图文理解Word2Vec](http://www.jianshu.com/p/f682066f0586) 简书 与狼同行
 - [Python Tensorflow下的Word2Vec代码解释](http://blog.csdn.net/mydear_11000/article/details/52776307) 博主有相关的ml博文
+- [Vector Representations of Words 极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/word2vec.html)
