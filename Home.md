@@ -220,6 +220,8 @@
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
 - [VS Code-微软](vsCode)
+- viso
+- [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
 
 
 ### 代码托管 ###
@@ -238,6 +240,10 @@
 ### 数学公式 ###
 
 - [Latex个人笔记](https://github.com/juedaiyuer/researchNote/wiki/latex)
+
+### 滤镜 ###
+
+- vsco
 
 ---
 

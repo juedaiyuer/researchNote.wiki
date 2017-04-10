@@ -287,6 +287,7 @@ LIBSVM
 - [机器人相关资源大列表-Github](https://github.com/Kiloreux/awesome-robotics)
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
+- [整理了一下最近半年累积的深度学习相关的资料文档文章](http://cdn.tiegushi.com/series/nQmCEfuEp73Cf2GkX)
 
 ## blog ##
 

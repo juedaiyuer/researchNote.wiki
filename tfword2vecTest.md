@@ -39,11 +39,14 @@ vocabulary_size限制这个demo可以学习一共50000个不同的单词
         if word in dictionary:
           index = dictionary[word]
         else:
+          """ 统计下输入数据里有多少词不在这个dictionary里，按照个数增加UNK的数量 """
           index = 0  # dictionary['UNK']
           unk_count += 1
+        """ translate word to id """
         data.append(index)
       count[0][1] = unk_count
       reversed_dictionary = dict(zip(dictionary.values(), dictionary.keys()))
+      """ data:ids count:list of [word,num] dictionary:word->id """
       return data, count, dictionary, reversed_dictionary
 
     data, count, dictionary, reverse_dictionary = build_dataset(vocabulary,
@@ -63,17 +66,32 @@ count的UNK(也就是unknown单词，即词频率少于一定数量的稀有词�
 	count = [['UNK', -1]]
     count.extend(collections.Counter(words).most_common(n_words - 1))
 
-形成count后dictionary来自于对count里的词频进行整理，除去重复次数但换做排行顺序作为这个dict结构的key。单词本身即成为了dict结构的value  
-
-
+形成count后dictionary来自于对count里的词频进行整理，除去重复次数但换做**排行顺序**(单词词频从大到小的排行)作为这个dict结构的key。单词本身即成为了dict结构的value  
 
 现在我们的词汇文本变成了用数字编号替代的格式以及词汇表和逆词汇表。逆词汇只是编号为key,词汇为value。  
+
+zip接受一系列可迭代对象作为参数，将对象中的对应元素打包成一个个tuple元祖，然后返回这些元祖组成的list列表
+
+	reversed_dictionary = dict(zip(dictionary.values(), dictionary.keys()))
+
+其中data将会被用于训练模型而dictionary将可以最后查询矢量及单词关系的翻译本  
+
+### 运行结果 ###
+
+该代码段的运行结果如下：  
+
+词频表count 
+
+    Most common words (+UNK) [['UNK', 418391], ('the', 1061396), ('of', 593677), ('and', 416629), ('one', 411764)]
+
+    Sample data [5239, 3084, 12, 6, 195, 2, 3137, 46, 59, 156] ['anarchism', 'originated', 'as', 'a', 'term', 'of', 'abuse', 'first', 'used', 'against']
+
 
 ## 建立扫描器 ##
 
 skip-gram model
 
-目标单词，上下文;譬如（目标单词，左上下文），（目标单词，右上下文）
+目标单词，上下文  
 
 扫描器函数
 
@@ -90,6 +108,59 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
     assert batch_size % num_skips == 0
     assert num_skips <= 2 * skip_window
 
+### 源代码 ###
+
+    # Step 3: Function to generate a training batch for the skip-gram model.
+    def generate_batch(batch_size, num_skips, skip_window):
+      global data_index
+      assert batch_size % num_skips == 0
+      assert num_skips <= 2 * skip_window
+      batch = np.ndarray(shape=(batch_size), dtype=np.int32)
+      labels = np.ndarray(shape=(batch_size, 1), dtype=np.int32)
+      span = 2 * skip_window + 1  # [ skip_window target skip_window ] span:单词+上下文（左右的单词数）
+      buffer = collections.deque(maxlen=span) #buffer用来存取w上下文word的id
+      for _ in range(span):
+        buffer.append(data[data_index])
+        data_index = (data_index + 1) % len(data)
+      for i in range(batch_size // num_skips): #how many num_skips in a batch 返回商的整数部分，多少个不重复的单词
+        target = skip_window  # target label at the center of the buffer
+        targets_to_avoid = [skip_window]
+        for j in range(num_skips):
+          while target in targets_to_avoid:
+            target = random.randint(0, span - 1)
+          targets_to_avoid.append(target)
+          batch[i * num_skips + j] = buffer[skip_window]
+          labels[i * num_skips + j, 0] = buffer[target]
+        buffer.append(data[data_index])
+        data_index = (data_index + 1) % len(data)
+      # Backtrack a little bit to avoid skipping words in the end of a batch
+      data_index = (data_index + len(data) - span) % len(data)
+      return batch, labels
+
+    batch, labels = generate_batch(batch_size=8, num_skips=2, skip_window=1)
+    for i in range(8):
+      print(batch[i], reverse_dictionary[batch[i]],
+    '->', labels[i, 0], reverse_dictionary[labels[i, 0]])
+
+### 运行结果 ###
+
+为了比对方便，data的数据如下
+
+    Sample data [5239, 3084, 12, 6, 195, 2, 3137, 46, 59, 156] ['anarchism', 'originated', 'as', 'a', 'term', 'of', 'abuse', 'first', 'used', 'against']
+
+该段代码的运行结果如下，batch_size=8, num_skips=2, skip_window=1；总过8个词，2个重复，上下文的宽度为1
+
+    3084 originated -> 5239 anarchism
+    3084 originated -> 12 as
+    12 as -> 6 a
+    12 as -> 3084 originated
+    6 a -> 195 term
+    6 a -> 12 as
+    195 term -> 6 a
+    195 term -> 2 of
+
+
+
 ## 简易版的word2vec ##
 
 ![dl/word2vec/word2vecdemo.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/word2vecdemo.jpeg)
@@ -100,6 +171,6 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 
 ## source ##
 
-- [tensorflow 0.10 word2vec 源码解析](http://blog.csdn.net/u012436149/article/details/52848013)
+- [tensorflow 0.10 word2vec 源码解析](http://blog.csdn.net/u012436149/article/details/52848013) 博主有相关的tensorflow系列博文
 - [Tensorflow机器学习--图文理解Word2Vec](http://www.jianshu.com/p/f682066f0586) 简书 与狼同行
 - [Python Tensorflow下的Word2Vec代码解释](http://blog.csdn.net/mydear_11000/article/details/52776307) 博主有相关的ml博文

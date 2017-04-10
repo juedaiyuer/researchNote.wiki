@@ -35,6 +35,7 @@
 ## 函数 ##
 
 - [cPickle](https://github.com/juedaiyuer/researchNote/wiki/cPickle)
+- [range](https://github.com/juedaiyuer/researchNote/wiki/pyrange)
 
 ---
 
