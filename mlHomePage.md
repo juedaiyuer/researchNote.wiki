@@ -127,8 +127,11 @@ LIBSVM
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
-- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
+- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
+- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
+- [MNIST 进阶]()
+- [MNIST tensorflow]()
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)

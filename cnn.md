@@ -1,4 +1,4 @@
-# tensorflow卷积神经网络 #
+# 卷积神经网络 CNN #
 
 >（Convolutional Neural Network）CNN  
 
@@ -143,3 +143,4 @@ C1层是一个卷积层，由6个特征图Feature Map构成。特征图中每个
 - [Deep Learning（深度学习）学习笔记整理系列之（七）](http://blog.csdn.net/zouxy09/article/details/8781543/)
 - [UFLDL教程](http://deeplearning.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
 - [神经网络浅讲：从神经元到深度学习](http://www.cnblogs.com/subconscious/p/5058741.html)
+- [卷积神经网络全面解析](http://www.moonshile.com/post/juan-ji-shen-jing-wang-luo-quan-mian-jie-xi)
