@@ -1,19 +1,19 @@
-#git个人笔记#
+# git个人笔记 #
 
-##命令##
+## 命令 ##
 
 	git rm			删除
 	git add . 		一次性添加未提交的文件
 
 
-###命令流程图###
+### 命令流程图 ###
 
 ![git.png](https://github.com/juedaiyuer/my_images/blob/master/git/git.png)
 
 
-###如何查看远程库与本地库之间的改动##
+### 如何查看远程库与本地库之间的改动 ###
 
-远程主机的版本库有了更新(git术语为commit),需要将这些更新取回本地；  
+远程主机的版本库有了更新(git术语为commit),需要将这些更新取回本地  
 
 	git fetch <远程主机名> <分支名>		获取远程库最新信息
 	git diff 本地库 远程库 				查看改动
@@ -37,7 +37,7 @@
 
 
 
-##push需要每次输入用户名和密码##
+## push需要每次输入用户名和密码 ##
 
 	#一般在用https的时候,每一次push,都需要输入用户名和密码,所有用到了cache技巧来避免；
 	#个人习惯设置1天的时间，单位秒
@@ -45,14 +45,14 @@
 	git config --global credential.helper 'cache --timeout=86400'
 
 
-##使用命令查看git的配置文件##
+## 使用命令查看git的配置文件 ##
 
 	git config --local -e
 
 	--local 查看仓库级的config
 
 
-##git checkout##
+## git checkout ##
 
 创建分支和切换分支  
 
@@ -61,16 +61,21 @@
 	git checkout -b name	前两个命令的总和
 
 
-###HEAD是checkout的灵魂###
+### HEAD是checkout的灵魂 ###
+
+## Ubuntu升级git版本 ##
+
+    $ sudo add-apt-repository ppa:git-core/ppa
+    $ sudo apt-get update
+    $ sudo apt-get install git
 
 
+---
 
 
+## 自己使用的.gitignore ##
 
-
-##自己使用的.gitignore##
-
-###配置语法###
+### 配置语法 ###
 
 - 以斜杠“/”开头表示目录；
 - 以星号“*”通配多个字符；
@@ -79,18 +84,18 @@
 - 以叹号“!”表示不忽略(跟踪)匹配到的文件或目录；
 
 
-###示例###
+### 示例 ###
 
 	fd1/*	忽略目录fd1下的全部内容，包括子目录
 
 
-###文件内容###
+### 文件内容 ###
 
 	#忽略~结尾的文件
 	*~
 
 	
-##git安装##
+## git安装 ##
 
 雪峰大大博客上已经详细讲述...
 
@@ -99,7 +104,7 @@
 
 ---
 
-##图形化客户端##
+## 图形化客户端 ##
 
 >方便每次的push操作
 
@@ -108,7 +113,7 @@
 - git gui---using
 
 
-###Git Gui###
+### Git Gui ###
 
 	sudo apt-get install git-gui
 
@@ -121,7 +126,7 @@ Alt+F2，输入git gui来运行
 
 * * *
 
-###SmartGit###
+### SmartGit ###
 
 - [SmartGit](http://www.syntevo.com/smartgit/)
 
@@ -149,7 +154,7 @@ and remove the file settings.xml
 
 
 
-##source##
+## source ##
 
 - [git checkout 命令详解](http://www.tuicool.com/articles/A3Mn6f)
 - [10个迅速提升你Git水平的提示](https://www.oschina.net/translate/10-tips-git-next-level)

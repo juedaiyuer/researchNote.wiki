@@ -63,6 +63,7 @@ LIBSVM
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
 - [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
+- [PLSA]()
 
 
 ## RNN ##

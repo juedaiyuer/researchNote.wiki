@@ -12,7 +12,9 @@ MNIST，是不是听起来特高端大气，不知道这个是什么东西？
 
 MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnist/)
 
-自动下载和安装这个数据集的python代码
+自动下载和安装这个数据集的python代码  
+
+该段代码在tensorflow/examples/tutorials/mnist/input_data.py  
 
     """Functions for downloading and reading MNIST data."""
     from __future__ import absolute_import
@@ -286,7 +288,49 @@ We then convolve x_image with the weight tensor, add the bias, apply the ReLU fu
 
 ## 官方文件中的代码 ##
 
+所在位置：tensorflow/examples/tutorials/mnist  
 
+mnist.py中的inference() —— 尽可能地构建好图表,满足促使神经网络向前反馈并做出预测的要求  
+
+    def inference(images, hidden1_units, hidden2_units):
+      """Build the MNIST model up to where it may be used for inference.
+
+      Args:
+        images: Images placeholder, from inputs().
+        hidden1_units: Size of the first hidden layer.
+        hidden2_units: Size of the second hidden layer.
+
+      Returns:
+        softmax_linear: Output tensor with the computed logits.
+      """
+      # Hidden 1
+      with tf.name_scope('hidden1'):
+        weights = tf.Variable(
+            tf.truncated_normal([IMAGE_PIXELS, hidden1_units],
+                                stddev=1.0 / math.sqrt(float(IMAGE_PIXELS))),
+            name='weights')
+        biases = tf.Variable(tf.zeros([hidden1_units]),
+                             name='biases')
+        hidden1 = tf.nn.relu(tf.matmul(images, weights) + biases)
+      # Hidden 2
+      with tf.name_scope('hidden2'):
+        weights = tf.Variable(
+            tf.truncated_normal([hidden1_units, hidden2_units],
+                                stddev=1.0 / math.sqrt(float(hidden1_units))),
+            name='weights')
+        biases = tf.Variable(tf.zeros([hidden2_units]),
+                             name='biases')
+        hidden2 = tf.nn.relu(tf.matmul(hidden1, weights) + biases)
+      # Linear
+      with tf.name_scope('softmax_linear'):
+        weights = tf.Variable(
+            tf.truncated_normal([hidden2_units, NUM_CLASSES],
+                                stddev=1.0 / math.sqrt(float(hidden2_units))),
+            name='weights')
+        biases = tf.Variable(tf.zeros([NUM_CLASSES]),
+                             name='biases')
+        logits = tf.matmul(hidden2, weights) + biases
+      return logits
 
 
 ## source ##
