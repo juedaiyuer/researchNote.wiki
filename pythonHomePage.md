@@ -18,6 +18,7 @@
 - [python列表](https://github.com/juedaiyuer/researchNote/wiki/pyList)
 - [python For](https://github.com/juedaiyuer/researchNote/wiki/pyfor)
 - [python assert](https://github.com/juedaiyuer/researchNote/wiki/pyassert) 断言
+- [python future](https://github.com/juedaiyuer/researchNote/wiki/pyfuture)
 
 ## 模块 ##
 

@@ -127,6 +127,7 @@ LIBSVM
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
+- [tensorflow 数据读取](https://github.com/juedaiyuer/researchNote/wiki/tfreaddata)
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
@@ -172,7 +173,8 @@ LIBSVM
 - [sonnet]() deepmind 可在tensorflow中快速构建神经网络
 - [TensorFlow 如何入门？-知乎](https://www.zhihu.com/question/49909565)
 - [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
-
+- [Tensorflow中文社区-机器学习资源](http://www.tensorfly.cn/tfdoc/mltools.html)
+- [Tensorflow中文社区](http://www.tensorfly.cn/)
 
 
 ## Chainer ##
@@ -204,6 +206,7 @@ LIBSVM
 
 ## MxNet ##
 
+>已归档opensource  
 
 ## CS231N ##
 
