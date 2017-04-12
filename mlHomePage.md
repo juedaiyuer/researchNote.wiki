@@ -123,11 +123,13 @@ LIBSVM
 
 - [tensorflow的目录结构](https://github.com/juedaiyuer/researchNote/wiki/tfdictionarystructure) 源代码
 - [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)
+- [tensorflow 源代码 learn板块](https://github.com/juedaiyuer/researchNote/wiki/tfsclearn)
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [tensorflow 数据读取](https://github.com/juedaiyuer/researchNote/wiki/tfreaddata)
+- [tensorflow 读取下载的数据](https://github.com/juedaiyuer/researchNote/wiki/tfdowndata) 解决下载缓慢问题
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
