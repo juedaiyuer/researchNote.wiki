@@ -66,12 +66,6 @@ LIBSVM
 - [PLSA]()
 
 
-## RNN ##
-
->循环射精网络  
-
-
-
 ## 模式识别 ##
 
 ## 认知计算 ##
@@ -142,12 +136,17 @@ LIBSVM
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
-- [tensorflow rnn]()
-- 
-
+- [循环神经网络 RNN](https://github.com/juedaiyuer/researchNote/wiki/rnn) 
 
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
+
+### 深层神经网络 ###
+
+- [Tensorflow XOR门问题](https://github.com/juedaiyuer/researchNote/wiki/tfxor)
+
+
+#### source ####
 
 ## keras ##
 
@@ -306,6 +305,7 @@ LIBSVM
 
 - [LeftNotEasy - Wangda Tan](http://www.cnblogs.com/LeftNotEasy/)
 - [jasonfreak ](https://home.cnblogs.com/u/jasonfreak/)
+- [超智能体](https://yjango.gitbooks.io/superorganism/content/dai_ma_yan_shi.html) doing
 
 ## web ##
 

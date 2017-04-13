@@ -40,6 +40,9 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
 ## conda的包管理 ##
 
 
+## jupyter notebook ##
+
+	~/anaconda3/bin$ jupyter-notebook
 
 
 ## source ##
