@@ -312,6 +312,8 @@
 ### 图库 ###
 
 - Pixabay
+- 花瓣
+- LOFTER
 
 ## weapon ##
 
@@ -690,6 +692,7 @@
 ## 精致生活 ##
 
 - [中国钓鱼网](http://www.18023.com/)
+- [欣赏](https://github.com/juedaiyuer/researchNote/wiki/xinshang)
 
 ---
 

@@ -5,6 +5,19 @@
 直入主题，可以在 tensorflow/tensorflow/examples/tutorials/word2vec/word2vec_basic.py
 查看到一个最简单的实现。这个基本的例子提供的代码可以完成下载一些数据，简单训练后展示结果。  
 
+## 1.下载读取文件 ##
+
+**读取文件的办法**
+
+用zipfile读取zip内容为字符串，并拆分成单词list  
+
+    def read_data(filename):
+        """Extract the first file enclosed in a zip file as a list of words"""
+        with zipfile.ZipFile(filename) as f:
+            data = tf.compat.as_str(f.read(f.namelist()[0])).split()
+    return data
+
+
 代码片段
 
     vocabulary = read_data(filename)
@@ -239,6 +252,13 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 ![dl/word2vec/word2vecdemo.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/word2vecdemo.jpeg)
 
 常见的Softmax + Cross-Entropy
+
+
+## 另一种源代码 ##
+
+- [Github](https://github.com/ahangchen/GDLnotes/blob/master/src/rnn/word2vec.py)
+- [上面代码的博文-TensorFlow深度学习笔记 循环神经网络实践](http://www.cnblogs.com/hellocwh/p/5626457.html)
+
 
 
 

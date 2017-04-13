@@ -19,10 +19,12 @@
 - [python For](https://github.com/juedaiyuer/researchNote/wiki/pyfor)
 - [python assert](https://github.com/juedaiyuer/researchNote/wiki/pyassert) 断言
 - [python future](https://github.com/juedaiyuer/researchNote/wiki/pyfuture)
+- [python with as](https://github.com/juedaiyuer/researchNote/wiki/pywithas)
 
 ## 模块 ##
 
 - [urllib](https://github.com/juedaiyuer/researchNote/wiki/pyurllib)
+- [zipfile](https://github.com/juedaiyuer/researchNote/wiki/pyzipfile)
 
 ## collections ##
 
