@@ -28,7 +28,7 @@
 	Data size 17005207
 
 
-## 建立词典 ##
+## 2. 建立词典 ##
 
 ![dl/word2vec/712028-beca102c0d97bfaa.png.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/712028-beca102c0d97bfaa.png.jpeg)
 
@@ -70,7 +70,7 @@ vocabulary_size限制这个demo可以学习一共50000个不同的单词
 
     data_index = 0
 
-### 代码注解 ###
+### 2.1 代码注解 ###
 
 获取出现单词出现的次数的列表，添加到count列表  
 
@@ -89,7 +89,7 @@ zip接受一系列可迭代对象作为参数，将对象中的对应元素打�
 
 其中data将会被用于训练模型而dictionary将可以最后查询矢量及单词关系的翻译本  
 
-### 运行结果 ###
+### 2.2 运行结果 ###
 
 该代码段的运行结果如下：  
 
@@ -100,11 +100,9 @@ zip接受一系列可迭代对象作为参数，将对象中的对应元素打�
     Sample data [5239, 3084, 12, 6, 195, 2, 3137, 46, 59, 156] ['anarchism', 'originated', 'as', 'a', 'term', 'of', 'abuse', 'first', 'used', 'against']
 
 
-## 建立扫描器 ##
+## 3.建立扫描器 ##
 
-skip-gram model
-
-目标单词，上下文  
+skip-gram model，根据目标词汇预测上下文  
 
 扫描器函数
 
@@ -121,7 +119,7 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
     assert batch_size % num_skips == 0
     assert num_skips <= 2 * skip_window
 
-### 源代码 ###
+### 3.1 源代码 ###
 
     # Step 3: Function to generate a training batch for the skip-gram model.
     def generate_batch(batch_size, num_skips, skip_window):
@@ -155,7 +153,7 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
       print(batch[i], reverse_dictionary[batch[i]],
     '->', labels[i, 0], reverse_dictionary[labels[i, 0]])
 
-### 运行结果 ###
+### 3.2 运行结果 ###
 
 为了比对方便，data的数据如下
 
@@ -172,9 +170,9 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
     195 term -> 6 a
     195 term -> 2 of
 
-## 构建与训练模型skip-gram ##
+## 4. 构建与训练模型skip-gram ##
 
-### 源代码 ###
+### 4.1 源代码 ###
 
     # Step 4: Build and train a skip-gram model.
 	# 在本代码中，batch_size代表的是一个batch中，word的个数，而不是sentense的个数。
@@ -242,6 +240,22 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
       # Add variable initializer.
     init = tf.global_variables_initializer()
 
+
+### 4.2 代码注解 ###
+
+构造计算单元
+
+	embeddings = tf.Variable( tf.random_uniform([vocabulary_size, embedding_size], -1.0, 1.0))
+
+- 构造一个[vocabulary_size，embedding_size]的矩阵，作为embeddings容器
+- 每一个向量代表一个vocabulary
+- 每个向量的中的分量的值都在-1到1之间随机分布
+
+调用tf.nn.embedding_lookup，索引与train_dataset对应的向量，相当于用train_dataset作为一个id，去检索矩阵中与这个id对应的embedding
+
+	embed = tf.nn.embedding_lookup(embeddings, train_inputs)
+
+
 ## NCE_LOSS ##
 
 
@@ -268,3 +282,4 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 - [Tensorflow机器学习--图文理解Word2Vec](http://www.jianshu.com/p/f682066f0586) 简书 与狼同行
 - [Python Tensorflow下的Word2Vec代码解释](http://blog.csdn.net/mydear_11000/article/details/52776307) 博主有相关的ml博文
 - [Vector Representations of Words 极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/word2vec.html)
+- [TensorFlow深度学习笔记 循环神经网络实践](http://www.cnblogs.com/hellocwh/p/5626457.html)
