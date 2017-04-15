@@ -100,7 +100,7 @@ zip接受一系列可迭代对象作为参数，将对象中的对应元素打�
     Sample data [5239, 3084, 12, 6, 195, 2, 3137, 46, 59, 156] ['anarchism', 'originated', 'as', 'a', 'term', 'of', 'abuse', 'first', 'used', 'against']
 
 
-## 3.建立扫描器 ##
+## 3. 建立扫描器 ##
 
 skip-gram model，根据目标词汇预测上下文  
 
@@ -184,6 +184,7 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
     # We pick a random validation set（验证集） to sample nearest neighbors. Here we limit the
     # validation samples to the words that have a low numeric ID, which by
     # construction are also the most frequent.
+    # 验证集
     valid_size = 16     # Random set of words to evaluate similarity on.
     valid_window = 100  # Only pick dev samples in the head of the distribution.
     valid_examples = np.random.choice(valid_window, valid_size, replace=False)
@@ -254,6 +255,74 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
 调用tf.nn.embedding_lookup，索引与train_dataset对应的向量，相当于用train_dataset作为一个id，去检索矩阵中与这个id对应的embedding
 
 	embed = tf.nn.embedding_lookup(embeddings, train_inputs)
+
+batch_size和embedding_size的大小一致。想想也是，每一次操作batch_size大小的单词，为单词建立embed（嵌套）矩阵  
+
+
+
+## 5. 开始训练 ##
+
+    # Step 5: Begin training.
+    num_steps = 100001
+
+    with tf.Session(graph=graph) as session:
+      # We must initialize all variables before we use them.
+      init.run()
+      print('Initialized')
+
+      average_loss = 0
+      for step in xrange(num_steps):
+        batch_inputs, batch_labels = generate_batch(
+            batch_size, num_skips, skip_window)
+        feed_dict = {train_inputs: batch_inputs, train_labels: batch_labels}
+
+        # We perform one update step by evaluating the optimizer op (including it
+        # in the list of returned values for session.run()
+        _, loss_val = session.run([optimizer, loss], feed_dict=feed_dict)
+        average_loss += loss_val
+
+        if step % 2000 == 0:
+          if step > 0:
+            average_loss /= 2000
+          # The average loss is an estimate of the loss over the last 2000 batches.
+          print('Average loss at step ', step, ': ', average_loss)
+          average_loss = 0
+
+        # Note that this is expensive (~20% slowdown if computed every 500 steps)
+        if step % 10000 == 0:
+          sim = similarity.eval()
+          for i in xrange(valid_size):
+            valid_word = reverse_dictionary[valid_examples[i]]
+            top_k = 8  # number of nearest neighbors
+            nearest = (-sim[i, :]).argsort()[1:top_k + 1]
+            log_str = 'Nearest to %s:' % valid_word
+            for k in xrange(top_k):
+              close_word = reverse_dictionary[nearest[k]]
+              log_str = '%s %s,' % (log_str, close_word)
+            print(log_str)
+    final_embeddings = normalized_embeddings.eval()
+
+### 5.1 运行结果 ###
+
+第一个循环
+
+    Average loss at step  0 :  271.869750977
+    Nearest to that: korn, lanterns, aise, seton, renounced, minardi, para, renders,
+    Nearest to nine: buying, breeders, synchronized, sobriquet, hhs, heraclitus, dwellers, whimsical,
+    Nearest to most: equites, seamus, rossi, gestae, albuquerque, fdp, apartheid, subway,
+    Nearest to four: indirect, brewery, pivotal, spleen, defeat, resides, alphabetically, arthropods,
+    Nearest to often: implanted, analyzer, inductee, surrendered, marpol, uncompressed, ducas, grampus,
+    Nearest to d: chosroes, deo, channing, eraserhead, feistel, vu, hylas, prix,
+    Nearest to for: handily, alexandria, igf, bryozoa, wangenheim, insulted, rapprochement, theorised,
+    Nearest to also: disbanded, blackwood, adverse, eugenicists, ibelin, batteries, mcenroe, uptown,
+    Nearest to many: buckingham, spinster, aral, ashland, unruly, millwall, preface, gymnastics,
+    Nearest to these: pharos, resort, luck, stallman, mosquito, blurry, chthonic, dukes,
+    Nearest to up: another, matrimony, zak, sunda, archeologist, columbine, pedals, val,
+    Nearest to over: proceedings, liu, optical, fleshed, corrino, pinching, transposition, cladistic,
+    Nearest to united: aonb, rgya, suriname, garret, strunk, astros, keynesian, atmospheres,
+    Nearest to his: tae, midtown, albatross, euboea, enzyme, ynys, perturbations, ccc,
+    Nearest to state: hana, madman, premium, virtuosic, descended, armoured, fever, borer,
+    Nearest to system: workers, dancer, prefaced, luxor, interfaces, funk, meades, hinged,
 
 
 ## NCE_LOSS ##

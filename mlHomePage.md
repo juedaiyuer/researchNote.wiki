@@ -324,7 +324,7 @@ LIBSVM
 - 数学之美
 - 终极算法：机器学习和人工智能如何重塑世界-佩德罗
 - 数据挖掘导论（已归档-AI文件夹）
-- deep learning(Ian Goodfellow , Yoshua Bengio , Aaron Courville) [exacity/deeplearningbook-chinese
+- deep learning(Ian Goodfellow , Yoshua Bengio , Aaron Courville) [github链接
 ](https://github.com/exacity/deeplearningbook-chinese)
 
 ## 文档 ##
