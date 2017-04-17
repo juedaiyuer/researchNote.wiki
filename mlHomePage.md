@@ -126,6 +126,7 @@ LIBSVM
 - [tensorflow 读取下载的数据](https://github.com/juedaiyuer/researchNote/wiki/tfdowndata) 解决下载缓慢问题
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
+- [tensorflow 实例数据下载与读取](https://github.com/juedaiyuer/researchNote/wiki/tfdata) mnist数据下载与读取的个人测试
 - [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
 - [MNIST 进阶]()
 - [MNIST tensorflow](https://github.com/juedaiyuer/researchNote/wiki/tfmnist) tensorflow源代码mnist代码解读笔记
