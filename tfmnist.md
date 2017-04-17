@@ -152,7 +152,24 @@
       # Return the number of true entries.
       return tf.reduce_sum(tf.cast(correct, tf.int32))
 
+### 2.2 代码注解 ###
 
+#### 2.2.1 inference ####
+
+构建了图表，相当于一个方程式，给定输入，就能计算输出。  
+
+with tf.name_scope('hidden1')给该层命名，该层的每一个变量便都有一个前缀    
+
+比如说hidden1层里面的weights和biases。便是hiiden1/weights和hidden1/biases  
+
+#### 2.2.2 loss ####
+
+
+#### 2.2.3 trainning ####
+
+  tf.summary.scalar('loss', loss)
+
+SummaryWriter可以向事件文件(events file)中生成汇总值(summary values).
 
 ## 3. fully_connected_feed.py ##
 
@@ -160,10 +177,82 @@
 
 	tensorflow/examples/tutorials/mnist/fully_connected_feed.py
 
+只需要直接运行就可以开始训练
 
-## 代码注解 ##
+	python fully_connected_feed.py
+
+
+### 3.1 代码注解 ###
 
 mnist.py定义了mnist的方法；input_data.py定义了数据的下载和操作
 
     from tensorflow.examples.tutorials.mnist import input_data
     from tensorflow.examples.tutorials.mnist import mnist
+
+
+运行该段代码时的参数解读
+
+__name__ 是当前模块名，当模块被直接运行时模块名为 __main__ 。这句话的意思就是，当模块被直接运行时，以下代码块将被运行，当模块是被导入时，代码块不被运行。
+
+    if __name__ == '__main__'
+
+命令行解析代码如下
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        '--learning_rate',
+        type=float,
+        default=0.01,
+        help='Initial learning rate.'
+    )
+    parser.add_argument(
+        '--max_steps',
+        type=int,
+        default=2000,
+        help='Number of steps to run trainer.'
+    )
+    parser.add_argument(
+        '--hidden1',
+        type=int,
+        default=128,
+        help='Number of units in hidden layer 1.'
+    )
+    parser.add_argument(
+        '--hidden2',
+        type=int,
+        default=32,
+        help='Number of units in hidden layer 2.'
+    )
+    parser.add_argument(
+        '--batch_size',
+        type=int,
+        default=100,
+        help='Batch size.  Must divide evenly into the dataset sizes.'
+    )
+    parser.add_argument(
+        '--input_data_dir',
+        type=str,
+        default='/tmp/tensorflow/mnist/input_data',
+        help='Directory to put the input data.'
+    )
+    parser.add_argument(
+        '--log_dir',
+        type=str,
+        default='/tmp/tensorflow/mnist/logs/fully_connected_feed',
+        help='Directory to put the log data.'
+    )
+    parser.add_argument(
+        '--fake_data',
+        default=False,
+        help='If true, uses fake data for unit testing.',
+        action='store_true'
+    )
+
+
+
+
+## source ##
+
+- TensorFlow 官方文档中文版 - v1.2.pdf Tensorflow运行方式入门
+- [Visual Information Theory](http://colah.github.io/posts/2015-09-Visual-Informa
+tion/)
