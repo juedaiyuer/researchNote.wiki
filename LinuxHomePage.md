@@ -1,18 +1,18 @@
-#Linux个人主页#
+# Linux个人主页 #
 
 **一切皆文件**
 
-##更新源##
+##  更新源 ##
 
 - [Ubuntu14.04更新源](https://github.com/juedaiyuer/researchNote/wiki/Ubuntu1404UpdateSource)
 - [yum更新源](https://github.com/juedaiyuer/researchNote/wiki/yumUpdateSource)
 
-##系统备份##
+## 系统备份 ##
 
 
 
 
-##笔记篇##
+## 笔记篇 ##
 
 - [Linux安装](https://github.com/juedaiyuer/researchNote/wiki/installLinux)
 - [Linux命令使用笔记](https://github.com/juedaiyuer/researchNote/wiki/LinuxShellNote)
@@ -33,9 +33,9 @@
 - [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
 
 
-##内核篇##
+## 内核篇 ##
 
-##工具篇##
+## 工具篇 ##
 
 - [kazam](https://github.com/juedaiyuer/researchNote/wiki/kazam)-屏幕录制
 - [视频制作](https://github.com/juedaiyuer/researchNote/wiki/videoProduction)
@@ -52,13 +52,13 @@
 - [Bcloud](https://github.com/LiuLang/bcloud)-百度网盘的linux桌面客户端 
 
 
-##日积月累##
+## 日积月累 ##
 
 - [Linux---root](su.md)
 
 ---
 
-##命令行##
+## 命令行 ##
 
 - [有趣shell命令笔记](https://github.com/juedaiyuer/researchNote/wiki/funShellNote)
 - [磁盘使用情况](https://github.com/juedaiyuer/researchNote/wiki/diskUsage)
@@ -84,16 +84,16 @@
 
 
 
-###磁盘管理###
+### 磁盘管理 ###
 
 - [fdisk](https://github.com/juedaiyuer/researchNote/wiki/fdisk)
 
-###系统资源###
+### 系统资源 ###
 
 - [磁盘空间---df](https://github.com/juedaiyuer/researchNote/wiki/df)
 
 
-###性能统计工具sysstat###
+### 性能统计工具sysstat ###
 
 >系统监控工具
 
@@ -104,27 +104,27 @@
 - [vmstat](https://github.com/juedaiyuer/researchNote/wiki/vmstat)
 - [iostat](https://github.com/juedaiyuer/researchNote/wiki/iostat)
 
-###包管理工具###
+### 包管理工具 ###
 
 - [Debian高级包管理方法：apt-get](https://github.com/juedaiyuer/researchNote/wiki/aptGet)
 - [dpkg](https://github.com/juedaiyuer/researchNote/wiki/dpkg)
 - [gem](https://github.com/juedaiyuer/researchNote/wiki/gem)
 
 
-###网络管理###
+### 网络管理 ###
 
 - [Linux网络](https://github.com/juedaiyuer/researchNote/wiki/linuxNetworkNote)
 - [网络状态信息---netstat](https://github.com/juedaiyuer/researchNote/wiki/netstat)
 
 
-###文本###
+### 文本 ###
 
 - [文本搜索工具---grep](https://github.com/juedaiyuer/researchNote/wiki/grep)
 - [文本分析工具---awk](https://github.com/juedaiyuer/researchNote/wiki/awk)
 - [文本分析工具---sed](https://github.com/juedaiyuer/researchNote/wiki/sed)
 
 
-###文件查看###
+### 文件查看 ###
 
 - [more](https://github.com/juedaiyuer/researchNote/wiki/more)
 - [less](https://github.com/juedaiyuer/researchNote/wiki/less)
@@ -132,25 +132,25 @@
 
 ---
 
-##网络编程##
+## 网络编程 ##
 
 - [Linux Socket编程](https://github.com/juedaiyuer/researchNote/wiki/linuxSocket)
 
 
-##高级程序设计##
+## 高级程序设计 ##
 
 - [Linux高级程序设计](https://github.com/juedaiyuer/researchNote/wiki/LinuxAdvancedProgrammingResearch)
 - [Linux高级程序设计---进程](https://github.com/juedaiyuer/researchNote/wiki/LinuxProcess)
 
-##Linux内核##
+## Linux内核 ##
 
 
-##Blog##
+## Blog ##
 
 - [点滴之间 聚沙成金](https://www.path8.net/tn/archives/category/linux) 关注于web开发,linux,安全.etc
 
 
-##source##
+## source ##
 
 - 鸟哥私房菜(全)-私人仓库 pos:码农
 - [Linux个人书单](https://github.com/juedaiyuer/researchNote/wiki/linuxBook)
@@ -159,6 +159,6 @@
 - [Linux开源中文社区](https://linux.cn/)
 
 
-##web##
+## web ##
 
 - [Linux公社](http://www.linuxidc.com/)

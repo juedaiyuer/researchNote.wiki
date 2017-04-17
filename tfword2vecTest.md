@@ -210,7 +210,7 @@ batch_size是指一次扫描多少块，skip_window为左右上下文取词的�
         embed = tf.nn.embedding_lookup(embeddings, train_inputs) #对批数据中的单词建立嵌套向量
 
         # Construct the variables for the NCE loss
-        # 对噪声-比对的损失计算就使用一个逻辑回归模型。对此，我们需要对语料库中的每个单词定义一个权重值和偏差值。(也可称之为输出权重 与之对应的 输入嵌套值)。定义如下。
+        # 对噪声-比对的损失计算就使用一个逻辑回归模型。对此，我们需要对语料库中的每个单词定义一个权重值和偏差值。(也可称之为 输出权重 与之对应的 输入嵌套值)。定义如下。
         nce_weights = tf.Variable(
             tf.truncated_normal([vocabulary_size, embedding_size],
                                 stddev=1.0 / math.sqrt(embedding_size)))
@@ -289,6 +289,7 @@ batch_size和embedding_size的大小一致。想想也是，每一次操作batch
           average_loss = 0
 
         # Note that this is expensive (~20% slowdown if computed every 500 steps)
+        # 这段代码，花销很大，话说是如何计算出来的？
         if step % 10000 == 0:
           sim = similarity.eval()
           for i in xrange(valid_size):
@@ -302,9 +303,15 @@ batch_size和embedding_size的大小一致。想想也是，每一次操作batch
             print(log_str)
     final_embeddings = normalized_embeddings.eval()
 
-### 5.1 运行结果 ###
+### 5.1 代码注解 ###
 
-第一个循环
+
+
+
+
+### 5.2 运行结果 ###
+
+第一个循环，验证集valid_size=16,
 
     Average loss at step  0 :  271.869750977
     Nearest to that: korn, lanterns, aise, seton, renounced, minardi, para, renders,
@@ -323,9 +330,22 @@ batch_size和embedding_size的大小一致。想想也是，每一次操作batch
     Nearest to his: tae, midtown, albatross, euboea, enzyme, ynys, perturbations, ccc,
     Nearest to state: hana, madman, premium, virtuosic, descended, armoured, fever, borer,
     Nearest to system: workers, dancer, prefaced, luxor, interfaces, funk, meades, hinged,
+    Average loss at step  2000 :  114.559190983
+    Average loss at step  4000 :  52.4917419915
+    Average loss at step  6000 :  32.9205914216
+    Average loss at step  8000 :  23.5268910366
+    Average loss at step  10000 :  18.0076291623
 
 
-## NCE_LOSS ##
+## 6. 可视化embeddings ##
+
+在python当前的工作空间生成了tsne.png  
+
+![dl/word2vec/tsne.png](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/tsne.png)
+
+
+
+
 
 
 
@@ -335,6 +355,10 @@ batch_size和embedding_size的大小一致。想想也是，每一次操作batch
 ![dl/word2vec/word2vecdemo.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/word2vec/word2vecdemo.jpeg)
 
 常见的Softmax + Cross-Entropy
+
+
+## NCE_LOSS ##
+
 
 
 ## 另一种源代码 ##
@@ -352,3 +376,4 @@ batch_size和embedding_size的大小一致。想想也是，每一次操作batch
 - [Python Tensorflow下的Word2Vec代码解释](http://blog.csdn.net/mydear_11000/article/details/52776307) 博主有相关的ml博文
 - [Vector Representations of Words 极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/word2vec.html)
 - [TensorFlow深度学习笔记 循环神经网络实践](http://www.cnblogs.com/hellocwh/p/5626457.html)
+- [TensorFlow深度学习笔记 文本与序列的深度模型](http://www.cnblogs.com/hellocwh/p/5623179.html)

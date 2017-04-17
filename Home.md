@@ -362,6 +362,9 @@
 
 - [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
 - [全球电气资源](http://www.ourger.com/)---微信公众号
+- Matlab
+- PSCAD
+- Digsilent
 
 ## 智库 ##
 

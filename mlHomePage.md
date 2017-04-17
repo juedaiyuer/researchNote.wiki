@@ -128,7 +128,7 @@ LIBSVM
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
 - [MNIST 进阶]()
-- [MNIST tensorflow]()
+- [MNIST tensorflow](https://github.com/juedaiyuer/researchNote/wiki/tfmnist) tensorflow源代码mnist代码解读笔记
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
@@ -175,6 +175,7 @@ LIBSVM
 - [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
 - [Tensorflow中文社区-机器学习资源](http://www.tensorfly.cn/tfdoc/mltools.html)
 - [Tensorflow中文社区](http://www.tensorfly.cn/)
+- [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 
 
 ## Chainer ##
