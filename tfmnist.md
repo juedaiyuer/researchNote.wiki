@@ -2,6 +2,8 @@
 
 ## 1. input_data.py ##
 
+- [tensorflow 实例数据下载与读取](https://github.com/juedaiyuer/researchNote/wiki/tfdata)
+
 代码位置：
 
     tensorflow/examples/tutorials/mnist/input_data.py

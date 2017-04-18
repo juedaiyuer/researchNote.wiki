@@ -36,6 +36,7 @@
 
 - [mnist文件读取程序笔记](https://github.com/juedaiyuer/researchNote/wiki/mnistpyfile) 读取pkl文件
 - [数据存储h5py](https://github.com/juedaiyuer/researchNote/wiki/h5py) HDF5
+- [文件读写](https://github.com/juedaiyuer/researchNote/wiki/pyrw)
 
 ## 函数 ##
 

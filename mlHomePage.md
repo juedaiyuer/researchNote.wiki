@@ -1,5 +1,7 @@
 # AI个人主页 #
 
+**就在这个方向死磕了...**
+
 >Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
 
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
@@ -137,9 +139,22 @@ LIBSVM
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现,数据集text8.zip
 - [循环神经网络 RNN](https://github.com/juedaiyuer/researchNote/wiki/rnn) 
+- [rnn的一个小测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnntest)
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
+- [tensorflow实现自编码器](https://github.com/juedaiyuer/researchNote/wiki/tfautoencoder)
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
+
+### GDLnotes ###
+
+这位的github
+
+- [Github-GDLnotes](https://github.com/ahangchen/GDLnotes)
+
+关于他的库笔记
+
+- [lstm-GDLnotes的一个测试](https://github.com/juedaiyuer/researchNote/wiki/lstmGDLnotes) 数据集text8
+
 
 ### 深层神经网络 ###
 
@@ -177,7 +192,9 @@ LIBSVM
 - [Tensorflow中文社区-机器学习资源](http://www.tensorfly.cn/tfdoc/mltools.html)
 - [Tensorflow中文社区](http://www.tensorfly.cn/)
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
+- [Github-GDLnotes](https://github.com/ahangchen/GDLnotes)
 
+>可以去CSDN查询相关内容  
 
 ## Chainer ##
 
