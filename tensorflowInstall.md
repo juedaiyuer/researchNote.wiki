@@ -11,6 +11,12 @@ Install pip (or pip3 for python3) if it is not already installed:
 
 Successfully installed funcsigs-1.0.2 mock-2.0.0 pbr-1.10.0 protobuf-3.1.0 six-1.10.0 tensorflow-0.12.0
 
+## 镜像 ##
+
+- [TensorFlow 镜像使用帮助-清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/help/tensorflow/)
+
+![tensorflow/Screenshot from 2017-04-21 17:15:38.png](https://github.com/juedaiyuer/my_images/blob/master/tensorflow/Screenshot%20from%202017-04-21%2017:15:38.png)
+
 ## 第一次运行 ##
 
 进入python交互环境
@@ -29,6 +35,16 @@ Successfully installed funcsigs-1.0.2 mock-2.0.0 pbr-1.10.0 protobuf-3.1.0 six-1
     >>> sess.run(a+b)
     42
     >>>
+
+## 查询当前的版本 ##
+
+    # 注意是两个下划线
+    >>> tf.__version__
+    '1.0.1'
+
+	# 存储位置
+    >>> tf.__path__
+	['/home/juedaiyuer/anaconda3/envs/pytf10/lib/python2.7/site-packages/tensorflow']
 
 
 ## source ##

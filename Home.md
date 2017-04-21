@@ -247,6 +247,10 @@
 
 - vsco
 
+### 构建工具 ###
+
+- [Bazel个人笔记](https://github.com/juedaiyuer/researchNote/wiki/bazel)
+
 ---
 
 ## 数据库 ##
@@ -314,6 +318,10 @@
 - Pixabay
 - 花瓣
 - LOFTER
+
+#### QQ空间关注 ####
+
+- [指间糖---相册](https://user.qzone.qq.com/20539127)
 
 ## weapon ##
 

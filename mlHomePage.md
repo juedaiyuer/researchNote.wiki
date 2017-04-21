@@ -4,11 +4,20 @@
 
 >Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
 
-- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
+## 1. Note ##
+
+- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便 使用
 - [核函数](https://github.com/juedaiyuer/researchNote/wiki/mlkernel)
 - [描述性统计](https://github.com/juedaiyuer/researchNote/wiki/descriptiveStatistics)
+- [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
+- [ImageNet数据库](http://www.image-net.org/)
+- [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
+- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
+- [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
+- [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
+- [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
 
-## 统计学 ##
+## 2. 统计学 ##
 
 - [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
 - [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
@@ -17,7 +26,7 @@
 - [统计学中的test](https://github.com/juedaiyuer/researchNote/wiki/statisticsTest):F-test,
 
 
-## 回归 ##
+## 3. 回归 ##
 
 - [线性回归](https://github.com/juedaiyuer/researchNote/wiki/linearRegression)
 - [岭回归](https://github.com/juedaiyuer/researchNote/wiki/ridgeRegression)
@@ -27,7 +36,7 @@
 
 
 
-## scikit-learn笔记 ##
+## 4. scikit-learn笔记 ##
 
 - [scikit-learn](http://scikit-learn.org/stable/)
 - [scikit-learn安装](https://github.com/juedaiyuer/researchNote/wiki/installScikitLearn)
@@ -45,21 +54,19 @@
 
 >Examples例子，User Guide
 
-## SVM ##
+## 5. SVM ##
 
 - [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)-svm的个人起点
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
+- [libsvm]()
 
-
-LIBSVM
-
-## NLP ##
+## 6. NLP ##
 
 >自然语言处理  
 
 - [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
 
-## NLTK ##
+## 7. NLTK ##
 
 >自然语言处理库
 
@@ -67,51 +74,26 @@ LIBSVM
 - [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
 - [PLSA]()
 
-
-## 模式识别 ##
-
-## 认知计算 ##
-
-## 强化学习 ##
-
-
-## KG ##
+## 8. KG ##
 
 >知识图谱
 
 - [KG个人笔记](https://github.com/juedaiyuer/researchNote/wiki/kgNote)
 
----
+### 8.1 link ###
 
 - [openKG](http://openkg.cn/home)
 
-## 硬件 ##
 
-- [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
-
-## Note ##
-
-- [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
-
----
-
-- [ImageNet数据库](http://www.image-net.org/)
-- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便使用
-- [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
-- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
-- [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
-- [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
-- [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
-
-## Caffe ##
+## 9. Caffe ##
 
 >代码已归档opensource  
 
-## Theano ##
+## 10. Theano ##
 
 >代码已归档opensource  
 
-## TensorFlow ##
+## 11. TensorFlow ##
 
 >代码已归档opensource  
 
@@ -156,6 +138,9 @@ LIBSVM
 
 - [lstm-GDLnotes的一个测试](https://github.com/juedaiyuer/researchNote/wiki/lstmGDLnotes) 数据集text8
 
+### models ##
+
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 里面的推荐 [它的github](https://github.com/tensorflow/models)
 
 ### 深层神经网络 ###
 
@@ -194,6 +179,7 @@ LIBSVM
 - [Tensorflow中文社区](http://www.tensorfly.cn/)
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 - [Github-GDLnotes](https://github.com/ahangchen/GDLnotes)
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692)
 
 >可以去CSDN查询相关内容  
 
@@ -273,6 +259,17 @@ LIBSVM
 
 - [微软小冰]()
 - [Siri]()
+
+
+## 模式识别 ##
+
+## 认知计算 ##
+
+## 强化学习 ##
+
+## 硬件 ##
+
+- [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
 ---
 
