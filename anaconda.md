@@ -1,5 +1,6 @@
 # Anaconda使用笔记 #
 
+## 1. 安装 ##
 
 使用清华大学开源软件镜像站下载较快
 
@@ -37,27 +38,50 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     Type "help", "copyright", "credits" or "license" for more information.
 
 
-## 创建新的环境 ##
+## 2. 创建新的环境 ##
 
-    # 指定python版本为2.7，注意至少需要指定python版本或者要安装的包# 后一种情况下，自动安装最新python版本
+    # 指定python版本为2.7，注意至少需要指定python版本或者要安装的包，未指定的情况下，自动安装最新python版本
     conda create -n env_name python=2.7
     # 同时安装必要的包
     conda create -n env_name numpy matplotlib python=2.7
 
-	#环境切换
-    # 切换到新环境# linux/Mac下需要使用source activate env_name
-    activate env_name
+	# 环境切换
+    # 切换到新环境
+    source activate env_name
 
     #退出环境，也可以使用`activate root`切回root环境
-    deactivate env_name
+    # linux
+    source deactivate env_name
 
 	#移除环境
     conda remove -n env_name --all
 
-## conda的包管理 ##
+	# 向其中安装扩展
+    conda install -n env_name（环境名称） 扩展名（eg:scipy...）
 
 
-## jupyter notebook ##
+### 2.1 使用例子 ###
+
+#### 2.1.1 安装tensorflow ####
+
+	$ conda create -n pytf10 python=2.7
+
+进入环境后，前面会有这样的标识（新环境的名称为前缀）
+
+	(pytf10) juedaiyuer@juedaiyuer:~$
+
+[tensorflow官方提供的方法](https://www.tensorflow.org/install/install_linux#installing_with_anaconda)
+
+	$ pip install --ignore-installed --upgrade TF_PYTHON_URL
+
+安装tensorflow v1.0版本  
+
+    $ pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.0.1-cp27-none-linux_x86_64.whl
+
+## 3. conda的包管理 ##
+
+
+## 4. jupyter notebook ##
 
 	~/anaconda3/bin$ jupyter-notebook
 
