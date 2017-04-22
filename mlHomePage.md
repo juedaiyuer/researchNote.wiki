@@ -16,6 +16,7 @@
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
 - [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
+- [brat笔记](https://github.com/juedaiyuer/researchNote/wiki/bratNote)
 
 ## 2. 统计学 ##
 
@@ -66,12 +67,16 @@
 
 - [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
 
+### 6.1 情感分析 ###
+
+
+
 ## 7. NLTK ##
 
 >自然语言处理库
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install
-- [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary)
+- [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary) 语料库
 - [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
 - [PLSA]()
 
@@ -79,6 +84,7 @@
 
 - 用Python进行自然语言处理(中文).pdf
 - [我爱自然语言处理](http://www.52nlp.cn/tag/nltk)
+- [NLTK 3.0 documentation](http://www.nltk.org/index.html)
 
 ## 8. KG ##
 
