@@ -70,9 +70,15 @@
 
 >自然语言处理库
 
-- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote)
+- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install
+- [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary)
 - [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
 - [PLSA]()
+
+### 7.1 资料 ###
+
+- 用Python进行自然语言处理(中文).pdf
+- [我爱自然语言处理](http://www.52nlp.cn/tag/nltk)
 
 ## 8. KG ##
 
@@ -128,7 +134,7 @@
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
-### GDLnotes ###
+### 11.1 GDLnotes ###
 
 这位的github
 
@@ -138,37 +144,32 @@
 
 - [lstm-GDLnotes的一个测试](https://github.com/juedaiyuer/researchNote/wiki/lstmGDLnotes) 数据集text8
 
-### models ##
+### 11.2 models ##
 
 - [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 里面的推荐 [它的github](https://github.com/tensorflow/models)
 
-### 深层神经网络 ###
+### 11.3 深层神经网络 ###
 
 - [Tensorflow XOR门问题](https://github.com/juedaiyuer/researchNote/wiki/tfxor)
 
 
-#### source ####
+### 11.4 source ###
 
-## keras ##
+- [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
+- [如何高效的学习 TensorFlow 代码?-知乎](https://www.zhihu.com/question/41667903?from=profile_question_card)
+- [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
+- [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
+- [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
+- [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
+
+## 12. keras ##
 
 - [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
 - [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
 
 
----
 
-### blog ###
-
-- [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
-- [如何高效的学习 TensorFlow 代码?-知乎](https://www.zhihu.com/question/41667903?from=profile_question_card)
-
----
-
-- [TensorFlow](https://www.tensorflow.org/)-[Github](https://github.com/BVLC/caffe)
-- [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
-- [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
-- [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
 - [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
 - [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
