@@ -77,13 +77,15 @@
 
 - [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install
 - [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary) 语料库
-- [我爱自然语言处理](http://www.52nlp.cn/) 博客 微信公众号：NLPJob
+- [条件频率分布](https://github.com/juedaiyuer/researchNote/wiki/nltkConditionalFreDistribution)
+- [词典资源](https://github.com/juedaiyuer/researchNote/wiki/nltkDictionaryResources)
+- [从网络和硬盘访问文本](https://github.com/juedaiyuer/researchNote/wiki/nltkFromWebDiskText)
 - [PLSA]()
 
-### 7.1 资料 ###
+### source ###
 
 - 用Python进行自然语言处理(中文).pdf
-- [我爱自然语言处理](http://www.52nlp.cn/tag/nltk)
+- [我爱自然语言处理](http://www.52nlp.cn/tag/nltk) 博客 微信公众号：NLPJob
 - [NLTK 3.0 documentation](http://www.nltk.org/index.html)
 
 ## 8. KG ##
@@ -159,7 +161,13 @@
 - [Tensorflow XOR门问题](https://github.com/juedaiyuer/researchNote/wiki/tfxor)
 
 
-### 11.4 source ###
+### 11.4 LSTM-Human-Activity-Recognition ###
+
+- [guillaume-chevalier/LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition)
+
+
+
+### 11.5 source ###
 
 - [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
 - [如何高效的学习 TensorFlow 代码?-知乎](https://www.zhihu.com/question/41667903?from=profile_question_card)
@@ -167,6 +175,18 @@
 - [TensorFlow 资源大全中文版-伯乐在线](http://blog.jobbole.com/110558/)
 - [TensorFlow 官方文档中文版-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/)
 - [TensorFlow Train-极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/api_docs/python/train.html)
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/art- [TensorFlow 如何入门？-知乎](https://www.zhihu.com/question/49909565)
+- [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
+- [Tensorflow中文社区](http://www.tensorfly.cn/)icle/details/54667692)
+- [Tensorflow中文社区-机器学习资源](http://www.tensorfly.cn/tfdoc/mltools.html)
+- [TensorFlow 如何入门？-知乎](https://www.zhihu.com/question/49909565)
+- [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
+- [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
+- [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
+- [Tensorflow中文社区](http://www.tensorfly.cn/)
+- [sonnet]() deepmind 可在tensorflow中快速构建神经网络
+- [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
+
 
 ## 12. keras ##
 
@@ -174,19 +194,12 @@
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
 - [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
 
-
+### 12.1 source ###
 
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
-- [Gitub jikexueyuanwiki/tensorflow-zh](https://github.com/jikexueyuanwiki/tensorflow-zh)
-- [tensorflow-mnist-tutorial](https://github.com/pkmital/tensorflow_tutorials) 已归档opensource
-- [sonnet]() deepmind 可在tensorflow中快速构建神经网络
-- [TensorFlow 如何入门？-知乎](https://www.zhihu.com/question/49909565)
-- [tensorflow 游乐场](http://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.07564&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=false&xSquared=false&ySquared=false&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false) 浏览器
-- [Tensorflow中文社区-机器学习资源](http://www.tensorfly.cn/tfdoc/mltools.html)
-- [Tensorflow中文社区](http://www.tensorfly.cn/)
-- [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
-- [Github-GDLnotes](https://github.com/ahangchen/GDLnotes)
-- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692)
+
+
+
 
 >可以去CSDN查询相关内容  
 
