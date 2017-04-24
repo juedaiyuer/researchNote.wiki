@@ -543,6 +543,7 @@
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [turnoff.us](http://turnoff.us/) 技术漫画站
 - [第七城市](http://www.th7.cn/)
+- [国防科技网](http://www.81tech.com/)
 
 ### wiki ###
 
