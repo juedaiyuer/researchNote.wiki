@@ -12,3 +12,5 @@
 - [设计之家](http://www.sj33.cn/)
 - [伯乐在线-设计师大全](https://github.com/jobbole/awesome-design-cn)
 - [伯乐在线-资源](http://hao.jobbole.com/)
+- [站酷](http://www.zcool.com.cn/)
+- [花瓣](http://huaban.com/)

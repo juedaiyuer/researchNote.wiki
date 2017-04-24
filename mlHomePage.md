@@ -75,7 +75,7 @@
 
 >自然语言处理库
 
-- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install
+- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install 一些基本函数
 - [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary) 语料库
 - [条件频率分布](https://github.com/juedaiyuer/researchNote/wiki/nltkConditionalFreDistribution)
 - [词典资源](https://github.com/juedaiyuer/researchNote/wiki/nltkDictionaryResources)
@@ -167,7 +167,7 @@
 
 
 
-### 11.5 source ###
+### source ###
 
 - [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
 - [如何高效的学习 TensorFlow 代码?-知乎](https://www.zhihu.com/question/41667903?from=profile_question_card)
