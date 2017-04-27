@@ -136,6 +136,7 @@
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现,数据集text8.zip
 - [循环神经网络 RNN](https://github.com/juedaiyuer/researchNote/wiki/rnn) 
 - [rnn的一个小测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnntest)
+- [LSTM](https://github.com/juedaiyuer/researchNote/wiki/lstm)
 - [tensorflow源代码-lstm v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfsourcelstm) v1.0
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
 - [tensorflow实现自编码器](https://github.com/juedaiyuer/researchNote/wiki/tfautoencoder)
@@ -193,6 +194,7 @@
 - [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
 - [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
 - [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
+- [keras lstm测试](https://github.com/juedaiyuer/researchNote/wiki/kerasLstmTest) v2.0.2
 
 ### 12.1 source ###
 
@@ -226,7 +228,7 @@
 
 
 
-
+## Weka ##
 
 
 
@@ -274,6 +276,11 @@
 ## 对抗网络 ##
 
 - [GAN笔记](https://github.com/juedaiyuer/researchNote/wiki/ganNote)
+
+
+### source ###
+
+- [nightrome/really-awesome-gan](https://github.com/nightrome/really-awesome-gan)
 
 ## chatbot ##
 

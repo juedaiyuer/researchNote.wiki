@@ -1,8 +1,5 @@
 # Wiki #
 
->Lantern  
-
----
 
 **Code Review**
 
@@ -20,20 +17,20 @@
 
 ---
 
-## 第二大脑 ##
+## 1. 第二大脑 ##
 
-### Evernote ###
+### 1.1 Evernote ###
 
 收藏与笔记混用
 
-### 为知笔记 ###
+### 1.2 为知笔记 ###
 
 - [它的链接](http://www.wiz.cn/)
 - 纯笔记
 - 有Linux客户端 ^ ^
 - firefox网页裁剪
 
-### Github ###
+### 1.3 Github ###
 
 - Github(wiki)
 
@@ -41,7 +38,7 @@
 
 >检索解决方案  
 
-### 自己的博客 ###
+### 1.4 自己的博客 ###
 
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
@@ -692,6 +689,7 @@
 - [柳下挥](https://github.com/juedaiyuer/researchNote/wiki/laoliu)
 - [官场小说笔记](https://github.com/juedaiyuer/researchNote/wiki/gc)
 
+## 心理学 ##
 
 ## 三玄 ##
 
