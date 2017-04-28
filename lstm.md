@@ -1,10 +1,31 @@
 # lstm #
 
-测试环境：
+## 1. 测试环境 ##
 
 	>>> import tensorflow as tf
     >>> tf.__version__
     '0.12.0'
+
+## 2. LSTM ##
+
+Long Short Term网络，LSTM是一种特别的RNN，比标准的RNN在很多的任务上都表现得更好。几乎所有的令人振奋的关于RNN的结果都是通过LSTM达到的  
+
+可以学习长期依赖信息
+
+![rnn/42741-b9a16a53d58ca2b9.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/42741-b9a16a53d58ca2b9.png)
+
+在上面的图例中，每一条黑线传输着一整个向量，从一个节点的输出到其他节点的输入。粉色的圈代表 pointwise 的操作，诸如向量的和，而黄色的矩阵就是学习到的神经网络层。合在一起的线表示向量的连接，分开的线表示内容被复制，然后分发到不同的位置  
+
+## 3. LSTM的核心思想 ##
+
+LSTM 的关键就是细胞状态，水平线在图上方贯穿运行。  
+
+细胞状态类似于传送带。直接在整个链上运行，只有一些少量的线性交互。信息在上面流传保持不变会很容易。  
+
+![dl/rnn/lstmCell.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/lstmCell.png)
+
+LSTM 有通过精心设计的称作为“门”的结构来去除或者增加信息到细胞状态的能力。门是一种让信息选择式通过的方法。他们包含一个 sigmoid 神经网络层和一个 pointwise 乘法操作。  
+
 
 
 
@@ -12,6 +33,7 @@
 
 - [roatienza/Deep-Learning-Experiments](https://github.com/roatienza/Deep-Learning-Experiments/blob/master/Experiments/Tensorflow/RNN/rnn_words.py)
 
+---
 
     '''
     A Recurrent Neural Network (LSTM) implementation example using TensorFlow..
@@ -204,3 +226,4 @@
 - [roatienza/Deep-Learning-Experiments](https://github.com/roatienza/Deep-Learning-Experiments/blob/master/Experiments/Tensorflow/RNN/rnn_words.py)
 - 教程 | 一个基于TensorFlow的简单故事生成案例：带你了解LSTM  (为知笔记已归档)
 - Goodfellow et.al.《深度学习》一书第十章:http://www.deeplearningbook.org/
+- [[译] 理解 LSTM 网络](http://www.jianshu.com/p/9dc9f41f0b29)
