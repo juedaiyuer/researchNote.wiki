@@ -32,6 +32,20 @@ LSTM 有通过精心设计的称作为“门”的结构来去除或者增加信
 
 ![rnn/42741-96b387f711d1d12c.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/42741-96b387f711d1d12c.png)
 
+**确定更新的信息**
+
+![rnn/42741-7fa07e640593f930.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/42741-7fa07e640593f930.png)
+
+**更新细胞状态**
+
+![rnn/42741-7fa07e640593f930.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/42741-7fa07e640593f930.png)
+
+**输出信息**
+
+![dl/rnn/42741-4c9186bf786063d6.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/42741-4c9186bf786063d6.png)
+
+## 4. LSTM的变体 ##
+
 
 ## 源代码 ##
 
@@ -231,3 +245,4 @@ LSTM 有通过精心设计的称作为“门”的结构来去除或者增加信
 - 教程 | 一个基于TensorFlow的简单故事生成案例：带你了解LSTM  (为知笔记已归档)
 - Goodfellow et.al.《深度学习》一书第十章:http://www.deeplearningbook.org/
 - [[译] 理解 LSTM 网络](http://www.jianshu.com/p/9dc9f41f0b29)
+- [TensorFlow深度学习笔记 循环神经网络实践](http://www.cnblogs.com/hellocwh/p/5626457.html)

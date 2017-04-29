@@ -1,5 +1,7 @@
 # Bazel个人笔记 #
 
+类似于make工具  
+
 ## 1. 安装bazel ##
 
 	# 添加bazel包源

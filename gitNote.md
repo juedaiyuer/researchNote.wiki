@@ -1,17 +1,17 @@
 # git个人笔记 #
 
-## 命令 ##
+## 1. 命令 ##
 
 	git rm			删除
 	git add . 		一次性添加未提交的文件
 
 
-### 命令流程图 ###
+### 1.1 命令流程图 ###
 
 ![git.png](https://github.com/juedaiyuer/my_images/blob/master/git/git.png)
 
 
-### 如何查看远程库与本地库之间的改动 ###
+### 1.2 如何查看远程库与本地库之间的改动 ###
 
 远程主机的版本库有了更新(git术语为commit),需要将这些更新取回本地  
 
@@ -60,6 +60,7 @@
 	git checkout name	切换到新分支
 	git checkout -b name	前两个命令的总和
 
+	git brach 不带参数：列出本地已经存在的分支，并且在当前分支的前面加“*”号标记
 
 ### HEAD是checkout的灵魂 ###
 
