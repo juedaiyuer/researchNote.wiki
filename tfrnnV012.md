@@ -84,7 +84,13 @@
 
 	inputs = tf.nn.embedding_lookup(embedding, input_.input_data)
 
+## 6. 循环起来 ##
+
+现在，多层lstm单元已经定义完毕，输入也已经经过预处理了。那么现在要做的就是将数据输入lstm进行训练了。其实很简单，只要按照文本顺序依次向cell输入数据就好了。lstm上一时间段的状态会自动参与到当前时间段的输出和状态的计算当中。  
+
+
 
 ## source ##
 
 - [Recurrent Neural Networks (Tensorflow官方文档)](https://www.tensorflow.org/tutorials/recurrent)
+- [吾知 tensorflow笔记：多层LSTM代码分析 博客园](http://www.cnblogs.com/wuzhitj/p/6297992.html)
