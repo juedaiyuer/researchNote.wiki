@@ -87,7 +87,7 @@
 - [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [神经网络]()...
 - [蚁群]()
-- [CUDA]()
+- [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
 
 >Matlab这个也可以玩的...可以搜索豆瓣。但是目前实在没时间去玩了。记于2016.11.20  
 
@@ -529,6 +529,7 @@
 - [DARPA](http://www.darpa.mil/)
 - [字幕组](http://www.zimuzu.tv/eresourcelist/)
 - [知乎](https://www.zhihu.com/)
+- [Quora](https://www.quora.com/) 英文版的知乎
 - [数盟](http://dataunion.org/)
 - [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
 - [极验](http://www.geetest.com/)

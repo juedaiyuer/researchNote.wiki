@@ -7,6 +7,7 @@
 >代码测试时注意本机命令版本，源代码版本是否一致  
 
 - [Tensorflow个人主页](https://github.com/juedaiyuer/researchNote/wiki/tfHomePage)
+- [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
 
 ## 1. Note ##
 

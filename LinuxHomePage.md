@@ -42,12 +42,15 @@
 - [Blender](https://github.com/juedaiyuer/researchNote/wiki/blender)-三维动画制作软件
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 
+### 文件同步 ###
 
-**PDF阅读器**
+- [rsync](https://github.com/juedaiyuer/researchNote/wiki/rsync)
+
+### PDF阅读器 ###
 
 - okular（KDE程序）
 
-**百度云网盘**
+### 百度云网盘 ###
 
 - [Bcloud](https://github.com/LiuLang/bcloud)-百度网盘的linux桌面客户端 
 

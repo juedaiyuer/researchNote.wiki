@@ -11,6 +11,7 @@ PKM其实是一个很大的命题，包含了很多方面的内容。但我们�
 
 - [gollum](https://github.com/juedaiyuer/researchNote/wiki/gollum)
 - [DokuWiki]()
+- [pmwiki](https://github.com/juedaiyuer/researchNote/wiki/pmwiki)
 
 ## source ##
 
