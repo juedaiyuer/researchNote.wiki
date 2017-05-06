@@ -9,6 +9,11 @@
 
 - [MultiSystem – Create a MultiBoot USB from Linux](https://www.pendrivelinux.com/multiboot-create-a-multiboot-usb-from-linux/)
 
+安装后会有这样的提示
+
+    Now to start the script please use
+    the menu: / Applications/Accessoires/MultiSystem.
+
 
 
 
