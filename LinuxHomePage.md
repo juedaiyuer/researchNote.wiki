@@ -31,6 +31,7 @@
 - [Linux目录结构](https://github.com/juedaiyuer/researchNote/wiki/directoryStructure)
 - [ubuntu桌面快捷方式](https://github.com/juedaiyuer/researchNote/wiki/ubuntuDesktopShortcut)
 - [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
+- [shell个人主页](https://github.com/juedaiyuer/researchNote/wiki/shellHomePage)
 
 
 ## 内核篇 ##
@@ -45,6 +46,9 @@
 ### 文件同步 ###
 
 - [rsync](https://github.com/juedaiyuer/researchNote/wiki/rsync)
+- [unison](https://github.com/juedaiyuer/researchNote/wiki/unison)
+- [坚果云](https://github.com/juedaiyuer/researchNote/wiki/jianguoyun)
+
 
 ### PDF阅读器 ###
 
@@ -81,7 +85,7 @@
 - [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
 - [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
 - [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
-
+- [ssh]()
 
 
 

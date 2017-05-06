@@ -689,6 +689,7 @@
 - [周梅森](https://github.com/juedaiyuer/researchNote/wiki/zhoumeisen)
 - [柳下挥](https://github.com/juedaiyuer/researchNote/wiki/laoliu)
 - [官场小说笔记](https://github.com/juedaiyuer/researchNote/wiki/gc)
+- [](https://github.com/juedaiyuer/researchNote/wiki/xuanyi)
 
 ## 心理学 ##
 
@@ -699,12 +700,12 @@
 ## 中医 ##
 
 - [中医古籍](http://www.tcm100.com/ZhongYiGuJi.aspx)
-- [太平圣惠方]（http://www.tcm100.com/user/tpshf/）
+- [太平圣惠方](http://www.tcm100.com/user/tpshf/)
 
 ## 精致生活 ##
 
 - [中国钓鱼网](http://www.18023.com/)
-- [欣赏](https://github.com/juedaiyuer/researchNote/wiki/xinshang)
+
 
 ---
 
