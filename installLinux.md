@@ -14,7 +14,7 @@
     Now to start the script please use
     the menu: / Applications/Accessoires/MultiSystem.
 
-
+也可以alt+f2,搜索multisystem后运行
 
 
 ## source ##
