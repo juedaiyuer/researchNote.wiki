@@ -2,6 +2,10 @@
 
 ## 1. 命令 ##
 
+	#首次使用git,需要设定本地库的用户邮箱和用户名
+	git config --global user.email "you@example.com"
+	git config --global user.name "Your Name"
+
 	git rm			删除
 	git add . 		一次性添加未提交的文件
 
@@ -26,11 +30,6 @@
  
 
 >git pull 本质是将远程库拉到了本地库(不包括工作区,暂存区...)
-
-
-	#首次使用git,需要设定本地库的用户邮箱和用户名
-	git config --global user.email "you@example.com"
-	git config --global user.name "Your Name"
 
 	git remote -v																	show what urls you have set
 	git remote set-url origin https://github.com/YOUR-USERNAME/your-repo.git		set your url
