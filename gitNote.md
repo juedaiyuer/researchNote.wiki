@@ -109,7 +109,7 @@
 
 >方便每次的push操作
 
-- SmartGit（跨平台）-using
+- SmartGit（跨平台）-using，需要付费
 - SourceTree(跨平台)
 - git gui---using
 
