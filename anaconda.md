@@ -74,6 +74,15 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
 
 	$ conda create -n py2tf10 python=2.7
 
+env success install tell you as follow:
+
+`# To activate this environment, use:`
+`# > source activate py2tf10`
+`#`
+`# To deactivate this environment, use:`
+`# > source deactivate py2tf10`
+`#`
+
 进入环境后，前面会有这样的标识（新环境的名称为前缀）
 
         
