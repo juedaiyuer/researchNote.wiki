@@ -26,8 +26,6 @@
 - [字词的向量表示](https://github.com/juedaiyuer/researchNote/wiki/wordembedding) word2vec模型
 - [word2vec测试](https://github.com/juedaiyuer/researchNote/wiki/tfword2vecTest) 承接上文，代码相关笔记，word2vec_basic.py简单实现,数据集text8.zip
 - [rnn的一个小测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnntest)
-- [tensorflow rnn 测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnnV012) V0.12.0 PTB数据集
-- [tensorflow源代码-lstm v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfsourcelstm) v1.0
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
 - [tensorflow实现自编码器](https://github.com/juedaiyuer/researchNote/wiki/tfautoencoder)
 
@@ -37,7 +35,8 @@
 
 - [循环神经网络 RNN](https://github.com/juedaiyuer/researchNote/wiki/rnn)
 - [LSTM](https://github.com/juedaiyuer/researchNote/wiki/lstm)
-
+- [tensorflow源代码-lstm v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfsourcelstm) v1.0
+- [tensorflow rnn 测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnnV012) V0.12.0 PTB数据集
 
 ## GDLnotes ##
 
