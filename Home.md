@@ -693,6 +693,8 @@
 
 ## 心理学 ##
 
+- [心理学个人主页](https://github.com/juedaiyuer/researchNote/wiki/psychologyHomePage)
+
 ## 三玄 ##
 
 - [道家阴符派博客](http://blog.yinfupai.com/category/dfxl)
