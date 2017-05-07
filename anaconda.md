@@ -72,11 +72,12 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
 
 #### 2.1.1 安装tensorflow ####
 
-	$ conda create -n pytf10 python=2.7
+	$ conda create -n py2tf10 python=2.7
 
 进入环境后，前面会有这样的标识（新环境的名称为前缀）
 
-	(pytf10) juedaiyuer@juedaiyuer:~$
+        
+	(py2tf10) juedaiyuer@juedaiyuer:~$
 
 [tensorflow官方提供的方法](https://www.tensorflow.org/install/install_linux#installing_with_anaconda)
 
