@@ -7,3 +7,7 @@
 `im-switch -s fcitx -z default`
 
 也可以在ubuntu软件中心上直接搜索安装即可
+
+language support install
+
+`sudo apt-get install language-selector-gnome`
