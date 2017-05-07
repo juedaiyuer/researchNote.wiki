@@ -12,6 +12,14 @@ bash你下载的文件名称，比如下面的命令
 
 对于Mac、Linux系统，Anaconda安装好后，实际上就是在主目录下多了个文件夹（~/anaconda）而已，Windows会写入注册表。  
 
+install later anaconda tell you information 
+
+`You may wish to edit your .bashrc or prepend the Anaconda3 install location:`
+
+`$ export PATH=/home/juedaiyuer/anaconda3/bin:$PATH`
+
+
+
 配置  
 
 	sudo gedit ~/.bashrc
