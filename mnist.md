@@ -134,14 +134,14 @@ TensorFlow在这里实际上所做的是，它会在后台给描述你的计算�
       batch = mnist.train.next_batch(50)
       train_step.run(feed_dict={x: batch[0], y_: batch[1]})
 
-该循环的每个步骤中，我们都会随机抓取训练数据中的100个批处理数据点，然后我们用这些数据点作为参数替换之前的占位符来运行train_step。  
+该循环的每个步骤中，我们都会随机抓取训练数据中的50个批处理数据点，然后我们用这些数据点作为参数替换之前的占位符来运行train_step。  
 
 使用一小部分的随机数据来进行训练被称为随机训练（stochastic training）- 在这里更确切的说是随机梯度下降训练。在理想情况下，我们希望用我们所有的数据来进行每一步的训练，因为这能给我们更好的训练结果，但显然这需要很大的计算开销。所以，每一次训练我们可以使用不同的数据子集，这样做既可以减少计算开销，又可以最大化地学习到数据集的总体特性。  
 
 
-## 评估我们的模型 ##
+## 7. 评估我们的模型 ##
 
-首先让我们找出那些预测正确的标签。tf.argmax 是一个非常有用的函数，它能给出某个tensor对象在某一维上的其数据最大值所在的索引值。由于标签向量是由0,1组成，因此最大值1所在的索引位置就是类别标签，比如tf.argmax(y,1)返回的是模型对于任一输入x预测到的标签值，而 tf.argmax(y_,1) 代表正确的标签，我们可以用 tf.equal 来检测我们的预测是否真实标签匹配(索引位置一样表示匹配)。
+首先让我们找出那些预测正确的标签。tf.argmax 是一个非常有用的函数，它能给出某个tensor对象在某一维上的其数据最大值所在的索引值。由于标签向量是由0,1组成，因此最大值1所在的索引位置就是类别标签，比如tf.argmax(y,1)各个预测数字中概率最大的那一个，而 tf.argmax(y_,1) 代表正确的标签，我们可以用 tf.equal 来检测我们的预测是否真实标签匹配(索引位置一样表示匹配)。
 
 	correct_prediction = tf.equal(tf.argmax(y,1), tf.argmax(y_,1))
 
@@ -155,6 +155,43 @@ TensorFlow在这里实际上所做的是，它会在后台给描述你的计算�
 
     #输出结果
 	0.9092
+
+
+## 8. 代码 ##
+
+	from tensorflow.examples.tutorials.mnist import input_data
+	mnist = input_data.read_data_sets("MNIST_data/", one_hot=True)
+
+	print(mnist.train.images.shape, mnist.train.labels.shape)
+	print(mnist.test.images.shape, mnist.test.labels.shape)
+	print(mnist.validation.images.shape, mnist.validation.labels.shape)
+
+	import tensorflow as tf
+	sess = tf.InteractiveSession()
+	x = tf.placeholder(tf.float32, [None, 784])
+
+	W = tf.Variable(tf.zeros([784, 10]))
+	b = tf.Variable(tf.zeros([10]))
+
+	y = tf.nn.softmax(tf.matmul(x, W) + b)
+
+	y_ = tf.placeholder(tf.float32, [None, 10])
+	cross_entropy = tf.reduce_mean(-tf.reduce_sum(y_ * tf.log(y), reduction_indices=[1]))
+
+	train_step = tf.train.GradientDescentOptimizer(0.5).minimize(cross_entropy)
+
+	tf.global_variables_initializer().run()
+
+	for i in range(1000):
+		batch_xs, batch_ys = mnist.train.next_batch(100)
+		train_step.run({x: batch_xs, y_: batch_ys})
+
+	correct_prediction = tf.equal(tf.argmax(y, 1), tf.argmax(y_, 1))
+
+	accuracy = tf.reduce_mean(tf.cast(correct_prediction, tf.float32))
+
+	print(accuracy.eval({x: mnist.test.images, y_: mnist.test.labels}))
+
 
 ## 构建一个多层卷积网络 ##
 

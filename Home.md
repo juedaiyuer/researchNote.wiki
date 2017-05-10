@@ -543,6 +543,7 @@
 - [第七城市](http://www.th7.cn/)
 - [国防科技网](http://www.81tech.com/)
 - [百度云资源论坛](http://www.mxroom.com/)
+- [博文视点](http://www.broadview.com.cn/)
 
 ### wiki ###
 

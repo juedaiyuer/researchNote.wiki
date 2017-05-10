@@ -33,7 +33,7 @@
 >28*28 手写灰度数字  
 
 - [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary) 
-- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 
+- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 没有隐含层最浅的神经网络
 
 ## RNN ##
 
