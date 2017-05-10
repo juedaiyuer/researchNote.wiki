@@ -24,3 +24,4 @@
 ## source ##
 
 - [轻松创建USB启动盘](http://rufus.akeo.ie/?locale=zh_CN)
+- [U盘启动盘 安装双系统 详细教程](http://www.cnblogs.com/zgfailmr/p/3620029.html)
