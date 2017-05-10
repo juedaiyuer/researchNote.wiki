@@ -4,7 +4,7 @@ MNIST是一个入门级的计算机视觉数据集，它包含**各种手写数�
 
 ![dl/MNIST.png](https://github.com/juedaiyuer/my_images/blob/master/dl/MNIST.png)
 
-## MNIST数据集 ##
+## 1. MNIST数据集 ##
 
 MNIST，是不是听起来特高端大气，不知道这个是什么东西？  
 
@@ -38,14 +38,14 @@ MNIST数据集的官网是[Yann LeCun's website](http://yann.lecun.com/exdb/mnis
     mnist = input_data.read_data_sets("MNIST_data/", one_hot=True)
 
 
-## 运行TensorFlow的InteractiveSession ##
+## 2. 运行TensorFlow的InteractiveSession ##
 
 使用TensorFlow之前，首先导入它：
 
     import tensorflow as tf
     sess = tf.InteractiveSession()
 
-### 计算图 ###
+### 3. 计算图 ###
 
 为了在Python中进行高效的数值计算，我们通常会使用像NumPy一类的库，将一些诸如矩阵乘法的耗时操作在Python环境的外部来计算，这些计算通常会通过其它语言并用更为高效的代码来实现。  
 
@@ -56,15 +56,15 @@ TensorFlow也是在Python外部完成其主要工作，但是进行了改进以�
 因此Python代码的目的是用来构建这个可以在外部运行的计算图，以及安排计算图的哪一部分应该被运行。详情请查看基本用法中的计算图表一节。  
 
 
-## 实现回归模型 ##
+## 4. 实现softmax回归模型 ##
 
-**占位符**
+### 4.1 占位符 ###
 
 我们通过为输入图像 x 和目标输出类别 y_ 创建节点，来开始构建计算图  
 
 我们通过操作符号变量来描述这些可交互的操作单元，可以用下面的方式创建一个：
 
-	x = tf.placeholder("float", shape=[None, 784])
+    x = tf.placeholder("float", shape=[None, 784])
     y_ = tf.placeholder("float", shape=[None, 10])
 
 x不是一个特定的值，而是一个占位符placeholder，我们在TensorFlow运行计算时输入这个值。我们希望能够输入任意数量的MNIST图像，每一张图展平成784维的向量。我们用2维的浮点数张量来表示这些图，这个张量的形状是[None，784 ]。（这里的None表示此张量的第一个维度可以是任何长度的。）  
@@ -73,7 +73,7 @@ x不是一个特定的值，而是一个占位符placeholder，我们在TensorFl
 
 虽然placeholder的shape参数是可选的，但有了它，TensorFlow能够自动捕捉因数据维度不一致导致的错误。  
 
-**变量**
+### 4.2 变量 ###
 
 我们的模型也需要**权重值**和**偏置量**，当然我们可以把它们当做是另外的输入（使用占位符），但TensorFlow有一个更好的方法来表示它们：Variable 。 一个Variable代表一个可修改的张量，存在在TensorFlow的用于描述交互性操作的图中。它们可以用于计算输入值，也可以在计算中被修改。对于各种机器学习应用，一般都会有模型参数，可以用Variable表示。  
 
@@ -88,7 +88,7 @@ x不是一个特定的值，而是一个占位符placeholder，我们在TensorFl
 
 
 
-## 类别预测 ##
+## 5. 类别预测 ##
 
 现在，我们可以实现我们的模型啦。只需要一行代码！计算每个分类的softmax概率值  
 
@@ -112,7 +112,7 @@ tf.matmul(​​X，W)表示x乘以W，对应之前等式里面的Wx,这里x是�
 
 首先，用 tf.log 计算 y 的每个元素的对数。接下来，我们把 y_ 的每一个元素和 tf.log(y) 的对应元素相乘。最后，用 tf.reduce_sum 计算张量的所有元素的总和。（注意，这里的交叉熵不仅仅用来衡量单一的一对预测和真实值，而是所有100幅图片的交叉熵的总和。对于100个数据点的预测表现比单一数据点的表现能更好地描述我们的模型的性能  
 
-## 训练模型 ##
+## 6. 训练模型 ##
 
 现在我们知道我们需要我们的模型做什么啦，用TensorFlow来训练它是非常容易的。因为TensorFlow拥有一张描述你各个计算单元的图，它可以自动地使用[反向传播算法(backpropagation algorithm)](colah.github.io/posts/2015-08-Backprop/)来有效地确定你的变量是如何影响你想要最小化的那个成本值的。然后，TensorFlow会用你选择的优化算法来不断地修改变量以降低成本。
 

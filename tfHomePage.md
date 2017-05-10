@@ -5,7 +5,6 @@
 >建立多个高级API，例如Keras和SkFlow
 
 - [tensorflow的目录结构](https://github.com/juedaiyuer/researchNote/wiki/tfdictionarystructure) 源代码
-- [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)
 - [tensorflow 源代码 learn板块](https://github.com/juedaiyuer/researchNote/wiki/tfsclearn)
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
@@ -31,8 +30,10 @@
 
 ## MNIST ##
 
-- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary) 28*28 手写灰度数字
-- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
+>28*28 手写灰度数字  
+
+- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary) 
+- [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 
 
 ## RNN ##
 
@@ -40,6 +41,10 @@
 - [LSTM](https://github.com/juedaiyuer/researchNote/wiki/lstm)
 - [tensorflow源代码-lstm v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfsourcelstm) v1.0
 - [tensorflow rnn 测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnnV012) V0.12.0 PTB数据集
+
+## tf.nn 模块 ##
+
+- [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)
 
 ## GDLnotes ##
 
