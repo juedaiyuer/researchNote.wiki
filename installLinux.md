@@ -16,6 +16,10 @@
 
 也可以alt+f2,搜索multisystem后运行
 
+关于grub  
+
+
+
 
 ## source ##
 

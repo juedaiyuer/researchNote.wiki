@@ -16,7 +16,6 @@
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 手写数字识别
 - [tensorflow 实例数据下载与读取](https://github.com/juedaiyuer/researchNote/wiki/tfdata) mnist数据下载与读取的个人测试
-- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
 - [MNIST 进阶]()
 - [MNIST tensorflow](https://github.com/juedaiyuer/researchNote/wiki/tfmnist) tensorflow源代码mnist代码解读笔记
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
@@ -30,6 +29,10 @@
 - [tensorflow实现自编码器](https://github.com/juedaiyuer/researchNote/wiki/tfautoencoder)
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
+
+## MNIST ##
+
+- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary) 28*28 手写灰度数字
 
 ## RNN ##
 

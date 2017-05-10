@@ -18,6 +18,10 @@
 
 ## Softmax回归介绍  ##
 
+当处理多分类任务时，通常需要使用softmax regression模型。
+
+
+
 ## 源代码 ##
 
 代码位置：tensorflow/examples/tutorials/mnist/mnist_softmax.py  
@@ -130,3 +134,4 @@
 ## source ##
 
 - [MNIST机器学习入门](http://www.tensorfly.cn/tfdoc/tutorials/mnist_beginners.html)
+- Tensorflow实战 黄文坚 唐源 3.2 Tensorflow实现Softmax Regression识别手写数字

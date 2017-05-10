@@ -542,6 +542,7 @@
 - [turnoff.us](http://turnoff.us/) 技术漫画站
 - [第七城市](http://www.th7.cn/)
 - [国防科技网](http://www.81tech.com/)
+- [百度云资源论坛](http://www.mxroom.com/)
 
 ### wiki ###
 
@@ -689,7 +690,7 @@
 - [周梅森](https://github.com/juedaiyuer/researchNote/wiki/zhoumeisen)
 - [柳下挥](https://github.com/juedaiyuer/researchNote/wiki/laoliu)
 - [官场小说笔记](https://github.com/juedaiyuer/researchNote/wiki/gc)
-- [](https://github.com/juedaiyuer/researchNote/wiki/xuanyi)
+- [悬疑小说](https://github.com/juedaiyuer/researchNote/wiki/xuanyi)
 
 ## 心理学 ##
 

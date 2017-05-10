@@ -14,7 +14,7 @@
 
 ## 笔记篇 ##
 
-- [Linux安装](https://github.com/juedaiyuer/researchNote/wiki/installLinux)
+- [Linux安装](https://github.com/juedaiyuer/researchNote/wiki/installLinux) 双系统问题
 - [Linux命令使用笔记](https://github.com/juedaiyuer/researchNote/wiki/LinuxShellNote)
 - [shell笔记](https://github.com/juedaiyuer/researchNote/wiki/shellNote)
 - [Linux基础](https://github.com/juedaiyuer/researchNote/wiki/LinuxBaseResearch)
@@ -47,7 +47,7 @@
 
 - [rsync](https://github.com/juedaiyuer/researchNote/wiki/rsync)
 - [unison](https://github.com/juedaiyuer/researchNote/wiki/unison)
-- [坚果云](https://github.com/juedaiyuer/researchNote/wiki/jianguoyun)
+- [坚果云](https://github.com/juedaiyuer/researchNote/wiki/jianguoyun) 容量过多时需要付费
 
 
 ### PDF阅读器 ###
