@@ -22,6 +22,7 @@
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
 - [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
 - [brat笔记](https://github.com/juedaiyuer/researchNote/wiki/bratNote)
+- [神经网络](https://github.com/juedaiyuer/researchNote/wiki/nn)
 
 ## 2. 统计学 ##
 
