@@ -52,7 +52,7 @@
 ---
 
 
-## 个人资源 ##
+## 2. 个人资源 ##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
@@ -62,11 +62,11 @@
 - [翻墙](https://github.com/juedaiyuer/researchNote/wiki/fanqiang)
 
 
-## 技能图谱 ##
+## 3. 技能图谱 ##
 
 - [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 
-## 内功 ##
+## 4. 内功 ##
 
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)---战略级
 - [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
@@ -79,7 +79,7 @@
 
 ---
 
-## AI ##
+## 5. AI ##
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage) 包含深度学习
@@ -99,7 +99,7 @@
 
 >所做出的分支有利于个人整理与学习进行
 
-## Data Sci ##
+## 6. Data Sci ##
 
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
@@ -110,7 +110,7 @@
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)---matlab的对手，并且开源
 - [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列---wps有Linux版本
 
-### Link ###
+### 6.1 Link ###
 
 - [天池](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 - [Kaggle](https://www.kaggle.com/)
@@ -120,19 +120,17 @@
 - [Byte Cup](http://www.saikr.com/bytecup/2016)---今日头条
 
 
----
-
-## 搜索 ##
+## 7. 搜索 ##
 
 - [Facebook faiss](https://github.com/facebookresearch/faiss)
 
-## OS ##
+## 8. OS ##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [Window个人主页](https://github.com/juedaiyuer/researchNote/wiki/windowHomePage)
 - [Mac OS个人主页](macOS)
 
-## 招式 ##
+## 9. 招式 ##
 
 >语言无所谓，重要的是**解决实际问题**  
 >要是能够霸气用汇编语言编写一个AI，那就无话可说了  
@@ -158,7 +156,7 @@
 
 
 
-### 神奇的C ###
+### 9.1 神奇的C ###
 
 - [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
@@ -167,47 +165,41 @@
 
 >C++让人欢喜，让人忧愁  
 
-### 动态语言 ###
+### 9.2 动态语言 ###
 
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [Go个人主页](https://github.com/juedaiyuer/researchNote/wiki/goHomePage)
 
 
 
-
----
-
-## 虚拟 ##
+## 10. 虚拟 ##
 
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
 
 
----
-
-
-## 服务器 ##
+## 11. 服务器 ##
 
 - [Apache个人主页](https://github.com/juedaiyuer/researchNote/wiki/apacheHomePage)
 - [生产环境服务器笔记](https://github.com/juedaiyuer/researchNote/wiki/serverNote)
 
 
-## 玩转引擎 ##
+## 12. 玩转引擎 ##
 
 - [游戏个人主页](https://github.com/juedaiyuer/researchNote/wiki/gameHomePage)
 
 
-## 前端 ##
+## 13. 前端 ##
 
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 
 
-## 分布式 ##
+## 14. 分布式 ##
 
 
 
-## Tools 工具 ##
+## 15. Tools 工具 ##
 
-### 使用工具 ###
+### 15.1 使用工具 ###
 
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -223,34 +215,44 @@
 - [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
 
 
-### 代码托管 ###
+### 15.2 代码托管 ###
 
 - [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
 
-### JetBrain工具系列 ###
+### 15.3 JetBrain工具系列 ###
 
 - [官方网站-JetBrain](https://www.jetbrains.com/)
 - [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [phpstorm个人笔记]()
 - [pycharm个人笔记]()
 
-### 数学公式 ###
+### 15.4 数学公式 ###
 
 - [Latex个人笔记](https://github.com/juedaiyuer/researchNote/wiki/latex)
 
-### 滤镜 ###
+### 15.5 滤镜 ###
 
 - vsco
 
-### 构建工具 ###
+### 15.6 构建工具 ###
 
 - [Bazel个人笔记](https://github.com/juedaiyuer/researchNote/wiki/bazel)
 
----
+### 15.7 写作工具 ###
 
-## 数据库 ##
+- [简书](http://www.jianshu.com/)
+- [在线processon](https://www.processon.com/) 绘图
+- visio
+
+### 15.8 绘图工具 ###
+
+- Inkscape(矢量图形编辑软件,linux平台可用)
+- GIMP(linux平台可用)
+
+
+## 16. 数据库 ##
 
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/MySqlHomePage)
 - [MongoDB个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mongdbHomePage)
@@ -260,7 +262,7 @@
 - [Cassandra个人主页](https://github.com/juedaiyuer/researchNote/wiki/CassandraHomePage)
 - [SQL注入]()
 
-## 极客 ##
+## 17. 极客 ##
 
 **安全与反安全，永恒的硝烟**
 
@@ -271,7 +273,7 @@
 - [Norse](http://map.norsecorp.com/#/)
 - [极客个人主页](https://github.com/juedaiyuer/researchNote/wiki/geekerHomePage)
 
-## 项目 ##
+## 18. 项目 ##
 
 - [网络编程](https://github.com/juedaiyuer/researchNote/wiki/SocketHomePage)
 - [数据分析个人主页---笔记篇]()
@@ -280,23 +282,10 @@
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 
 
-## 移动 ##
+## 19. 移动 ##
 
 - [Android个人主页](https://github.com/juedaiyuer/researchNote/wiki/androidHomePage)
 - [IOS个人主页]()
-
-
-## 写作工具 ##
-
-- [简书](http://www.jianshu.com/)
-- [在线processon](https://www.processon.com/)绘图用的
-- visio
-
-
-## 绘图软件 ##
-
-- Inkscape(矢量图形编辑软件,linux平台可用)
-- GIMP(linux平台可用)
 
 
 ## 设计 ##
@@ -365,7 +354,7 @@
 
 **互联网+能源**
 
-- [工作笔记](https://github.com/juedaiyuer/researchNote/wiki/energyNote)
+- [能源个人主页](https://github.com/juedaiyuer/researchNote/wiki/energyHomePage)
 - [全球电气资源](http://www.ourger.com/)---微信公众号
 - Matlab
 - PSCAD
@@ -550,6 +539,11 @@
 - [极客学院wiki](http://wiki.jikexueyuan.com/)
 - [CSDN知识库](http://lib.csdn.net/)
 
+### 问答网站 ###
+
+- [Quora](https://www.quora.com/) 
+- [知乎](https://www.zhihu.com/)
+
 ### 镜像网站 ###
 
 - [清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
@@ -705,6 +699,11 @@
 
 - [中医古籍](http://www.tcm100.com/ZhongYiGuJi.aspx)
 - [太平圣惠方](http://www.tcm100.com/user/tpshf/)
+
+## 医学 ##
+
+- [CDC](http://www.cdc.gov/)
+- [北京疾控中心](http://www.bjcdc.org/)
 
 ## 精致生活 ##
 

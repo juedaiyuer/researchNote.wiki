@@ -19,7 +19,6 @@ install later anaconda tell you information
 `$ export PATH=/home/juedaiyuer/anaconda3/bin:$PATH`
 
 
-
 配置  
 
 	sudo gedit ~/.bashrc
@@ -76,12 +75,12 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
 
 env success install tell you as follow:
 
-`# To activate this environment, use:`
-`# > source activate py2tf10`
-`#`
-`# To deactivate this environment, use:`
-`# > source deactivate py2tf10`
-`#`
+	# To activate this environment, use:
+	# > source activate py2tf10
+	#
+	# To deactivate this environment, use:
+	# > source deactivate py2tf10
+	#
 
 进入环境后，前面会有这样的标识（新环境的名称为前缀）
 
@@ -98,6 +97,14 @@ env success install tell you as follow:
 
 ## 3. conda的包管理 ##
 
+	# 安装包，比如scikit-learn
+	conda install scikit-learn
+
+	# 安装制定版本
+	[package-name]=x.x
+
+
+conda的repo中的扩展不算太新，如果想要更新的，可能要用PyPI或者自己下载源码。而conda和pip关联的很好。使用pip安装的东西可以使用conda来管理，这点要比Canopy好。  
 
 ## 4. jupyter notebook ##
 
@@ -106,6 +113,11 @@ env success install tell you as follow:
 或者
 
 	$ ipython notebook
+
+
+## 5. conda list ##
+
+看一下所有安装时自带的Python扩展  
 
 ## source ##
 

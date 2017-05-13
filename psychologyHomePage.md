@@ -3,7 +3,9 @@
 - 犯罪心理学
 - 心理学与生活
 
-## 相关小说 ##
 
-- 心理罪 雷米
-- 沉默的羔羊 托马斯 哈里斯
+>小说是基本了解  
+
+- [悬疑小说](https://github.com/juedaiyuer/researchNote/wiki/xuanyi)
+
+

@@ -14,6 +14,8 @@
 
 ## 笔记篇 ##
 
+- [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage) 本源的C
+- [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
 - [Linux安装](https://github.com/juedaiyuer/researchNote/wiki/installLinux) 双系统问题
 - [Linux命令使用笔记](https://github.com/juedaiyuer/researchNote/wiki/LinuxShellNote)
 - [shell笔记](https://github.com/juedaiyuer/researchNote/wiki/shellNote)
@@ -32,6 +34,9 @@
 - [ubuntu桌面快捷方式](https://github.com/juedaiyuer/researchNote/wiki/ubuntuDesktopShortcut)
 - [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
 - [shell个人主页](https://github.com/juedaiyuer/researchNote/wiki/shellHomePage)
+- [驱动和固件](https://github.com/juedaiyuer/researchNote/wiki/driverfirmware)
+- [Linux未完成的任务](https://github.com/juedaiyuer/researchNote/wiki/linuxuntodo)
+- [QT安装](https://github.com/juedaiyuer/researchNote/wiki/qtinstall)
 
 
 ## 内核篇 ##
@@ -63,7 +68,6 @@
 
 - [Linux---root](su.md)
 
----
 
 ## 命令行 ##
 
@@ -169,3 +173,8 @@
 ## web ##
 
 - [Linux公社](http://www.linuxidc.com/)
+
+## 知乎 ##
+
+- [UNIX 文化中有哪些元素？](https://www.zhihu.com/question/22605441)
+- [如何更深入地学习 Linux？](https://www.zhihu.com/question/23564190)
