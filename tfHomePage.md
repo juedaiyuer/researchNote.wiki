@@ -15,7 +15,6 @@
 - [tensorflow 实例数据下载与读取](https://github.com/juedaiyuer/researchNote/wiki/tfdata) mnist数据下载与读取的个人测试
 - [MNIST 进阶]()
 - [MNIST tensorflow](https://github.com/juedaiyuer/researchNote/wiki/tfmnist) tensorflow源代码mnist代码解读笔记
-- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [可视化学习 TensorBoard](https://github.com/juedaiyuer/researchNote/wiki/tensorboard)
 - [tensorflow线性回归](https://github.com/juedaiyuer/researchNote/wiki/tflinearRegression)
 - [tensorflow保存和恢复机器学习模型](https://github.com/juedaiyuer/researchNote/wiki/tensorflowSaveRecovery)
@@ -37,6 +36,8 @@
 ## CNN ##
 
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
+- [tensorflow cnn v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfcnnmnistv10) 数据集mnist,准确度99.2,两个卷积层加一个全连接层
+- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 
 ## RNN ##
 

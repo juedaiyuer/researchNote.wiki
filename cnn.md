@@ -48,7 +48,13 @@
 
 ### 4.1 卷积 ###
 
-上面描述，卷积可以理解为一个过滤器，用于提取特征
+上面描述，卷积可以理解为一个过滤器，用于提取特征  
+
+常见的过滤器尺寸为3×3和5×5  
+
+一般来说，通过卷积层处理过的节点矩阵会变得更深  
+
+过滤器的前向传播过程就是通过左侧小矩阵中的节点计算出右侧单位矩阵中节点的过程  
 
 
 ### 4.2 卷积的边界处理-padding ###
@@ -76,7 +82,11 @@
 
 ## 6. Down-pooling ##
 
-- [池化](http://deeplearning.stanford.edu/wiki/index.php/%E6%B1%A0%E5%8C%96)
+池化操作可以认为将一张分辨率高的图片转化为分辨率低的图片  
+
+不会改变三维矩阵的深度，但是它可以缩小矩阵的大小，进一步缩小最后全连接层中节点的个数，从而达到减少整个神经网络参数的目的  
+
+- [斯坦福 池化](http://deeplearning.stanford.edu/wiki/index.php/%E6%B1%A0%E5%8C%96)
 
 >池化：空间或特征类型的聚合  
 
@@ -86,7 +96,9 @@
 
 在通过卷积获得了特征 (features) 之后，下一步我们希望利用这些特征去做分类。理论上讲，人们可以用所有提取得到的特征去训练分类器，例如softmax分类器，但这样做面临计算量的挑战  
 
-例如：对于一个 96X96 像素的图像，假设我们已经学习得到了400个定义在8X8输入上的特征，每一个特征和图像卷积都会得到一个(96−8+1)*(96−8+1)=7921维的卷积特征，由于有400个特征，所以每个样例 (example) 都会得到一个892*400 = 3,168,400维的卷积特征向量。学习一个拥有超过3百万特征输入的分类器十分不便，并且容易出现过拟合 (over-fitting)。  
+例如：对于一个96X96像素的图像，假设我们已经学习得到了400个定义在8X8输入上的特征，每一个特征和图像卷积都会得到一个(96−8+1)*(96−8+1)=7921维的卷积特征，由于有400个特征，所以每个样例 (example) 都会得到一个892*400 = 3,168,400维的卷积特征向量。学习一个拥有超过3百万特征输入的分类器十分不便，并且容易出现过拟合 (over-fitting)。  
+
+为了解决这个问题，首先回忆一下，我们之所以决定使用卷积后的特征是因为图像具有一种“静态性”的属性，这也就意味着在一个图像区域有用的特征极有可能在另一个区域同样适用。因此，为了描述大的图像，一个很自然的想法就是对不同位置的特征进行聚合统计，例如，人们可以计算图像一个区域上的某个特定特征的平均值 (或最大值)。这些概要统计特征不仅具有低得多的维度 (相比使用所有提取得到的特征)，同时还会改善结果(不容易过拟合)。这种聚合的操作就叫做池化 (pooling)，有时也称为平均池化或者最大池化 (取决于计算池化的方法)。   
 
 池化分为两种  
 
@@ -100,13 +112,34 @@
 
 ## 8. LeNet-5 ##
 
-![dl/cnn/20160327231042772.jpeg](https://github.com/juedaiyuer/my_images/blob/master/dl/cnn/20160327231042772.jpeg)
+![dl/cnn/LeNet5.png](https://github.com/juedaiyuer/my_images/blob/master/dl/cnn/LeNet5.png)
 
 - [详细解释CNN卷积神经网络各层的参数和链接个数的计算](http://blog.csdn.net/dcxhun3/article/details/46878999)
 
-**C1层**
+### 8.1 C1层 ###
 
-C1层是一个卷积层，由6个特征图Feature Map构成。特征图中每个神经元与输入为5×5的邻域相连(5×5 为局部野的大小)。特征图的大小为28×28，这样能防止输入的连接掉到边界之外（32-5+1=28）。C1有156个可训练参数（每个滤波器5×5=25个unit参数和一个bias参数，一共6个滤波器，共(5*5+1)×6=156个参数），共156×(28×28)[这里的28×28为隐藏层神经元的个数]=122304个连接。
+C1层是一个卷积层，由6个特征图Feature Map构成（6个不同的卷积核）。特征图中每个神经元与输入为5×5的邻域相连(5×5为局部野的大小)。特征图的大小为28×28，这样能防止输入的连接掉到边界之外（32-5+1=28）。C1有156个可训练参数（每个滤波器5×5=25个unit参数和一个bias参数，一共6个滤波器，共(5*5+1)×6=156个参数），共156×(28×28)[这里的28×28为隐藏层神经元的个数]=122304个连接。
+
+### 8.2 S2层 ###
+
+2×2的平均池化层用来进行降采样  
+
+S2层是一个下采样层，有6个14*14的特征图。特征图中的每个单元与C1中相对应特征图的2*2邻域相连接。S2层每个单元的4个输入相加，乘以一个可训练参数，再加上一个可训练偏置。每个单元的2*2感受野并不重叠，因此S2中每个特征图的大小是C1中特征图大小的1/4（行和列各1/2）。S2层有12（6*（1+1）=12）个可训练参数和5880（14*14*（2*2+1）*6=5880）个连接。
+
+
+### 8.3 C3层 ###
+
+C3层也是一个卷积层，它同样通过5x5的卷积核去卷积层S2，然后得到的特征map就只有（14-5+1）x（14-5+1）个神经元，但是它有16种不同的卷积核，所以就存在16个特征map了。  
+
+这里的16个Feature Map不是全部连接到前面的S2层，增加了模型的多样性  
+
+## 9. Stanford笔记 ##
+
+Recall: Regular Neural Nets. As we saw in the previous chapter, Neural Networks receive an input (a single vector), and transform it through a series of hidden layers. Each hidden layer is made up of a set of neurons, where each neuron is fully connected to all neurons in the previous layer, and where neurons in a single layer function completely independently and do not share any connections. The last fully-connected layer is called the “output layer” and in classification settings it represents the class scores.
+
+
+
+
 
 
 ## source ##
@@ -120,3 +153,6 @@ C1层是一个卷积层，由6个特征图Feature Map构成。特征图中每个
 - [UFLDL教程](http://deeplearning.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
 - [神经网络浅讲：从神经元到深度学习](http://www.cnblogs.com/subconscious/p/5058741.html)
 - [卷积神经网络全面解析](http://www.moonshile.com/post/juan-ji-shen-jing-wang-luo-quan-mian-jie-xi)
+- Tensorflow实战
+- Tensorflow 实战Google深度学习框架 （郑泽宇 顾思宇） 第6章 图像识别与卷积神经网络
+- [斯坦福大学在线卷积神经网络课程](http://cs231n.github.io/convolutional-networks/)
