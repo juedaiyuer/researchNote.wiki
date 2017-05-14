@@ -1,4 +1,4 @@
-#MySQL个人笔记篇#
+# MySQL个人笔记篇 #
 
 - [MySQL示例数据库](https://github.com/juedaiyuer/researchNote/wiki/mysqlExampleDatabase)
 - [Mysql---个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mysqlNote)
@@ -12,12 +12,12 @@
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
 
 
-##MySQL5.7版本新特性##
+## MySQL5.7版本新特性 ##
 
 - [Mysql5.7版本新特征](https://github.com/juedaiyuer/researchNote/wiki/mySQL5.7Note)
 - [Mysql5.7---复制](https://github.com/juedaiyuer/researchNote/wiki/mySQL5.7Replication)
 
-##扛得住双11的Mysql数据库专栏##
+## 扛得住双11的Mysql数据库专栏 ##
 
 - [mysql笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlWithEcommerce)
 - [mysql---硬件优化](https://github.com/juedaiyuer/researchNote/wiki/mysqlHardwareOptimization)
@@ -38,7 +38,7 @@
 - [mysql---分库分表](https://github.com/juedaiyuer/researchNote/wiki/mysqlSharding)
 - [读写分离和负载均衡](https://github.com/juedaiyuer/researchNote/wiki/RWSplittingAndLoadBalancing)
 
-##优化篇##
+## 优化篇 ##
 
 - [MySQL优化笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlOptimizationNote)
 - [常用SQL技巧和常见问题](https://github.com/juedaiyuer/researchNote/wiki/mysqlSQL)
@@ -46,14 +46,14 @@
 - [MySQL优化数据库对象](https://github.com/juedaiyuer/researchNote/wiki/OptimizingDatabaseObjects)
 
 
-##日志##
+## 日志 ##
 
 
 - [MySQL日志](https://github.com/juedaiyuer/researchNote/wiki/mysqlLog)
 - [MySQL二进制日志](https://github.com/juedaiyuer/researchNote/wiki/mysqlBinLog)
 
 
-##常用工具##
+## 常用工具 ##
 
 - [管理工具---mysqladmin](https://github.com/juedaiyuer/researchNote/wiki/mysqladmin)
 - [查询执行计划---explain](https://github.com/juedaiyuer/researchNote/wiki/mysqlExplain)
@@ -61,26 +61,27 @@
 
 
 
-##遇到问题##
+## 遇到问题 ##
 
 - [mysql---error笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlError)
 - [mysql中文乱码问题](https://github.com/juedaiyuer/researchNote/wiki/mysqlChineseGarbled)
 
 
-##source##
+## source ##
 
 - [MySQL官方文档](http://dev.mysql.com/doc/)
 - [MySQL资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
 
 
-##书单##
+## 书单 ##
 
 - 深入浅出MySQL:数据库开发、优化与管理维护
 - MySQL技术内幕:InnoDB存储引擎
 - 高性能MySQL
 - MySQL数据库开发，优化与管理维护
+- MySQL运维内参：MySQL、Galera、Inception核心原理与最佳实践 周彦伟
 
-##Link##
+## Link ##
 
 - [扛得住的MySQL数据库架构---imooc](http://coding.imooc.com/learn/list/49.html)
 

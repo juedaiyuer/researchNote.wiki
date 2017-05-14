@@ -39,6 +39,10 @@
 - [卷积神经网络 CNN](https://github.com/juedaiyuer/researchNote/wiki/cnn) cnn，第一次探索
 - [tensorflow cnn v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfcnnmnistv10) 数据集mnist,准确度99.2,两个卷积层加一个全连接层
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
+
+
+### source ###
+
 - [斯坦福在线卷积神经网络课程](http://cs231n.github.io/convolutional-networks/)
 - [卷积神经网络（CNN） 知乎](https://www.zhihu.com/topic/20043586/hot)
 

@@ -10,6 +10,7 @@
 - [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
 - [人脸识别](https://github.com/juedaiyuer/researchNote/wiki/facerecognitionHomePage)
 - [scikit-learn个人主页](https://github.com/juedaiyuer/researchNote/wiki/sklearnHomePage)
+- [智能医疗](https://github.com/juedaiyuer/researchNote/wiki/aiMedicalCare)
 
 ## 1. Note ##
 
@@ -254,6 +255,7 @@
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 - [整理了一下最近半年累积的深度学习相关的资料文档文章](http://cdn.tiegushi.com/series/nQmCEfuEp73Cf2GkX)
+- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
 
 ## blog ##
 
@@ -281,6 +283,8 @@
 - 数据挖掘导论（已归档-AI文件夹）
 - deep learning(Ian Goodfellow , Yoshua Bengio , Aaron Courville) [github链接
 ](https://github.com/exacity/deeplearningbook-chinese)
+- Tensorflow实战 黄文坚 唐源 []()
+- Tensorflow实战Google深度学习框架 郑泽宇 顾思宇 [broadview 连接](http://www.broadview.com.cn/book/111)
 
 ## 文档 ##
 
