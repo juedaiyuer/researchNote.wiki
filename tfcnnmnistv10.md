@@ -1,11 +1,24 @@
 # tensorflow cnn v1.0 #
 
+权重和偏置初始化函数  
+
+
 
 卷积神经网络会利用到空间结构信息，需要将1D的输入向量转为2D的图片结构；运用了tf的变形函数reshape()  
 
 -1代表样本数量不固定，最后的1代表颜色通道数  
 
 	x_image = tf.reshape(x, [-1,28,28,1])
+
+
+第一个卷积层：32个卷积核；定义了权重W_conv1和偏置项b_conv1，connv2d进行卷积操作；激活函数为relu；池化操作  
+
+第二个卷积层：64个卷积核...  
+
+经过两个卷积层之后的数据：经过了2次步长为2×2的最大池化操作，所以边长只有1/4；图片尺寸为7×7；因为第二个卷积核数量为64，所以输出的数据tensor为7×7*64  
+
+
+
 
 ## 源代码如下 ##
 
@@ -72,3 +85,8 @@
 
 	print("test accuracy %g"%accuracy.eval(feed_dict={
 		x: mnist.test.images, y_: mnist.test.labels, keep_prob: 1.0}))
+
+
+## source ##
+
+- Tensorflow实战 黄文坚 唐源 5.2章

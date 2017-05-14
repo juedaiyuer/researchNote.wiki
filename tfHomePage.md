@@ -57,6 +57,13 @@
 
 - [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)
 
+
+## 函数 ##
+
+- [embedding lookup](https://github.com/juedaiyuer/researchNote/wiki/embeddinglookup)
+- [truncated_normal](https://github.com/juedaiyuer/researchNote/wiki/truncatednormal)
+
+
 ## GDLnotes ##
 
 这位的github
@@ -79,10 +86,6 @@
 ## LSTM-Human-Activity-Recognition ##
 
 - [guillaume-chevalier/LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition)
-
-## 函数 ##
-
-- [embedding lookup](https://github.com/juedaiyuer/researchNote/wiki/embeddinglookup)
 
 ## source ##
 
