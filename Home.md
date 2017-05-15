@@ -543,6 +543,7 @@
 
 - [Quora](https://www.quora.com/) 
 - [知乎](https://www.zhihu.com/)
+- [Reddit](https://www.reddit.com/)
 
 ### 镜像网站 ###
 
@@ -694,6 +695,7 @@
 ## 三玄 ##
 
 - [道家阴符派博客](http://blog.yinfupai.com/category/dfxl)
+- [神秘学个人主页](https://github.com/juedaiyuer/researchNote/wiki/occultHomePage)
 
 ## 中医 ##
 

@@ -9,6 +9,8 @@
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
+- [张量 tensor](https://github.com/juedaiyuer/researchNote/wiki/tensor)
+- [会话](https://github.com/juedaiyuer/researchNote/wiki/tfsession)
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
 - [tensorflow 数据读取](https://github.com/juedaiyuer/researchNote/wiki/tfreaddata)
 - [tensorflow 读取下载的数据](https://github.com/juedaiyuer/researchNote/wiki/tfdowndata) 解决下载缓慢问题

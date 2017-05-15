@@ -1,5 +1,7 @@
 # tensorflow安装 #
 
+## 1. pip安装 ##
+
 Install pip (or pip3 for python3) if it is not already installed:
 
 	# Ubuntu/Linux 64-bit
@@ -10,6 +12,19 @@ Install pip (or pip3 for python3) if it is not already installed:
 安装成功后的提示
 
 Successfully installed funcsigs-1.0.2 mock-2.0.0 pbr-1.10.0 protobuf-3.1.0 six-1.10.0 tensorflow-0.12.0
+
+
+找到合适的安装包URL  
+
+
+## 2. 源代码编译安装 ##
+
+安装依赖的工具包：  
+
+- JDK8 [安装方法](https://github.com/juedaiyuer/researchNote/wiki/jdk)
+- Bazel
+
+
 
 ## 镜像 ##
 

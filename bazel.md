@@ -10,3 +10,8 @@
 
 	# 更新源并安装
 	$ sudo apt-get update && sudo apt-get install bazel
+
+
+    # tip 安装bazel的其它依赖的工具包
+    sudo apt-get install pkg-config zip g++ zliblg-dev unzip
+
