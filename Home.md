@@ -29,6 +29,7 @@
 - 纯笔记
 - 有Linux客户端 ^ ^
 - firefox网页裁剪
+- [为知笔记使用笔记](https://github.com/juedaiyuer/researchNote/wiki/wiznote)
 
 ### 1.3 Github ###
 
@@ -704,6 +705,7 @@
 
 ## 医学 ##
 
+- [医学个人主页](https://github.com/juedaiyuer/researchNote/wiki/medicalHomePage)
 - [CDC](http://www.cdc.gov/)
 - [北京疾控中心](http://www.bjcdc.org/)
 

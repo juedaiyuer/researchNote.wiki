@@ -285,6 +285,12 @@
 ](https://github.com/exacity/deeplearningbook-chinese)
 - Tensorflow实战 黄文坚 唐源 []()
 - Tensorflow实战Google深度学习框架 郑泽宇 顾思宇 [broadview 连接](http://www.broadview.com.cn/book/111)
+- 反射算法和离散智能
+- 未来简史
+- 深度学习：原理与应用实践
+- 智能时代：大数据与智能革命重新定义未来
+- 心智社会
+- Python机器学习:预测分析核心算法
 
 ## 文档 ##
 
