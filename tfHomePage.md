@@ -66,6 +66,11 @@
 - [truncated_normal](https://github.com/juedaiyuer/researchNote/wiki/truncatednormal)
 
 
+## models ##
+
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 里面的推荐 [models---github](https://github.com/tensorflow/models)
+- [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
+
 ## GDLnotes ##
 
 这位的github
@@ -76,9 +81,6 @@
 
 - [lstm-GDLnotes的一个测试](https://github.com/juedaiyuer/researchNote/wiki/lstmGDLnotes) 数据集text8
 
-## models ##
-
-- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 里面的推荐 [它的github](https://github.com/tensorflow/models)
 
 ## 深层神经网络 ##
 
@@ -110,3 +112,4 @@
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 - [Tensorflow](https://www.tensorflow.org/)
 - [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 
