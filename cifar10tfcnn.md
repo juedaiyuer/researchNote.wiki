@@ -20,7 +20,7 @@ Cifar-10由60000张32*32的RGB彩色图片构成，共10个分类(airplane,autom
 对于版本在v1.0以上的需要下载Tensorflow Models库，以便使用其中提供的Cifar-10数据的类
 
 	$ git clone https://github.com/tensorflow/models.git
-
+	$ cd models/tutorials/image/cifar10
 
 
 ## 3. 定义初始化weight函数 ##
@@ -48,7 +48,91 @@ cifar10_input类中的distorted_inputs函数产生训练需要使用的数据，
 
 Note:对数据进行了数据增强操作Data Augmentation  
 
+输入数据的placeholder,样本条数需要被预先设定  
+
+	image_holder = tf.placeholder(tf.float32, [batch_size, 24, 24, 3])
+	label_holder = tf.placeholder(tf.int32, [batch_size])
+
+
 ### 4.1 数据增强 ###
+
+**Data Augmentation**
+
+它可以给单幅图增加多个副本，提高图片的利用率，防止学习过拟合  
+
+根据Alex在cuda-convnet上的测试结果，如果不用数据增强，错误率最低可以下降到17%；使用数据增强，错误率下降到11%，模型性能的提升非常显著  
+
+## 5. 第一个卷积层 ##
+
+卷积核：5×5  
+
+颜色通道：3个  
+
+卷积核数目：64个  
+
+weight初始化函数：标准差0.05,wl=0(不进行L2的正则)  
+
+	weight1 = variable_with_weight_loss(shape=[5, 5, 3, 64], stddev=5e-2, wl=0.0)
+
+卷积操作
+
+	kernel1 = tf.nn.conv2d(image_holder, weight1, [1, 1, 1, 1], padding='SAME')
+
+偏置参数初始化为0
+
+	bias1 = tf.Variable(tf.constant(0.0, shape=[64]))
+
+卷积结果加上bias1
+
+	tf.nn.bias_add(kernel1, bias1)
+
+最大池化层处理数据
+
+	pool1 = tf.nn.max_pool(conv1, ksize=[1, 3, 3, 1], strides=[1, 2, 2, 1],padding='SAME')
+
+用LRN对结果进行处理
+
+	norm1 = tf.nn.lrn(pool1, 4, bias=1.0, alpha=0.001 / 9.0, beta=0.75)
+
+
+## 6. 第二个卷积层 ##
+
+上一层的卷积核数量为64(即输出64个通道)，即第三个参数相应改为64.
+
+	weight2 = variable_with_weight_loss(shape=[5, 5, 64, 64], stddev=5e-2, wl=0.0)
+
+先进行LRN层处理，再使用最大池化层
+
+## 7. 第一个全连接层 ##
+
+隐含节点数：384  
+
+将第二个卷积层的输出结果flatten(翻译：扁平化，即变为1维数据)，使用tf.reshape函数
+
+	reshape = tf.reshape(pool2, [batch_size, -1])
+
+获取数据扁平化后的长度
+	
+	dim = reshape.get_shape()[1].value
+
+
+## 8. 第二个全连接层 ##
+
+隐含节点数：192  
+
+
+## 9. 最后一层 ##
+
+不使用softmax输出最后结果
+
+**以上是CNN的模型构建，整个网络inference的部分**
+
+## loss ##
+
+交叉熵 cross entropy  
+
+softmax计算和cross entropy loss计算的合并tf.nn.sparse_softmax_cross_entropy_with_logits  
+
 
 
 
@@ -137,7 +221,7 @@ Note:对数据进行了数据增强操作Data Augmentation
 	local3 = tf.nn.relu(tf.matmul(reshape, weight3) + bias3)
 
 	weight4 = variable_with_weight_loss(shape=[384, 192], stddev=0.04, wl=0.004)
-	bias4 = tf.Variable(tf.constant(0.1, shape=[192]))                                      
+	bias4 = tf.Variable(tf.constant(0.1, shape=[192]))
 	local4 = tf.nn.relu(tf.matmul(local3, weight4) + bias4)
 
 	weight5 = variable_with_weight_loss(shape=[192, 10], stddev=1/192.0, wl=0.0)

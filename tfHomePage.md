@@ -64,6 +64,7 @@
 
 - [embedding lookup](https://github.com/juedaiyuer/researchNote/wiki/embeddinglookup)
 - [truncated_normal](https://github.com/juedaiyuer/researchNote/wiki/truncatednormal)
+- [reshape](https://github.com/juedaiyuer/researchNote/wiki/tfreshape)
 
 
 ## models ##
