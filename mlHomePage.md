@@ -281,8 +281,7 @@
 - 数学之美
 - 终极算法：机器学习和人工智能如何重塑世界-佩德罗
 - 数据挖掘导论（已归档-AI文件夹）
-- deep learning(Ian Goodfellow , Yoshua Bengio , Aaron Courville) [github链接
-](https://github.com/exacity/deeplearningbook-chinese)
+- deep learning(Ian Goodfellow , Yoshua Bengio , Aaron Courville) [github链接](https://github.com/exacity/deeplearningbook-chinese)
 - Tensorflow实战 黄文坚 唐源 []()
 - Tensorflow实战Google深度学习框架 郑泽宇 顾思宇 [broadview 连接](http://www.broadview.com.cn/book/111)
 - 反射算法和离散智能
@@ -295,7 +294,7 @@
 ## 文档 ##
 
 - scikit-learn-docs.pdf（已归档）
-- 
+
 
 
 

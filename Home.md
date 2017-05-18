@@ -289,7 +289,7 @@
 - [IOS个人主页]()
 
 
-## 设计 ##
+## 20. 设计 ##
 
 - [设计首页](https://github.com/juedaiyuer/researchNote/wiki/DesignHomePage)
 - [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
@@ -300,27 +300,31 @@
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
-### 图库 ###
+### 20.1 图库 ###
 
 - Pixabay
 - [花瓣](http://huaban.com/)
 - LOFTER
 
-#### QQ空间关注 ####
+### 20.2 QQ空间关注 ###
 
 - [指间糖---相册](https://user.qzone.qq.com/20539127)
 
-## weapon ##
+## 21. weapon ##
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
 
-## 硬件 ##
+## 22. 硬件 ##
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
----
+工控机，研祥  
 
-## UNTODO ##
+电子设计，嵌入式  
+
+无人机  
+
+## 23. UNTODO ##
 
 - 支付方向
 - PLC
@@ -335,23 +339,7 @@
 >上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 
-## 工控机 ##
-
-- 工控主板：研祥
-
-
-## 无人机 ##
-
-- 大疆
-
-## 电子设计 ##
-
-
-## 嵌入式 ##
-
-
-
-## 能源 ##
+## 24. 能源 ##
 
 **互联网+能源**
 
@@ -361,49 +349,57 @@
 - PSCAD
 - Digsilent
 
-## 智库 ##
+## 25. web && 网站 && 链接 ##
 
->全球智库报告
+- [stackoverflow](http://stackoverflow.com/)
+- [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
+- [HackerNews](https://news.ycombinator.com/)
+- [IEEE](http://ieeexplore.ieee.org/Xplore/home.jsp)
+- [tutorialspoint](https://www.tutorialspoint.com/index.htm)
+- [IBM](http://www.ibm.com/cn-zh/)
+- [About云](http://www.aboutyun.com/)
+- [电驴](http://www.verycd.com/)
+- [菜鸟要飞](http://www.newbiefly.com/)
+- [大疆](http://www.dji.com/cn)
+- [runoob](http://www.runoob.com/python/func-number-sqrt.html)里面有很多手册
+- [百度大脑](http://ai.baidu.com/)
+- [我要自学网](http://www.51zxw.net/default.aspx)
+- [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
+- [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
+- [豆瓣](https://www.douban.com/)
+- [网易云课堂](http://study.163.com/)
+- [慕课网](http://www.imooc.com/)
+- [coursera](https://www.coursera.org/)
+- [实验楼](https://www.shiyanlou.com/)
+- [CSDN](http://www.csdn.net/)---知识库很有意思
+- [博客园](http://www.cnblogs.com/)
+- [Reddit](https://www.reddit.com/)
+- [谷歌社区](https://plus.google.com/communities)
+- [脚本之家](http://www.jb51.net/)
+- [infoQ](http://www.infoq.com/cn/)
+- [伯乐在线](http://hao.jobbole.com/)
+- [电子发烧友](http://www.elecfans.com/)
+- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
+- [优达学城](https://cn.udacity.com/)---coursera
+- [segmentfault](https://segmentfault.com/)
+- [ChinaByte比特网](http://www.chinabyte.com/)
+- [简书](http://www.jianshu.com/)
+- [字幕组](http://www.zimuzu.tv/eresourcelist/)
+- [数盟](http://dataunion.org/)
+- [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
+- [极验](http://www.geetest.com/)
+- [极客学院](http://www.jikexueyuan.com/)
+- [新芽Newspeed](http://newseed.pedaily.cn/)
+- [优设](http://www.uisdc.com/)
+- [MBA智库](http://www.mbalib.com/)
+- [AI100](http://forum.ai100.com.cn/) 机器学习日报
+- [turnoff.us](http://turnoff.us/) 技术漫画站
+- [第七城市](http://www.th7.cn/)
+- [国防科技网](http://www.81tech.com/)
+- [百度云资源论坛](http://www.mxroom.com/)
+- [博文视点](http://www.broadview.com.cn/)
 
-- [布鲁金斯学会](https://www.brookings.edu/)
-- [英国皇家国际事务研究所](https://www.chathamhouse.org/)
-- [卡内基和平基金会](http://carnegieendowment.org/)
-- [兰德公司](http://www.rand.org/)
-- [美国国际战略研究中心](https://www.csis.org/)
-
-
----
-
-## Github Link ##
-
-- [NASA](https://github.com/nasa)
-- [Facebook](https://github.com/facebook)
-- [Microsoft](https://github.com/Microsoft)
-- [Alibaba](https://github.com/alibaba)
-- [google](https://github.com/google)
-- [IBM](https://github.com/IBM)
-- [Airbnb](https://github.com/airbnb)
-- [uber](https://github.com/uber)
-- [The Apache Software Foundation](https://github.com/apache)
-
-### 个人 ###
-
-- [代码家](https://github.com/daimajia)
-- [阮一峰](https://github.com/ruanyf)
-- [Trinea](https://github.com/Trinea)
-- [JacksonTian](https://github.com/JacksonTian)
-- [司徒正美](https://github.com/RubyLouvre)
-- [迷渡](https://github.com/justjavac)
-- [wintercn](https://github.com/wintercn)
-- [ChenYilong](https://github.com/ChenYilong)
-- [fouber](https://github.com/fouber/blog)
-- [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
-- [Milo Yip](https://github.com/miloyip)
-- [研究者July](https://github.com/julycoding)-七月在线创始人兼CEO
-
-
-
-## source ##
+### source ###
 
 - [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
 - [360doc](http://www.360doc.com/myindex.aspx)
@@ -419,7 +415,73 @@
 - [runoob资源](http://www.runoob.com/)
 
 
-## Blog ##
+### wiki ###
+
+- [极客学院wiki](http://wiki.jikexueyuan.com/)
+- [CSDN知识库](http://lib.csdn.net/)
+
+### 问答网站 ###
+
+- [Quora](https://www.quora.com/) 英文版的知乎
+- [知乎](https://www.zhihu.com/)
+- [Reddit](https://www.reddit.com/)
+
+### 镜像网站 ###
+
+- [清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
+- [2016年国内开源镜像站点汇总](http://www.cnblogs.com/jtlgb/p/5702713.html)
+
+### 大学组 ###
+
+- [MIT](http://web.mit.edu/)
+- [MCU]()
+- [Stanford]()
+
+### 梦幻系列 && 脑洞 ###
+
+- [DARPA](http://www.darpa.mil/) [darpa个人主页](https://github.com/juedaiyuer/researchNote/wiki/darpaHomePage)
+- [nasa免费资源软件库](https://software.nasa.gov/)
+
+
+### 智库 ###
+
+>全球智库报告
+
+- [布鲁金斯学会](https://www.brookings.edu/)
+- [英国皇家国际事务研究所](https://www.chathamhouse.org/)
+- [卡内基和平基金会](http://carnegieendowment.org/)
+- [兰德公司](http://www.rand.org/)
+- [美国国际战略研究中心](https://www.csis.org/)
+
+### Github Link ###
+
+- [NASA](https://github.com/nasa)
+- [Facebook](https://github.com/facebook)
+- [Microsoft](https://github.com/Microsoft)
+- [Alibaba](https://github.com/alibaba)
+- [google](https://github.com/google)
+- [IBM](https://github.com/IBM)
+- [Airbnb](https://github.com/airbnb)
+- [uber](https://github.com/uber)
+- [The Apache Software Foundation](https://github.com/apache)
+
+
+### 个人站 ###
+
+- [代码家](https://github.com/daimajia)
+- [阮一峰](https://github.com/ruanyf)
+- [Trinea](https://github.com/Trinea)
+- [JacksonTian](https://github.com/JacksonTian)
+- [司徒正美](https://github.com/RubyLouvre)
+- [迷渡](https://github.com/justjavac)
+- [wintercn](https://github.com/wintercn)
+- [ChenYilong](https://github.com/ChenYilong)
+- [fouber](https://github.com/fouber/blog)
+- [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
+- [Milo Yip](https://github.com/miloyip)
+- [研究者July](https://github.com/julycoding)-七月在线创始人兼CEO
+
+### Blog && 博客 ###
 
 - [点滴之间 聚沙成金](https://www.path8.net/tn/archives/category/linux) 关注于web开发,linux,安全.etc
 - [廖雪峰的官方网站](http://www.liaoxuefeng.com/)
@@ -472,90 +534,10 @@
 - [研究者July](http://weibo.com/julyweibo?is_hot=1&noscale_head=1#_0)-七月在线创始人兼CEO
 
 
-
 ### 博客园 ###
 
 - [winter-cn](http://winter-cn.cnblogs.com/)---程劭非
 - [rgvb178](http://www.cnblogs.com/rgvb178/)
-
-
-## web && 网站 ##
-
-- [stackoverflow](http://stackoverflow.com/)
-- [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
-- [HackerNews](https://news.ycombinator.com/)
-- [Quora](https://www.quora.com/)
-- [IEEE](http://ieeexplore.ieee.org/Xplore/home.jsp)
-- [tutorialspoint](https://www.tutorialspoint.com/index.htm)
-- [IBM](http://www.ibm.com/cn-zh/)
-- [About云](http://www.aboutyun.com/)
-- [电驴](http://www.verycd.com/)
-- [菜鸟要飞](http://www.newbiefly.com/)
-- [大疆](http://www.dji.com/cn)
-- [runoob](http://www.runoob.com/python/func-number-sqrt.html)里面有很多手册
-- [百度大脑](http://ai.baidu.com/)
-- [我要自学网](http://www.51zxw.net/default.aspx)
-- [Person出版](https://support.pearson.com/getsupport/s/?tabset-dd12d=1)
-- [资料下载地址](http://linux.linuxidc.com/)username passwd :www.linuxidc.com
-- [豆瓣](https://www.douban.com/)
-- [网易云课堂](http://study.163.com/)
-- [慕课网](http://www.imooc.com/)
-- [coursera](https://www.coursera.org/)
-- [实验楼](https://www.shiyanlou.com/)
-- [CSDN](http://www.csdn.net/)---知识库很有意思
-- [博客园](http://www.cnblogs.com/)
-- [Reddit](https://www.reddit.com/)
-- [谷歌社区](https://plus.google.com/communities)
-- [脚本之家](http://www.jb51.net/)
-- [infoQ](http://www.infoq.com/cn/)
-- [伯乐在线](http://hao.jobbole.com/)
-- [电子发烧友](http://www.elecfans.com/)
-- [天池竞赛](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
-- [优达学城](https://cn.udacity.com/)---coursera
-- [segmentfault](https://segmentfault.com/)
-- [ChinaByte比特网](http://www.chinabyte.com/)
-- [简书](http://www.jianshu.com/)
-- [CDC](http://www.cdc.gov/)
-- [DARPA](http://www.darpa.mil/)
-- [字幕组](http://www.zimuzu.tv/eresourcelist/)
-- [知乎](https://www.zhihu.com/)
-- [Quora](https://www.quora.com/) 英文版的知乎
-- [数盟](http://dataunion.org/)
-- [雷锋网](http://www.leiphone.com/)---tip:AI;读懂智能&未来
-- [极验](http://www.geetest.com/)
-- [极客学院](http://www.jikexueyuan.com/)
-- [新芽Newspeed](http://newseed.pedaily.cn/)
-- [优设](http://www.uisdc.com/)
-- [nasa免费资源软件库](https://software.nasa.gov/)
-- [MBA智库](http://www.mbalib.com/)
-- [AI100](http://forum.ai100.com.cn/) 机器学习日报
-- [turnoff.us](http://turnoff.us/) 技术漫画站
-- [第七城市](http://www.th7.cn/)
-- [国防科技网](http://www.81tech.com/)
-- [百度云资源论坛](http://www.mxroom.com/)
-- [博文视点](http://www.broadview.com.cn/)
-
-### wiki ###
-
-- [极客学院wiki](http://wiki.jikexueyuan.com/)
-- [CSDN知识库](http://lib.csdn.net/)
-
-### 问答网站 ###
-
-- [Quora](https://www.quora.com/) 
-- [知乎](https://www.zhihu.com/)
-- [Reddit](https://www.reddit.com/)
-
-### 镜像网站 ###
-
-- [清华大学开源软件镜像站](https://mirrors.tuna.tsinghua.edu.cn/)
-- [2016年国内开源镜像站点汇总](http://www.cnblogs.com/jtlgb/p/5702713.html)
-
-### 大学组 ###
-
-- [MIT](http://web.mit.edu/)
-- [MCU]()
-- [Stanford]()
 
 
 ## 杂谈 ##
@@ -649,7 +631,6 @@
 - 钢铁侠
 - 复仇者联盟
 
----
 
 ## 期刊杂志 ##
 
@@ -658,15 +639,12 @@
 - 中国电机工程学报
 - 电工技术学报
 
----
 
 ## 机械极致 ##
 
 - [car](https://github.com/juedaiyuer/researchNote/wiki/carHomePage)
 
 
-
----
 
 
 ## 文化 ##
@@ -712,6 +690,7 @@
 ## 精致生活 ##
 
 - [中国钓鱼网](http://www.18023.com/)
+- [欣赏](https://github.com/juedaiyuer/researchNote/wiki/avHomePage)
 
 
 ---

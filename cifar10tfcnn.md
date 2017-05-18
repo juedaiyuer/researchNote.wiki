@@ -2,6 +2,8 @@
 
 ## 1. 关于数据集 ##
 
+想了解更多信息请参考[CIFAR-10 page](http://www.cs.toronto.edu/~kriz/cifar.html)，以及Alex Krizhevsky写的[技术报告](http://www.cs.toronto.edu/~kriz/learning-features-2009-TR.pdf)  
+
 Cifar-10是由Hinton的两个大弟子Alex Krizhevsky、Ilya Sutskever收集的一个用于普适物体识别的数据集。Cifar是加拿大政府牵头投资的一个先进科学项目研究所。
 
 说白了，就是看你穷的没钱搞研究，就施舍给你。Hinton、Bengio和他的学生在2004年拿到了Cifar投资的少量资金，建立了神经计算和自适应感知项目。
@@ -132,9 +134,6 @@ weight初始化函数：标准差0.05,wl=0(不进行L2的正则)
 交叉熵 cross entropy  
 
 softmax计算和cross entropy loss计算的合并tf.nn.sparse_softmax_cross_entropy_with_logits  
-
-
-
 
 
 ## 源代码如下 ##
@@ -275,3 +274,5 @@ softmax计算和cross entropy loss计算的合并tf.nn.sparse_softmax_cross_entr
 ## source ##
 
 - [CNN训练Cifar-10技巧](http://www.cnblogs.com/neopenx/p/4480701.html)
+- Tensorflow实战 黄文坚 唐源 5.3章 Tensorflow实现进阶的卷积网络
+- [卷积神经网络 极客学院](http://wiki.jikexueyuan.com/project/tensorflow-zh/tutorials/deep_cnn.html)
