@@ -11,6 +11,8 @@
 - [人脸识别](https://github.com/juedaiyuer/researchNote/wiki/facerecognitionHomePage)
 - [scikit-learn个人主页](https://github.com/juedaiyuer/researchNote/wiki/sklearnHomePage)
 - [智能医疗](https://github.com/juedaiyuer/researchNote/wiki/aiMedicalCare)
+- [keras个人主页](https://github.com/juedaiyuer/researchNote/wiki/kerasHomePage)
+- [nltk个人主页](https://github.com/juedaiyuer/researchNote/wiki/nltkHomePage)
 
 ## 1. Note ##
 
@@ -63,23 +65,6 @@
 
 
 
-## 7. NLTK ##
-
->自然语言处理库
-
-- [NLTK初步笔记](https://github.com/juedaiyuer/researchNote/wiki/nltkFirstNote) install 一些基本函数
-- [获取文本语料和词汇资源](https://github.com/juedaiyuer/researchNote/wiki/nltkGetTextVocabulary) 语料库
-- [条件频率分布](https://github.com/juedaiyuer/researchNote/wiki/nltkConditionalFreDistribution)
-- [词典资源](https://github.com/juedaiyuer/researchNote/wiki/nltkDictionaryResources)
-- [从网络和硬盘访问文本](https://github.com/juedaiyuer/researchNote/wiki/nltkFromWebDiskText)
-- [PLSA]()
-
-### source ###
-
-- 用Python进行自然语言处理(中文).pdf
-- [我爱自然语言处理](http://www.52nlp.cn/tag/nltk) 博客 微信公众号：NLPJob
-- [NLTK 3.0 documentation](http://www.nltk.org/index.html)
-
 ## 8. KG ##
 
 >知识图谱
@@ -105,14 +90,7 @@
 
 ## 12. keras ##
 
-- [keras测试](https://github.com/juedaiyuer/researchNote/wiki/kerasTest) 第一次测试，测试了mnist_cnn.py代码，一些基本概念
-- [后端Backend](https://github.com/juedaiyuer/researchNote/wiki/kerasBackend)
-- [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
-- [keras lstm测试](https://github.com/juedaiyuer/researchNote/wiki/kerasLstmTest) v2.0.2
 
-### 12.1 source ###
-
-- [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)
 
 
 ## Pytorch ##
@@ -255,7 +233,7 @@
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 - [整理了一下最近半年累积的深度学习相关的资料文档文章](http://cdn.tiegushi.com/series/nQmCEfuEp73Cf2GkX)
-- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
+- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)-[神经网络，人工智能这块怎么入门？ 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuNote31497611)
 
 ## blog ##
 
