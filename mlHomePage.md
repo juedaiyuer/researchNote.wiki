@@ -22,12 +22,11 @@
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
 - [ImageNet数据库](http://www.image-net.org/)
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
-- [tensorflow卷积神经网络](https://github.com/juedaiyuer/researchNote/wiki/tfcnn) cnn，第一次探索，神经网络的初步笔记
-- [神经网络](https://github.com/juedaiyuer/researchNote/wiki/neuralnetwork)
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
 - [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
 - [brat笔记](https://github.com/juedaiyuer/researchNote/wiki/bratNote)
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/nn)
+- [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 
 ## 2. 统计学 ##
 
@@ -233,7 +232,7 @@
 - [Oxford Deep NLP 2017 course](https://github.com/oxford-cs-deepnlp-2017/lectures)
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 - [整理了一下最近半年累积的深度学习相关的资料文档文章](http://cdn.tiegushi.com/series/nQmCEfuEp73Cf2GkX)
-- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)-[神经网络，人工智能这块怎么入门？ 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuNote31497611)
+- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611) [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 
 ## blog ##
 
