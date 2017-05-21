@@ -4,6 +4,8 @@
 
 出于优化的考虑，目前循环神经网络无法做到真正的无限循环  
 
+![dl/rnn/RNN-unrolled.png](https://github.com/juedaiyuer/my_images/blob/master/dl/rnn/RNN-unrolled.png)
+
 循环神经网络可以被看成同一神经网络结构在时间序列上被复制多次的结果，这个被复制多次的结构被称之为循环体  
 
 
