@@ -21,12 +21,15 @@
 - [描述性统计](https://github.com/juedaiyuer/researchNote/wiki/descriptiveStatistics)
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
 - [ImageNet数据库](http://www.image-net.org/)
+- [梯度](https://github.com/juedaiyuer/researchNote/wiki/gradient)
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
 - [（二）神经网络入门之Logistic回归（分类问题）](http://www.jianshu.com/p/d94e40e2df81) 简书
 - [brat笔记](https://github.com/juedaiyuer/researchNote/wiki/bratNote)
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/nn)
 - [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
+- [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
+
 
 ## 2. 统计学 ##
 
@@ -233,6 +236,8 @@
 - [HuangQinJian-The Road of ml-github](https://github.com/HuangQinJian/Machine-Learning)
 - [整理了一下最近半年累积的深度学习相关的资料文档文章](http://cdn.tiegushi.com/series/nQmCEfuEp73Cf2GkX)
 - [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611) [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
+- [深层学习为何要“Deep”（上）](https://zhuanlan.zhihu.com/p/22888385)
+- [exacity/deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) Ian Goodfellow,Yoshua Bengio,Aaron Courville [Deep Learning Book Chinese Translation 在线阅读](https://exacity.github.io/deeplearningbook-chinese/)
 
 ## blog ##
 

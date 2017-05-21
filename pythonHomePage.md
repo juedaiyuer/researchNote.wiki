@@ -20,6 +20,7 @@
 - [python assert](https://github.com/juedaiyuer/researchNote/wiki/pyassert) 断言
 - [python future](https://github.com/juedaiyuer/researchNote/wiki/pyfuture)
 - [python with as](https://github.com/juedaiyuer/researchNote/wiki/pywithas)
+- [ipynb文件类型](https://github.com/juedaiyuer/researchNote/wiki/ipynb)
 
 
 ## 模块 ##
