@@ -89,7 +89,7 @@
 - [进程](https://github.com/juedaiyuer/researchNote/wiki/process)
 - [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
 - [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
-- [ssh]()
+- [ssh](https://github.com/juedaiyuer/researchNote/wiki/ssh)
 
 
 

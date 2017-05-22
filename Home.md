@@ -401,9 +401,8 @@
 
 ### source ###
 
-- [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
+
 - [360doc](http://www.360doc.com/myindex.aspx)
-- [百度云]()
 - [W3school](http://www.w3school.com.cn/)
 - [PHP手册(中文版)](http://php.net/manual/zh/)
 - [伯乐在线文档](https://github.com/jobbole)
@@ -414,6 +413,15 @@
 - [一些非常棒的在线工具](http://examplecode.github.io/tools/2014/06/21/frequently-online-tools/)
 - [runoob资源](http://www.runoob.com/)
 
+### 社区 ###
+
+- [云栖社区](https://yq.aliyun.com/)
+- [IBM developerWorks](http://www.ibm.com/developerworks/cn/)
+
+### 云 ###
+
+- [阿里云](https://www.aliyun.com/?utm_medium=text&utm_source=bdbrand&utm_campaign=bdbrand&utm_content=se_32492)
+- [百度云]()
 
 ### wiki ###
 
