@@ -68,7 +68,14 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 	rsync -a -v -r --delete Documents/ /media/juedaiyuer/.../码农/
 
+个人备份清单  
 
+- 文档/mydoc
+- opensource
+
+移动硬盘  
+
+- doc
 
 ## source ##
 
