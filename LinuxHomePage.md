@@ -37,6 +37,7 @@
 - [驱动和固件](https://github.com/juedaiyuer/researchNote/wiki/driverfirmware)
 - [Linux未完成的任务](https://github.com/juedaiyuer/researchNote/wiki/linuxuntodo)
 - [QT安装](https://github.com/juedaiyuer/researchNote/wiki/qtinstall)
+- [软连接与硬连接](https://github.com/juedaiyuer/researchNote/wiki/symlink)
 
 
 ## 内核篇 ##

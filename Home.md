@@ -151,13 +151,14 @@
 - [NET个人主页]()---UNTODO
 - [quantum](https://github.com/juedaiyuer/researchNote/wiki/quantumHomePage)
 - [firefox笔记](https://github.com/juedaiyuer/researchNote/wiki/firefox)
+- [灰色行业个人主页](https://github.com/juedaiyuer/researchNote/wiki/grayIndustry)
+- [分析研究报告个人主页](https://github.com/juedaiyuer/researchNote/wiki/AnalyticalResearchReport)
 
 
 >异构运算，GPU....
 
 
-
-### 9.1 神奇的C ###
+### 神奇的C ###
 
 - [C个人主页](https://github.com/juedaiyuer/researchNote/wiki/cHomePage)
 - [C++个人主页](https://github.com/juedaiyuer/researchNote/wiki/cPlusHomePage)
@@ -166,19 +167,17 @@
 
 >C++让人欢喜，让人忧愁  
 
-### 9.2 动态语言 ###
+### 动态语言 ###
 
 - [Python个人主页](https://github.com/juedaiyuer/researchNote/wiki/pythonHomePage)
 - [Go个人主页](https://github.com/juedaiyuer/researchNote/wiki/goHomePage)
 
-
-
-## 10. 虚拟 ##
+## 虚拟 ##
 
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
 
 
-## 11. 服务器 ##
+## 服务器 ##
 
 - [Apache个人主页](https://github.com/juedaiyuer/researchNote/wiki/apacheHomePage)
 - [生产环境服务器笔记](https://github.com/juedaiyuer/researchNote/wiki/serverNote)
@@ -214,6 +213,7 @@
 - [VS Code-微软](vsCode)
 - viso
 - [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
+
 
 
 ### 15.2 代码托管 ###
@@ -252,6 +252,9 @@
 - Inkscape(矢量图形编辑软件,linux平台可用)
 - GIMP(linux平台可用)
 
+### 15.9 预印本 ###
+
+- [arXiv](https://github.com/juedaiyuer/researchNote/wiki/arXiv)
 
 ## 16. 数据库 ##
 
@@ -399,6 +402,7 @@
 - [百度云资源论坛](http://www.mxroom.com/)
 - [博文视点](http://www.broadview.com.cn/)
 
+
 ### source ###
 
 
@@ -422,6 +426,7 @@
 
 - [阿里云](https://www.aliyun.com/?utm_medium=text&utm_source=bdbrand&utm_campaign=bdbrand&utm_content=se_32492)
 - [百度云]()
+- [七牛云](https://www.qiniu.com/)
 
 ### wiki ###
 
@@ -554,7 +559,7 @@
 
 
 
-## 个人书单 ##
+## 书单 ##
 
 >豆瓣书单法
 
@@ -567,64 +572,13 @@
 - 逆向工程核心原理
 - 未来简史
 
-## 书籍---Book ##
-
 - [jobbole经典书籍大全](https://github.com/jobbole/awesome-programming-books)
 - [编程技术书---伯乐在线](http://blog.jobbole.com/106093/)
 
 
 ## 大牛们的公众号 ##
 
-- 嘀嗒嘀嗒（安姐，朱贇）
-- 精进学堂（InfoQ China 创始人写的公众号，我哥的，上次居然漏了……）
-- MacTalk（池哥的必须每次都推荐）
-- 小道消息、坏时代（冯老师的必须每次都推荐）
-- 二爷鉴书（二爷的必须每次都推荐）
-- keso 怎么看（keso 哥的必须每次都推荐）
-- 歪理邪说、神秘的程序员们（霍炬哥西乔姐的必须每次都推荐）
-- caoz 的梦呓（曹政哥的必须每次都推荐，上次居然漏了……）
-- 可能吧（阿禅的必须每次都推荐）
-- InfoQ、StuQ、100offer、高可用架构、中生代技术（必须每次都推荐）
-- 糟边往事（这个不需要我荐的其实）
-- 三表龙门阵、三表蛇门阵（虽然不是技术的）
-- 覃超帝国兴亡史（前 Facebook 员工写的）
-- 再生谈（reborn_chat，现 Facebook 员工写的）
-- 董老师在硅谷（前 LinkedIn 员工写的）
-- 硅谷周边（Google 员工写的）
-- 苹果姐姐（Uber 员工写的，旅游玩耍的）
-- 龙大说（Square 员工写的，写 Pokerman 的）
-- 程序人生（陈天写的）
-- 余晟以为（余晟写的）
-- doriskeke（硅谷支付宝员工写的）
-- 春天的旁边（江南白衣写的）
-- 阑夕（阑夕写的）
-- 待字闺中（陈利人老师写的）
-- 老王卖瓜（王勇睿写的）
-- 王建硕（王建硕写的）
-- Tinyfool（Tinyfool 写的）
-- 计算广告（北冥乘海生写的）
-- 虚拟机（Roy Li 的）
-- 望月的博客（望月写的）
-- 内推小王子（阿混写的）
-- 在线写作 gitbook（朋友写的）
-- 黑眼豆豆写字的地方（朋友写的）
-- 丁香园、丁香医生、丁香食堂、肉饼铺子、船长哈七乐（丁香园系列）
-- jnby1978
-- 架构师之路
-- 移动开发在线
-- IOS开发
-- 码工候哥
-- 程序员的那些事
-- GrowingIO
-- ImportNew
-- RedHadoop顶级程序员
-- Python开发者
-- CPP开发者
-- 机器之心-（ml,dl方向, **doing**）
-- Hadoop123
-- 测试架构师
-- 美团点评技术团队（meituantech）
-- 大数据文摘
+- [公众号集锦](https://github.com/juedaiyuer/researchNote/wiki/gongzhonghao)
 
 
 ## 微博 ##
@@ -632,27 +586,14 @@
 - [爱可可-爱生活](http://weibo.com/u/1402400261?topnav=1&wvr=6&topsug=1&is_all=1)-陈光老师
 
 
-## 技术影视 ##
-
-- 超体
-- 黑客帝国
-- 钢铁侠
-- 复仇者联盟
-
-
 ## 期刊杂志 ##
 
-### 电气动力领域 ###
-
-- 中国电机工程学报
-- 电工技术学报
+- [期刊杂志](https://github.com/juedaiyuer/researchNote/wiki/journal)
 
 
 ## 机械极致 ##
 
 - [car](https://github.com/juedaiyuer/researchNote/wiki/carHomePage)
-
-
 
 
 ## 文化 ##
@@ -694,6 +635,7 @@
 - [医学个人主页](https://github.com/juedaiyuer/researchNote/wiki/medicalHomePage)
 - [CDC](http://www.cdc.gov/)
 - [北京疾控中心](http://www.bjcdc.org/)
+- [柳叶刀](http://www.thelancet.cn/)
 
 ## 精致生活 ##
 

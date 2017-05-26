@@ -66,7 +66,7 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 应用场景：将本机的文件单向同步到移动硬盘，避免每次全部的delete,copy  
 
-	rsync -a -v -r --delete Documents/ /media/juedaiyuer/.../码农/
+	rsync -a -v -r --delete Documents/mydoc /media/juedaiyuer/...
 
 个人备份清单  
 
@@ -75,7 +75,7 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 移动硬盘  
 
-- doc
+- 资料/
 
 ## source ##
 

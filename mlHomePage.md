@@ -13,6 +13,7 @@
 - [智能医疗](https://github.com/juedaiyuer/researchNote/wiki/aiMedicalCare)
 - [keras个人主页](https://github.com/juedaiyuer/researchNote/wiki/kerasHomePage)
 - [nltk个人主页](https://github.com/juedaiyuer/researchNote/wiki/nltkHomePage)
+- [硬件](https://github.com/juedaiyuer/researchNote/wiki/aiHardware)
 
 ## 1. Note ##
 
@@ -186,10 +187,6 @@
 
 ## 强化学习 ##
 
-## 硬件 ##
-
-- [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
-
 ---
 
 ## source ##
@@ -218,6 +215,7 @@
 
 - [About云](http://www.aboutyun.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
+- [机器之心](http://www.jiqizhixin.com/) 公众号
 
 
 
