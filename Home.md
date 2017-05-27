@@ -13,8 +13,6 @@
 - 知识图谱（个人版本）
 - 海量数据下的焦躁感，碎片阅读的治理，生活的重要性
 
----
-
 ## 第二大脑 ##
 
 ### Evernote ###
@@ -47,6 +45,7 @@
 - [系统管理员资源大全中文版](https://github.com/jobbole/awesome-sysadmin-cn)
 - [工作要求](https://github.com/juedaiyuer/researchNote/wiki/jobRequirements)
 - [翻墙](https://github.com/juedaiyuer/researchNote/wiki/fanqiang)
+- [知乎阅读笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuNote)
 
 
 ## 技能图谱 ##
