@@ -1,59 +1,45 @@
 # Wiki #
 
-
 **Code Review**
 
 **waitting...**
 
 **身体才是革命的本钱**
 
----
-
-**工作日志扩充脑容量**
+## 工作日志扩充脑容量 ##
 
 - 个人知识体系
 - 树状图
 - 知识图谱（个人版本）
+- 海量数据下的焦躁感，碎片阅读的治理，生活的重要性
 
 ---
 
-## 1. 第二大脑 ##
+## 第二大脑 ##
 
-### 1.1 Evernote ###
+### Evernote ###
 
-收藏与笔记混用
+- 收藏
+- 笔记
 
-### 1.2 为知笔记 ###
+### 为知笔记 ###
 
-- [它的链接](http://www.wiz.cn/)
-- 纯笔记
+- [官方网站](http://www.wiz.cn/)
 - 有Linux客户端 ^ ^
 - firefox网页裁剪
 - [为知笔记使用笔记](https://github.com/juedaiyuer/researchNote/wiki/wiznote)
 
-### 1.3 Github ###
+### Github ###
 
-- Github(wiki)
+- wiki
+- 个人wiki搜索^ ^，其解决方案
 
->个人wiki搜索^^  
-
->检索解决方案  
-
-### 1.4 自己的博客 ###
+### 自己的博客 ###
 
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
 
----
-
-若有链接失效，由于C_Research_Note修改为researchNote,需要修改  
-
-知乎：有哪些软件堪称「神器」，却不为大众所知？ 转起来很Hai...
-
----
-
-
-## 2. 个人资源 ##
+## 个人资源 ##
 
 - [个人代码库](https://github.com/juedaiyuer/codeworkplace)
 - [个人读书笔记系列](https://github.com/juedaiyuer/researchNote/wiki/bookReading)
@@ -63,11 +49,11 @@
 - [翻墙](https://github.com/juedaiyuer/researchNote/wiki/fanqiang)
 
 
-## 3. 技能图谱 ##
+## 技能图谱 ##
 
 - [StuQ 技能图谱](http://www.stuq.org/subject/skill-map/)
 
-## 4. 内功 ##
+## 内功 ##
 
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)---战略级
 - [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
@@ -80,7 +66,7 @@
 
 ---
 
-## 5. AI ##
+## AI ##
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage) 包含深度学习
@@ -100,7 +86,7 @@
 
 >所做出的分支有利于个人整理与学习进行
 
-## 6. Data Sci ##
+## Data Sci ##
 
 - [云计算个人主页](https://github.com/juedaiyuer/researchNote/wiki/cloudcomputingHomePage)
 - [大数据个人主页](https://github.com/juedaiyuer/researchNote/wiki/bigDataHomePage)
@@ -111,7 +97,7 @@
 - [科学计算软件---Octave](https://github.com/juedaiyuer/researchNote/wiki/octaveHomePage)---matlab的对手，并且开源
 - [office系列](https://github.com/juedaiyuer/researchNote/wiki/officeHomePage)---办公软件集锦，wps系列---wps有Linux版本
 
-### 6.1 Link ###
+### Link ###
 
 - [天池](https://tianchi.shuju.aliyun.com/competition/index.htm?spm=5176.100170.1234.3.iKoqeh)
 - [Kaggle](https://www.kaggle.com/)
@@ -121,22 +107,17 @@
 - [Byte Cup](http://www.saikr.com/bytecup/2016)---今日头条
 
 
-## 7. 搜索 ##
+## 搜索 ##
 
 - [Facebook faiss](https://github.com/facebookresearch/faiss)
 
-## 8. OS ##
+## OS ##
 
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [Window个人主页](https://github.com/juedaiyuer/researchNote/wiki/windowHomePage)
 - [Mac OS个人主页](macOS)
 
-## 9. 招式 ##
-
->语言无所谓，重要的是**解决实际问题**  
->要是能够霸气用汇编语言编写一个AI，那就无话可说了  
->《超体》的露西倒是成功了，可惜那还是科幻
-
+## 招式 ##
 
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
@@ -183,23 +164,23 @@
 - [生产环境服务器笔记](https://github.com/juedaiyuer/researchNote/wiki/serverNote)
 
 
-## 12. 玩转引擎 ##
+## 玩转引擎 ##
 
 - [游戏个人主页](https://github.com/juedaiyuer/researchNote/wiki/gameHomePage)
 
 
-## 13. 前端 ##
+## 前端 ##
 
 - [前端个人主页](https://github.com/juedaiyuer/researchNote/wiki/frontendHomePage)
 
 
-## 14. 分布式 ##
+## 分布式 ##
 
 
 
-## 15. Tools 工具 ##
+## Tools 工具 ##
 
-### 15.1 使用工具 ###
+### 使用工具 ###
 
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -215,48 +196,51 @@
 - [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
 
 
-
-### 15.2 代码托管 ###
+### 代码托管 ###
 
 - [git使用笔记](https://github.com/juedaiyuer/researchNote/wiki/gitNote)
 - [Github使用笔记](https://github.com/juedaiyuer/researchNote/wiki/githubUse)
 - [bitbucket](https://github.com/juedaiyuer/researchNote/wiki/bitbucket)
 
-### 15.3 JetBrain工具系列 ###
+### JetBrain工具系列 ###
 
 - [官方网站-JetBrain](https://www.jetbrains.com/)
 - [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [phpstorm个人笔记]()
 - [pycharm个人笔记]()
 
-### 15.4 数学公式 ###
+### 数学公式 ###
 
 - [Latex个人笔记](https://github.com/juedaiyuer/researchNote/wiki/latex)
 
-### 15.5 滤镜 ###
+### 滤镜 ###
 
 - vsco
 
-### 15.6 构建工具 ###
+### 构建工具 ###
 
 - [Bazel个人笔记](https://github.com/juedaiyuer/researchNote/wiki/bazel)
 
-### 15.7 写作工具 ###
+### 写作工具 ###
 
 - [简书](http://www.jianshu.com/)
 - [在线processon](https://www.processon.com/) 绘图
 - visio
 
-### 15.8 绘图工具 ###
+### 绘图工具 ###
 
 - Inkscape(矢量图形编辑软件,linux平台可用)
 - GIMP(linux平台可用)
 
-### 15.9 预印本 ###
+### 预印本 ###
 
 - [arXiv](https://github.com/juedaiyuer/researchNote/wiki/arXiv)
 
-## 16. 数据库 ##
+### Tools source ##
+
+- [有哪些软件堪称「神器」，却不为大众所知？ 知乎](https://www.zhihu.com/question/36546814)
+
+## 数据库 ##
 
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/MySqlHomePage)
 - [MongoDB个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mongdbHomePage)
@@ -266,7 +250,7 @@
 - [Cassandra个人主页](https://github.com/juedaiyuer/researchNote/wiki/CassandraHomePage)
 - [SQL注入]()
 
-## 17. 极客 ##
+## 极客 ##
 
 **安全与反安全，永恒的硝烟**
 
@@ -277,7 +261,7 @@
 - [Norse](http://map.norsecorp.com/#/)
 - [极客个人主页](https://github.com/juedaiyuer/researchNote/wiki/geekerHomePage)
 
-## 18. 项目 ##
+## 项目 ##
 
 - [网络编程](https://github.com/juedaiyuer/researchNote/wiki/SocketHomePage)
 - [数据分析个人主页---笔记篇]()
@@ -286,13 +270,13 @@
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 
 
-## 19. 移动 ##
+## 移动 ##
 
 - [Android个人主页](https://github.com/juedaiyuer/researchNote/wiki/androidHomePage)
 - [IOS个人主页]()
 
 
-## 20. 设计 ##
+## 设计 ##
 
 - [设计首页](https://github.com/juedaiyuer/researchNote/wiki/DesignHomePage)
 - [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
@@ -303,21 +287,21 @@
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
-### 20.1 图库 ###
+### 图库 ###
 
 - Pixabay
 - [花瓣](http://huaban.com/)
 - LOFTER
 
-### 20.2 QQ空间关注 ###
+### QQ空间关注 ###
 
 - [指间糖---相册](https://user.qzone.qq.com/20539127)
 
-## 21. weapon ##
+## weapon ##
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
 
-## 22. 硬件 ##
+## 硬件 ##
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 
@@ -327,7 +311,7 @@
 
 无人机  
 
-## 23. UNTODO ##
+## UNTODO ##
 
 - 支付方向
 - PLC
@@ -342,7 +326,7 @@
 >上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 
-## 24. 能源 ##
+## 能源 ##
 
 **互联网+能源**
 
@@ -352,7 +336,7 @@
 - PSCAD
 - Digsilent
 
-## 25. web && 网站 && 链接 ##
+## web && 网站 && 链接 ##
 
 - [stackoverflow](http://stackoverflow.com/)
 - [微软亚洲研究院（MSRA）](http://www.msra.cn/zh-cn/default.aspx)
