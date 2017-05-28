@@ -133,6 +133,7 @@
 - [firefox笔记](https://github.com/juedaiyuer/researchNote/wiki/firefox)
 - [灰色行业个人主页](https://github.com/juedaiyuer/researchNote/wiki/grayIndustry)
 - [分析研究报告个人主页](https://github.com/juedaiyuer/researchNote/wiki/AnalyticalResearchReport)
+- [投资个人主页](https://github.com/juedaiyuer/researchNote/wiki/InvestmentHomePage)
 
 
 >异构运算，GPU....
@@ -175,7 +176,7 @@
 
 ## 分布式 ##
 
-
+- [分布式个人主页](https://github.com/juedaiyuer/researchNote/wiki/DistributedHomePage)
 
 ## Tools 工具 ##
 
