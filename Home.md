@@ -12,6 +12,7 @@
 - 树状图
 - 知识图谱（个人版本）
 - 海量数据下的焦躁感，碎片阅读的治理，生活的重要性
+- 宽度和深度之间的博弈
 
 ## 第二大脑 ##
 
@@ -386,6 +387,7 @@
 - [国防科技网](http://www.81tech.com/)
 - [百度云资源论坛](http://www.mxroom.com/)
 - [博文视点](http://www.broadview.com.cn/)
+- [七月在线](http://julyedu.com/)
 
 
 ### source ###

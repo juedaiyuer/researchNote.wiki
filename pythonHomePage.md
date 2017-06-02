@@ -21,6 +21,7 @@
 - [python future](https://github.com/juedaiyuer/researchNote/wiki/pyfuture)
 - [python with as](https://github.com/juedaiyuer/researchNote/wiki/pywithas)
 - [ipynb文件类型](https://github.com/juedaiyuer/researchNote/wiki/ipynb)
+- [simpleHTTPServer](https://github.com/juedaiyuer/researchNote/wiki/pysimpleHTTPServer)
 
 
 ## 模块 ##
@@ -108,17 +109,17 @@ NLTK
 累积和CUSUM
 
 
-##web框架##
+## web框架 ##
 
 - django
 
 
-##自然语言处理##
+## 自然语言处理 ##
 
 - [NLTK](https://github.com/juedaiyuer/researchNote/wiki/nltk)
 
 
-##book##
+## book ##
 
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
 - 数据科学实战---doing
@@ -133,7 +134,7 @@ NLTK
 - Python编程快速上手让繁琐工作自动化
 - 真实世界的Python仪器监控 数据采集与控制系统自动化
 
-##Blog##
+## Blog ##
 
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)---doing
 - [Python](http://hyry.dip.jp/tech/default/userpage)
@@ -144,10 +145,11 @@ NLTK
 
 >需要学习统计学
 
-##Tool##
+## Tool ##
 
 - pycharm
 
-##source##
+# #source ##
 
 - [Anaconda](https://www.continuum.io/)
+- [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
