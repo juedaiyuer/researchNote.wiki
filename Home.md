@@ -134,6 +134,7 @@
 - [灰色行业个人主页](https://github.com/juedaiyuer/researchNote/wiki/grayIndustry)
 - [分析研究报告个人主页](https://github.com/juedaiyuer/researchNote/wiki/AnalyticalResearchReport)
 - [投资个人主页](https://github.com/juedaiyuer/researchNote/wiki/InvestmentHomePage)
+- [编程语言手记](https://github.com/juedaiyuer/researchNote/wiki/programlanguage)
 
 
 >异构运算，GPU....
