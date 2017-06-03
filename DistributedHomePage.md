@@ -1,5 +1,6 @@
 # 分布式个人主页 #
 
+- [hash笔记](https://github.com/juedaiyuer/researchNote/wiki/hashNote)
 
 ## source ##
 

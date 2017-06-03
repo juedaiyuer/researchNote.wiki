@@ -1,6 +1,7 @@
 # 硬件 #
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
+- [NVIDIA个人主页](https://github.com/juedaiyuer/researchNote/wiki/nvidiaHomePage)
 
 
 

@@ -1,11 +1,15 @@
-#计算机视觉个人主页#
+# 计算机视觉个人主页 #
 
 
-##book##
+## book ##
 
 - 学习opencv
 
-##source##
+## source ##
+
+- [如何评价高博的《视觉SLAM十四讲》？ 知乎](https://www.zhihu.com/question/56630075)
+
+## web ##
 
 - [cv视觉网](http://www.cvvision.cn/)
 - [opencv](http://opencv.org/)

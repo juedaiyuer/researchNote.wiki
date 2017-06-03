@@ -13,7 +13,9 @@
 - [智能医疗](https://github.com/juedaiyuer/researchNote/wiki/aiMedicalCare)
 - [keras个人主页](https://github.com/juedaiyuer/researchNote/wiki/kerasHomePage)
 - [nltk个人主页](https://github.com/juedaiyuer/researchNote/wiki/nltkHomePage)
+- [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [硬件](https://github.com/juedaiyuer/researchNote/wiki/aiHardware)
+- [NVIDIA个人主页](https://github.com/juedaiyuer/researchNote/wiki/nvidiaHomePage)
 
 ## 1. Note ##
 
@@ -249,9 +251,6 @@
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [openai]()
 
-## NVIDIA ##
-
-- 超算DGX-1
 
 ## book ##
 
