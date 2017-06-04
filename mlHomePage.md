@@ -17,7 +17,7 @@
 - [硬件](https://github.com/juedaiyuer/researchNote/wiki/aiHardware)
 - [NVIDIA个人主页](https://github.com/juedaiyuer/researchNote/wiki/nvidiaHomePage)
 
-## 1. Note ##
+## Note ##
 
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便 使用
 - [核函数](https://github.com/juedaiyuer/researchNote/wiki/mlkernel)
@@ -33,8 +33,14 @@
 - [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 - [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
 
+## 数据库 ##
 
-## 2. 统计学 ##
+- [ImageNet数据库](http://www.image-net.org/)
+- [Visual Genome](http://visualgenome.org/)
+- [YFCC100M]()
+
+
+## 统计学 ##
 
 - [数据点间的距离计算方法](https://github.com/juedaiyuer/researchNote/wiki/distanceMeasure)
 - [凸优化问题个人笔记版](https://github.com/juedaiyuer/researchNote/wiki/convexOptimization)
@@ -43,7 +49,7 @@
 - [统计学中的test](https://github.com/juedaiyuer/researchNote/wiki/statisticsTest):F-test,
 
 
-## 3. 回归 ##
+## 回归 ##
 
 - [线性回归](https://github.com/juedaiyuer/researchNote/wiki/linearRegression)
 - [岭回归](https://github.com/juedaiyuer/researchNote/wiki/ridgeRegression)
@@ -54,7 +60,7 @@
 
 
 
-## 5. SVM ##
+## SVM ##
 
 - [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)-svm的个人起点
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
@@ -238,6 +244,7 @@
 - [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611) [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 - [深层学习为何要“Deep”（上）](https://zhuanlan.zhihu.com/p/22888385)
 - [exacity/deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) Ian Goodfellow,Yoshua Bengio,Aaron Courville [Deep Learning Book Chinese Translation 在线阅读](https://exacity.github.io/deeplearningbook-chinese/)
+- [UFLDL教程](http://ufldl.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
 
 ## blog ##
 
@@ -251,6 +258,10 @@
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [openai]()
 
+## 知乎 ##
+
+- [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？ 知乎](https://www.zhihu.com/question/34681168)
+- [循环神经网络RNN打开手册 许铁-巡洋舰科技](https://zhuanlan.zhihu.com/p/22930328)
 
 ## book ##
 

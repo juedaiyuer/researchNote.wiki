@@ -115,5 +115,10 @@
 - [sonnet]() deepmind 可在tensorflow中快速构建神经网络
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 - [Tensorflow](https://www.tensorflow.org/)
-- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
 - [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 
+
+## 知乎 ##
+
+- [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？](https://www.zhihu.com/question/34681168)
+- [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
+

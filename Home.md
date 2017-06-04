@@ -136,6 +136,7 @@
 - [分析研究报告个人主页](https://github.com/juedaiyuer/researchNote/wiki/AnalyticalResearchReport)
 - [投资个人主页](https://github.com/juedaiyuer/researchNote/wiki/InvestmentHomePage)
 - [编程语言手记](https://github.com/juedaiyuer/researchNote/wiki/programlanguage)
+- [汇编语言个人主页](https://github.com/juedaiyuer/researchNote/wiki/assemblylanguage)
 
 
 >异构运算，GPU....
