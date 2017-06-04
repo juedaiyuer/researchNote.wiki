@@ -66,3 +66,4 @@
 
 - [沈世军---ssjssh](https://github.com/ssjssh/algorithm)
 - [动画展示各种路径搜索算法](http://netsmell.com/post/pathfinding.html)
+- [何海涛的日志 网易博客](http://zhedahht.blog.163.com/blog/#m=0)

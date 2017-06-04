@@ -245,6 +245,7 @@
 - [深层学习为何要“Deep”（上）](https://zhuanlan.zhihu.com/p/22888385)
 - [exacity/deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) Ian Goodfellow,Yoshua Bengio,Aaron Courville [Deep Learning Book Chinese Translation 在线阅读](https://exacity.github.io/deeplearningbook-chinese/)
 - [UFLDL教程](http://ufldl.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
+- [DeepLearning 0.1 documentation](http://www.deeplearning.net/tutorial/contents.html)
 
 ## blog ##
 
@@ -262,6 +263,7 @@
 
 - [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？ 知乎](https://www.zhihu.com/question/34681168)
 - [循环神经网络RNN打开手册 许铁-巡洋舰科技](https://zhuanlan.zhihu.com/p/22930328)
+- [深度学习入门必看的书和论文？有哪些必备的技能需学习？](https://www.zhihu.com/question/31785984/answer/55063559)
 
 ## book ##
 

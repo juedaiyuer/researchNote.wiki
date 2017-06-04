@@ -147,9 +147,6 @@ Regular Neural Nets don’t scale well to full images. In CIFAR-10, images are o
 
 
 
-
-
-
 ## source ##
 
 - [tensorflow学习笔记五：mnist实例--卷积神经网络(CNN）](http://www.cnblogs.com/denny402/p/5853538.html)
@@ -164,3 +161,19 @@ Regular Neural Nets don’t scale well to full images. In CIFAR-10, images are o
 - Tensorflow实战
 - Tensorflow 实战Google深度学习框架 （郑泽宇 顾思宇） 第6章 图像识别与卷积神经网络
 - [斯坦福大学在线卷积神经网络课程](http://cs231n.github.io/convolutional-networks/)
+
+## 知乎 ##
+
+- [CNN(卷积神经网络)是什么？有入门简介或文章吗？](https://www.zhihu.com/question/52668301/answer/131573702?utm_medium=social&utm_source=ZHShareTargetIDMore)
+
+
+## 知乎墙 ##
+
+生物学连接  
+
+首先介绍些背景。当你第一次听到卷积神经网络这一术语，可能会联想到神经科学或生物学，那就对了。可以这样说。CNN 的确是从视觉皮层的生物学上获得启发的。视觉皮层有小部分细胞对特定部分的视觉区域敏感。Hubel 和 Wiesel 于 1962 年进行的一项有趣的试验详细说明了这一观点，他们验证出大脑中的一些个体神经细胞只有在特定方向的边缘存在时才能做出反应（即放电）。例如，一些神经元只对垂直边缘兴奋，另一些对水平或对角边缘兴奋。Hubel 和 Wisesl 发现所有这些神经元都以柱状结构的形式进行排列，而且一起工作才能产生视觉感知。这种一个系统中的特定组件有特定任务的观点（视觉皮层的神经元细胞寻找特定特征）在机器中同样适用，这就是 CNN 的基础。  
+
+作者：机器之心
+链接：https://www.zhihu.com/question/52668301/answer/131573702
+来源：知乎
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。

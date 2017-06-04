@@ -26,6 +26,18 @@
 
 ![algorithm/hash/objecthash.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/objecthash.JPG)
 
+## 将机器通过hash算法映射到环上 ##
+
+在采用一致性哈希算法的分布式集群中将新的机器加入，其原理是通过使用与对象存储一样的Hash算法将机器也映射到环中（一般情况下对机器的hash计算是采用机器的IP或者机器唯一的别名作为输入值），然后以顺时针的方向计算，将所有对象存储到离自己最近的机器中。  
+
+![algorithm/hash/cache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/cache.JPG)
+
+通过上图可以看出对象与机器处于同一哈希空间中，这样按顺时针转动object1存储到了NODE1中，object3存储到了NODE2中，object2、object4存储到了NODE3中。在这样的部署环境中，hash环是不会变更的，因此，通过算出对象的hash值就能快速的定位到对应的机器中，这样就能找到对象真正的存储位置了。  
+
+## 添加机器 ##
+
+
+
 ## source ##
 
 - [编程艺术第十六~第二十章：全排列/跳台阶/奇偶调序，及一致性Hash算法  CSDN July](http://blog.csdn.net/v_july_v/article/details/6879101)
