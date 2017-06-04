@@ -34,9 +34,41 @@
 
 通过上图可以看出对象与机器处于同一哈希空间中，这样按顺时针转动object1存储到了keyA中，object4存储到了keyB中，object2、object3存储到了keyC中。在这样的部署环境中，hash环是不会变更的，因此，通过算出对象的hash值就能快速的定位到对应的机器中，这样就能找到对象真正的存储位置了。  
 
+## 移除机器 ##
+
+![algorithm/hash/removecache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/removecache.JPG)
+
 ## 添加机器 ##
 
+添加机器cache D,机器D经过Hash计算，位于object2和object3之间，顺时针来看，object2存储到cache D当中，object3存储cache C当中，其余的不变。
+
 ![algorithm/hash/addcache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/addcache.JPG)
+
+## 虚拟节点 ##
+
+考量 Hash 算法的另一个指标是平衡性 (Balance) ，定义如下：  
+
+平衡性是指哈希的结果能够尽可能分布到所有的缓冲中去，这样可以使得所有的缓冲空间都得到利用。  
+
+hash算法并不是保证绝对的平衡，如果cache较少的话，对象并不能被均匀的映射到cache上。比如在上面的例子中，仅部署cache A和cache C的情况下，在4个对象中， cache A仅存储了object1 ，而cache C则存储了object2 、object3和object4 ；分布是很不均衡的。  
+
+为了解决这种情况， consistent hashing引入了“虚拟节点”的概念，它可以如下定义：  
+
+“虚拟节点”（ virtual node ）是实际节点在 hash 空间的复制品（ replica ），一实际个节点对应了若干个“虚拟节点”，这个对应个数也成为“复制个数”，“虚拟节点”在 hash 空间中以 hash 值排列。  
+
+仍以仅部署 cache A 和 cache C 的情况为例，在图 4 中我们已经看到， cache 分布并不均匀。现在我们引入虚拟节点，并设置“复制个数”为 2 ，这就意味着一共会存在 4 个“虚拟节点”， cache A1, cache A2 代表了 cache A ； cache C1, cache C2 代表了 cache C ；假设一种比较理想的情况，如图  
+
+![algorithm/hash/virtual.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/virtual.JPG)
+
+此时，对象到“虚拟节点”的映射关系为：
+
+objec1->cache A2 ； objec2->cache A1 ； objec3->cache C1 ； objec4->cache C2 ；
+
+    因此对象 object1 和 object2 都被映射到了 cache A 上，而 object3 和 object4 映射到了 cache C 上；平衡性有了很大提高。
+
+    引入“虚拟节点”后，映射关系就从 { 对象 -> 节点 } 转换到了 { 对象 -> 虚拟节点 } 。查询物体所在 cache时的映射关系如图 7 所示。
+
+![algorithm/hash/map.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/map.JPG)
 
 ## source ##
 
