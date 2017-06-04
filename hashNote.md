@@ -54,24 +54,39 @@ hash算法并不是保证绝对的平衡，如果cache较少的话，对象并�
 
 为了解决这种情况， consistent hashing引入了“虚拟节点”的概念，它可以如下定义：  
 
-“虚拟节点”（ virtual node ）是实际节点在 hash 空间的复制品（ replica ），一实际个节点对应了若干个“虚拟节点”，这个对应个数也成为“复制个数”，“虚拟节点”在 hash 空间中以 hash 值排列。  
+“虚拟节点”（virtual node）是实际节点在hash空间的复制品（replica），一实际个节点对应了若干个“虚拟节点”，这个对应个数也成为“复制个数”，“虚拟节点”在 hash空间中以hash值排列。  
 
-仍以仅部署 cache A 和 cache C 的情况为例，在图 4 中我们已经看到， cache 分布并不均匀。现在我们引入虚拟节点，并设置“复制个数”为 2 ，这就意味着一共会存在 4 个“虚拟节点”， cache A1, cache A2 代表了 cache A ； cache C1, cache C2 代表了 cache C ；假设一种比较理想的情况，如图  
+![algorithm/hash/removecache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/removecache.JPG)
+
+仍以仅部署cache A和cache C的情况为例，在上图中我们已经看到， cache分布并不均匀。现在我们引入虚拟节点，并设置“复制个数”为2，这就意味着一共会存在 4 个“虚拟节点”， cache A1, cache A2代表了cache A ； cache C1, cache C2代表了cache C ；假设一种比较理想的情况，如图  
 
 ![algorithm/hash/virtual.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/virtual.JPG)
 
 此时，对象到“虚拟节点”的映射关系为：
 
-objec1->cache A2 ； objec2->cache A1 ； objec3->cache C1 ； objec4->cache C2 ；
+objec1->cache A2 ； objec2->cache A1 ； objec3->cache C1 ； objec4->cache C2
 
-    因此对象 object1 和 object2 都被映射到了 cache A 上，而 object3 和 object4 映射到了 cache C 上；平衡性有了很大提高。
+因此对象object1和object2都被映射到了cache A上，而object3和object4映射到了cache C 上；平衡性有了很大提高。
 
-    引入“虚拟节点”后，映射关系就从 { 对象 -> 节点 } 转换到了 { 对象 -> 虚拟节点 } 。查询物体所在 cache时的映射关系如图 7 所示。
+引入“虚拟节点”后，映射关系就从 { 对象 -> 节点 } 转换到了 { 对象 -> 虚拟节点 } 。查询物体所在cache时的映射关系如图所示。
 
 ![algorithm/hash/map.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/map.JPG)
+
+“虚拟节点”的 hash 计算可以采用对应节点的 IP 地址加数字后缀的方式。例如假设 cache A 的 IP 地址为202.168.14.241 。
+
+    引入“虚拟节点”前，计算 cache A 的 hash 值：
+
+Hash(“202.168.14.241”);
+
+    引入“虚拟节点”后，计算“虚拟节”点 cache A1 和 cache A2 的 hash 值：
+
+Hash(“202.168.14.241#1”);  // cache A1
+
+Hash(“202.168.14.241#2”);  // cache A2
 
 ## source ##
 
 - [编程艺术第十六~第二十章：全排列/跳台阶/奇偶调序，及一致性Hash算法  CSDN July](http://blog.csdn.net/v_july_v/article/details/6879101)
 - [每天进步一点点——五分钟理解一致性哈希算法(consistent hashing) ](http://blog.csdn.net/cywosp/article/details/23397179/)
 - [ 一致性hash算法 - consistent hashing ](http://blog.csdn.net/sparkliang/article/details/5279393)
+- 程序员代码面试指南 左程云 第6章 大数据和空间限制 一致性哈希算法的基本原理
