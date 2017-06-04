@@ -32,11 +32,11 @@
 
 ![algorithm/hash/cache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/cache.JPG)
 
-通过上图可以看出对象与机器处于同一哈希空间中，这样按顺时针转动object1存储到了NODE1中，object3存储到了NODE2中，object2、object4存储到了NODE3中。在这样的部署环境中，hash环是不会变更的，因此，通过算出对象的hash值就能快速的定位到对应的机器中，这样就能找到对象真正的存储位置了。  
+通过上图可以看出对象与机器处于同一哈希空间中，这样按顺时针转动object1存储到了keyA中，object4存储到了keyB中，object2、object3存储到了keyC中。在这样的部署环境中，hash环是不会变更的，因此，通过算出对象的hash值就能快速的定位到对应的机器中，这样就能找到对象真正的存储位置了。  
 
 ## 添加机器 ##
 
-
+![algorithm/hash/addcache.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/addcache.JPG)
 
 ## source ##
 
