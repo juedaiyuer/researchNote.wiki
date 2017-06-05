@@ -1,7 +1,7 @@
 # 算法个人主页 #
 
 - [Leetcode](https://leetcode.com/)
-- [hash笔记](https://github.com/juedaiyuer/researchNote/wiki/hashNote)
+- [一致性哈希算法](https://github.com/juedaiyuer/researchNote/wiki/hashNote)
 
 
 ## Doing ##

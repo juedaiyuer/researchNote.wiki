@@ -1,4 +1,4 @@
-# hash笔记 #
+# 一致性哈希算法 #
 
 一致性hash算法提出了在动态变化的Cache环境中，判定哈希算法好坏的四个定义：
 
@@ -72,21 +72,27 @@ objec1->cache A2 ； objec2->cache A1 ； objec3->cache C1 ； objec4->cache C2
 
 ![algorithm/hash/map.JPG](https://github.com/juedaiyuer/my_images/blob/master/algorithm/hash/map.JPG)
 
-“虚拟节点”的 hash 计算可以采用对应节点的 IP 地址加数字后缀的方式。例如假设 cache A 的 IP 地址为202.168.14.241 。
+“虚拟节点”的hash计算可以采用对应节点的IP地址加数字后缀的方式。例如假设cache A的IP地址为202.168.14.241 。
 
-    引入“虚拟节点”前，计算 cache A 的 hash 值：
+引入“虚拟节点”前，计算cache A的hash值：
 
 Hash(“202.168.14.241”);
 
-    引入“虚拟节点”后，计算“虚拟节”点 cache A1 和 cache A2 的 hash 值：
+引入“虚拟节点”后，计算“虚拟节”点cache A 和cache A2的hash值：
 
 Hash(“202.168.14.241#1”);  // cache A1
 
 Hash(“202.168.14.241#2”);  // cache A2
 
+
+基于一致性哈希的原理有多种具体的实现，包括Chord算法，KAD算法,CAN,Tapestry,Pastry...  
+
+有意思的是它们都是2001年发出来的paper，所以2001年大概是P2P下载的元年吧。  
+
+
 ## source ##
 
 - [编程艺术第十六~第二十章：全排列/跳台阶/奇偶调序，及一致性Hash算法  CSDN July](http://blog.csdn.net/v_july_v/article/details/6879101)
 - [每天进步一点点——五分钟理解一致性哈希算法(consistent hashing) ](http://blog.csdn.net/cywosp/article/details/23397179/)
-- [ 一致性hash算法 - consistent hashing ](http://blog.csdn.net/sparkliang/article/details/5279393)
+- [一致性hash算法 - consistent hashing](http://blog.csdn.net/sparkliang/article/details/5279393)
 - 程序员代码面试指南 左程云 第6章 大数据和空间限制 一致性哈希算法的基本原理
