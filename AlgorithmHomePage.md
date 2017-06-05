@@ -1,6 +1,7 @@
 # 算法个人主页 #
 
 - [Leetcode](https://leetcode.com/)
+- [大数据问题笔记](https://github.com/juedaiyuer/researchNote/wiki/bigDataQuestion)
 - [一致性哈希算法](https://github.com/juedaiyuer/researchNote/wiki/hashNote)
 
 

@@ -1,5 +1,6 @@
 # 大数据个人主页 #
 
+- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
 - [hadoop个人主页](https://github.com/juedaiyuer/researchNote/wiki/hadoopHomePage)
 - [spark个人主页](https://github.com/juedaiyuer/researchNote/wiki/sparkHomePage)
 - [ElasticSearch个人主页]()  分布式存储和搜索引擎
