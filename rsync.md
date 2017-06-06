@@ -68,6 +68,8 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 	rsync -a -v -r --delete Documents/mydoc /media/juedaiyuer/...
 
+小注意：delete选项的慎用！！！
+
 个人备份清单  
 
 - 文档/mydoc
@@ -80,5 +82,10 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 ## source ##
 
 - [rsync同步常用命令](http://blog.csdn.net/niushuai666/article/details/16880061)
-- [对话 UNIX: rsync 的高级应用](https://www.ibm.com/developerworks/cn/aix/library/au-spunix_rsync/)
-- [使用 rsync 同步(一)](http://blog.csdn.net/david_xtd/article/details/10142393)
+- [对话UNIX:rsync的高级应用](https://www.ibm.com/developerworks/cn/aix/library/au-spunix_rsync/)
+- [使用rsync同步(一)](http://blog.csdn.net/david_xtd/article/details/10142393)
+- [官方网站](https://rsync.samba.org/)
+
+## 发布 ##
+
+- [同步文件的利器-rsync  博客园](http://www.cnblogs.com/juedaiyuer/p/6890447.html)

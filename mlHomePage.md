@@ -266,6 +266,7 @@
 - [深度学习入门必看的书和论文？有哪些必备的技能需学习？](https://www.zhihu.com/question/31785984/answer/55063559)
 - [人类的大脑有哪些天生的设计缺陷？](https://www.zhihu.com/question/32767604/answer/178098239)
 - [认知解码 知乎圆桌](https://www.zhihu.com/roundtable/cognition)
+- [业余时间如何学数据分析？](https://www.zhihu.com/question/22119753)
 
 ## book ##
 

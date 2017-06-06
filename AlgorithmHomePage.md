@@ -1,5 +1,7 @@
 # 算法个人主页 #
 
+>刷题，题目都回答不出，还怎么混...  
+
 - [Leetcode](https://leetcode.com/)
 - [大数据问题笔记](https://github.com/juedaiyuer/researchNote/wiki/bigDataQuestion)
 - [Hash表算法](https://github.com/juedaiyuer/researchNote/wiki/hash)

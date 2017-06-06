@@ -1,6 +1,8 @@
 # Python个人主页 #
 
+>人生苦短，我用Python。原话是Life is short, you need Python——Bruce Eckel  
 
+- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
 - [python笔记](https://github.com/juedaiyuer/researchNote/wiki/pythonNote)
 - [Linux安装python,设置环境变量](https://github.com/juedaiyuer/researchNote/wiki/pythonInstallEnvironmentVariable)-python的初步使用
 - [Python包管理工具pip](https://github.com/juedaiyuer/researchNote/wiki/pip)
@@ -11,7 +13,6 @@
 - [virualenv](https://github.com/juedaiyuer/researchNote/wiki/virualenvNote)
 - [循环器](https://github.com/juedaiyuer/researchNote/wiki/pyitertool)
 - [sum使用笔记](https://github.com/juedaiyuer/researchNote/wiki/pysum)
-- [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda)
 - [元组Tuple](https://github.com/juedaiyuer/researchNote/wiki/pyTuple)
 - [Python括号笔记](https://github.com/juedaiyuer/researchNote/wiki/pybrackets)
 - [python字典](https://github.com/juedaiyuer/researchNote/wiki/pydict)
@@ -45,7 +46,7 @@
 - [cPickle](https://github.com/juedaiyuer/researchNote/wiki/cPickle)
 - [range](https://github.com/juedaiyuer/researchNote/wiki/pyrange)
 
----
+
 
 ## Data ##
 
@@ -60,10 +61,10 @@
 
 >d3.js Web应用构建交互式图像  
 
->neo4j,echart
-
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
+- [neo4j]()
+- [echart]()
 
 
 ### Matplotlib ###
@@ -153,3 +154,4 @@ NLTK
 
 - [Anaconda](https://www.continuum.io/)
 - [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
+- [「人生苦短，我用 Python」 简书 刘流文](http://www.jianshu.com/p/39fd1ef7869a)
