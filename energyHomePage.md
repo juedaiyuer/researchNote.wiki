@@ -1,14 +1,19 @@
 # 工作笔记 #
 
+- 电力系统暂态分析
 
 综合智慧能源  
+
+## doing ##
+
+- [doing列表](https://github.com/juedaiyuer/researchNote/wiki/energydoinglist)
 
 ## 工具 ##
 
 - Autocad
 - superwork
 
-## 知乎 ##
+## 知乎墙 ##
 
 - [风电、光伏等新能源可以直接并入电网么？有哪些技术问题需要解决？](https://www.zhihu.com/question/28984074/answer/124292882)
 

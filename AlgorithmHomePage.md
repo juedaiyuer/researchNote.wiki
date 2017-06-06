@@ -2,6 +2,7 @@
 
 - [Leetcode](https://leetcode.com/)
 - [大数据问题笔记](https://github.com/juedaiyuer/researchNote/wiki/bigDataQuestion)
+- [Hash表算法](https://github.com/juedaiyuer/researchNote/wiki/hash)
 - [一致性哈希算法](https://github.com/juedaiyuer/researchNote/wiki/hashNote)
 
 

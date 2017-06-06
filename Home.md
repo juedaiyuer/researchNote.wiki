@@ -11,8 +11,6 @@
 - 个人知识体系
 - 树状图
 - 知识图谱（个人版本）
-- 海量数据下的焦躁感，碎片阅读的治理，生活的重要性
-- 宽度和深度之间的博弈,说简单的确简单，说难也是真难
 
 ## 第二大脑 ##
 
@@ -137,6 +135,7 @@
 - [投资个人主页](https://github.com/juedaiyuer/researchNote/wiki/InvestmentHomePage)
 - [编程语言手记](https://github.com/juedaiyuer/researchNote/wiki/programlanguage)
 - [汇编语言个人主页](https://github.com/juedaiyuer/researchNote/wiki/assemblylanguage)
+- [地图个人主页](https://github.com/juedaiyuer/researchNote/wiki/mapHomePage)
 
 
 >异构运算，GPU....

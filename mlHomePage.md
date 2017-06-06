@@ -259,11 +259,13 @@
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [openai]()
 
-## 知乎 ##
+## 知乎墙 ##
 
-- [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？ 知乎](https://www.zhihu.com/question/34681168)
+- [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？](https://www.zhihu.com/question/34681168)
 - [循环神经网络RNN打开手册 许铁-巡洋舰科技](https://zhuanlan.zhihu.com/p/22930328)
 - [深度学习入门必看的书和论文？有哪些必备的技能需学习？](https://www.zhihu.com/question/31785984/answer/55063559)
+- [人类的大脑有哪些天生的设计缺陷？](https://www.zhihu.com/question/32767604/answer/178098239)
+- [认知解码 知乎圆桌](https://www.zhihu.com/roundtable/cognition)
 
 ## book ##
 
