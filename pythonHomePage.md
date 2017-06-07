@@ -140,11 +140,17 @@ NLTK
 - [用Python做科学计算](http://old.sebug.net/paper/books/scipydoc/index.html)---doing
 - [Python](http://hyry.dip.jp/tech/default/userpage)
 - [廖雪峰](http://www.liaoxuefeng.com/)
+- [刘晓明]()
 
 
 >虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。
 
 >需要学习统计学
+
+
+## 知乎 ##
+
+- [gashero 刘晓明](https://www.zhihu.com/people/gashero/answers)
 
 ## Tool ##
 
@@ -155,3 +161,7 @@ NLTK
 - [Anaconda](https://www.continuum.io/)
 - [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
 - [「人生苦短，我用 Python」 简书 刘流文](http://www.jianshu.com/p/39fd1ef7869a)
+
+## 记录墙 ##
+
+小工具都写不出来，就别提复杂开发了  

@@ -16,6 +16,7 @@
 - [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [硬件](https://github.com/juedaiyuer/researchNote/wiki/aiHardware)
 - [NVIDIA个人主页](https://github.com/juedaiyuer/researchNote/wiki/nvidiaHomePage)
+- [知识图谱个人主页](https://github.com/juedaiyuer/researchNote/wiki/kgHomePage)
 
 ## Note ##
 
@@ -76,15 +77,7 @@
 
 
 
-## 8. KG ##
 
->知识图谱
-
-- [KG个人笔记](https://github.com/juedaiyuer/researchNote/wiki/kgNote)
-
-### 8.1 link ###
-
-- [openKG](http://openkg.cn/home)
 
 
 ## 9. Caffe ##
