@@ -71,7 +71,11 @@
 
 - [MySQL官方文档](http://dev.mysql.com/doc/)
 - [MySQL资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
+- [扛得住的MySQL数据库架构---imooc](http://coding.imooc.com/learn/list/49.html)
 
+## 知乎墙 ##
+
+- [MySQL的通信协议 gashero ](https://zhuanlan.zhihu.com/p/24661533)
 
 ## 书单 ##
 
@@ -81,9 +85,6 @@
 - MySQL数据库开发，优化与管理维护
 - MySQL运维内参：MySQL、Galera、Inception核心原理与最佳实践 周彦伟
 
-## Link ##
-
-- [扛得住的MySQL数据库架构---imooc](http://coding.imooc.com/learn/list/49.html)
 
 
 
