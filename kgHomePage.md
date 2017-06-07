@@ -8,6 +8,9 @@
 - [openKG](http://openkg.cn/home)
 
 
+## paperweekly ##
+
+- [命名实体识别讨论](https://github.com/juedaiyuer/researchNote/wiki/nerpw)
 
 ## 记录墙 ##
 
