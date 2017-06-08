@@ -1,6 +1,6 @@
 # Anaconda使用笔记 #
 
-## 1. 安装 ##
+## 安装 ##
 
 使用清华大学开源软件镜像站下载较快
 
@@ -45,7 +45,7 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     Type "help", "copyright", "credits" or "license" for more information.
 
 
-## 2. 创建新的环境 ##
+## 创建新的环境 ##
 
     # 指定python版本为2.7，注意至少需要指定python版本或者要安装的包，未指定的情况下，自动安装最新python版本
     conda create -n env_name python=2.7
@@ -67,9 +67,9 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     conda install -n env_name（环境名称） 扩展名（eg:scipy...）
 
 
-### 2.1 使用例子 ###
+### 使用例子 ###
 
-#### 2.1.1 安装tensorflow ####
+#### 安装tensorflow ####
 
 	$ conda create -n py2tf10 python=2.7
 
@@ -95,7 +95,7 @@ env success install tell you as follow:
 
     $ pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.0.1-cp27-none-linux_x86_64.whl
 
-## 3. conda的包管理 ##
+## conda的包管理 ##
 
 	# 安装包，比如scikit-learn
 	conda install scikit-learn
@@ -106,7 +106,7 @@ env success install tell you as follow:
 
 conda的repo中的扩展不算太新，如果想要更新的，可能要用PyPI或者自己下载源码。而conda和pip关联的很好。使用pip安装的东西可以使用conda来管理，这点要比Canopy好。  
 
-## 4. jupyter notebook ##
+## jupyter notebook ##
 
 	~/anaconda3/bin$ jupyter-notebook
 
@@ -115,7 +115,7 @@ conda的repo中的扩展不算太新，如果想要更新的，可能要用PyPI�
 	$ ipython notebook
 
 
-## 5. conda list ##
+## conda list ##
 
 看一下所有安装时自带的Python扩展  
 

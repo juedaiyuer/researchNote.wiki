@@ -30,6 +30,7 @@
 - [urllib](https://github.com/juedaiyuer/researchNote/wiki/pyurllib)
 - [zipfile](https://github.com/juedaiyuer/researchNote/wiki/pyzipfile)
 - [命令行解析模块 Argparse](https://github.com/juedaiyuer/researchNote/wiki/pyargparse)
+- [re 正则表达式](https://github.com/juedaiyuer/researchNote/wiki/pyre)
 
 ## collections ##
 
@@ -47,7 +48,6 @@
 - [range](https://github.com/juedaiyuer/researchNote/wiki/pyrange)
 
 
-
 ## Data ##
 
 - [pandas笔记](https://github.com/juedaiyuer/researchNote/wiki/pandas)
@@ -57,14 +57,13 @@
 - [两个变量---建立关系](https://github.com/juedaiyuer/researchNote/wiki/twoVariablesBuildRelationships)
 - [Python数据图表工具比较](https://github.com/juedaiyuer/researchNote/wiki/pythonDataChartToolNote)---飞机航班分析
 
-### 绘图和可视化 ###
-
->d3.js Web应用构建交互式图像  
+## 绘图和可视化 ##
 
 - [python图形化工具生态系统](pythonGraphicalToolEcosystem)
 - [matplotlib](https://github.com/juedaiyuer/researchNote/wiki/matplotlib)
 - [neo4j]()
 - [echart]()
+- [D3js]() Web应用构建交互式图像
 
 
 ### Matplotlib ###
@@ -87,18 +86,9 @@
 - [scipy.org-Manual](https://docs.scipy.org/doc/numpy/reference/routines.html)
 
 
-## NLTK ##
-
-- [NLTK：一个先进的用来处理自然语言数据的Python程序](http://hao.jobbole.com/nltk/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
-
-
-
 ## doing ##
 
 - [Python的十个自然语言处理工具](http://www.tuicool.com/articles/VvayMvm)
-
-NLTK
-
 
 
 ## 统计 ##
@@ -114,18 +104,21 @@ NLTK
 
 - django
 
+## 爬虫框架 ##
+
+
 
 ## 自然语言处理 ##
 
 - [NLTK](https://github.com/juedaiyuer/researchNote/wiki/nltk)
-
+- [NLTK：一个先进的用来处理自然语言数据的Python程序](http://hao.jobbole.com/nltk/?utm_source=python.jobbole.com&utm_medium=sidebar-resources)
 
 ## book ##
 
 - 利用Python进行数据分析 Wes McKinney 唐学韬等译---doing
 - 数据科学实战---doing
 - 数据可视化实战
-- python绝技
+- python绝技：运用python成为顶级黑客
 - 复杂性思考
 - 集体智慧编程
 - python金融大数据分析
@@ -141,6 +134,7 @@ NLTK
 - [Python](http://hyry.dip.jp/tech/default/userpage)
 - [廖雪峰](http://www.liaoxuefeng.com/)
 - [刘晓明]()
+- [Python爬虫学习系列教程 崔庆才](http://cuiqingcai.com/1052.html)
 
 
 >虽然Matlab中的许多高级功能和toolbox目前还是无法替代的，不过在日常的科研开发之中仍然有很多的工作是可以用Python代劳的。
@@ -154,13 +148,22 @@ NLTK
 
 ## Tool ##
 
-- pycharm
+- [pycharm个人笔记](https://github.com/juedaiyuer/researchNote/wiki/pycharm)
 
-# #source ##
+## source ##
 
 - [Anaconda](https://www.continuum.io/)
-- [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
 - [「人生苦短，我用 Python」 简书 刘流文](http://www.jianshu.com/p/39fd1ef7869a)
+
+## 知乎 ##
+
+- [用Python写过哪些【脑洞大开】的小工具？](https://www.zhihu.com/question/33646570)
+- [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
+
+## 小工具记录 ##
+
+- [抓取MetArt高清套图](https://github.com/juedaiyuer/researchNote/wiki/fetchMetArtHDPic)
+- [抓取淘宝MM照片](https://github.com/juedaiyuer/researchNote/wiki/fetchtaobaommPic)
 
 ## 记录墙 ##
 

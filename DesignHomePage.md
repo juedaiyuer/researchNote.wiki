@@ -1,5 +1,6 @@
 # 设计首页 #
 
+- [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
 
 ## 存储介质 ##
 
@@ -26,5 +27,16 @@
 - [伯乐在线-设计师大全](https://github.com/jobbole/awesome-design-cn)
 - [伯乐在线-资源](http://hao.jobbole.com/)
 - [站酷](http://www.zcool.com.cn/)
+
+
+## 图库 ##
+
+>不要因为找不到图而感到忧伤  
+
+- [Pixabay](https://pixabay.com/)
 - [花瓣](http://huaban.com/)
-- [LOFTER]()
+- LOFTER
+
+### QQ空间关注 ###
+
+- [指间糖---相册](https://user.qzone.qq.com/20539127)

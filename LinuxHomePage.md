@@ -38,6 +38,7 @@
 - [Linux未完成的任务](https://github.com/juedaiyuer/researchNote/wiki/linuxuntodo)
 - [QT安装](https://github.com/juedaiyuer/researchNote/wiki/qtinstall)
 - [软连接与硬连接](https://github.com/juedaiyuer/researchNote/wiki/symlink)
+- [linux下查看文件编码及修改编码](https://github.com/juedaiyuer/researchNote/wiki/linuxfileEncode)
 
 
 ## 内核篇 ##

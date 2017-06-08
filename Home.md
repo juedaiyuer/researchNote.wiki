@@ -54,24 +54,18 @@
 
 ## 内功 ##
 
-- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)---战略级
+- [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage) 战略级
 - [编译原理](https://github.com/juedaiyuer/researchNote/wiki/compileHomePage)
 - [架构个人主页](https://github.com/juedaiyuer/researchNote/wiki/architectureHomePage)
 - [计算机体系结构](https://github.com/juedaiyuer/researchNote/wiki/computerSystemArchitectureHomePage)
 - [计算机组成原理](https://github.com/juedaiyuer/researchNote/wiki/computerCompositionPrincipleHomePage)
 
-
->系统级别，架构级别
-
----
-
 ## AI ##
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage) 包含深度学习
-- [matlab---AI](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
+- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
-- [神经网络]()...
 - [蚁群]()
 - [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
 
@@ -118,6 +112,7 @@
 
 ## 招式 ##
 
+- [cs个人主页](https://github.com/juedaiyuer/researchNote/wiki/csHomePage)
 - [设计模式](https://github.com/juedaiyuer/researchNote/wiki/DesignPatternHomePage)
 - [缓存(UNTODO)]()
 - [环境变量---个人版](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
@@ -211,7 +206,7 @@
 - [官方网站-JetBrain](https://www.jetbrains.com/)
 - [intellij ideal个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 - [phpstorm个人笔记]()
-- [pycharm个人笔记]()
+- [pycharm个人笔记](https://github.com/juedaiyuer/researchNote/wiki/pycharm)
 
 ### 数学公式 ###
 
@@ -283,7 +278,6 @@
 ## 设计 ##
 
 - [设计首页](https://github.com/juedaiyuer/researchNote/wiki/DesignHomePage)
-- [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
 - [ps个人主页](https://github.com/juedaiyuer/researchNote/wiki/psHomePage)
 - [coreldraw个人主页](https://github.com/juedaiyuer/researchNote/wiki/coreldrawHomePage)
 - [GIMP个人主页](https://github.com/juedaiyuer/researchNote/wiki/gimpHomePage)
@@ -291,15 +285,6 @@
 - [maya](https://github.com/juedaiyuer/researchNote/wiki/maya)
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
-### 图库 ###
-
-- Pixabay
-- [花瓣](http://huaban.com/)
-- LOFTER
-
-### QQ空间关注 ###
-
-- [指间糖---相册](https://user.qzone.qq.com/20539127)
 
 ## weapon ##
 
