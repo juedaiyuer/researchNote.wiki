@@ -106,7 +106,7 @@
 
 ## 爬虫框架 ##
 
-
+- [scrapy个人主页](https://github.com/juedaiyuer/researchNote/wiki/scrapy)
 
 ## 自然语言处理 ##
 
@@ -164,6 +164,7 @@
 
 - [抓取MetArt高清套图](https://github.com/juedaiyuer/researchNote/wiki/fetchMetArtHDPic)
 - [抓取淘宝MM照片](https://github.com/juedaiyuer/researchNote/wiki/fetchtaobaommPic)
+- [利用新接口抓取微信公众号的所有文章]()
 
 ## 记录墙 ##
 

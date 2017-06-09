@@ -39,6 +39,8 @@
 - [QT安装](https://github.com/juedaiyuer/researchNote/wiki/qtinstall)
 - [软连接与硬连接](https://github.com/juedaiyuer/researchNote/wiki/symlink)
 - [linux下查看文件编码及修改编码](https://github.com/juedaiyuer/researchNote/wiki/linuxfileEncode)
+- [IRC频道]()
+- [邮件列表]()
 
 
 ## 内核篇 ##
@@ -143,8 +145,6 @@
 - [less](https://github.com/juedaiyuer/researchNote/wiki/less)
 
 
----
-
 ## 网络编程 ##
 
 - [Linux Socket编程](https://github.com/juedaiyuer/researchNote/wiki/linuxSocket)
@@ -178,5 +178,10 @@
 
 ## 知乎 ##
 
+- [Linux 精华区](https://www.zhihu.com/topic/19554300/top-answers)
 - [UNIX 文化中有哪些元素？](https://www.zhihu.com/question/22605441)
 - [如何更深入地学习 Linux？](https://www.zhihu.com/question/23564190)
+
+## 记录墙 ##
+
+linux的，各种技术，高大上，忽悠，最终高薪...(忘记出自哪里了？)

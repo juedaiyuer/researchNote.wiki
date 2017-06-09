@@ -1,6 +1,6 @@
-#scrapy初步笔记#
+# scrapy初步笔记 #
 
-##创建工程##
+## 创建工程 ##
 
 	$ scrapy startproject my_crawler
 
@@ -20,7 +20,7 @@
 
     2 directories, 7 files
 
-##文件目录说明##
+## 文件目录说明 ##
 
     scrapy.cfg				# deploy configuration file
 
@@ -33,7 +33,7 @@
     		__init__.py		# a directory where you'll later put your spiders
 
 
-##设置待抓取内容的字段##
+## 设置待抓取内容的字段 ##
 
 修改items.py文件，在MyCrawlerItem类中加上如下代码
 
@@ -47,7 +47,7 @@
         summary = scrapy.Field()  # 文章摘要
         pass
 
-##编写网页解析代码##
+## 编写网页解析代码 ##
 
 在”my_crawler/spiders”目录下，创建一个名为”crawl_spider.py”文件（文件名可以任意取）。代码如下
 
@@ -86,7 +86,7 @@
 
 
 
-###官方文档的解释###
+### 官方文档的解释 ###
 
 **name**
 identifies the Spider. It must be unique within a project, that is, you can’t set the same name for different Spiders.  
@@ -96,7 +96,7 @@ identifies the Spider. It must be unique within a project, that is, you can’t 
 
 对于XPath不熟悉
 
-##测试爬虫效果##
+## 测试爬虫效果 ##
 
 	$ scrapy crawl my_crawler
 
@@ -111,7 +111,7 @@ identifies the Spider. It must be unique within a project, that is, you can’t 
 
 
 
-##source##
+## source ##
 
 - [使用Scrapy构建一个网络爬虫](http://python.jobbole.com/87243/)
 - [Scrapy 中文指南](http://wiki.jikexueyuan.com/project/scrapy/)

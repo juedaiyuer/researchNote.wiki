@@ -45,9 +45,30 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     Type "help", "copyright", "credits" or "license" for more information.
 
 
+## 环境管理 ##
+
+使用conda env list查询
+
+	$ conda env list
+	# conda environments:
+	#
+	py2tf10                  /home/juedaiyuer/anaconda3/envs/py2tf10
+	root                  *  /home/juedaiyuer/anaconda3
+
+或者使用conda info -e查询
+
+	$ conda info -e
+	# conda environments:
+	#
+	py2tf10                  /home/juedaiyuer/anaconda3/envs/py2tf10
+	root                  *  /home/juedaiyuer/anaconda3
+
+
+
 ## 创建新的环境 ##
 
     # 指定python版本为2.7，注意至少需要指定python版本或者要安装的包，未指定的情况下，自动安装最新python版本
+	# env_name文件可以在Anaconda安装目录envs文件下找到
     conda create -n env_name python=2.7
     # 同时安装必要的包
     conda create -n env_name numpy matplotlib python=2.7
@@ -56,20 +77,24 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     # 切换到新环境
     source activate env_name
 
-    #退出环境，也可以使用`activate root`切回root环境
+    # 退出环境，也可以使用`activate root`切回root环境
     # linux
     source deactivate env_name
 
-	#移除环境
+	# 移除环境
     conda remove -n env_name --all
 
-	# 向其中安装扩展
+	# 在你创建的环境下，安装额外的包
     conda install -n env_name（环境名称） 扩展名（eg:scipy...）
 
+	# 删除环境中的某个包
+	conda remove --name env_name 删除的包名
 
-### 使用例子 ###
 
-#### 安装tensorflow ####
+
+## 使用例子 ##
+
+### 安装tensorflow ###
 
 	$ conda create -n py2tf10 python=2.7
 
@@ -91,9 +116,15 @@ env success install tell you as follow:
 
 	$ pip install --ignore-installed --upgrade TF_PYTHON_URL
 
-安装tensorflow v1.0版本  
+安装tensorflow v1.0版本
 
     $ pip install --ignore-installed --upgrade https://storage.googleapis.com/tensorflow/linux/cpu/tensorflow-1.0.1-cp27-none-linux_x86_64.whl
+
+
+### python爬虫环境 ###
+
+	$ conda create -n py2crawler python=2.7
+
 
 ## conda的包管理 ##
 
@@ -122,3 +153,7 @@ conda的repo中的扩展不算太新，如果想要更新的，可能要用PyPI�
 ## source ##
 
 - [Anaconda使用总结](http://python.jobbole.com/86236/)
+
+## 输出笔记 ##
+
+

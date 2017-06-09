@@ -1,6 +1,6 @@
 # Wiki #
 
-**Code Review**
+**Code Review 源代码能力**
 
 **waitting...**
 
@@ -106,6 +106,7 @@
 
 ## OS ##
 
+- [os个人主页](https://github.com/juedaiyuer/researchNote/wiki/osHomePage)
 - [Linux个人主页](https://github.com/juedaiyuer/researchNote/wiki/LinuxHomePage)
 - [Window个人主页](https://github.com/juedaiyuer/researchNote/wiki/windowHomePage)
 - [Mac OS个人主页](macOS)
@@ -125,6 +126,7 @@
 - [负载均衡]()
 - [NET个人主页]()---UNTODO
 - [quantum](https://github.com/juedaiyuer/researchNote/wiki/quantumHomePage)
+- [lua]() 游戏编程语言
 - [firefox笔记](https://github.com/juedaiyuer/researchNote/wiki/firefox)
 - [灰色行业个人主页](https://github.com/juedaiyuer/researchNote/wiki/grayIndustry)
 - [分析研究报告个人主页](https://github.com/juedaiyuer/researchNote/wiki/AnalyticalResearchReport)
