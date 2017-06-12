@@ -1,6 +1,7 @@
 # MySQL个人笔记篇 #
 
 - [MySQL示例数据库](https://github.com/juedaiyuer/researchNote/wiki/mysqlExampleDatabase)
+- [mysql安装](https://github.com/juedaiyuer/researchNote/wiki/mysqlinstall)
 - [Mysql---个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mysqlNote)
 - [Mysql---版本笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlVersionUpdate)
 - [Mysql数据库优化](https://github.com/juedaiyuer/researchNote/wiki/mySQLOptimization)
@@ -10,6 +11,7 @@
 - [MySQL5.7的安装](https://github.com/juedaiyuer/researchNote/wiki/mysql5.7install)
 - [mysql组件笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
+- [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
 
 
 ## MySQL5.7版本新特性 ##
@@ -59,7 +61,9 @@
 - [查询执行计划---explain](https://github.com/juedaiyuer/researchNote/wiki/mysqlExplain)
 - [日志管理工具---mysqlbinlog](https://github.com/juedaiyuer/researchNote/wiki/mysqlbinlog)
 
+## 第三方工具 ##
 
+- []()
 
 ## 遇到问题 ##
 

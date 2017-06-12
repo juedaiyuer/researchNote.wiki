@@ -323,9 +323,7 @@
 
 - [能源个人主页](https://github.com/juedaiyuer/researchNote/wiki/energyHomePage)
 - [全球电气资源](http://www.ourger.com/)---微信公众号
-- Matlab
-- PSCAD
-- Digsilent
+
 
 ## web && 网站 && 链接 ##
 

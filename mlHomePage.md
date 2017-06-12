@@ -188,7 +188,7 @@
 
 ## 强化学习 ##
 
----
+
 
 ## source ##
 
@@ -198,6 +198,7 @@
 - [Theano](http://deeplearning.net/software/theano/)
 - [Deeplearning4j](https://deeplearning4j.org/)
 - [torch]()
+- [异步社区](http://www.epubit.com.cn/)
 
 ![dl](https://github.com/juedaiyuer/my_images/blob/master/dl/dl.png)
 
@@ -260,6 +261,9 @@
 - [人类的大脑有哪些天生的设计缺陷？](https://www.zhihu.com/question/32767604/answer/178098239)
 - [认知解码 知乎圆桌](https://www.zhihu.com/roundtable/cognition)
 - [业余时间如何学数据分析？](https://www.zhihu.com/question/22119753)
+- [机器之心提问：如何评价Facebook Training ImageNet in 1 Hour这篇论文?](https://www.zhihu.com/question/60874090/answer/181672076)
+- [机器学习入门到进阶十本好书推荐](https://zhuanlan.zhihu.com/p/27306970)
+- [有哪些你看了以后大呼过瘾的数据分析书？](https://www.zhihu.com/question/60241622/answer/174310709?utm_source=wechat_session&utm_medium=social&utm_campaign=ge13_2&utm_division=ge13_1)
 
 ## book ##
 
@@ -278,6 +282,16 @@
 - 智能时代：大数据与智能革命重新定义未来
 - 心智社会
 - Python机器学习:预测分析核心算法
+- Python高性能编程
+- NLTK基础教程——用NLTK和Python库构建机器学习应用
+- 机器学习与数据科学（基于R的统计学习方法）
+- 实用机器学习
+- Python机器学习实践指南
+- 贝叶斯方法：概率编程与贝叶斯推断
+- TensorFlow技术解析与实战 李嘉璇 [异步社区](http://www.epubit.com.cn/book/details/4862)
+- 概率编程实战
+- Python机器学习——预测分析核心算法
+- 机器学习项目开发实战
 
 ## 文档 ##
 

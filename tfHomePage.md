@@ -115,7 +115,12 @@
 - [sonnet]() deepmind 可在tensorflow中快速构建神经网络
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 - [Tensorflow](https://www.tensorflow.org/)
-- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 
+- [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692)
+
+## Stanford ##
+
+- [CS 20SI: Tensorflow for Deep Learning Research](http://web.stanford.edu/class/cs20si/)
+- [cs 20SI:Tensorflow For Deep Learning Research Stanford Schedule and Syllabus](http://web.stanford.edu/class/cs20si/syllabus.html) 
 
 ## 知乎 ##
 

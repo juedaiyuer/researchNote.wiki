@@ -9,10 +9,11 @@
 - [七牛云](https://www.qiniu.com/)
 
 
-## source ##
+## 知乎墙 ##
 
 - [世界上存在动漫少女般完美的「身体」吗？ 知乎](https://www.zhihu.com/question/28853910/answer/113936387?utm_medium=social&utm_source=ZHShareTargetIDMore)
-
+- [不定更新，99%的人都有用的素材库 大梦Power](https://zhuanlan.zhihu.com/p/27341908s) 已归档
+- [有没有古风图片可以分享？](https://www.zhihu.com/question/48222694/answer/182652052)
 
 ## 微博 ##
 
@@ -29,14 +30,15 @@
 - [站酷](http://www.zcool.com.cn/)
 
 
-## 图库 ##
+## 资源库 ##
 
 >不要因为找不到图而感到忧伤  
 
 - [Pixabay](https://pixabay.com/)
 - [花瓣](http://huaban.com/)
 - LOFTER
+- [Deviantant](http://www.deviantart.com/)
 
-### QQ空间关注 ###
+## QQ空间关注 ##
 
 - [指间糖---相册](https://user.qzone.qq.com/20539127)

@@ -23,6 +23,7 @@
 - [python with as](https://github.com/juedaiyuer/researchNote/wiki/pywithas)
 - [ipynb文件类型](https://github.com/juedaiyuer/researchNote/wiki/ipynb)
 - [simpleHTTPServer](https://github.com/juedaiyuer/researchNote/wiki/pysimpleHTTPServer)
+- [python操作Excel](https://github.com/juedaiyuer/researchNote/wiki/pyExcel)
 
 
 ## 模块 ##
@@ -108,6 +109,12 @@
 
 - [scrapy个人主页](https://github.com/juedaiyuer/researchNote/wiki/scrapy)
 
+## 小工具记录 ##
+
+- [抓取MetArt高清套图](https://github.com/juedaiyuer/researchNote/wiki/fetchMetArtHDPic)
+- [抓取淘宝MM照片](https://github.com/juedaiyuer/researchNote/wiki/fetchtaobaommPic)
+- [利用新接口抓取微信公众号的所有文章]()
+
 ## 自然语言处理 ##
 
 - [NLTK](https://github.com/juedaiyuer/researchNote/wiki/nltk)
@@ -142,10 +149,6 @@
 >需要学习统计学
 
 
-## 知乎 ##
-
-- [gashero 刘晓明](https://www.zhihu.com/people/gashero/answers)
-
 ## Tool ##
 
 - [pycharm个人笔记](https://github.com/juedaiyuer/researchNote/wiki/pycharm)
@@ -155,16 +158,14 @@
 - [Anaconda](https://www.continuum.io/)
 - [「人生苦短，我用 Python」 简书 刘流文](http://www.jianshu.com/p/39fd1ef7869a)
 
+
 ## 知乎 ##
 
+- [gashero 刘晓明](https://www.zhihu.com/people/gashero/answers)
 - [用Python写过哪些【脑洞大开】的小工具？](https://www.zhihu.com/question/33646570)
 - [一行 Python 能实现什么丧心病狂的功能？ 知乎](https://www.zhihu.com/question/37046157)
+- [如何入门 Python 爬虫？](https://www.zhihu.com/question/20899988)
 
-## 小工具记录 ##
-
-- [抓取MetArt高清套图](https://github.com/juedaiyuer/researchNote/wiki/fetchMetArtHDPic)
-- [抓取淘宝MM照片](https://github.com/juedaiyuer/researchNote/wiki/fetchtaobaommPic)
-- [利用新接口抓取微信公众号的所有文章]()
 
 ## 记录墙 ##
 
