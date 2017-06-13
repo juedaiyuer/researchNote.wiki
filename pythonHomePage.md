@@ -157,6 +157,7 @@
 
 - [Anaconda](https://www.continuum.io/)
 - [「人生苦短，我用 Python」 简书 刘流文](http://www.jianshu.com/p/39fd1ef7869a)
+- [jobbole python 伯乐在线资源](https://github.com/jobbole/awesome-python-cn)
 
 
 ## 知乎 ##

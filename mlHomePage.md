@@ -2,9 +2,9 @@
 
 **就在这个方向死磕了...**
 
->Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包
+>Anaconda提供了多种流行的python包，包含了我们常用的numpy,scipy等科学计算的包，不用再考虑安装一个又一个的依赖包  
 
->代码测试时注意本机命令版本，源代码版本是否一致  
+>代码测试时注意本机命令版本，源代码版本是否一致,源代码存放在opensource文件里  
 
 - [Tensorflow个人主页](https://github.com/juedaiyuer/researchNote/wiki/tfHomePage)
 - [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
@@ -17,6 +17,14 @@
 - [硬件](https://github.com/juedaiyuer/researchNote/wiki/aiHardware)
 - [NVIDIA个人主页](https://github.com/juedaiyuer/researchNote/wiki/nvidiaHomePage)
 - [知识图谱个人主页](https://github.com/juedaiyuer/researchNote/wiki/kgHomePage)
+- [GAN个人主页](https://github.com/juedaiyuer/researchNote/wiki/ganHomePage)
+- [pytorch](https://github.com/juedaiyuer/researchNote/wiki/pytorchHomePage)
+- [NLP个人主页](https://github.com/juedaiyuer/researchNote/wiki/nlpHomePage)
+- [caffe个人主页](https://github.com/juedaiyuer/researchNote/wiki/caffeHomePage)
+- Theano
+- keras
+- [CNTK](https://github.com/juedaiyuer/researchNote/wiki/cntkHomePage)
+- [Deeplearning4j](https://github.com/juedaiyuer/researchNote/wiki/deeplearning4jHomePage)
 
 ## Note ##
 
@@ -24,7 +32,6 @@
 - [核函数](https://github.com/juedaiyuer/researchNote/wiki/mlkernel)
 - [描述性统计](https://github.com/juedaiyuer/researchNote/wiki/descriptiveStatistics)
 - [蒙特卡罗算法笔记](https://github.com/juedaiyuer/researchNote/wiki/monteCarloNote )
-- [ImageNet数据库](http://www.image-net.org/)
 - [梯度](https://github.com/juedaiyuer/researchNote/wiki/gradient)
 - [全连接层](https://github.com/juedaiyuer/researchNote/wiki/fc)
 - [batch size](https://github.com/juedaiyuer/researchNote/wiki/batchsize)
@@ -59,58 +66,17 @@
 - [朴素贝叶斯](https://github.com/juedaiyuer/researchNote/wiki/naiveBayes)
 
 
-
-
 ## SVM ##
 
 - [svm笔记](https://github.com/juedaiyuer/researchNote/wiki/svmNote)-svm的个人起点
 - [scikit-learn里面的支持向量机](https://github.com/juedaiyuer/researchNote/wiki/sklearnsvm)
 - [libsvm]()
 
-## 6. NLP ##
-
->自然语言处理  
-
-- [karthikncode/nlp-datasets github](https://github.com/karthikncode/nlp-datasets)
-
-### 6.1 情感分析 ###
-
-
-
-
-
-
-## 9. Caffe ##
-
->代码已归档opensource  
-
-## 10. Theano ##
-
->代码已归档opensource  
-
-
-
-
-
-## 12. keras ##
-
-
-
-
-## Pytorch ##
 
 ## Chainer ##
 
-## CNTK ##
-
->微软的深度学习工具包  
-
->已归档opensource  
 
 
-## Deeplearning4j ##
-
->专注于神经网络的Java库,可扩展并集成 Spark，Hadoop和其他基于Java的分布式集成软件  
 
 
 ## Torch ##
@@ -167,14 +133,10 @@
 
 ## 迁移学习 ##
 
-## 对抗网络 ##
-
-- [GAN笔记](https://github.com/juedaiyuer/researchNote/wiki/ganNote)
 
 
-### source ###
 
-- [nightrome/really-awesome-gan](https://github.com/nightrome/really-awesome-gan)
+
 
 ## chatbot ##
 
@@ -189,36 +151,7 @@
 ## 强化学习 ##
 
 
-
-## source ##
-
-- [PaddlePaddle](http://www.paddlepaddle.org/)
-- [TensorFlow](https://www.tensorflow.org/)---doing---[Github](https://github.com/BVLC/caffe)
-- [CAFFE](http://caffe.berkeleyvision.org/)---doing
-- [Theano](http://deeplearning.net/software/theano/)
-- [Deeplearning4j](https://deeplearning4j.org/)
-- [torch]()
-- [异步社区](http://www.epubit.com.cn/)
-
 ![dl](https://github.com/juedaiyuer/my_images/blob/master/dl/dl.png)
-
-
-
-## source ##
-
-- [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
-- [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
-
-## Blog ##
-
-- [zouxy09-CSDN](http://blog.csdn.net/zouxy09/article/details/14222605)
-
-## website ##
-
-- [About云](http://www.aboutyun.com/)
-- [AI100](http://forum.ai100.com.cn/) 机器学习日报
-- [机器之心](http://www.jiqizhixin.com/) 公众号
-
 
 
 ## doing ##
@@ -240,18 +173,31 @@
 - [exacity/deeplearningbook-chinese](https://github.com/exacity/deeplearningbook-chinese) Ian Goodfellow,Yoshua Bengio,Aaron Courville [Deep Learning Book Chinese Translation 在线阅读](https://exacity.github.io/deeplearningbook-chinese/)
 - [UFLDL教程](http://ufldl.stanford.edu/wiki/index.php/UFLDL%E6%95%99%E7%A8%8B)
 - [DeepLearning 0.1 documentation](http://www.deeplearning.net/tutorial/contents.html)
+- [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
+- [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
 
 ## blog ##
 
 - [LeftNotEasy - Wangda Tan](http://www.cnblogs.com/LeftNotEasy/)
 - [jasonfreak ](https://home.cnblogs.com/u/jasonfreak/)
 - [超智能体](https://yjango.gitbooks.io/superorganism/content/dai_ma_yan_shi.html) doing
+- [zouxy09-CSDN](http://blog.csdn.net/zouxy09/article/details/14222605)
 
 ## web ##
 
 - [kaggle](https://www.kaggle.com/)
 - [AI100](http://forum.ai100.com.cn/) 机器学习日报
 - [openai]()
+- [About云](http://www.aboutyun.com/)
+- [AI100](http://forum.ai100.com.cn/) 机器学习日报
+- [机器之心](http://www.jiqizhixin.com/) 公众号
+- [PaddlePaddle](http://www.paddlepaddle.org/)
+- [TensorFlow](https://www.tensorflow.org/)---doing---[Github](https://github.com/BVLC/caffe)
+- [CAFFE](http://caffe.berkeleyvision.org/)---doing
+- [Theano](http://deeplearning.net/software/theano/)
+- [Deeplearning4j](https://deeplearning4j.org/)
+- [torch]()
+- [异步社区](http://www.epubit.com.cn/)
 
 ## 知乎墙 ##
 
