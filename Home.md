@@ -183,6 +183,7 @@
 
 ### 使用工具 ###
 
+- [知识管理](https://github.com/juedaiyuer/researchNote/wiki/knowledgemanagement)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
 - [Sublime Text使用笔记](https://github.com/juedaiyuer/researchNote/wiki/ST)
