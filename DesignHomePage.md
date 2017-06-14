@@ -8,16 +8,29 @@
 - 百度云
 - [七牛云](https://www.qiniu.com/)
 
+## source ##
+
+- [WordArt](https://wordart.com/) 文字云在线生成网站
+- Shape Collage Pro 图片排版成各种形状
+- [bgpatterns](http://bgpatterns.com/)
+- BenVista PhotoZoom Pro 图片放大工具，失真很少
+- markdown here 谷歌插件
+- JDownloader2
 
 ## 知乎墙 ##
 
 - [世界上存在动漫少女般完美的「身体」吗？ 知乎](https://www.zhihu.com/question/28853910/answer/113936387?utm_medium=social&utm_source=ZHShareTargetIDMore)
 - [不定更新，99%的人都有用的素材库 大梦Power](https://zhuanlan.zhihu.com/p/27341908s) 已归档
 - [有没有古风图片可以分享？](https://www.zhihu.com/question/48222694/answer/182652052)
+- [最良心的软件可以良心到什么程度？](https://www.zhihu.com/question/52157612/answer/183591149)
 
 ## 微博 ##
 
 - [ZW711](http://weibo.com/zw711?refer_flag=1001030103_&noscale_head=1&is_hot=1#_rnd1495766344310) [世界上存在动漫少女般完美的「身体」吗？ 知乎](https://www.zhihu.com/question/28853910/answer/113936387?utm_medium=social&utm_source=ZHShareTargetIDMore) 
+
+## 公众号 ##
+
+- 利兄日志
 
 ## web ##
 

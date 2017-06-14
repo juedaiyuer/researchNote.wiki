@@ -94,9 +94,7 @@
 - [端口](https://github.com/juedaiyuer/researchNote/wiki/port)
 - [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
 - [ssh](https://github.com/juedaiyuer/researchNote/wiki/ssh)
-
-
-
+- [youtube-dl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要被名字骗了，其实它什么都能下
 
 
 ### 磁盘管理 ###
@@ -170,6 +168,7 @@
 - [鸟哥的Linux私房菜-官网](http://cn.linux.vbird.org/)
 - [Linux命令大全](http://man.linuxde.net/)
 - [Linux开源中文社区](https://linux.cn/)
+- ABBYY 图片识别软件，图转文
 
 
 ## web ##
@@ -180,8 +179,12 @@
 
 - [Linux 精华区](https://www.zhihu.com/topic/19554300/top-answers)
 - [UNIX 文化中有哪些元素？](https://www.zhihu.com/question/22605441)
-- [如何更深入地学习 Linux？](https://www.zhihu.com/question/23564190)
+- [如何更深入地学习Linux？](https://www.zhihu.com/question/23564190)
+
+## 知乎 ##
+
+- [最良心的软件可以良心到什么程度？](https://www.zhihu.com/question/52157612)
 
 ## 记录墙 ##
 
-linux的，各种技术，高大上，忽悠，最终高薪...(忘记出自哪里了？)
+linux的，各种技术，高大上，忽悠，最终高薪...

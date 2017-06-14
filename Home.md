@@ -135,6 +135,7 @@
 - [汇编语言个人主页](https://github.com/juedaiyuer/researchNote/wiki/assemblylanguage)
 - [地图个人主页](https://github.com/juedaiyuer/researchNote/wiki/mapHomePage)
 - [经济个人主页](https://github.com/juedaiyuer/researchNote/wiki/economyHomePage)
+- [GIS个人主页](https://github.com/juedaiyuer/researchNote/wiki/gisHomePage)
 
 
 >异构运算，GPU....
@@ -193,9 +194,10 @@
 - [secureRCT]()
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
-- [VS Code-微软](vsCode)
+- [VS Code-微软](https://github.com/juedaiyuer/researchNote/wiki/vsCode) （专业的、强大的、开源的、社区超强的、免费的、跨平台的，不给其他编辑器留活路的）
 - viso
 - [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
+- [TeamViewer](https://github.com/juedaiyuer/researchNote/wiki/teamviewer) 远程控制 基本打通所有平台
 
 
 ### 代码托管 ###
