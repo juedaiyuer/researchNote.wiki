@@ -184,6 +184,7 @@
 
 ### 使用工具 ###
 
+- [工具表单](https://github.com/juedaiyuer/researchNote/wiki/toolList)
 - [知识管理](https://github.com/juedaiyuer/researchNote/wiki/knowledgemanagement)
 - [wiki管理](https://github.com/juedaiyuer/researchNote/wiki/wikiHomePage)-gollum
 - [Markdown](https://github.com/juedaiyuer/researchNote/wiki/markdown)
@@ -522,6 +523,7 @@
 - 刺总（吴翰清）
 - [翟博客](http://www.zhaizhouwei.cn/)---Hadoop核心技术
 - [研究者July](http://weibo.com/julyweibo?is_hot=1&noscale_head=1#_0)-七月在线创始人兼CEO
+- [https://www.urlteam.org/](https://www.urlteam.org/) [luyishisi-Github](https://github.com/luyishisi)
 
 
 ### 博客园 ###

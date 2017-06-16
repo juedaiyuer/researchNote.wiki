@@ -26,7 +26,19 @@
 
 - [Scrapy轻松定制网络爬虫](http://blog.pluskid.org/?p=366)
 - [开源爬虫框架各有什么优缺点-知乎](https://www.zhihu.com/question/27042168)
+- [URL-team](https://www.urlteam.org/)
 
+## 知乎 ##
+
+- [python爬虫学到什么样就可以找工作了](https://www.zhihu.com/question/61103114/answer/183926752)
+
+## 知乎专栏 ##
+
+- [Urlteam](https://zhuanlan.zhihu.com/c_68756530)
+
+## Github ##
+
+- [luyishisi](https://github.com/luyishisi)
 
 ## Book ##
 
