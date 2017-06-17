@@ -64,7 +64,6 @@
 
 - [自己的资源整理](https://github.com/juedaiyuer/researchNote/wiki/mlSourceNote)
 - [机器学习个人主页](https://github.com/juedaiyuer/researchNote/wiki/mlHomePage) 包含深度学习
-- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [计算机视觉个人主页](https://github.com/juedaiyuer/researchNote/wiki/cvHomePage)
 - [蚁群]()
 - [CUDA](https://github.com/juedaiyuer/researchNote/wiki/cudaHomePage)
@@ -136,6 +135,7 @@
 - [地图个人主页](https://github.com/juedaiyuer/researchNote/wiki/mapHomePage)
 - [经济个人主页](https://github.com/juedaiyuer/researchNote/wiki/economyHomePage)
 - [GIS个人主页](https://github.com/juedaiyuer/researchNote/wiki/gisHomePage)
+- [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 
 
 >异构运算，GPU....

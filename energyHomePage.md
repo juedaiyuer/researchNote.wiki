@@ -12,7 +12,7 @@
 - CAD
 - Autocad
 - superwork
-- Matlab
+- [Matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - PSCAD
 - Digsilent
 
@@ -24,6 +24,10 @@
 - [实时数据库与SCADA究竟有什么区别?](https://www.zhihu.com/question/42225682)
 - [数据采集与监控系统 (SCADA) 的安全性如何？](https://www.zhihu.com/question/22252349)
 
+
+## 期刊 ##
+
+- 电力类期刊官方网站 已归档
 
 ## 记录墙 ##
 

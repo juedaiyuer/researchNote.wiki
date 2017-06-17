@@ -1,8 +1,8 @@
-#Matlab个人主页#
+# Matlab个人主页 #
 
 - [ubuntu---matlab安装](https://github.com/juedaiyuer/researchNote/wiki/ubuntuInstallMatlab)
 
-##Matlab玩转AI##
+## Matlab玩转AI ##
 
 - 遗传算法原理与应用
 - 详解matlab在最优化计算中的应用
@@ -13,6 +13,6 @@
 
 
 
-##遗传算法##
+## 遗传算法 ##
 
 
