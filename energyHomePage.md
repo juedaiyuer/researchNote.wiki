@@ -2,6 +2,8 @@
 
 - 电力系统暂态分析
 - 综合智慧能源
+- [储能](https://github.com/juedaiyuer/researchNote/wiki/energyStorage)
+- [工控系统](https://github.com/juedaiyuer/researchNote/wiki/IndustrialControlSystem)
 
 ## doing ##
 
@@ -31,11 +33,14 @@
 
 ## 记录墙 ##
 
-
+- 百度文库需要好好利用一下
 
 ## 商业模式 ##
 
-- BOT 建设-经营-转让
-- BOO 建设-拥有-运营
-- EMC 合同能源管理
-- PPP 公私合营
+- [商业模式](https://github.com/juedaiyuer/researchNote/wiki/businessModel)
+
+
+## web ##
+
+- [安监局](http://www.chinasafety.gov.cn/newpage/)
+- [武汉博晟安全技术有限公司](http://www.bsh-safety.com/) 国家电投河北公司培训平台（使用过）
