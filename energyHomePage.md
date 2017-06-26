@@ -8,6 +8,7 @@
 ## doing ##
 
 - [doing列表](https://github.com/juedaiyuer/researchNote/wiki/energydoinglist)
+- [爬虫抓取安全事故](https://github.com/juedaiyuer/researchNote/wiki/CrawlerSecurityIncidents)
 
 ## 工具 ##
 
@@ -26,10 +27,25 @@
 - [实时数据库与SCADA究竟有什么区别?](https://www.zhihu.com/question/42225682)
 - [数据采集与监控系统 (SCADA) 的安全性如何？](https://www.zhihu.com/question/22252349)
 
+## 微信公众号 ##
+
+- 电气观察
+
 
 ## 期刊 ##
 
+- 中国电机工程学报
+- 电力系统自动化
+- 电网技术
+- 电工技术学报
+- 电力系统保护与控制
+- 高电压技术
+- 电力自动化设备
+- 电力系统及其自动化学报
+- 电机与控制学报
+- 南方电网技术
 - 电力类期刊官方网站 已归档
+- 一张图看懂：中国电气领域十大期刊 已归档
 
 ## 记录墙 ##
 
@@ -39,6 +55,10 @@
 
 - [商业模式](https://github.com/juedaiyuer/researchNote/wiki/businessModel)
 
+## source ##
+
+- 一张图看懂：电气工程师职称评定 已归档
+- 榜单丨2017年中国500最具价值品牌榜出炉 已归档
 
 ## web ##
 

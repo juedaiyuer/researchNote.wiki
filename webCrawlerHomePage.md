@@ -1,6 +1,5 @@
 # 爬虫个人主页 #
 
-![webcrawlercompare.png](https://github.com/juedaiyuer/my_images/blob/master/webcrawler/webcrawlercompare.png)
 
 - [scrapy个人主页](https://github.com/juedaiyuer/researchNote/wiki/scrapy)
 
@@ -43,3 +42,7 @@
 ## Book ##
 
 - 自己动手写网络爬虫（已归档）
+
+## 图片墙 ##
+
+![webcrawlercompare.png](https://github.com/juedaiyuer/my_images/blob/master/webcrawler/webcrawlercompare.png)

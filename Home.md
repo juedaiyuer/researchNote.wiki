@@ -6,6 +6,8 @@
 
 **身体才是革命的本钱**
 
+**要说PM，而不是项目经理。要说架构，算法，而不是敲代码。**
+
 ## 工作日志扩充脑容量 ##
 
 - 个人知识体系
@@ -253,6 +255,7 @@
 - [Redis个人笔记篇]()
 - [Memached]()
 - [Cassandra个人主页](https://github.com/juedaiyuer/researchNote/wiki/CassandraHomePage)
+- [Access]()
 - [SQL注入]()
 
 ## 极客 ##

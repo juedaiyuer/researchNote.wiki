@@ -4,6 +4,7 @@
 - [scrapy初步笔记](https://github.com/juedaiyuer/researchNote/wiki/scrapyNote)-scrpy的初步测试与笔记
 - [官方文档测试](https://github.com/juedaiyuer/researchNote/wiki/scrapyOfficialDocumentsTest)
 - [scrapy](https://scrapy.org/)
+- [图片下载管道篇](https://github.com/juedaiyuer/researchNote/wiki/scrapyDownPic)
 
 
 ## Pic ##
