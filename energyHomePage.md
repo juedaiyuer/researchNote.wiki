@@ -26,6 +26,7 @@
 - [风电、光伏等新能源可以直接并入电网么？有哪些技术问题需要解决？](https://www.zhihu.com/question/28984074/answer/124292882)
 - [实时数据库与SCADA究竟有什么区别?](https://www.zhihu.com/question/42225682)
 - [数据采集与监控系统 (SCADA) 的安全性如何？](https://www.zhihu.com/question/22252349)
+- 「能源大数据」如何玩转光伏大数据 知乎Live 已归档
 
 ## 微信公众号 ##
 
@@ -51,6 +52,10 @@
 
 - 百度文库需要好好利用一下
 
+## 阅读记录墙 ##
+
+- [阅读过的表单](https://github.com/juedaiyuer/researchNote/wiki/readlist)
+
 ## 商业模式 ##
 
 - [商业模式](https://github.com/juedaiyuer/researchNote/wiki/businessModel)
@@ -59,6 +64,13 @@
 
 - 一张图看懂：电气工程师职称评定 已归档
 - 榜单丨2017年中国500最具价值品牌榜出炉 已归档
+
+## 国家电网 ##
+
+
+- 继电保护培训教材 已归档
+- 电气设备及运行维护
+- IEC61850应用入门 中国电力出版社
 
 ## web ##
 
