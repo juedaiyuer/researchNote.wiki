@@ -6,7 +6,9 @@
 
 **身体才是革命的本钱**
 
-**要说PM，而不是项目经理。要说架构，算法，而不是敲代码。**
+**PM**
+
+**不要让自己的路越来越窄，自己的选择越来越少**
 
 ## 工作日志扩充脑容量 ##
 
@@ -382,6 +384,7 @@
 - [百度云资源论坛](http://www.mxroom.com/)
 - [博文视点](http://www.broadview.com.cn/)
 - [七月在线](http://julyedu.com/)
+- [无所不能](http://www.wusuobuneng.com/)
 
 
 ### source ###
