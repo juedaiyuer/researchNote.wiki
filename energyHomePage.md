@@ -1,5 +1,7 @@
 # 工作笔记 #
 
+**能源与敲代码之间的结合**
+
 - 电力系统暂态分析
 - 综合智慧能源
 - [储能](https://github.com/juedaiyuer/researchNote/wiki/energyStorage)
