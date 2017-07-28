@@ -10,7 +10,7 @@
 
 **不要让自己的路越来越窄，自己的选择越来越少**
 
-**海量数据与有限时间矛盾，博弈**
+**海量数据,有限时间,有限精力**
 
 ## 工作日志扩充脑容量 ##
 
@@ -299,19 +299,21 @@
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
 
-## weapon ##
+## weapon && 军事##
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
+
+>上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 ## 硬件 ##
 
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
+- [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
 
 工控机，研祥  
 
 电子设计，嵌入式  
 
-无人机  
 
 ## UNTODO ##
 
@@ -324,8 +326,6 @@
 - 树霉派
 
 >将来有时间了，一定玩玩仿真，都没有继续深入  
-
->上学的时候忙于考试，压力太大；大学的时候非常厌学，工作之后就放下了。今后应该继续军事发烧友的行列了---2017.1.2  
 
 
 ## 能源 ##
@@ -638,6 +638,8 @@
 - 学会使用调用非常不错的轮子，使用现成的工具库toolkit
 - 开源代码轮子opensource目录，个人代码mycode目录
 
+
+**慎言主义**
 
 
 

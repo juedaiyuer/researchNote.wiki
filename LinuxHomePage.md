@@ -27,11 +27,9 @@
 - [Linux中文输入法---Fcitx](https://github.com/juedaiyuer/researchNote/wiki/fcitx)
 - [Linux系统定时任务](https://github.com/juedaiyuer/researchNote/wiki/crontab)
 - [PPA](https://github.com/juedaiyuer/researchNote/wiki/ppa)
-- [Ubuntu快捷键](https://github.com/juedaiyuer/researchNote/wiki/ubuntuShortcut)
 - [LVM](https://github.com/juedaiyuer/researchNote/wiki/LVM)
 - [Linux壁纸](https://github.com/juedaiyuer/researchNote/wiki/linuxWallpaper)
 - [Linux目录结构](https://github.com/juedaiyuer/researchNote/wiki/directoryStructure)
-- [ubuntu桌面快捷方式](https://github.com/juedaiyuer/researchNote/wiki/ubuntuDesktopShortcut)
 - [正则表达式](https://github.com/juedaiyuer/researchNote/wiki/RegularExpression)
 - [shell个人主页](https://github.com/juedaiyuer/researchNote/wiki/shellHomePage)
 - [驱动和固件](https://github.com/juedaiyuer/researchNote/wiki/driverfirmware)
@@ -41,6 +39,13 @@
 - [linux下查看文件编码及修改编码](https://github.com/juedaiyuer/researchNote/wiki/linuxfileEncode)
 - [IRC频道]()
 - [邮件列表]()
+
+
+## ubuntu使用笔记 ##
+
+- [ubuntu桌面快捷方式](https://github.com/juedaiyuer/researchNote/wiki/ubuntuDesktopShortcut)
+- [Ubuntu快捷键](https://github.com/juedaiyuer/researchNote/wiki/ubuntuShortcut)
+- [Ubuntu常用软件合集 ](http://www.lvzejun.cn/2015/03/31/ubuntu-software/)
 
 
 ## 内核篇 ##

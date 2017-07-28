@@ -12,6 +12,12 @@
 - [doing列表](https://github.com/juedaiyuer/researchNote/wiki/energydoinglist)
 - [爬虫抓取安全事故](https://github.com/juedaiyuer/researchNote/wiki/CrawlerSecurityIncidents)
 
+## 能源类别 ##
+
+- [新能源](https://github.com/juedaiyuer/researchNote/wiki/newenergy)
+- [垃圾发电](https://github.com/juedaiyuer/researchNote/wiki/garbagepower)
+
+
 ## 工具 ##
 
 - CAD
@@ -33,6 +39,7 @@
 ## 微信公众号 ##
 
 - 电气观察
+- 能源杂志
 
 
 ## 期刊 ##
