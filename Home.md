@@ -18,6 +18,8 @@
 - 树状图
 - 知识图谱（个人版本）
 - 页面记录墙
+- [researchNote](https://github.com/juedaiyuer/researchNote/wiki)
+
 
 ## 第二大脑 ##
 
