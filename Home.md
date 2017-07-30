@@ -12,6 +12,8 @@
 
 **海量数据,有限时间,有限精力**
 
+**关于架构：要有把世界拆了，重新架构的折腾劲。怎么感觉有玄幻小说的范儿**
+
 ## 工作日志扩充脑容量 ##
 
 - 个人知识体系
@@ -126,6 +128,7 @@
 - [环境变量---个人版](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
 - [网络个人主页](https://github.com/juedaiyuer/researchNote/wiki/networkHomePage)
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
+- [javascript个人主页](https://github.com/juedaiyuer/researchNote/wiki/jsHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/researchNote/wiki/performanceTestHomePage)
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
@@ -642,6 +645,8 @@
 
 
 **慎言主义**
+
+**再牛逼的梦想，也不如傻逼似的坚持**
 
 
 
