@@ -130,6 +130,7 @@
 - [java个人主页](https://github.com/juedaiyuer/researchNote/wiki/JavaHomePage)
 - [javascript个人主页](https://github.com/juedaiyuer/researchNote/wiki/jsHomePage)
 - [PHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/phpHomePage)
+- [Ruby个人主页](https://github.com/juedaiyuer/researchNote/wiki/rubyHomePage)
 - [性能测试个人主页](https://github.com/juedaiyuer/researchNote/wiki/performanceTestHomePage)
 - [图像处理个人主页](https://github.com/juedaiyuer/researchNote/wiki/imageProcessingHomePage)
 - [VR个人主页](https://github.com/juedaiyuer/researchNote/wiki/VRHomePage)

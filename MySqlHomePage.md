@@ -12,6 +12,7 @@
 - [mysql组件笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
 - [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
+- [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1)
 
 
 ## MySQL5.7版本新特性 ##
@@ -88,6 +89,11 @@
 - 高性能MySQL
 - MySQL数据库开发，优化与管理维护
 - MySQL运维内参：MySQL、Galera、Inception核心原理与最佳实践 周彦伟
+
+
+## web ##
+
+- [mysql官方网站](https://www.mysql.com/)
 
 
 

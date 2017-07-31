@@ -1,6 +1,6 @@
-#jdbc笔记#
+# jdbc笔记 #
 
-##JDBC使用详解##
+## JDBC使用详解 ##
 
 **加载驱动程序**
 
@@ -8,9 +8,11 @@
 	Class.forName("com.mysql.jdbc.Driver"); 加载Mysql驱动
 	Class.forName("oracle.jdbc.driver.OracleDriver"); 加载Oracle驱动
 
-##驱动包##
+## 驱动包 ##
 
-###驱动包下载地址###
+Java连接MySQL需要驱动包  
+
+### 驱动包下载地址 ###
 
 [Mysql JDBC驱动包下载](http://dev.mysql.com/downloads/connector/j/)
 
@@ -85,6 +87,9 @@ Add JARS
 *Web项目导包(Web项目需要使用到数据库)*
 
 驱动程序包复制到WEB-INF/lib文件夹下  
+
+## Intellij ideal下的导入 ##
+
 
 
 
