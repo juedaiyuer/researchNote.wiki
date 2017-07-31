@@ -66,7 +66,7 @@
 
 ### PDF阅读器 ###
 
-- okular（KDE程序）
+- [okular](https://github.com/juedaiyuer/researchNote/wiki/okular)（KDE程序）
 
 ### 百度云网盘 ###
 

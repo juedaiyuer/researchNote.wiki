@@ -1,4 +1,4 @@
-#个人环境变量设置#
+# 个人环境变量设置 #
 
 简单的说，计算机在执行命令的时候是在环境变量找对应命令的位置的  
 
@@ -6,7 +6,7 @@
 
 调用轮子，轮子所在的位置;调用命令，命令的所在  
 
-##系统级##
+## 系统级 ##
 
 **/etc/profile**
 在登录时，操作系统定制用户环境时使用的第一个文件，为系统的每个用户设置环境信息  
@@ -19,7 +19,7 @@
 **/etc/environment**
 在登录时操作系统使用的第二个文件,系统在读取你自己的profile前,设置环境文件的环境变量
 
-##profile与environment##
+## profile与environment ##
 
 environment是设置整个系统的环境，profile是设置所有用户的环境。前者与登录用户无关，后者有关  
 
@@ -35,14 +35,14 @@ profile-environment-.profile-.env
 
 如果同一个变量在用户环境profile和系统环境environment，不同的值应该以用户环境为准  
 
-##临时作用##
+## 临时作用 ##
 
 **shell时export**
 
 shell执行程序时，会提供一组环境变量，export可新增，修改或删除环境变量，供后续执行的程序使用，仅作用于此登录操作
 
 
-##用户级##
+## 用户级 ##
 
 **~/.profile**
 在登录时用到的第三个文件  
@@ -69,7 +69,7 @@ bashrc是交互式non-login方式进入bash运行
 用户级的环境变量设置文件
 
 
-##登录执行文件过程##
+## 登录执行文件过程 ##
 
 **登录Linux**
 
@@ -85,21 +85,21 @@ bashrc是交互式non-login方式进入bash运行
 
 ~/.bash_logout
 
-##设置环境变量的方法##
+## 设置环境变量的方法 ##
 
 /etc/profile 全局，随系统启动设置  
 /root/.profile /home/username/.profile 只对当前窗口有效  
 /root/.bashrc /home/username/.bashrc 随系统启动，设置用户的环境变量；平时设置这个就可以
 
-###控制台###
+### 控制台 ###
 
 	$PATH="$PATH:/you_set_path"
 
-###修改profile文件###
+### 修改profile文件 ###
 
 	sudo vim /etc/profile
 
-###修改.bashrc文件###
+### 修改.bashrc文件 ###
 
 	sudo vim /root/.bashrc
     #在文件中加入下面的代码
@@ -107,7 +107,7 @@ bashrc是交互式non-login方式进入bash运行
 
 
 
-##自己环境变量配置##
+## 自己环境变量配置 ##
 
 修改配置文件后,必须注销重新登录才能生效,使用source不用重新登录.  
 
@@ -118,6 +118,12 @@ bashrc是交互式non-login方式进入bash运行
 	export JAVA_HOME=/usr/jdk1.8.0_65
 	export PATH=$JAVA_HOME/bin:$PATH
 	export CLASSPATH=.:/usr/jdk1.8.0_65/jre/lib
+
+	#java set2
+	export JAVA_HOME=/home/juedaiyuer/opensource/jdk1.8.0_144
+	export JRE_HOME=${JAVA_HOME}/jre
+	export PATH=${JAVA_HOME}/bin:$PATH
+	export CLASSPATH=.:${JAVA_HOME}/lib:${JRE_HOME}/lib
 
 	#hadoop set
 	export HADOOP_HOME=/usr/hadoop-2.7.1
@@ -137,6 +143,7 @@ bashrc是交互式non-login方式进入bash运行
 ##source##
 
 - [Ubuntu系统环境变量详解](http://www.linuxidc.com/Linux/2016-09/135476.htm)
+- [Ubuntu 14.04安装JDK1.8.0_25与配置环境变量](http://www.linuxidc.com/Linux/2015-01/112030.htm)
 
 
 

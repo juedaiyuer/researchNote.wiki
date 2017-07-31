@@ -1,5 +1,7 @@
 # java个人首页 #
 
+- [Oracle官方网站](http://www.oracle.com/technetwork/java/javase/overview/index.html)
+
 ## doing #
 
 - [我来告诉你，草根程序员如何进入BAT](http://blog.jobbole.com/107224/)
@@ -14,8 +16,6 @@
 - [eclipse笔记](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
 
-
-
 ## 基础篇 ##
 
 - [JDK的具体安装](https://github.com/juedaiyuer/researchNote/wiki/jdk)
@@ -27,11 +27,9 @@
 - [javac](https://github.com/juedaiyuer/researchNote/wiki/javac.md)
 - [final关键字](https://github.com/juedaiyuer/researchNote/wiki/javafinal)
 
-
 ## 文档汇集 ##
 
 - [java的Comparable<T>接口](https://github.com/juedaiyuer/researchNote/wiki/javaComparableInterface)
-
 
 ## Collection集合 ##
 
@@ -39,12 +37,9 @@
 - [Java中Map的用法笔记](https://github.com/juedaiyuer/researchNote/wiki/javaMap)
 - [hashMap笔记](https://github.com/juedaiyuer/researchNote/wiki/HashMap)
 
-
 ## IO ##
 
 - [FileInputStream](https://github.com/juedaiyuer/researchNote/wiki/javaIOFileInputStream)
-
-
 
 ## NIO ##
 
@@ -54,8 +49,6 @@
 - [NIO-channel](https://github.com/juedaiyuer/researchNote/wiki/javaNIOChannel)
 - [NIO-Buffer](https://github.com/juedaiyuer/researchNote/wiki/javaNIOBuffer)
 - [NIO-scatter与gather](https://github.com/juedaiyuer/researchNote/wiki/javaNIOScatterAndGather)
-
-
 
 ## java多线程 ##
 
@@ -70,16 +63,12 @@
 - [java线程池](https://github.com/juedaiyuer/researchNote/wiki/javaThreadPool)
 - [concurrentHashMap](https://github.com/juedaiyuer/researchNote/wiki/concurrentHashMap)
 
-
 ## JVM ##
 
 - [Java虚拟机学习(1):体系结构内存模型ImportNew](http://www.importnew.com/22217.html)
 - [JVM笔记](https://github.com/juedaiyuer/researchNote/wiki/JVMNote)
 
-
 ## 日志 ##
-
-
 
 
 ## Spring篇 ##
@@ -97,6 +86,7 @@
 ## javaEE ##
 
 - [jsp](https://github.com/juedaiyuer/researchNote/wiki/jspNote)
+- [jsp的一个尝试](https://github.com/juedaiyuer/researchNote/wiki/jspDo) jsp输入框插入mysql的一次小记
 - [servlet](https://github.com/juedaiyuer/researchNote/wiki/servletNote)
 - [过滤器](https://github.com/juedaiyuer/researchNote/wiki/javaFilter)
 - [监听器](https://github.com/juedaiyuer/researchNote/wiki/monitor)
@@ -117,23 +107,17 @@
 - [源码分析]()
 
 
----
 
 ## Netty分析 ##
 
 
 
----
+
 
 ## Lucene ##
 
 全文检索工具包
 
-
-
-
-
----
 
 
 ## 项目 ##
@@ -143,7 +127,7 @@
 - [数据库设计](https://github.com/juedaiyuer/researchNote/wiki/secKillDataBase)
 - [秒杀系统---DAO](https://github.com/juedaiyuer/researchNote/wiki/secKillDao)
 
----
+
 
 ## source ##
 
@@ -160,7 +144,7 @@
 - [Runoob.com Java](http://www.runoob.com/)
 - [极客学院java-wiki](http://wiki.jikexueyuan.com/list/java/)
 
----
+
 
 ## 博客 ##
 
@@ -177,7 +161,14 @@
 - 深入理解Java虚拟机
 
 
+## 记录墙 ##
 
+1 JAVA是和C/C++一个等级的强类型编程语言,是纯面向对象的，比起JSP和JAVASCRIPT要复杂的多，一般学好JAVA就能很容易转向其他两门语言。
+
+2 JSP是JAVA SERVER PAGE的首字母缩写，顾名思义，是JAVA的服务端页面，其动态语法部分完全是JAVA规范。JSP是和ASP,PHP一样的服务器端语言,主要用来制作网站后台的技术（但现在一般不使用了，2014年起基本都开始使用模板引擎技术如velocity等）。
+
+3 JAVASCRIPT从其名称含义是JAVA脚本，是在浏览器中运行的脚本语言，由于其大部分语法规范取自于JAVA语法规范，所以取名为JAVASCRIPT（其实和JAVA没多大关系，是由Netscape公司的Brendan Eich，在网景导航者浏览器上首次设计实现而成。因为Netscape与Sun合作，Netscape管理层希望它外观看起来像Java，因此取名为JavaScript）。JAVASCRIPT是一门基于对象的弱类型脚本编程语言,主要用来制作网页前台的技术.并且是现在比较热门的AJAX技术的核心.
+总的来说Java是用于后台的编程语言，JSP和JavaScript是用于前台页面编程
 
 
 

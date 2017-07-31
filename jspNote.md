@@ -1,4 +1,4 @@
-#jsp个人笔记#
+# jsp个人笔记 #
 
 静态网页 html/css  
 动态网页 jsp,asp,php  
@@ -572,12 +572,11 @@ tomcat处理静态Html的能力不如apache
 tomcat在线管理  
 
 
----
 
-source  
+## source ##
 
-1. imooc-[JAVA遇见HTML--JSP篇]
-2. evernote[JSP九大内置对象] tag:jsp
+- imooc-[JAVA遇见HTML--JSP篇]
+- evernote[JSP九大内置对象] tag:jsp
 
 
 

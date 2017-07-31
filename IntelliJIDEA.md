@@ -1,5 +1,7 @@
 # IntellijIDEA个人笔记 #
 
+![java/intellijideal.png](https://github.com/juedaiyuer/my_images/blob/master/java/intellijideal.png)
+
 ## 安装 ##
 
 	sudo ./idea.sh
@@ -12,6 +14,13 @@
 
 >百度搜索：IntelliJ IDEA 注册码；可以检索到上面的地址链接  
 
+## 免费激活 ##
+
+填入下面的license server:
+
+　　http://intellij.mandroid.cn/
+　　http://idea.imsxm.com/
+　　http://idea.iteblog.com/key.php（激活成功，上面的两个没有尝试）
 
 ## 快捷键 ##
 
