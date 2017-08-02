@@ -64,7 +64,7 @@
 
 ## 第三方工具 ##
 
-- []()
+- [Navicat](https://github.com/juedaiyuer/researchNote/wiki/navicat)
 
 ## 遇到问题 ##
 

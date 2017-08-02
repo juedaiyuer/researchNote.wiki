@@ -16,7 +16,7 @@ Java连接MySQL需要驱动包
 
 [Mysql JDBC驱动包下载](http://dev.mysql.com/downloads/connector/j/)
 
-###驱动包导入###
+### 驱动包导入 ###
 
 - 新建lib文件夹,将jar包复制到jar包目录下
 - 通常jar包的名称为mysql-connector-java-版本号-bin.jar
@@ -31,9 +31,8 @@ Java连接MySQL需要驱动包
 
 	cn.createStatement();
 
----
 
-#代码段#
+# 代码段 #
 
 **连接数据库测试**
 
@@ -73,9 +72,7 @@ Java连接MySQL需要驱动包
 
 
 
----
-
-**导入驱动程序包**
+## 导入驱动程序包 ##
 
 *项目导包*
 
@@ -90,10 +87,11 @@ Add JARS
 
 ## Intellij ideal下的导入 ##
 
+![mysql/intellijidealmysql.png](https://github.com/juedaiyuer/my_images/blob/master/mysql/intellijidealmysql.png)
 
+View → Tool Windows → database → Data Source Properties → My SQL
 
-
-##source##
+## source ##
 
 - [java MySQL连接](http://www.runoob.com/java/java-mysql-connect.html)
 
