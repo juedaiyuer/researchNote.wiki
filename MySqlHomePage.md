@@ -12,8 +12,12 @@
 - [mysql组件笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
 - [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
-- [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1)
+- [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
 
+
+## 迁移 ##
+
+- [mysql通过拷贝数据文件的方式进行数据库迁移](https://github.com/juedaiyuer/researchNote/wiki/mysqlcopydata)
 
 ## MySQL5.7版本新特性 ##
 
@@ -65,6 +69,7 @@
 ## 第三方工具 ##
 
 - [Navicat](https://github.com/juedaiyuer/researchNote/wiki/navicat)
+- [phpmyadmin]()
 
 ## 遇到问题 ##
 
