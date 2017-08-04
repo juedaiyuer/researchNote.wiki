@@ -15,6 +15,8 @@
 - [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
 - [查看mysql数据库及表编码格式](https://github.com/juedaiyuer/researchNote/wiki/mysqlencode)
 - [mysql时间类型](https://github.com/juedaiyuer/researchNote/wiki/mysqlTime)
+- [mysql主键](mysql)
+- [mysql表结构](https://github.com/juedaiyuer/researchNote/wiki/mysqlTable) 含有：修改表结构
 
 
 ## 迁移 ##
