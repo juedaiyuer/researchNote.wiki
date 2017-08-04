@@ -14,6 +14,7 @@
 - [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
 - [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
 - [查看mysql数据库及表编码格式](https://github.com/juedaiyuer/researchNote/wiki/mysqlencode)
+- [mysql时间类型](https://github.com/juedaiyuer/researchNote/wiki/mysqlTime)
 
 
 ## 迁移 ##
@@ -86,7 +87,7 @@
 
 ## 知乎墙 ##
 
-- [MySQL的通信协议 gashero ](https://zhuanlan.zhihu.com/p/24661533)
+- [MySQL的通信协议 gashero](https://zhuanlan.zhihu.com/p/24661533)
 
 ## 书单 ##
 
@@ -95,7 +96,6 @@
 - 高性能MySQL
 - MySQL数据库开发，优化与管理维护
 - MySQL运维内参：MySQL、Galera、Inception核心原理与最佳实践 周彦伟
-
 
 ## web ##
 
