@@ -13,6 +13,7 @@
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
 - [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
 - [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
+- [查看mysql数据库及表编码格式](https://github.com/juedaiyuer/researchNote/wiki/mysqlencode)
 
 
 ## 迁移 ##
@@ -69,7 +70,7 @@
 ## 第三方工具 ##
 
 - [Navicat](https://github.com/juedaiyuer/researchNote/wiki/navicat)
-- [phpmyadmin]()
+- [phpmyadmin](https://github.com/juedaiyuer/researchNote/wiki/phpmyadmin)
 
 ## 遇到问题 ##
 

@@ -225,7 +225,10 @@ The following modes are supported:
     A record offset must be provided with -R/--record.
 
 
+## error ##
 
+	$ sudo innodb_space -s ibdata1 system-spaces
+	/usr/lib/ruby/gems/1.9.1/gems/innodb_ruby-0.9.15/lib/innodb/space.rb:113:in `raw_fsp_header_flags': Something is very wrong; Page 0 does not seem to be type FSP_HDR; got page type 0 but expected 8 (RuntimeError)
 
 ## source ##
 
@@ -233,3 +236,4 @@ The following modes are supported:
 - [mysql里的ibdata1文件](http://blog.csdn.net/u012104999/article/details/50467998)
 - [MySQL ibdata1文件迁移](http://www.cnblogs.com/huolarry/p/5932679.html)
 - [使用innodb_ruby探查Innodb索引结构](http://www.cnblogs.com/cnzeno/p/6322842.html)
+- [MySQL · 引擎特性 · InnoDB 文件系统之文件物理结构 ](http://mysql.taobao.org/monthly/2016/02/01/)

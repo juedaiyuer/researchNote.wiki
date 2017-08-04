@@ -100,6 +100,7 @@
 - [tree---查看文件树状目录结构](https://github.com/juedaiyuer/researchNote/wiki/tree)
 - [ssh](https://github.com/juedaiyuer/researchNote/wiki/ssh)
 - [youtube-dl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要被名字骗了，其实它什么都能下
+- [chown](https://github.com/juedaiyuer/researchNote/wiki/chown)
 
 
 ### 磁盘管理 ###
