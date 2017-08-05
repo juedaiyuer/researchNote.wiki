@@ -12,16 +12,24 @@
 - [mysql组件笔记](https://github.com/juedaiyuer/researchNote/wiki/mysqlComponents)
 - [MySQL常用工具](https://github.com/juedaiyuer/researchNote/wiki/mysqlTools)
 - [Excel导入到mysql](https://github.com/juedaiyuer/researchNote/wiki/excelmysql)
-- [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
 - [查看mysql数据库及表编码格式](https://github.com/juedaiyuer/researchNote/wiki/mysqlencode)
 - [mysql时间类型](https://github.com/juedaiyuer/researchNote/wiki/mysqlTime)
+- [mysql文本类型](https://github.com/juedaiyuer/researchNote/wiki/mysqlText)
 - [mysql主键](mysql)
 - [mysql表结构](https://github.com/juedaiyuer/researchNote/wiki/mysqlTable) 含有：修改表结构
+- [mysql varbinary](https://github.com/juedaiyuer/researchNote/wiki/mysqlvarbinary)
+- [mysql共享表空间和独立表空间](https://github.com/juedaiyuer/researchNote/wiki/mysqlsstable)
 
+## Innodb ##
+
+## ibdata1 ##
+
+- [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
+- [innochecksum](https://github.com/juedaiyuer/researchNote/wiki/innochecksum)
 
 ## 迁移 ##
 
-- [mysql通过拷贝数据文件的方式进行数据库迁移](https://github.com/juedaiyuer/researchNote/wiki/mysqlcopydata)
+- [mysql通过拷贝数据文件的方式进行数据库迁移](https://github.com/juedaiyuer/researchNote/wiki/mysqlcopydata) 比较硬的迁移方式
 
 ## MySQL5.7版本新特性 ##
 
@@ -89,13 +97,13 @@
 
 ## 知乎墙 ##
 
-- [MySQL的通信协议 gashero](https://zhuanlan.zhihu.com/p/24661533)
+- [MySQL的通信协议gashero](https://zhuanlan.zhihu.com/p/24661533)
 
 ## 书单 ##
 
 - 深入浅出MySQL:数据库开发、优化与管理维护
 - MySQL技术内幕:InnoDB存储引擎
-- 高性能MySQL
+- 高性能MySQL 已归档
 - MySQL数据库开发，优化与管理维护
 - MySQL运维内参：MySQL、Galera、Inception核心原理与最佳实践 周彦伟
 
