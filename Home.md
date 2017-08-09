@@ -154,6 +154,7 @@
 - [经济个人主页](https://github.com/juedaiyuer/researchNote/wiki/economyHomePage)
 - [GIS个人主页](https://github.com/juedaiyuer/researchNote/wiki/gisHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
+- [银行系统](https://github.com/juedaiyuer/researchNote/wiki/bankSystem)
 
 
 >异构运算，GPU....
@@ -292,7 +293,7 @@
 - [wordpress](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [项目管理---maven](https://github.com/juedaiyuer/researchNote/wiki/mavenNote)
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
-- [cms]()
+- [cms](https://github.com/juedaiyuer/researchNote/wiki/cmsHomePage)
 
 
 ## 移动 ##
@@ -651,7 +652,9 @@
 - 学会使用调用非常不错的轮子，使用现成的工具库toolkit
 - 开源代码轮子opensource目录，个人代码mycode目录
 
-**闻道有先后，术业有专攻。三人行，必有我师焉。**
+**打造个人品牌**
+
+**闻道有先后，术业有专攻。三人行，必有我师焉。** **学无先后,达者为师**
 
 **慎言主义**
 
@@ -659,7 +662,7 @@
 
 **软件工程：500个人干着同一个工程，和1个人干完整个工程。**
 
-**说起来容易，做起来难**
+**说起来容易，做起来难。想的很丰满，实现很纠结**
 
 **十年树木，百年树人**
 
@@ -675,6 +678,9 @@
 
 **将玩艺术化，玩到极致。不管怎么玩，都得心应手。比如geeker**
 
-**想法很丰满，实现很纠结**
+**收藏行为很值得深思**
+
+**多条刷子，多条路。**
+
 
 

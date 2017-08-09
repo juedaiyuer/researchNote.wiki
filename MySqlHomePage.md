@@ -19,12 +19,16 @@
 - [mysql表结构](https://github.com/juedaiyuer/researchNote/wiki/mysqlTable) 含有：修改表结构
 - [mysql varbinary](https://github.com/juedaiyuer/researchNote/wiki/mysqlvarbinary)
 - [mysql共享表空间和独立表空间](https://github.com/juedaiyuer/researchNote/wiki/mysqlsstable)
+- [mysql 配置文件my.cnf](https://github.com/juedaiyuer/researchNote/wiki/mysqlmycnf)
+- [mysql账户](https://github.com/juedaiyuer/researchNote/wiki/mysqluser)
+- [mysql information schema](https://github.com/juedaiyuer/researchNote/wiki/mysqlinformationschema)
 
 ## Innodb ##
 
 ## ibdata1 ##
 
 - [mysql的ibdata1](https://github.com/juedaiyuer/researchNote/wiki/mysqlibdata1) innodb_ruby工具使用
+- [innodb ruby](https://github.com/juedaiyuer/researchNote/wiki/innodbruby)
 - [innochecksum](https://github.com/juedaiyuer/researchNote/wiki/innochecksum)
 
 ## 迁移 ##
