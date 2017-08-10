@@ -40,6 +40,8 @@
 
 - 电气观察
 - 能源杂志
+- 电力圈 PowerClub_CN
+- 电网智囊团 gridthink
 
 
 ## 期刊 ##

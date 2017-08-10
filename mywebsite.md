@@ -1,0 +1,13 @@
+# 个人站点 #
+
+
+## source ##
+
+- [wordpress官网](https://cn.wordpress.org/)
+- [阿里云服务器搭建自己的个人网站之拨开迷雾 博客园](http://www.cnblogs.com/onepeace/p/4998102.html)
+- [阿里云+wordpress搭建个人博客网站【小白专用的图文教程】 云栖社区](https://yq.aliyun.com/articles/37204)
+
+
+## 输出 ##
+
+- 个人博客.docx 已归档 Doing/

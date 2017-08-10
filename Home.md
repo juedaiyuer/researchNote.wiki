@@ -1,22 +1,5 @@
 # Wiki #
 
-**Code Review 源代码能力**
-
-**waitting...**
-
-**身体才是革命的本钱**
-
-**PM**
-
-**不要让自己的路越来越窄，自己的选择越来越少**
-
-**海量数据,有限时间,有限精力**
-
-**关于架构：要有把世界拆了，重新架构的折腾劲。怎么感觉有玄幻小说的范儿**
-
-**说起来容易，做起来难**
-
-**不存在万能模型，其实要是有的话该多好**
 
 ## 工作日志扩充脑容量 ##
 
@@ -50,8 +33,10 @@
 
 ### 自己的博客 ###
 
+- [个人站点](https://github.com/juedaiyuer/researchNote/wiki/mywebsite)
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
+
 
 ## 个人资源 ##
 
@@ -155,6 +140,7 @@
 - [GIS个人主页](https://github.com/juedaiyuer/researchNote/wiki/gisHomePage)
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [银行系统](https://github.com/juedaiyuer/researchNote/wiki/bankSystem)
+- [机器人](https://github.com/juedaiyuer/researchNote/wiki/robotHomePage)
 
 
 >异构运算，GPU....
@@ -653,6 +639,24 @@
 - 学会使用调用非常不错的轮子，使用现成的工具库toolkit
 - 开源代码轮子opensource目录，个人代码mycode目录
 
+**Code Review 源代码能力**
+
+**waitting...**
+
+**身体才是革命的本钱**
+
+**PM**
+
+**不要让自己的路越来越窄，自己的选择越来越少**
+
+**海量数据,有限时间,有限精力**
+
+**关于架构：要有把世界拆了，重新架构的折腾劲。怎么感觉有玄幻小说的范儿**
+
+**说起来容易，做起来难**
+
+**不存在万能模型，其实要是有的话该多好**
+
 **打造个人品牌,ProList**
 
 **闻道有先后，术业有专攻。三人行，必有我师焉。** **学无先后,达者为师**
@@ -688,6 +692,8 @@
 **要有自己的想法和思路，自己独到见解**
 
 **每一个Pro,都承载了一个人的心路历程，学习历程吗，成长历程，想法历程，思维历程**
+
+**不会并不可怕，可怕的是不去掌握它**
 
 
 
