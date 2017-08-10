@@ -39,6 +39,7 @@
 - [linux下查看文件编码及修改编码](https://github.com/juedaiyuer/researchNote/wiki/linuxfileEncode)
 - [IRC频道]()
 - [邮件列表]()
+- [用户](https://github.com/juedaiyuer/researchNote/wiki/linuxuser)
 
 
 ## ubuntu使用笔记 ##

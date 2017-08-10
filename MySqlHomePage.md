@@ -22,6 +22,7 @@
 - [mysql 配置文件my.cnf](https://github.com/juedaiyuer/researchNote/wiki/mysqlmycnf)
 - [mysql账户](https://github.com/juedaiyuer/researchNote/wiki/mysqluser)
 - [mysql information schema](https://github.com/juedaiyuer/researchNote/wiki/mysqlinformationschema)
+- [mysql忘记密码](https://github.com/juedaiyuer/researchNote/wiki/mysqlforgetpass)
 
 ## Innodb ##
 
