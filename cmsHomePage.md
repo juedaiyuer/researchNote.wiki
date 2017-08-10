@@ -2,6 +2,7 @@
 
 数据库名称：myblog
 
+- [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 
 
 

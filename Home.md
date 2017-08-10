@@ -266,6 +266,7 @@
 
 ## 数据库 ##
 
+- [DBA](https://github.com/juedaiyuer/researchNote/wiki/DBAHomePage)
 - [MySQL个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/MySqlHomePage)
 - [MongoDB个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/mongdbHomePage)
 - [Oracle个人笔记篇](https://github.com/juedaiyuer/researchNote/wiki/oracleHomePage)
@@ -652,7 +653,7 @@
 - 学会使用调用非常不错的轮子，使用现成的工具库toolkit
 - 开源代码轮子opensource目录，个人代码mycode目录
 
-**打造个人品牌**
+**打造个人品牌,ProList**
 
 **闻道有先后，术业有专攻。三人行，必有我师焉。** **学无先后,达者为师**
 
@@ -680,7 +681,13 @@
 
 **收藏行为很值得深思**
 
-**多条刷子，多条路。**
+**多条刷子，多条路**
+
+**解决方案**
+
+**要有自己的想法和思路，自己独到见解**
+
+**每一个Pro,都承载了一个人的心路历程，学习历程吗，成长历程，想法历程，思维历程**
 
 
 
