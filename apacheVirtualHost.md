@@ -1,11 +1,22 @@
-#apache虚拟目录和虚拟主机#
+# apache虚拟目录和虚拟主机 #
 
-##虚拟主机##
+## 虚拟主机 ##
+
+在apache的默认配置下，开启服务后，打开http://localhost，会显示 It works！字样。  
+
+我们可以配置hosts，
+
+	sudo vim /etc/hosts
+
+	127.0.0.1   localhost
+	127.0.0.1   urey.com
+
+这时如果访问http://urey.com，也会跳转到与http://localhost 相同的页面，即我们虚拟了两个域名，让它们指向了本地的电脑，访问它们，打开的是同一个目录里的内容。   
 
 简单说就是同一台服务器可以同时处理超过一个域名(domain)。假设www.example1.net和 www.example2.net两个域名都指向同一服务器，WEB服务器又支持Virtual Hosting，那么www.example1.net和www.example2.net可以访问到同一服务器上不同的WEB空间(网站文件存放目录)。
 
 
-##web文档根目录##
+## web文档根目录 ##
 
 	# /etc/apache2/sites-enabled/000-default
 	ServerAdmin webmaster@localhost
@@ -19,7 +30,7 @@
 	Allow from all
 
 
-##参数说明##
+## 参数说明 ##
 
 - Indexes 允许目录浏览（即列出此目录下所有文件名称）；MultiViews 允许内容协商的多重视图。
 - 比如：客户端输入“http://10.0.0.1/icone/a”这将会显示此目录下所有 a.* 文件，并不是出错信息。All 包含了初MultiViews 之外的所有特性，若无Options 语句，默认为All
@@ -28,7 +39,7 @@
 - 使用方法：Oredr allow ,deny；Allow from 192.168.16.0/24；Deny from 192.168.16.5/24 
 
 
-##层次性的配置文件##
+## 层次性的配置文件 ##
 
 sites-available 真正的配置文件  
 
@@ -37,16 +48,14 @@ sites- enabled 指向available文件的符号连接
 配置多个虚拟主机，配置文件放在available里面，对于虚拟主机的停用，启动非常方便  
 
 
-##apache工具集##
+## apache工具集 ##
 
 - a2ensite apache2启动时自动读取这个文件的配置
 - a2dissite 撤销软链接
 
 
 
-
-
-##增加虚拟主机##
+## 增加虚拟主机 ##
 
 	<VirtualHost *自定义端口>
 		# 在ServerName后加上你的网站名称
@@ -84,9 +93,10 @@ sites- enabled 指向available文件的符号连接
 		ServerSignature On
 	</VirtualHost>
 
-##实践##
+## 实践 ##
 
-	# /etc/apache2/conf-available
+    # /etc/apache2/sites-available
+    # a2ensite 很方便
 	sudo vim test.conf
 
 	<VirtualHost *:80>
@@ -94,15 +104,20 @@ sites- enabled 指向available文件的符号连接
 		ServerName www.test.com
 		ServerAlias example.com
 		DocumentRoot "/home/juedaiyuer/mycode/test/phptest"
+		<Directory />
+		    Options Indexes FollowSymLinks Multiviews
+		    AllowOverride All
+		    Require all granted
+		</Directory>
 	</VirtualHost>
 
 
 	#修改hosts文件（/etc/hosts）
 	127.0.0.1	www.test.com
 
-
+这样我们访问不同的域名，就对应到了不同的主目录下面，上面的配置没有成功
 	
-##问题##
+## 问题 ##
 
 	AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' directive globally to suppress this message
 

@@ -40,6 +40,7 @@
 - [IRC频道]()
 - [邮件列表]()
 - [用户](https://github.com/juedaiyuer/researchNote/wiki/linuxuser)
+- [终端](https://github.com/juedaiyuer/researchNote/wiki/terminal)
 
 
 ## ubuntu使用笔记 ##
