@@ -62,6 +62,10 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 >感觉完全可以用命令行解决的问题  
 
+
+## man手册点滴 ##
+
+
 ## 个人应用 ##
 
 应用场景：将本机的文件单向同步到移动硬盘，避免每次全部的delete,copy  
@@ -72,12 +76,20 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 
 个人备份清单  
 
-- 文档/mydoc
-- opensource
+- 文档/mydoc 资料
+- 文档/ZB ZB
+- 文档/Doing Doing
+- opensource opensource 
 
-移动硬盘  
+使用过的命令集
 
-- 资料/
+	1081* rsync -r -a -v 文档/ /media/juedaiyuer/smalljumper/资料/
+	1082  rsync -a -v -r 文档/ZB/ /media/juedaiyuer/smalljumper/ZB/
+	1083  rsync -a -v -r 文档/生活/ /media/juedaiyuer/smalljumper/生活/
+	1084  rsync -a -v -r 文档/Doing/ /media/juedaiyuer/smalljumper/Doing/
+
+
+
 
 ## source ##
 
@@ -85,6 +97,7 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 - [对话UNIX:rsync的高级应用](https://www.ibm.com/developerworks/cn/aix/library/au-spunix_rsync/)
 - [使用rsync同步(一)](http://blog.csdn.net/david_xtd/article/details/10142393)
 - [官方网站](https://rsync.samba.org/)
+
 
 ## 发布 ##
 

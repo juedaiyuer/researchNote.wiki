@@ -20,7 +20,7 @@
 - [mysql varbinary](https://github.com/juedaiyuer/researchNote/wiki/mysqlvarbinary)
 - [mysql共享表空间和独立表空间](https://github.com/juedaiyuer/researchNote/wiki/mysqlsstable)
 - [mysql 配置文件my.cnf](https://github.com/juedaiyuer/researchNote/wiki/mysqlmycnf)
-- [mysql账户](https://github.com/juedaiyuer/researchNote/wiki/mysqluser)
+- [mysql账户及权限管理](https://github.com/juedaiyuer/researchNote/wiki/mysqluser)
 - [mysql information schema](https://github.com/juedaiyuer/researchNote/wiki/mysqlinformationschema)
 - [mysql忘记密码](https://github.com/juedaiyuer/researchNote/wiki/mysqlforgetpass)
 
@@ -99,6 +99,7 @@
 - [MySQL官方文档](http://dev.mysql.com/doc/)
 - [MySQL资源大全中文版](https://github.com/juedaiyuer/awesome-mysql-cn)
 - [扛得住的MySQL数据库架构---imooc](http://coding.imooc.com/learn/list/49.html)
+- [mysql书籍 feng博客园](http://www.cnblogs.com/fslnet/archive/2012/05/18/2507876.html)
 
 ## 知乎墙 ##
 
