@@ -1,4 +1,4 @@
-#mysql数据库优化笔记#
+# mysql数据库优化笔记 #
 
 **避免出现页面访问错误**
 
@@ -42,7 +42,7 @@ mysql提供的样本数据库
 	show databases;
 	mysql> use sakila;
 
-##SQL及索引优化##
+## SQL及索引优化 ##
 
 **如何发现有问题的SQL**
 
@@ -53,6 +53,8 @@ mysql提供的样本数据库
 	set global log_queries_not_using_indexes=on;
 	set global long_query_time=1
 
+## 记录 ##
 
+- 输出本地wordpress博客
 	
 

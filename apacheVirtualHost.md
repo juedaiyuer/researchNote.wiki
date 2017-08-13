@@ -95,6 +95,22 @@ sites- enabled 指向available文件的符号连接
 
 ## 实践 ##
 
+	/etc/apache2$ sudo vim apache2.conf 
+
+	#<Directory /srv/>
+	#       Options Indexes FollowSymLinks
+	#       AllowOverride None
+	#       Require all granted
+	#</Directory>
+
+	# wordpress set
+	</Directory /home/juedaiyuer/opensource/wordpress>
+		    Options Indexes FollowSymLinks
+		    AllowOverride None
+		    Require all granted
+	</Directory>
+
+
     # /etc/apache2/sites-available
     # a2ensite 很方便
 	sudo vim test.conf
@@ -115,7 +131,7 @@ sites- enabled 指向available文件的符号连接
 	#修改hosts文件（/etc/hosts）
 	127.0.0.1	www.test.com
 
-这样我们访问不同的域名，就对应到了不同的主目录下面，上面的配置没有成功
+这样我们访问不同的域名，就对应到了不同的主目录下面.运行成功
 	
 ## 问题 ##
 
