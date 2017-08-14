@@ -1,6 +1,8 @@
 # 云计算个人主页 #
 
-- [openstack个人主页](https://github.com/juedaiyuer/C_Research_note/wiki/openstackHomePage)
+- [openstack个人主页](https://github.com/juedaiyuer/researchNote/wiki/openstackHomePage)
+- [主机记录本](https://github.com/juedaiyuer/researchNote/wiki/hostlist)
+- [阿里云个人主页](https://github.com/juedaiyuer/researchNote/wiki/aliyunHomePage)
 
 
 ECS
