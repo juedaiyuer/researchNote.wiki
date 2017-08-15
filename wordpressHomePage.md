@@ -4,6 +4,7 @@
 - [wordpress 初步记录](https://github.com/juedaiyuer/researchNote/wiki/wordpressNote)
 - [wordpress主题](https://github.com/juedaiyuer/researchNote/wiki/wordpressThemes)
 - [wordpress菜单](https://github.com/juedaiyuer/researchNote/wiki/wordpressmenu)
+- [wordpress数据库表说明](https://github.com/juedaiyuer/researchNote/wiki/wpdbtable)
 
 
 ## source ##

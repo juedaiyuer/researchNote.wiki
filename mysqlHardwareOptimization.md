@@ -210,7 +210,7 @@ RAID5出现磁盘损坏时,IO大幅下降,造成主从延迟问题
 
 ## 输出 ##
 
-- juedaiyuer.com
+- juedaiyuer.com 个人博客 Done
 
 
 	
