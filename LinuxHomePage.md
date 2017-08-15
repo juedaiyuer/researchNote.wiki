@@ -41,6 +41,7 @@
 - [邮件列表]()
 - [用户](https://github.com/juedaiyuer/researchNote/wiki/linuxuser)
 - [终端](https://github.com/juedaiyuer/researchNote/wiki/terminal)
+- [ps](https://github.com/juedaiyuer/researchNote/wiki/ps)
 
 
 ## ubuntu使用笔记 ##

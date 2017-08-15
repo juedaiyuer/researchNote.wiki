@@ -1,9 +1,9 @@
-#tar#
+# tar #
 
 Linux中很多压缩程序只能针对一个文件进行压缩，这样当你想要压缩一大堆文件时，你得先将这一大堆文件先打成一个包（tar命令），然后再用压缩程序进行压缩（gzip bzip2命令）
 
 
-##参数##
+## 参数 ##
 
 	c			创建 tar 文件
 	v			输出 tar 的详细过程到屏幕上
@@ -23,7 +23,7 @@ Linux中很多压缩程序只能针对一个文件进行压缩，这样当你想
 	
 	
 
-##实例##
+## 实例 ##
 
 	#将tar包解压缩
 	tar -ztvf
@@ -32,28 +32,28 @@ Linux中很多压缩程序只能针对一个文件进行压缩，这样当你想
 	tar -xzvf file
 
 
-###创建一个tar归档文件###
+### 创建一个tar归档文件 ###
 
 	#myarchive.tar	创建的目标文件名
 	tar -cvf myarchive.tar /etc /root/anaconda-ks.cfg 
 
 
-###列出归档文件中的内容###
+### 列出归档文件中的内容 ###
 
 	tar -tvf myarchive.tar
 
 
-###追加文件到归档tar文件中###
+### 追加文件到归档tar文件中 ###
 
 	tar -rvf data.tar /etc/fstab
 
 
-###释放tar文件到指定目录###
+### 释放tar文件到指定目录 ###
 
 	tar -xvf myarchive.tar -C /tmp/
 
 
-###创建并压缩归档文件###
+### 创建并压缩归档文件 ###
 
 	# tar.gz或者 tgz
 	tar -zcpvf myarchive.tar.gz /etc/ /opt/
@@ -62,18 +62,18 @@ Linux中很多压缩程序只能针对一个文件进行压缩，这样当你想
 	tar -jcpvf myarchive.tbz2 /etc/ /opt/
 
 
-###排除指定文件或类型后创建tar文件###
+### 排除指定文件或类型后创建tar文件 ###
 
 	tar -zcpvf myarchive.tgz /etc/ /opt/ --exclude=*.html
 
 
-###使用tar命令进行定时备份###
+### 使用tar命令进行定时备份 ###
 
 	tar -zcvf optbackup-$(date +%Y-%m-%d).tgz /opt/
 
 	# 为以上命令创建一个cron任务即可
 
-###使用-T及-X创建压缩归档文件###
+### 使用-T及-X创建压缩归档文件 ###
 
 	# T 指定该输出文件
 	# X 指定包含要排除的文件
@@ -82,7 +82,7 @@ Linux中很多压缩程序只能针对一个文件进行压缩，这样当你想
 
 
 
-##source##
+## source ##
 
 - [tar命令](http://man.linuxde.net/tar)
 - [tar压缩解压缩命令详解](http://www.cnblogs.com/jyaray/archive/2011/04/30/2033362.html)

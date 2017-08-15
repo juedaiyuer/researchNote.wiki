@@ -4,6 +4,11 @@
 
 	xpinstall.signatures.required=false
 
+
+## cookie ##
+
+设置-选项-隐私-使用自定义设置
+
 ## 书签 ##
 
 帐号：谷歌帐号

@@ -106,11 +106,14 @@
 
 **自动加入文件头**
 
+## .viminfo ##
+
 
 
 ##source##
 
 - [Vim多行缩进及高级命令](http://blog.csdn.net/topasstem8/article/details/6678215)
+- [VIM显示utf-8文档乱码解决方法 ](http://blog.csdn.net/u010189459/article/details/38338735)
 
 
 
