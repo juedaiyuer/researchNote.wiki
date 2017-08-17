@@ -6,7 +6,12 @@
 
 
 
+## 图片主题 ##
+
+- [Click](https://github.com/juedaiyuer/researchNote/wiki/wpClick)
+
 
 ## source ##
 
 - [Businessx主题](http://www.acosmin.com/theme/businessx/)
+- [wordpress付费主题购买流程](https://www.themepark.com.cn/process.html)

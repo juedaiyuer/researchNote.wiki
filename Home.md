@@ -33,7 +33,7 @@
 
 ### 自己的博客 ###
 
-- [个人站点](https://github.com/juedaiyuer/researchNote/wiki/mywebsite)
+- [个人站点Pro](https://github.com/juedaiyuer/researchNote/wiki/mywebsite) 整站开发记录
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
 
@@ -706,5 +706,7 @@
 **在实践中学习，在学习中实践。以战养战**
 
 **搬砖都搬不好，就不要说登顶了**
+
+**功能性研究，继而代码层研究**
 
 
