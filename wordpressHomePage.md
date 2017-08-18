@@ -7,6 +7,7 @@
 - [wordpress插件](https://github.com/juedaiyuer/researchNote/wiki/wpplugin)
 - [wordpress数据库表说明](https://github.com/juedaiyuer/researchNote/wiki/wpdbtable)
 - [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
+- [wordpress无插件实现带缩略图的随机小文章](https://github.com/juedaiyuer/researchNote/wiki/wpnopluinarticles)
 
 
 ## source ##
@@ -17,11 +18,15 @@
 - [THEMEPARK Web主题公园](https://www.themepark.com.cn/)
 - [Wopus 专注Wordpress 必装插件](http://www.wopus.org/category/plugins/needed-plugins/)
 - [反驳-我为什么放弃WordPress](http://lusongsong.com/reed/527.html?1501809074301)
-
+- [511遇见 不一样的遇见 wordpress](http://www.511yj.com/wordpress)
 
 ## 知乎 ##
 
 - [国内企业网站建设为什么不用WordPress？](https://www.zhihu.com/question/48634948)
 
 个人观点：还是需要深入研究的，毕竟是一个成功的框架，案例也那么多。没有深入调查，没有发言权。除非学习毛主席那样，写一个调查报告出来。
+
+## 记录墙 ##
+
+关注内容，即使用最基础的静态页面，也可以做到很好。
 

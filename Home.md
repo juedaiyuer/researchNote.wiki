@@ -33,7 +33,7 @@
 
 ### 自己的博客 ###
 
-- [个人站点Pro](https://github.com/juedaiyuer/researchNote/wiki/mywebsite) 整站开发记录
+- [整站开发Pro](https://github.com/juedaiyuer/researchNote/wiki/websiteHomePage) 整站开发记录
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
 
