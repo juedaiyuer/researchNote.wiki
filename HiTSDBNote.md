@@ -13,4 +13,12 @@
 
 华东1区
 
+上面写着按照流量收费，需要问一下前台
+
+
+
+## source ##
+
+- [查看实例](https://help.aliyun.com/document_detail/56251.html?spm=5176.product54825.4.7.J8D4sp)
+
 
