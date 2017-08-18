@@ -2,6 +2,8 @@
 
 ![cloud/aliyun/http.png](https://github.com/juedaiyuer/my_images/blob/master/cloud/aliyun/http.png)
 
+ECS
+- [HiTSDB 高性能时间序列数据库](https://github.com/juedaiyuer/researchNote/wiki/HiTSDBaliyun)
 
 ## source ##
 
