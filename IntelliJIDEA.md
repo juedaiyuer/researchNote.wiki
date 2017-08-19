@@ -14,12 +14,16 @@
 
 >百度搜索：IntelliJ IDEA 注册码；可以检索到上面的地址链接  
 
+lanyu注册失效，只能留下回忆了。
+
 ## 免费激活 ##
 
 填入下面的license server:
 
 　　http://intellij.mandroid.cn/
-　　http://idea.imsxm.com/
+
+　　http://idea.imsxm.com/ (使用测试过)
+
 　　http://idea.iteblog.com/key.php（激活成功，上面的两个没有尝试）
 
 ## 快捷键 ##

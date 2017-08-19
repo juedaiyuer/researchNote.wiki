@@ -2,9 +2,12 @@
 
 - [php5---ubuntuAptinstall](https://github.com/juedaiyuer/researchNote/wiki/php5UbuntuAptinstall)
 - [php7源码安装](https://github.com/juedaiyuer/researchNote/wiki/php7Sourceinstall)
-- [phpstorm安装](https://github.com/juedaiyuer/researchNote/wiki/phpstorminstall)
 - [PHP开发APP接口](https://github.com/juedaiyuer/researchNote/wiki/phpAppInterface)
 
+## phpstorm ##
+
+- [phpstorm安装](https://github.com/juedaiyuer/researchNote/wiki/phpstorminstall)
+- [phpsorm使用点滴](https://github.com/juedaiyuer/researchNote/wiki/phpstormnote)
 
 ## ThinkPHP ##
 

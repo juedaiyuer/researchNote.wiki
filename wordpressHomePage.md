@@ -8,6 +8,8 @@
 - [wordpress数据库表说明](https://github.com/juedaiyuer/researchNote/wiki/wpdbtable)
 - [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
 - [wordpress无插件实现带缩略图的随机小文章](https://github.com/juedaiyuer/researchNote/wiki/wpnopluinarticles)
+- [wordpress小工具](https://github.com/juedaiyuer/researchNote/wiki/wptool)
+- [二维码](https://github.com/juedaiyuer/researchNote/wiki/wpQRcode)
 
 
 ## source ##
@@ -28,5 +30,7 @@
 
 ## 记录墙 ##
 
-关注内容，即使用最基础的静态页面，也可以做到很好。
+关注内容，即使用最基础的静态页面，也可以做到很好。  
+
+注重内容，还是注重代码（架构，优化，功能），博弈的双方。
 
