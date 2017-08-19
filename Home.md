@@ -141,6 +141,8 @@
 - [matlab](https://github.com/juedaiyuer/researchNote/wiki/matlabHomePage)
 - [银行系统](https://github.com/juedaiyuer/researchNote/wiki/bankSystem)
 - [机器人](https://github.com/juedaiyuer/researchNote/wiki/robotHomePage)
+- [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
+- [ThinkPHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPHomePage)
 
 
 >异构运算，GPU....

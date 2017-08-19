@@ -8,18 +8,17 @@
 
 ## ThinkPHP ##
 
+- [ThinkPHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPHomePage)
 - [ThinkPHP笔记](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPNote)
 
 ## wordpress ##
 
-- [wordpress](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
+- [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 
 
 ## 微信公众号 ##
 
 - [接入微信公众号API](https://github.com/juedaiyuer/codeworkplace/tree/master/AccessToTheWeChatPublicAPI)
-
-
 
 
 ## 前端到后台ThinkPHP开发整站 ##
@@ -48,7 +47,8 @@
 
 ## source ##
 
--  [PHP官方](http://www.php.net/)
--  [W3School---PHP](http://www.w3school.com.cn/php/index.asp)
+- [PHP官方](http://www.php.net/)
+- [W3School---PHP](http://www.w3school.com.cn/php/index.asp)
+- [PhpStorm官方网站](https://www.jetbrains.com/phpstorm/)
 
 
