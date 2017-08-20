@@ -10,6 +10,7 @@
 - [wordpress无插件实现带缩略图的随机小文章](https://github.com/juedaiyuer/researchNote/wiki/wpnopluinarticles)
 - [wordpress小工具](https://github.com/juedaiyuer/researchNote/wiki/wptool)
 - [二维码](https://github.com/juedaiyuer/researchNote/wiki/wpQRcode)
+- [wp 多站点](https://github.com/juedaiyuer/researchNote/wiki/wpmultistation)
 
 
 ## source ##

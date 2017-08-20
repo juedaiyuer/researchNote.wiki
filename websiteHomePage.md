@@ -1,7 +1,8 @@
-# 个人站点 #
+# 整站开发Pro #
 
 - [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [企业邮箱](https://github.com/juedaiyuer/researchNote/wiki/enterprisemail)
+- [about me](https://github.com/juedaiyuer/researchNote/wiki/aboutme)
 
 
 

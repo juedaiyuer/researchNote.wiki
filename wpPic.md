@@ -21,6 +21,10 @@ wp是用php语言开发，建议通过修改php目录下的php.ini文件来破�
 
 	service apache2 restart
 
+记：在使用多站点之后，配置无效了。  
+
+
+
 ## source ##
 
 - [wordpress上增加文件上传的大小限制(多种实现方法)](http://www.landui.com/help/show-5149.html)
