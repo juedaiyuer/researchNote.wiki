@@ -11,6 +11,7 @@
 进入WordPress后台，”工具”-> 点击”配置网络”  
 
 将以下内容加入到在/var/www/html/的wp-config.php文件，加在/* 到此为止，别再修改了！开始写博客吧。 */这行上方：  
+
 	define('MULTISITE', true);
 	define('SUBDOMAIN_INSTALL', false);
 	define('DOMAIN_CURRENT_SITE', '47.92.97.87');

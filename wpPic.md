@@ -23,6 +23,24 @@ wp是用php语言开发，建议通过修改php目录下的php.ini文件来破�
 
 记：在使用多站点之后，配置无效了。  
 
+## functions.php设置 ##
+
+	# upload size my set 
+	@ini_set( 'upload_max_size' , '64M' );
+	@ini_set( 'post_max_size', '64M');
+	@ini_set( 'max_execution_time', '300' );
+
+记：配置无效
+
+## .htacess修改配置 ##
+
+	# upload size my set 
+	php_value upload_max_filesize 64M
+	php_value post_max_size 64M
+	php_value max_execution_time 300
+	php_value max_input_time 300
+
+记：配置无效
 
 
 ## source ##

@@ -6,12 +6,16 @@
 - [wordpress菜单](https://github.com/juedaiyuer/researchNote/wiki/wordpressmenu)
 - [wordpress插件](https://github.com/juedaiyuer/researchNote/wiki/wpplugin)
 - [wordpress数据库表说明](https://github.com/juedaiyuer/researchNote/wiki/wpdbtable)
-- [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
 - [wordpress无插件实现带缩略图的随机小文章](https://github.com/juedaiyuer/researchNote/wiki/wpnopluinarticles)
 - [wordpress小工具](https://github.com/juedaiyuer/researchNote/wiki/wptool)
 - [二维码](https://github.com/juedaiyuer/researchNote/wiki/wpQRcode)
 - [wp 多站点](https://github.com/juedaiyuer/researchNote/wiki/wpmultistation)
 
+## 图片存储 ##
+
+虽然目前不需要考虑，但是也要注意提上日程
+
+- [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
 
 ## source ##
 
