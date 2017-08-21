@@ -4,7 +4,14 @@
 - [企业邮箱](https://github.com/juedaiyuer/researchNote/wiki/enterprisemail)
 - [about me](https://github.com/juedaiyuer/researchNote/wiki/aboutme)
 
+## 商业化 ##
 
+平台融合，资源整合，探寻其商业方向
+
+
+### 表单 ###
+
+- THU数据派
 
 ## source ##
 
@@ -17,6 +24,8 @@
 
 
 ## 记录墙 ##
+
+>知识无用论，那只不过是你研究的不够深而已。
 
 - [云服务器和虚拟主机的区别](https://github.com/juedaiyuer/researchNote/wiki/cloudserverandvirtualhost)
 
