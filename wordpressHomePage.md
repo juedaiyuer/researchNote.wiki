@@ -26,6 +26,7 @@
 - [Wopus 专注Wordpress 必装插件](http://www.wopus.org/category/plugins/needed-plugins/)
 - [反驳-我为什么放弃WordPress](http://lusongsong.com/reed/527.html?1501809074301)
 - [511遇见 不一样的遇见 wordpress](http://www.511yj.com/wordpress)
+- [我爱水煮鱼 BLOG](http://blog.wpjam.com/)
 
 ## 知乎 ##
 

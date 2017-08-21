@@ -1,6 +1,7 @@
 # wordpress插件 #
 
 - WordPress连接微博
+- [微信插件](https://github.com/juedaiyuer/researchNote/wiki/wpwxplugin)
 
 
 ## wp管理相关 ##
