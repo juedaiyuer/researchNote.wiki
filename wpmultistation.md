@@ -1,5 +1,7 @@
 # wp 多站点 # 
 
+## 开启步骤 ##
+
 打开WordPress的根目录下的wp-config.php文件，在
 
 	require_once(ABSPATH . 'wp-settings.php');
@@ -36,7 +38,9 @@
 	RewriteRule ^([_0-9a-zA-Z-]+/)?(.*\.php)$ $2 [L]
 	RewriteRule . index.php [L]
 
+## 小记 ##
 
+管理网络：雪艳烟痕
 
 ## source ##
 

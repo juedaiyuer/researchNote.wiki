@@ -2,6 +2,8 @@
 
 - WordPress连接微博
 - [微信插件](https://github.com/juedaiyuer/researchNote/wiki/wpwxplugin)
+- [wp 无法访问](https://github.com/juedaiyuer/researchNote/wiki/wpcannotaccess) 插件，主题出现错误容易导致
+- [WP-phpMyAdmin](https://github.com/juedaiyuer/researchNote/wiki/wpphpmyadmin)  在后台直接使用phpMyAdmin管理数据库
 
 
 ## wp管理相关 ##
@@ -16,6 +18,12 @@
 ## 相册 ##
 
 - [NextGEN Gallery](https://github.com/juedaiyuer/researchNote/wiki/wpNextGENGallery) 
+
+## 记录 ##
+
+后台站内搜索插件错误
+
+激活
 
 ## source ##
 

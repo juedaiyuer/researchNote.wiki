@@ -81,7 +81,7 @@ rsync的最重要的特性之一是它处理源目录被修改的已有文件的
 - 文档/Doing Doing
 - opensource opensource 
 
-使用过的命令集
+使用过的命令集,第一个命令是总备份命令
 
 	1081* rsync -r -a -v 文档/ /media/juedaiyuer/smalljumper/资料/
 	1082  rsync -a -v -r 文档/ZB/ /media/juedaiyuer/smalljumper/ZB/
