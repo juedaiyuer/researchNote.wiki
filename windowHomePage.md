@@ -4,6 +4,27 @@
 - [DLL]()
 
 
-## source ##
+## 软件列表 ##
+
+>手里有粮，心中不慌
 
 - Everything 一款文件搜索工具
+- putty
+- [Xshell](https://github.com/juedaiyuer/researchNote/wiki/Xshell)
+
+## 清理垃圾 ##
+
+    特别模式 清理磁盘
+    cleanmgr /sageset:99
+
+创建bat文件，粘贴下面的代码执行
+
+    del /f /s /q %systemdrive%\recycled\*.*
+    del /f /s /q %windir%\*.bak
+    del /f /s /q %windir%\prefetch\*.*
+    rd /s /q %windir%\temp & md %windir%\temp
+    del /f /q %userprofile%\cookies\*.*
+    del /f /q %userprofile%\recent\*.*
+    del /f /s /q "%userprofile%\Local Settings\Temporary Internet Files\*.*"
+    del /f /s /q "%userprofile%\Local Settings\Temp\*.*"
+    del /f /s /q "%userprofile%\recent\*.*"
