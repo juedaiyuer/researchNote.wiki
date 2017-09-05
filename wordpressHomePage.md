@@ -28,6 +28,7 @@
 - [反驳-我为什么放弃WordPress](http://lusongsong.com/reed/527.html?1501809074301)
 - [511遇见 不一样的遇见 wordpress](http://www.511yj.com/wordpress)
 - [我爱水煮鱼 BLOG](http://blog.wpjam.com/)
+- [toptheme wordpress](http://www.toptheme.org/)
 
 ## 知乎 ##
 
@@ -40,4 +41,3 @@
 关注内容，即使用最基础的静态页面，也可以做到很好。  
 
 注重内容，还是注重代码（架构，优化，功能），博弈的双方。
-

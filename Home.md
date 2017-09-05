@@ -143,6 +143,7 @@
 - [机器人](https://github.com/juedaiyuer/researchNote/wiki/robotHomePage)
 - [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [ThinkPHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPHomePage)
+- [树莓派个人主页](https://github.com/juedaiyuer/researchNote/wiki/RPIHomePage)
 
 
 >异构运算，GPU....

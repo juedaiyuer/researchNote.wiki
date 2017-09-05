@@ -21,6 +21,7 @@
 - [博客大全](http://daohang.lusongsong.com/)
 - [drupal](https://www.drupal.org/8)
 - [虚拟主机]()
+- [国内搞独立域名个人博客并更新的还有多少人？有前途吗？](https://www.zhihu.com/question/19990156)
 
 
 ## 记录墙 ##
