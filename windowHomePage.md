@@ -2,6 +2,7 @@
 
 - [Powershell](https://github.com/juedaiyuer/researchNote/wiki/Powershell)
 - [DLL]()
+- [window查看端口](https://github.com/juedaiyuer/researchNote/wiki/winport)
 
 
 ## 软件列表 ##

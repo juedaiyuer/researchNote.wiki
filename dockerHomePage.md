@@ -2,7 +2,8 @@
 
 ## 第一本Docker书 ##
 
-- [Docker安装](https://github.com/juedaiyuer/researchNote/wiki/dockerinstall)
+- [Docker安装 ubuntu](https://github.com/juedaiyuer/researchNote/wiki/dockerinstall) ubuntu
+- [Docker安装 window](https://github.com/juedaiyuer/researchNote/wiki/dockerinstallwin)
 - [Docker测试](https://github.com/juedaiyuer/researchNote/wiki/DockerTest)
 - [Docker镜像和仓库笔记](https://github.com/juedaiyuer/researchNote/wiki/dockerImagesAndRepository)
 - [Docker网络笔记](https://github.com/juedaiyuer/researchNote/wiki/dockerNetwork)
