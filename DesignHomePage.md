@@ -1,6 +1,7 @@
 # 设计首页 #
 
 - [设计笔记](https://github.com/juedaiyuer/researchNote/wiki/DesignNote)
+- [photoshop个人主页](https://github.com/juedaiyuer/researchNote/wiki/psHomePage)
 
 ## 存储介质 ##
 
@@ -26,7 +27,7 @@
 
 ## 微博 ##
 
-- [ZW711](http://weibo.com/zw711?refer_flag=1001030103_&noscale_head=1&is_hot=1#_rnd1495766344310) [世界上存在动漫少女般完美的「身体」吗？ 知乎](https://www.zhihu.com/question/28853910/answer/113936387?utm_medium=social&utm_source=ZHShareTargetIDMore) 
+- [ZW711](http://weibo.com/zw711?refer_flag=1001030103_&noscale_head=1&is_hot=1#_rnd1495766344310) [世界上存在动漫少女般完美的「身体」吗？ 知乎](https://www.zhihu.com/question/28853910/answer/113936387?utm_medium=social&utm_source=ZHShareTargetIDMore)
 
 ## 公众号 ##
 

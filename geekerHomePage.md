@@ -5,6 +5,7 @@
 - DDOS攻击
 - hackathon
 - [SHODAN](shodan)
+- [安全笔记](https://github.com/juedaiyuer/researchNote/wiki/safenote)
 
 ## 安全软件 ##
 
