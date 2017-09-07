@@ -12,6 +12,7 @@
 - Everything 一款文件搜索工具
 - putty
 - [Xshell](https://github.com/juedaiyuer/researchNote/wiki/Xshell)
+- CPUz 检查硬件
 
 ## 清理垃圾 ##
 
