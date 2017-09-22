@@ -28,11 +28,13 @@ apt-get安装
 	$ sudo apt-get install proxychains
 
 通过代理ftp
-	
-    
+
+
 ## shadowsocks ##
 
 - [科学上网工具shadowsocks翻墙工具使用方法及资料汇总](http://www.ixirong.com/2015/01/19/shadowsocks-md/)
+
+- [shadowsocks](https://www.shadowsocks.com/)
 
 ## greenvpn ##
 
