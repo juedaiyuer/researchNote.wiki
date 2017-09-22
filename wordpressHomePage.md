@@ -12,6 +12,7 @@
 - [二维码](https://github.com/juedaiyuer/researchNote/wiki/wpQRcode)
 - [wp 多站点](https://github.com/juedaiyuer/researchNote/wiki/wpmultistation)
 - [wp 无法访问](https://github.com/juedaiyuer/researchNote/wiki/wpcannotaccess) 插件，主题出现错误容易导致
+- [wp备份](https://github.com/juedaiyuer/researchNote/wiki/wpbackup)
 
 ## 图片存储 ##
 
