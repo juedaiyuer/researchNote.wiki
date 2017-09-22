@@ -1,60 +1,118 @@
-# mysql数据库优化笔记 #
+#SQL优化#
 
-**避免出现页面访问错误**
+	#查看服务器状态信息
+	#global 自数据库启动至今的统计结果
+	show [session|global] status
 
-- 由于数据库连接timeout产生页面5XX错误 
-- 由于慢查询造成页面无法加载 
-- 由于阻塞造成数据无法提交 
-
-
-**增加数据库的稳定性**
-
-- 很多数据库问题都是由于低效的查询引起的
-
-**优化用户体验**
-
-- 流畅页面的访问速度
-- 良好的网站功能体验
-
-![mysql优化金字塔](http://img.blog.csdn.net/20160617091540260)
-
-
-**sakila数据库**
-
-对于一个全新的Mysql服务器,没有任何数据供我们测试和使用  
-
-mysql提供的样本数据库  
-
-基本的操作以及压力测试  
-
-
-[sakila下载位置](http://dev.mysql.com/doc/index-other.html)
-
-	unzip sakila-db.zip 
+	#当前session中所有统计参数的值
+	#作用于所有存储引擎
+	#com_select 执行select操作的次数
+	#com_insert 对于批量插入,只累加一次
+	#com_update com_delete
 	
-	cd sakila-db	
+	show status like 'com_%';
+
+	#只针对Innodb存储引擎
+	show status like 'innodb_rows_%';
 	
-	mysql -uroot -p <sakila-schema.sql
-	mysql -uroot -p <sakila-data.sql
+	| Innodb_rows_deleted  | 0     |
+	| Innodb_rows_inserted | 4     |
+	| Innodb_rows_read     | 20    |
+	| Innodb_rows_updated  | 0     |
 
-	-登陆mysql
+	#试图连接MySQL服务器的次数
+	connections
 	
-	show databases;
-	mysql> use sakila;
+	#服务器工作时间
+	uptime
 
-## SQL及索引优化 ##
+	#慢查询的次数
+	slow_queries
 
-**如何发现有问题的SQL**
 
-**慢查日志**
+##定位执行效率较低的SQL语句##
 
-	show variables like 'slow_query_log'
-	set global slow_query_log_file='/home/mysql/sql_log/mysql-slow.log'
-	set global log_queries_not_using_indexes=on;
-	set global long_query_time=1
+	#慢查询日志,在查询结束后才记录
+	--log-slow-queries[=file_name]
 
-## 记录 ##
+	#实时查看
+	show processlist
 
-- 输出本地wordpress博客
+##通过explain分析##
+
+- [explain查看执行计划-Github](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlExplain)
+
+
+>表的全表扫描导致效率的不理想,创建索引  
+
+
+##索引问题##
+
+- [索引优化-Github](https://github.com/juedaiyuer/C_Research_note/wiki/mysqlIndexOptimization)
+
+
+MyISAM存储引擎的表的数据和索引是自动分开存储的  
+
+InnoDB存储引擎的数据和索引存储在同一个表空间里面,但是也可以设定分开存储  
+
+
+###使用索引###
+
+索引的前缀特性  
+
+复合索引时,可以匹配索引的最左侧,如果where条件使用复合索引的最右侧,索引不会被用到  
+
+使用like的查询,%放于首位索引不会被使用  
+
+like后面跟着一个列的名字,索引也不会被使用  
+
+如果对大的文本进行搜索,使用全文索引而不用使用like '%...%'  
+
+如果列名是索引,使用col_name is null将使用索引  
+
+
+###存在索引但不使用索引###
+
+	#如果使用索引比全表扫描更慢,则不使用索引
+	#譬如一个列均与分布在某一个区间[m,n]
+	select * from tb_name where key_part >m and key_part < n;
+
 	
+	#如果使用memory/heap表并且where条件中不使用=进行索引,则不使用索引
+	
+	#用or分割开的条件,前面列有索引,后面列没有索引,则不使用索引
 
+	#如果列类型时字符串,where条件中把字符常量值用引号,否则不使用索引
+
+	
+###查看索引使用情况###
+
+	mysql> show status like 'Handler_read%';
+	+-----------------------+-------+
+	| Variable_name         | Value |
+	+-----------------------+-------+
+	| Handler_read_first    | 8     |
+	| Handler_read_key      | 16    |
+	| Handler_read_last     | 0     |
+	| Handler_read_next     | 0     |
+	| Handler_read_prev     | 0     |
+	| Handler_read_rnd      | 4     |
+	| Handler_read_rnd_next | 110   |
+	+-----------------------+-------+
+	7 rows in set (0.00 sec)
+
+
+Handler_read_key:索引正在工作的数值  
+
+Handler_read_rnd_next:如果进行大量的表扫描,数值会很高
+
+
+##两个简单使用的优化方法##
+
+
+
+
+
+##source##
+
+- MySQL数据库开发,优化与管理维护(PDF:242.18章)

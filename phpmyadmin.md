@@ -4,7 +4,6 @@
 
 	sudo  apt-get install  phpmyadmin
 
-
 系统在安装软件时，默认将软件安装在了/usr/share/下，所以你的phpmyadmin在/usr/share下可以找到
 
 	juedaiyuer@juedaiyuer:/usr/share$ ls | grep 'phpmyadmin'

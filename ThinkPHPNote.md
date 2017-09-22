@@ -1,35 +1,28 @@
-#ThinkPHP笔记#
+#ThinkPHP3.2.3目录结构和运行原理#
 
->版本:3.2.2  
-
-##单一入口框架##
-
-在一个网站中,所有的请求都是指向一个脚本文件
-
-
-##创建一个项目##
-
-	#应用目录Application要可写
-
-
-##运行流程##
-
-1. 加载thinkphp.php,代码为:require './ThinkPHP/ThinkPHP.php';
-2. 加载核心文件 
-3. 加载项目的文件,分析URL,调用相关控制器
-
-	index.php?m=index&a=index
-
-
-##配置文件##
-
-	#convention.php
-	#惯例配置文件
+##目录结构##
 	
+###项目目录说明###
 
+	index.php		入口文件
+	Application		应用目录
+	Public			资源文件目录
+	ThinkPHP		框架目录
+	
+###ThinkPHP目录说明###
+	
+	common			核心公共函数目录
+	conf			核心配置目录
 
+	Library			框架类目录
+		Think		核心Think类库包目录
+		Behavior	行为类库目录
+		Org			Org类库包目录
+		Vendor		第三方类库目录
 
-##source##
-
-- ThinkPHP3.2.2.pdf
-
+	Mode			框架应用模式目录
+	Tpl				系统模板目录
+	LICENSE.txt		框架授权协议文件
+	logo.png		框架LOGO文件
+	
+	thinkphp.php	框架入口文件
