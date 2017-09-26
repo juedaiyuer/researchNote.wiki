@@ -12,6 +12,29 @@
 
 直接删除/var/www/html/index文件，省去配置
 
+## 源代码安装 ##
+
+将代码放到phpmyadmin目录中
+
+    mkdir phpmyadmin
+
+可以使用命令下载
+
+    wget https://files.phpmyadmin.net/phpMyAdmin/4.7.4/phpMyAdmin-4.7.4-all-languages.zip
+
+配置phpmyadmin远程连接mysql数据库  
+
+修改/libraries/config.default.php文件  
+
+阿里云环境需要设置虚拟主机  
+
+    ln -s /usr/share/phpmyadmin /var/www/html
+
+更换用户组 -h参数是更换软连接的用户和用户组
+
+    chown -h www-data:www-data phpmyadmin
+
+
 ## Q ##
 
 使用配置文件中定义的控制用户连接失败  
@@ -24,6 +47,13 @@
 
 	$cfg['Servers'][$i]['controluser'] ='youruser';
 	$cfg['Servers'][$i]['controlpass'] ='yourpass';
+
+### 错误码1045 ###
+
+错误码1045无法登录MySQL服务器
+
+用户名或密码错误
+
 
 ## source ##
 

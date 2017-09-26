@@ -48,7 +48,7 @@
 
 - [ubuntu桌面快捷方式](https://github.com/juedaiyuer/researchNote/wiki/ubuntuDesktopShortcut)
 - [Ubuntu快捷键](https://github.com/juedaiyuer/researchNote/wiki/ubuntuShortcut)
-- [Ubuntu常用软件合集 ](http://www.lvzejun.cn/2015/03/31/ubuntu-software/)
+- [Ubuntu常用软件合集](http://www.lvzejun.cn/2015/03/31/ubuntu-software/)
 
 
 ## 内核篇 ##
@@ -73,7 +73,7 @@
 
 ### 百度云网盘 ###
 
-- [Bcloud](https://github.com/LiuLang/bcloud)-百度网盘的linux桌面客户端 
+- [Bcloud](https://github.com/LiuLang/bcloud)-百度网盘的linux桌面客户端
 
 
 ## 日积月累 ##
@@ -104,6 +104,7 @@
 - [ssh](https://github.com/juedaiyuer/researchNote/wiki/ssh)
 - [youtube-dl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要被名字骗了，其实它什么都能下
 - [chown](https://github.com/juedaiyuer/researchNote/wiki/chown)
+- [压缩包]()
 
 
 ### 磁盘管理 ###

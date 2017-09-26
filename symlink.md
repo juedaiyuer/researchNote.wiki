@@ -36,8 +36,10 @@ UNIX文件系统提供了一种将不同文件链接至同一个文件的机制�
 
 	ln -s 源地址 目的地址
 
+## 删除软连接 ##
+
+    rm -rf 连接名（但是连接名后出现/ 会将源文件一起删除）
 
 ## source ##
 
 - [ubuntu文件夹建立软链接方法](http://www.cnblogs.com/jiuyueguang/p/3174296.html)
-

@@ -36,7 +36,7 @@
 - 比如：客户端输入“http://10.0.0.1/icone/a”这将会显示此目录下所有 a.* 文件，并不是出错信息。All 包含了初MultiViews 之外的所有特性，若无Options 语句，默认为All
 - AllowOverride 定义对于每个目录下的 .htalless 文件中的指含类型，一般禁止使用。
 - 设置缺省的访问权限，当前设置表示允许所有客户机都能访问。比如仅允许192.168.16.0/24 这个段能访问，除了192.168.16.5/24 之外。
-- 使用方法：Oredr allow ,deny；Allow from 192.168.16.0/24；Deny from 192.168.16.5/24 
+- 使用方法：Oredr allow ,deny；Allow from 192.168.16.0/24；Deny from 192.168.16.5/24
 
 
 ## 层次性的配置文件 ##
@@ -95,7 +95,7 @@ sites- enabled 指向available文件的符号连接
 
 ## 实践 ##
 
-	/etc/apache2$ sudo vim apache2.conf 
+	/etc/apache2$ sudo vim apache2.conf
 
 	#<Directory /srv/>
 	#       Options Indexes FollowSymLinks
@@ -132,14 +132,18 @@ sites- enabled 指向available文件的符号连接
 	127.0.0.1	www.test.com
 
 这样我们访问不同的域名，就对应到了不同的主目录下面.运行成功
-	
+
+## 阿里云ECS设置虚拟主机 ##
+
+
+
 ## 问题 ##
 
 	AH00558: apache2: Could not reliably determine the server's fully qualified domain name, using 127.0.1.1. Set the 'ServerName' directive globally to suppress this message
 
 	#解决方法 sudo vim /etc/apache2/apache2.conf
 	#Server Name
-	ServerName 127.0.0.1 
+	ServerName 127.0.0.1
 
 	#sudo service apache2 restart
 
@@ -157,6 +161,3 @@ You don't have permission to access /info.php on this server.
         AllowOverride None
         Require all granted
 	</Directory>
-
-
-
