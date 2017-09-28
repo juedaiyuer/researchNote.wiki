@@ -3,7 +3,11 @@
 - [Powershell](https://github.com/juedaiyuer/researchNote/wiki/Powershell)
 - [DLL]()
 - [window查看端口](https://github.com/juedaiyuer/researchNote/wiki/winport)
+- [torrent文件类型下载](https://github.com/juedaiyuer/researchNote/wiki/torrent)
 
+## surface ##
+
+- [surface进入BIOS设置](https://github.com/juedaiyuer/researchNote/wiki/surfacebios)
 
 ## 软件列表 ##
 

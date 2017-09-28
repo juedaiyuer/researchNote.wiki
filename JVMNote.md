@@ -25,7 +25,7 @@ Java虚拟机包括一套字节码指令集、一组寄存器、一个栈、一�
 ![JVM](https://github.com/juedaiyuer/my_images/blob/master/java/jvm.jpg)
 
 
-##JVM执行程序的过程##
+## JVM执行程序的过程 ##
 
 1. 加载.class文件
 2. 管理并分配内存

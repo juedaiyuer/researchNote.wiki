@@ -2,6 +2,10 @@
 
 **一切皆文件**
 
+## OS ##
+
+- [ubunut个人主页](https://github.com/juedaiyuer/researchNote/wiki/ubuntuHomePage)
+
 ##  更新源 ##
 
 - [Ubuntu14.04更新源](https://github.com/juedaiyuer/researchNote/wiki/Ubuntu1404UpdateSource)
