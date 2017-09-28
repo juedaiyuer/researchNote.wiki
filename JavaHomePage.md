@@ -44,7 +44,7 @@
 ## NIO ##
 
 
-- [java-NIO](https://github.com/juedaiyuer/researchNote/wiki/javaNIO) 
+- [java-NIO](https://github.com/juedaiyuer/researchNote/wiki/javaNIO)
 - [NIO-ByteBuffer](https://github.com/juedaiyuer/researchNote/wiki/javaNIOByteBuffer)
 - [NIO-channel](https://github.com/juedaiyuer/researchNote/wiki/javaNIOChannel)
 - [NIO-Buffer](https://github.com/juedaiyuer/researchNote/wiki/javaNIOBuffer)
@@ -67,6 +67,7 @@
 
 - [Java虚拟机学习(1):体系结构内存模型ImportNew](http://www.importnew.com/22217.html)
 - [JVM笔记](https://github.com/juedaiyuer/researchNote/wiki/JVMNote)
+- [JVM笔记2](https://github.com/juedaiyuer/researchNote/wiki/jvmNote2)
 
 ## 日志 ##
 
@@ -169,18 +170,3 @@
 
 3 JAVASCRIPT从其名称含义是JAVA脚本，是在浏览器中运行的脚本语言，由于其大部分语法规范取自于JAVA语法规范，所以取名为JAVASCRIPT（其实和JAVA没多大关系，是由Netscape公司的Brendan Eich，在网景导航者浏览器上首次设计实现而成。因为Netscape与Sun合作，Netscape管理层希望它外观看起来像Java，因此取名为JavaScript）。JAVASCRIPT是一门基于对象的弱类型脚本编程语言,主要用来制作网页前台的技术.并且是现在比较热门的AJAX技术的核心.
 总的来说Java是用于后台的编程语言，JSP和JavaScript是用于前台页面编程
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

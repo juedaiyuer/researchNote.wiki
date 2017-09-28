@@ -1,6 +1,6 @@
-#JVM笔记#
+# JVM笔记 #
 
-##什么是Java虚拟机##
+## 什么是Java虚拟机 ##
 
 简单的说，一个JVM是一个软件模块，用于执行Java应用的字节码，并且把字节码转化到硬件，操作系统的指令。通过这样做，JVM允许Java程序在第一次编写后，不需要更改原始的代码，就能在不同的环境中执行。Java的可移植性是通往企业应用语言的关键：开发者并不需要为不同平台重写应用代码，因为JVM负责翻译和平台优化。  
 
@@ -15,7 +15,7 @@ JVM是一种用于计算设备的规范，它是一个虚构出来的计算机�
 Java虚拟机包括一套字节码指令集、一组寄存器、一个栈、一个垃圾回收堆和一个存储方法域  
 
 
-##JRE/JDK/JVM##
+## JRE/JDK/JVM ##
 
 - JRE(JavaRuntimeEnvironment，Java运行环境)，也就是Java平台。所有的Java 程序都要在JRE下才能运行。普通用户只需要运行已开发好的java程序，安装JRE即可。
 - JDK(Java Development Kit)是程序开发者用来编译、调试java程序用的开发工具包。JDK的工具也是Java程序，也需要JRE才能运行。为了保持JDK的独立性和完整性，在JDK的安装过程中，JRE也是安装的一部分。所以，在JDK的安装目录下有一个名为jre的目录，用于存放JRE文件。
@@ -35,8 +35,8 @@ JRE（java运行时环境）由JVM构造的java程序的运行环境，也是Jav
 
 操作系统装入JVM是通过jdk中Java.exe来完成，通过下面4步来完成JVM环境：  
 
-1. 创建JVM装载环境和配置 
-2. 装载JVM.dll 
+1. 创建JVM装载环境和配置
+2. 装载JVM.dll
 3. 初始化JVM.dll并挂界到JNIENV(JNI调用接口)实例
 4. 调用JNIENV实例装载并处理class类
 
@@ -48,7 +48,7 @@ JRE（java运行时环境）由JVM构造的java程序的运行环境，也是Jav
 
 1. 启动。启动一个Java程序时，一个JVM实例就产生了，任何一个拥有public static void main(String[] args)函数的class都可以作为JVM实例运行的起点
 2. 运行。main()作为该程序初始线程的起点，任何其他线程均由该线程启动。JVM内部有两种线程：守护线程和非守护线程，main()属于非守护线程，守护线程通常由JVM自己使用，java程序也可以表明自己创建的线程是守护线程
-3. 消亡。当程序中的所有非守护线程都终止时，JVM才退出；若安全管理器允许，程序也可以使用Runtime类或者System.exit()来退出 
+3. 消亡。当程序中的所有非守护线程都终止时，JVM才退出；若安全管理器允许，程序也可以使用Runtime类或者System.exit()来退出
 
 
 ##JVM体系结构##
