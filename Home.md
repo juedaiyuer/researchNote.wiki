@@ -144,6 +144,7 @@
 - [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [ThinkPHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPHomePage)
 - [树莓派个人主页](https://github.com/juedaiyuer/researchNote/wiki/RPIHomePage)
+- [飞行器个人主页]（）
 
 
 >异构运算，GPU....

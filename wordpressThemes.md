@@ -1,8 +1,10 @@
 # wordpress主题 #
 
 - [Peony MageeWP](https://github.com/juedaiyuer/researchNote/wiki/peonyMageewp) doing
+- [翠林竹sky](wpcuilinzhusky)
 - [Businessx使用记录](https://github.com/juedaiyuer/researchNote/wiki/businessx)
 - [simple melody](https://github.com/juedaiyuer/researchNote/wiki/simplemelody)
+- [Esteem](https://github.com/juedaiyuer/researchNote/wiki/wpEsteem)
 
 ## 博客主题 ##
 
