@@ -30,7 +30,7 @@ lanyu注册失效，只能留下回忆了。
 
 	alt+F12			intellij的命令行模式
 	ctrl+shift+A	查找所有intellij的命令
-	ctrl+shift+/	区域代码注释/**/ 代码注释后，再按取消注释
+	ctrl+shift+/	区域代码注释代码注释后，再按取消注释
 	psvm+tab		public static void main的快速生成
 	sout+tab		system.out.println的快速生成
 	alt+insert		创建class,interface....;在代码区域，快捷键为generate
@@ -46,7 +46,7 @@ lanyu注册失效，只能留下回忆了。
 
 	ctrl+shift+space	智能提示
 	ctrl+shift+enter	完成当前语句
-	
+
 
 ## 类，方法，文件定位 ##
 
@@ -86,6 +86,7 @@ lanyu注册失效，只能留下回忆了。
 - [ Intellij IDEA 使用技巧一](http://blog.csdn.net/wfp458113181wfp/article/details/24579781)
 - [Intellij IDEA调试功能使用总结](http://www.cnblogs.com/Bowu/p/4026117.html)
 - [IntelliJ IDEA 使用教程-极客学院wiki](http://wiki.jikexueyuan.com/project/intellij-idea-tutorial/)
+- [IntelliJ IDEA 15激活码（破解）](https://www.iteblog.com/archives/1542.html)
 
 
 >使用技巧目前正在浏览器中，随时查看

@@ -128,7 +128,9 @@
 - [数据库设计](https://github.com/juedaiyuer/researchNote/wiki/secKillDataBase)
 - [秒杀系统---DAO](https://github.com/juedaiyuer/researchNote/wiki/secKillDao)
 
+### java spring 前后端开发完整电商平台 ###
 
+- [java spring 前后端开发完整电商平台](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerce)
 
 ## source ##
 
@@ -144,6 +146,7 @@
 - [java并发编程实战(Brian Goetz)](http://jcip.net/)
 - [Runoob.com Java](http://www.runoob.com/)
 - [极客学院java-wiki](http://wiki.jikexueyuan.com/list/java/)
+- [过往回忆](https://www.iteblog.com/)
 
 
 

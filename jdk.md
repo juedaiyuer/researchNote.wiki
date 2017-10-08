@@ -3,6 +3,8 @@
 - [Oracle官方网站](http://www.oracle.com/technetwork/java/javase/overview/index.html)
 - [个人wiki 环境变量设置](https://github.com/juedaiyuer/researchNote/wiki/environmentVariable)
 
+![java/jdk.PNG](https://github.com/juedaiyuer/my_images/blob/master/java/jdk.PNG)
+
 ## 源代码安装 ##
 
 	#java set
@@ -11,7 +13,7 @@
 	export CLASSPATH=.:/usr/jdk1.8.0_65/jre/lib
 
 	#避免重启生效
-	source profile 
+	source profile
 
 
 ## apt-get安装方法 ##

@@ -144,8 +144,8 @@
 - [wordpress个人主页](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
 - [ThinkPHP个人主页](https://github.com/juedaiyuer/researchNote/wiki/ThinkPHPHomePage)
 - [树莓派个人主页](https://github.com/juedaiyuer/researchNote/wiki/RPIHomePage)
-- [飞行器个人主页]（）
-
+- [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
+- [图形学](https://github.com/juedaiyuer/researchNote/wiki/graphicsHomePage)
 
 >异构运算，GPU....
 
@@ -592,6 +592,7 @@
 
 ## 文化 ##
 
+- [文化个人主页](https://github.com/juedaiyuer/researchNote/wiki/cultureHomePage)
 - [故事大全---包含国学](http://m.gsdaquan.com/default.asp)
 - [起点中文网]()
 - [红袖添香]()

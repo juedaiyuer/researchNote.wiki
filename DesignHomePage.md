@@ -42,7 +42,12 @@
 - [伯乐在线-设计师大全](https://github.com/jobbole/awesome-design-cn)
 - [伯乐在线-资源](http://hao.jobbole.com/)
 - [站酷](http://www.zcool.com.cn/)
+- [知音漫客](http://www.zymk.cn/)
 
+## 公司 ##
+
+- [阅文集团](http://join.yuewen.com/index.html)
+- [幻维数码](http://www.shmds.com/index.html) -[Note](https://github.com/juedaiyuer/researchNote/wiki/hwsmNote)
 
 ## 资源库 ##
 
