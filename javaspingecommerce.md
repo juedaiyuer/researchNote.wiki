@@ -2,6 +2,9 @@
 
 ![java/javaspingecommerce/techpointintroduction.PNG](https://github.com/juedaiyuer/my_images/blob/master/java/javaspingecommerce/techpointintroduction.PNG)
 
+- [表结构](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerceTableStr)
+- [IDE介绍，工程搭建，组件](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerceideprointro)
+- [首页](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommercehomepage)
 
 ## source ##
 
