@@ -34,7 +34,8 @@ lanyu注册失效，只能留下回忆了。
 	psvm+tab		public static void main的快速生成
 	sout+tab		system.out.println的快速生成
 	alt+insert		创建class,interface....;在代码区域，快捷键为generate
-	ctrl+o			override
+	ctrl+o        override
+	ctrl+x        删除一行
 
 
 ### 位置定位 ###
