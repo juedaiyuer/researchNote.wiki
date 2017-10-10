@@ -8,6 +8,13 @@ install from PPA is much more convenient:
 	$ sudo apt-get update
 	$ sudo apt-get install wiznote
 
+## 使用点滴 ##
+
+隐藏  
+
+证书密码  
+
+
 
 
 ## source ##
