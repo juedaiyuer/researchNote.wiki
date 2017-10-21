@@ -282,7 +282,7 @@
 - [网络编程](https://github.com/juedaiyuer/researchNote/wiki/SocketHomePage)
 - [数据分析个人主页---笔记篇]()
 - [wordpress](https://github.com/juedaiyuer/researchNote/wiki/wordpressHomePage)
-- [项目管理---maven](https://github.com/juedaiyuer/researchNote/wiki/mavenNote)
+- [maven](https://github.com/juedaiyuer/researchNote/wiki/mavenHomePage)
 - [秒杀系统](https://github.com/juedaiyuer/researchNote/wiki/secKill)
 - [cms](https://github.com/juedaiyuer/researchNote/wiki/cmsHomePage)
 

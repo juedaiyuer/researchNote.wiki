@@ -26,6 +26,8 @@ lanyu注册失效，只能留下回忆了。
 
 　　http://idea.iteblog.com/key.php（激活成功，上面的两个没有尝试）
 
+![java/ideal/idealauth.PNG](https://github.com/juedaiyuer/my_images/blob/master/java/ideal/idealauth.PNG)
+
 ## 快捷键 ##
 
 	alt+F12			intellij的命令行模式

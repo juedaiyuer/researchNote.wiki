@@ -1,4 +1,4 @@
-#maven笔记#
+# maven笔记 #
 
 开发项目,需要下载各种各样的jar包,有用的,没用的,冲突的,项目还没有开始开发就臃肿的可以不要不要的.  
 项目管理工具,Maven,Ant,gradle...  
@@ -6,10 +6,10 @@
 bin:包含了mvn的运行脚本  
 boot:包含了一个类加载器的框架  
 
-##配置环境变量##
+## 配置环境变量 ##
 
 	vim /etc/profile	//配置环境变量
-	
+
 	#maven set
 	export M2_HOME=/home/juedaiyuer/apache-maven-3.3.9
 	export M2=$M2_HOME/bin
@@ -29,7 +29,7 @@ boot:包含了一个类加载器的框架
 	OS name: "linux", version: "3.19.0-56-generic", arch: "i386", family: "unix"
 
 
-##maven目录结构##
+## maven目录结构 ##
 
 	src
 		-main
@@ -43,13 +43,13 @@ boot:包含了一个类加载器的框架
 
 
 
-##第一次maven测试(without IDE)##
+## 第一次maven测试(without IDE) ##
 
 	//maven测试中用到
 	mkdir -p src/main/java test/java
 
-	/main/java/maven 目录	
-	
+	/main/java/maven 目录
+
 	package maven.example01;
 
 	public class HelloWorld
@@ -60,9 +60,9 @@ boot:包含了一个类加载器的框架
 		}
 	}
 
-	
-	/test/java/maven	
-	
+
+	/test/java/maven
+
 	package maven.example01;
 
 	import org.junit.*;
@@ -85,7 +85,7 @@ boot:包含了一个类加载器的框架
 
 	<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
 		<modelVersion>4.0.0</modelVersion>
-		
+
 		<groupId>maven</groupId>
 		<artifactId>maven-example01</artifactId>
 		<version>0.0.1SNAPSHOT</version>
@@ -118,7 +118,7 @@ archetype插件用于创建符合maven规定的目录骨架
 
 	mvn archetype:generate -DgroupId yourgroup -DartifactId yourartifactId -Dversion yourversion -Dpackage yourpackge
 
-##坐标与仓库##
+## 坐标与仓库 ##
 
 **pom.xml配置文档**
 
@@ -166,7 +166,7 @@ Release 稳定
 GA 正式发布  
 
 
-##eclipse下maven的使用##
+## eclipse下maven的使用 ##
 
 **查看IDE是否安装maven**
 window-preferences中查看是否有maven选项,如果有不用安装；  
@@ -199,7 +199,7 @@ add只需要选择JDK所在目录即可
 ![eclipse修改本机的maven](http://img.blog.csdn.net/20160513095539658)
 
 
-##生命周期和插件##
+## 生命周期和插件 ##
 
 **完整的项目构建过程**
 
@@ -212,7 +212,7 @@ default 构建项目
 site 生成项目站点  
 
 
-##pom.xml##
+## pom.xml ##
 
 坐标信息  
 
@@ -243,14 +243,14 @@ site 生成项目站点
 				groupId
 				artifactId
 				version
-				
 
-	parent 
+
+	parent
 	modules 聚合多个maven项目
 		module
 
 
-##maven的依赖管理##
+## maven的依赖管理 ##
 
 	<dependencies>
 	<dependency>
@@ -278,16 +278,16 @@ site 生成项目站点
 - 短路优先(优先解析路径短的)
 - 先声明先优先(如果路径长度相同)
 
-	
+
 	A->B->C->X(jar)
-	A->D->X(jar)	
+	A->D->X(jar)
 
 	优先解析路径短的
-	
+
 **聚合和继承**
 
 
-##使用maven构建web项目##
+## 使用maven构建web项目 ##
 
 new-maven-webapp  
 
@@ -300,10 +300,7 @@ new-maven-webapp
 
 ---
 
-#source#
+# source #
 
 1. imooc 项目管理利器--maven
 2. [mvnrepository](http://mvnrepository.com/)
-
-
-

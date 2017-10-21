@@ -7,6 +7,7 @@
 - [我来告诉你，草根程序员如何进入BAT](http://blog.jobbole.com/107224/)
 
 ## jar包 ##
+
 - [maven中央仓库](http://mvnrepository.com/)
 - [jarfire](http://cn.jarfire.org/)
 - [jar笔记与命令](https://github.com/juedaiyuer/researchNote/wiki/jarNote)
@@ -15,6 +16,7 @@
 
 - [eclipse笔记](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [IntelliJIDEA个人笔记](https://github.com/juedaiyuer/researchNote/wiki/IntelliJIDEA)
+- [maven](https://github.com/juedaiyuer/researchNote/wiki/mavenHomePage)
 
 ## 基础篇 ##
 
