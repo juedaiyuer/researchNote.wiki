@@ -18,6 +18,7 @@
 - [Xshell](https://github.com/juedaiyuer/researchNote/wiki/Xshell)
 - CPUz 检查硬件
 - [xftp](https://github.com/juedaiyuer/researchNote/wiki/xftp)
+- [qBittorrent]() 下载工具
 
 ## 清理垃圾 ##
 

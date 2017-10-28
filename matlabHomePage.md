@@ -1,6 +1,7 @@
 # Matlab个人主页 #
 
 - [ubuntu---matlab安装](https://github.com/juedaiyuer/researchNote/wiki/ubuntuInstallMatlab)
+- [matlab版本记录](https://github.com/juedaiyuer/researchNote/wiki/matlabversion)
 
 ## Matlab玩转AI ##
 
@@ -14,5 +15,3 @@
 
 
 ## 遗传算法 ##
-
-

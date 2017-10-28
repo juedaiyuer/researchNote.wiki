@@ -5,6 +5,7 @@
 - [需求分析 技术选型 架构设计](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerceratsad)
 - [表结构](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerceTableStr)
 - [IDE介绍，工程搭建，组件](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommerceideprointro)
+- [ideal maven创建工程](https://github.com/juedaiyuer/researchNote/wiki/idealmavenscpro)
 - [首页](https://github.com/juedaiyuer/researchNote/wiki/javaspingecommercehomepage)
 
 ## source ##

@@ -44,7 +44,7 @@ Web目录下src-main-(resources,webapp)
 
 Service下的pom.xml,声明parent
 
- 
+ Web用war打包
 
 
 

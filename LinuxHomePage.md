@@ -183,6 +183,7 @@
 - [Linux命令大全](http://man.linuxde.net/)
 - [Linux开源中文社区](https://linux.cn/)
 - ABBYY 图片识别软件，图转文
+- [Linux云计算从入门到精通 系列实战笔记](http://www.178linux.com/87104)
 
 
 ## web ##

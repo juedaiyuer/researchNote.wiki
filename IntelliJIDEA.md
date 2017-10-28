@@ -2,6 +2,8 @@
 
 ![java/intellijideal.png](https://github.com/juedaiyuer/my_images/blob/master/java/intellijideal.png)
 
+- [ideal和maven](https://github.com/juedaiyuer/researchNote/wiki/idealmaven)
+
 ## 安装 ##
 
 	sudo ./idea.sh
