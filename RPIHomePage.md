@@ -3,3 +3,13 @@
 - [远程登陆和使用树莓派命令行](https://github.com/juedaiyuer/researchNote/wiki/rpitelnetcmd)
 - [树莓派桌面](https://github.com/juedaiyuer/researchNote/wiki/rpiDesktop)
 - [树莓派HDMI](https://github.com/juedaiyuer/researchNote/wiki/rpiHDMI)
+
+## 家庭媒体库 ##
+
+- [家庭娱乐库个人实践](https://github.com/juedaiyuer/researchNote/wiki/rpimediacenter)
+- [用树莓派打造家庭影院媒体库+硬盘播放机+无人值守下载机](http://blog.csdn.net/cs9dn003/article/details/52623758)
+
+
+## source ##
+
+- [树莓派实验室](http://shumeipai.nxez.com/)

@@ -1,7 +1,7 @@
-#Latex个人笔记#
+# Latex个人笔记 #
 
 
 
-##source##
+## source ##
 
 - [latex](http://www.latex-project.org/)

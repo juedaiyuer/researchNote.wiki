@@ -1,5 +1,7 @@
 # Anaconda使用笔记 #
 
+- [Windows下anaconda的使用tensorflow](https://github.com/juedaiyuer/researchNote/wiki/windowsanaconda)
+
 ## 安装 ##
 
 使用清华大学开源软件镜像站下载较快
@@ -12,7 +14,7 @@ bash你下载的文件名称，比如下面的命令
 
 对于Mac、Linux系统，Anaconda安装好后，实际上就是在主目录下多了个文件夹（~/anaconda）而已，Windows会写入注册表。  
 
-install later anaconda tell you information 
+install later anaconda tell you information
 
 `You may wish to edit your .bashrc or prepend the Anaconda3 install location:`
 
@@ -40,7 +42,7 @@ TUNA 还提供了 Anaconda 仓库的镜像，运行以下命令:
     conda config --set show_channel_urls yes
 
     $ python
-    Python 3.6.0 |Anaconda 4.3.1 (64-bit)| (default, Dec 23 2016, 12:22:00) 
+    Python 3.6.0 |Anaconda 4.3.1 (64-bit)| (default, Dec 23 2016, 12:22:00)
     [GCC 4.4.7 20120313 (Red Hat 4.4.7-1)] on linux
     Type "help", "copyright", "credits" or "license" for more information.
 
@@ -109,7 +111,7 @@ env success install tell you as follow:
 
 进入环境后，前面会有这样的标识（新环境的名称为前缀）
 
-        
+
 	(py2tf10) juedaiyuer@juedaiyuer:~$
 
 [tensorflow官方提供的方法](https://www.tensorflow.org/install/install_linux#installing_with_anaconda)
@@ -155,5 +157,3 @@ conda的repo中的扩展不算太新，如果想要更新的，可能要用PyPI�
 - [Anaconda使用总结](http://python.jobbole.com/86236/)
 
 ## 输出笔记 ##
-
-

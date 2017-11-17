@@ -146,6 +146,7 @@
 - [树莓派个人主页](https://github.com/juedaiyuer/researchNote/wiki/RPIHomePage)
 - [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
 - [图形学](https://github.com/juedaiyuer/researchNote/wiki/graphicsHomePage)
+- [自动控制](https://github.com/juedaiyuer/researchNote/wiki/autocontrol)
 
 >异构运算，GPU....
 
