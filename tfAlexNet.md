@@ -14,3 +14,10 @@ ILSVRC2012比赛，top-5的错误率降低至16.4%
 - 提出了LRN层，对局部神经元的活动创建竞争机制，使得其中响应比较大的值变得相对更大，并抑制其它反馈较小的神经元，增强了模型的泛化能力
 - 使用了CUDA加速深度卷积网络的训练，利用GPU强大的并行计算能力，处理神经网络训练时大量的矩阵运算。
 - 数据增强
+
+![ai/Alexnet.png](https://github.com/juedaiyuer/my_images/blob/master/ai/Alexnet.png)
+
+## source ##
+
+- [ImageNet Classification With Deep Convolutional Neural Networks(Alex Krizhevsky Ilya Sutskever Geoffrey E.Hinton)  论文](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
+- [我看Alexnet 简书](http://www.jianshu.com/p/58168fec534d)

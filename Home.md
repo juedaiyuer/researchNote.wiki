@@ -147,6 +147,7 @@
 - [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
 - [图形学](https://github.com/juedaiyuer/researchNote/wiki/graphicsHomePage)
 - [自动控制](https://github.com/juedaiyuer/researchNote/wiki/autocontrol)
+- [企业软件](https://github.com/juedaiyuer/researchNote/wiki/enterprisesoftware)
 
 >异构运算，GPU....
 
@@ -167,7 +168,11 @@
 
 ## 虚拟 ##
 
+**容器**
+
 - [Docker个人主页](https://github.com/juedaiyuer/researchNote/wiki/dockerHomePage)
+- [kubernetes](https://github.com/juedaiyuer/researchNote/wiki/kubernetesHomePage)
+
 
 
 ## 服务器 ##

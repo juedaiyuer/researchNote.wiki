@@ -67,7 +67,7 @@
 
 ## java8 ##
 
-- 
+-
 
 ## JVM ##
 
@@ -113,6 +113,9 @@
 - [mybatis笔记(二)---优化配置](https://github.com/juedaiyuer/researchNote/wiki/myBatisNote2)
 - [源码分析]()
 
+## 阿里巴巴java工作手册 ##
+
+- [《阿里巴巴Java工作手册》学习笔记 博客园](http://www.cnblogs.com/wanliwang01/p/JavaStandard.html)
 
 
 ## Netty分析 ##

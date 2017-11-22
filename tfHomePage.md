@@ -8,7 +8,8 @@
 - [tensorflow 源代码 learn板块](https://github.com/juedaiyuer/researchNote/wiki/tfsclearn)
 - [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
->Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab. 
+>Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab.
+
 - [张量 tensor](https://github.com/juedaiyuer/researchNote/wiki/tensor)
 - [会话](https://github.com/juedaiyuer/researchNote/wiki/tfsession)
 - [tensorflow测试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowTest)
@@ -25,6 +26,7 @@
 - [rnn的一个小测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnntest)
 - [tensorflow deep dream 测试]() 一款基于 Inception 识别模型的神经网络视幻觉软件
 - [tensorflow实现自编码器](https://github.com/juedaiyuer/researchNote/wiki/tfautoencoder)
+- [tensorflow和kubernetes结合](https://github.com/juedaiyuer/researchNote/wiki/tfkubernetes)
 
 >CS231N 用于计算机视觉的深度学习和神经网络  
 
@@ -32,7 +34,7 @@
 
 >28*28 手写灰度数字  
 
-- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary) 
+- [MNIST 入门](https://github.com/juedaiyuer/researchNote/wiki/mnistprimary)
 - [MNIST机器学习](https://github.com/juedaiyuer/researchNote/wiki/mnist) 没有隐含层最浅的神经网络
 
 ## CNN ##
@@ -43,6 +45,7 @@
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [CIFAR-10数据集models上的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10modelscnn)
 - [Tensorflow实现AlexNet](https://github.com/juedaiyuer/researchNote/wiki/tfAlexNet)
+
 
 
 ### source ###
@@ -95,6 +98,10 @@
 
 - [guillaume-chevalier/LSTM-Human-Activity-Recognition](https://github.com/guillaume-chevalier/LSTM-Human-Activity-Recognition)
 
+## 链接 ##
+
+- [kubernetes](https://github.com/juedaiyuer/researchNote/wiki/kubernetesHomePage)
+
 ## source ##
 
 - [CNN怎么调参数？-知乎](https://www.zhihu.com/question/27962483?sort=created)
@@ -120,10 +127,9 @@
 ## Stanford ##
 
 - [CS 20SI: Tensorflow for Deep Learning Research](http://web.stanford.edu/class/cs20si/)
-- [cs 20SI:Tensorflow For Deep Learning Research Stanford Schedule and Syllabus](http://web.stanford.edu/class/cs20si/syllabus.html) 
+- [cs 20SI:Tensorflow For Deep Learning Research Stanford Schedule and Syllabus](http://web.stanford.edu/class/cs20si/syllabus.html)
 
 ## 知乎 ##
 
 - [CNN(卷积神经网络)、RNN(循环神经网络)、DNN(深度神经网络)的内部网络结构有什么区别？](https://www.zhihu.com/question/34681168)
 - [神经网络，人工智能这块怎么入门？ 知乎](https://www.zhihu.com/question/31497611)
-
