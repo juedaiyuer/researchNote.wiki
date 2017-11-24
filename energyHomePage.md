@@ -6,6 +6,7 @@
 - 综合智慧能源
 - [储能](https://github.com/juedaiyuer/researchNote/wiki/energyStorage)
 - [工控系统](https://github.com/juedaiyuer/researchNote/wiki/IndustrialControlSystem)
+- [利用python进行风玫瑰分析](https://github.com/juedaiyuer/researchNote/wiki/windrosepy)
 
 ## doing ##
 

@@ -26,6 +26,10 @@
 - [CNTK](https://github.com/juedaiyuer/researchNote/wiki/cntkHomePage)
 - [Deeplearning4j](https://github.com/juedaiyuer/researchNote/wiki/deeplearning4jHomePage)
 
+## 云服务器使用记录 ##
+
+- [云服务器使用记录](https://github.com/juedaiyuer/researchNote/wiki/aicloudserver)
+
 ## Note ##
 
 - [Anaconda使用笔记](https://github.com/juedaiyuer/researchNote/wiki/anaconda) 方便 使用
@@ -244,10 +248,3 @@
 - scikit-learn-docs.pdf（已归档）
 - 国务院关于印发新一代人工智能发展规划的通知国发〔2017〕35号.pdf 已归档
 - “十三五”国家科技创新规划.doc 已归档
-
-
-
-
-
-
-

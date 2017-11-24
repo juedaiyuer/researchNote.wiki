@@ -25,6 +25,9 @@
 - [simpleHTTPServer](https://github.com/juedaiyuer/researchNote/wiki/pysimpleHTTPServer)
 - [python操作Excel](https://github.com/juedaiyuer/researchNote/wiki/pyExcel)
 
+## 工具使用 ##
+
+- [jupyter](https://github.com/juedaiyuer/researchNote/wiki/jupyter)
 
 ## 模块 ##
 
@@ -100,6 +103,9 @@
 
 累积和CUSUM
 
+## 实践 ##
+
+- [利用python进行风玫瑰分析](https://github.com/juedaiyuer/researchNote/wiki/windrosepy)
 
 ## web框架 ##
 

@@ -74,9 +74,23 @@
 
 ## models ##
 
+**模型**
+
 - [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692) 里面的推荐 [models---github](https://github.com/tensorflow/models)
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [CIFAR-10数据集models上的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10modelscnn)
+
+在github上的地址如下：
+
+- [tensorflow/models](https://github.com/tensorflow/models)
+
+训练好的模型，可以作为预训练模型，caffe的模型位于caffe model zoo,利用工具将caffe模型转换成tensorflow模型：
+
+- [ethereon/caffe-tensorflow](https://github.com/ethereon/caffe-tensorflow)
+
+## 高级别框架系列 ##
+
+- [keras个人主页](https://github.com/juedaiyuer/researchNote/wiki/kerasHomePage)
 
 ## GDLnotes ##
 
@@ -123,6 +137,10 @@
 - [资源|TensorFlow实现流行机器学习算法教程汇集]() 为知笔记已归档
 - [Tensorflow](https://www.tensorflow.org/)
 - [tensorflow+入门笔记](http://blog.csdn.net/sinat_26917383/article/details/54667692)
+
+## github ##
+
+- [aymericdamien](https://github.com/aymericdamien)
 
 ## Stanford ##
 
