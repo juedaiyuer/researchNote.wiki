@@ -35,6 +35,7 @@
 - [zipfile](https://github.com/juedaiyuer/researchNote/wiki/pyzipfile)
 - [命令行解析模块 Argparse](https://github.com/juedaiyuer/researchNote/wiki/pyargparse)
 - [re 正则表达式](https://github.com/juedaiyuer/researchNote/wiki/pyre)
+- [图形图像处理pil](https://github.com/juedaiyuer/researchNote/wiki/pypil)
 
 ## collections ##
 

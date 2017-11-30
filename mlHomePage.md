@@ -45,6 +45,10 @@
 - [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 - [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
 
+## 语音 ##
+
+- [隐马尔可夫HMM](https://github.com/juedaiyuer/researchNote/wiki/HMM)
+
 ## 数据库 ##
 
 - [ImageNet数据库](http://www.image-net.org/)

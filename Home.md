@@ -148,6 +148,7 @@
 - [图形学](https://github.com/juedaiyuer/researchNote/wiki/graphicsHomePage)
 - [自动控制](https://github.com/juedaiyuer/researchNote/wiki/autocontrol)
 - [企业软件](https://github.com/juedaiyuer/researchNote/wiki/enterprisesoftware)
+- [区域链](https://github.com/juedaiyuer/researchNote/wiki/blockchain)
 
 >异构运算，GPU....
 

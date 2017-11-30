@@ -6,6 +6,10 @@
 - [keras模型](https://github.com/juedaiyuer/researchNote/wiki/kerasModel)
 - [keras lstm测试](https://github.com/juedaiyuer/researchNote/wiki/kerasLstmTest) v2.0.2
 
+## 函数 ##
+
+- [Dense](https://github.com/juedaiyuer/researchNote/wiki/kerasDense)
+
 ### source ###
 
 - [keras中文文档](http://keras-cn.readthedocs.io/en/latest/)

@@ -60,6 +60,14 @@
 - [tensorflow源代码-lstm v1.0](https://github.com/juedaiyuer/researchNote/wiki/tfsourcelstm) v1.0
 - [tensorflow rnn 测试](https://github.com/juedaiyuer/researchNote/wiki/tfrnnV012) V0.12.0 PTB数据集
 
+## 强化学习 ##
+
+**Reinforcement Learning**
+
+## GAN ##
+
+- [tensorflow实现AC-GAN](https://github.com/juedaiyuer/researchNote/wiki/tfacgan)
+
 ## tf.nn 模块 ##
 
 - [tf nn模块](https://github.com/juedaiyuer/researchNote/wiki/tfnn)

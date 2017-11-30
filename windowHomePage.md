@@ -5,6 +5,10 @@
 - [window查看端口](https://github.com/juedaiyuer/researchNote/wiki/winport)
 - [torrent文件类型下载](https://github.com/juedaiyuer/researchNote/wiki/torrent)
 
+## CMD ##
+
+- [cmd杂记](https://github.com/juedaiyuer/researchNote/wiki/cmdnote)
+
 ## surface ##
 
 - [surface进入BIOS设置](https://github.com/juedaiyuer/researchNote/wiki/surfacebios)
