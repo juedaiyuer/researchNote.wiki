@@ -45,13 +45,19 @@
 - [CIFAR-10数据集的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10tfcnn) 32×32图像
 - [CIFAR-10数据集models上的CNN](https://github.com/juedaiyuer/researchNote/wiki/cifar10modelscnn)
 - [Tensorflow实现AlexNet](https://github.com/juedaiyuer/researchNote/wiki/tfAlexNet)
-
+- [TensorFlow实现VGGNet](https://github.com/juedaiyuer/researchNote/wiki/tfvggnet)
 
 
 ### source ###
 
 - [斯坦福在线卷积神经网络课程](http://cs231n.github.io/convolutional-networks/)
 - [卷积神经网络（CNN） 知乎](https://www.zhihu.com/topic/20043586/hot)
+
+## CapsNet ##
+
+**Geoffrey Hiton推出，欲取代CNN.胶囊网络**
+
+- [Dynamic Routing Between Capsules（Geoffrey E. Hinton）](https://arxiv.org/pdf/1710.09829v1.pdf)
 
 ## RNN ##
 

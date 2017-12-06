@@ -4,6 +4,8 @@
 
 - [ideal和maven](https://github.com/juedaiyuer/researchNote/wiki/idealmaven)
 
+- [intellij里玩python](https://github.com/juedaiyuer/researchNote/wiki/intellijpy)
+
 ## 安装 ##
 
 	sudo ./idea.sh

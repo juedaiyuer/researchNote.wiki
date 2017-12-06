@@ -1,5 +1,10 @@
 # pycharm个人笔记 #
 
+## 激活 ##
+
+    http://idea.iteblog.com/key.php
+
+
 
 ## 设置python版本 ##
 

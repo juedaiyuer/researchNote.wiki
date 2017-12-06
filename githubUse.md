@@ -1,12 +1,12 @@
-#Github个人笔记#
+# Github个人笔记 #
 
-##查看github star排行榜##
+## 查看github star排行榜 ##
 
 	star:>数字		查看star数的仓库
 	location:China	搜索指定地区用户USER
 
 
-##精准分享关键代码##
+## 精准分享关键代码 ##
 
 比如你有一个文件里的某一行代码写得非常酷炫或者关键，想分享一下。 可以在url后面加上'#L行号'
 
@@ -14,7 +14,7 @@
 
 	url#L开始行号--L结束行号
 
-##通过提交的msg自动关闭issues##
+## 通过提交的msg自动关闭issues ##
 
 比如有人提交了个issues https://github.com/AlloyTeam/AlloyTouch/issues/6 然后你去主干上改代码，改完之后提交填 msg 的时候，填入：
 
@@ -31,18 +31,23 @@
 - resolves
 - resolved
 
+## 关于pdf ##
 
-##通过HTML方式嵌入Github##
+github上可以显示pdf文档
 
 
-##gitattributes设置项目语言##
+
+## 通过HTML方式嵌入Github ##
+
+
+## gitattributes设置项目语言 ##
 
 创建.gitattributes
 
-	*. html linguist - language = JavaScript
+    *. html linguist - language = JavaScript
 
 
-##查看自己项目的访问数据##
+## 查看自己项目的访问数据 ##
 
 Graphs--Traffic
 
@@ -74,5 +79,3 @@ Graphs--Traffic
 ##source##
 
 - [Git&GitHub不完全指南](https://segmentfault.com/bookmark/1230000003102652)
-
-
