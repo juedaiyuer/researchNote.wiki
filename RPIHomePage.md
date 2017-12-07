@@ -3,6 +3,7 @@
 - [远程登陆和使用树莓派命令行](https://github.com/juedaiyuer/researchNote/wiki/rpitelnetcmd)
 - [树莓派桌面](https://github.com/juedaiyuer/researchNote/wiki/rpiDesktop)
 - [树莓派HDMI](https://github.com/juedaiyuer/researchNote/wiki/rpiHDMI)
+- [烧录系统](https://github.com/juedaiyuer/researchNote/wiki/rpiBurnsystem)
 
 ## 家庭媒体库 ##
 
