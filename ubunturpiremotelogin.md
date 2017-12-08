@@ -30,6 +30,34 @@ connection information(查看网线端你的电脑的ip),我的这个是10.42.0.
 	? (10.42.0.11) 位于 b8:27:eb:30:ae:22 [ether] 在 eth0
 	? (192.168.1.1) 位于 9c:21:6a:6a:15:d6 [ether] 在 wlan0
 
+## 配置wifi ##
+
+    $ sudo vi /etc/wpa_supplicant/wpa_supplicant.conf 
+
+	network={
+		    ssid="TP-LINK_301"
+		    psk="yourpassword"
+
+	}
+
+查看是否连接成功
+
+	$ ifconfig wlan0
+	wlan0     Link encap:Ethernet  HWaddr b8:27:eb:65:fb:77  
+		      inet addr:192.168.1.137  Bcast:192.168.1.255  Mask:255.255.255.0
+		      inet6 addr: fe80::c7f0:cf15:8e20:c0a5/64 Scope:Link
+		      UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+		      RX packets:37 errors:0 dropped:0 overruns:0 frame:0
+		      TX packets:35 errors:0 dropped:0 overruns:0 carrier:0
+		      collisions:0 txqueuelen:1000 
+		      RX bytes:4391 (4.2 KiB)  TX bytes:6710 (6.5 KiB)
+
+
+wlan0
+
+
+
+
 ## VNC ##
 
 修改VNC Password
@@ -37,6 +65,12 @@ connection information(查看网线端你的电脑的ip),我的这个是10.42.0.
     $ vncpasswd
 
 访问申请者，ubuntu本机安装VNC。也可以说本地端安装vncviewer
+
+
+
+## source ##
+
+- [树莓派3代－命令行配置wifi无线连接](http://blog.csdn.net/huayucong/article/details/51376279)
 
 
 
