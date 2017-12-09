@@ -4,6 +4,7 @@
 - [树莓派桌面](https://github.com/juedaiyuer/researchNote/wiki/rpiDesktop)
 - [树莓派HDMI](https://github.com/juedaiyuer/researchNote/wiki/rpiHDMI)
 - [烧录系统](https://github.com/juedaiyuer/researchNote/wiki/rpiBurnsystem)
+- [连接wifi](https://github.com/juedaiyuer/researchNote/wiki/rpiwifi)
 
 ## 家庭媒体库 ##
 
@@ -14,3 +15,4 @@
 ## source ##
 
 - [树莓派实验室](http://shumeipai.nxez.com/)
+- [树莓派官网](https://www.raspberrypi.org/)
