@@ -13,6 +13,10 @@
 - [wp 多站点](https://github.com/juedaiyuer/researchNote/wiki/wpmultistation)
 - [wp 无法访问](https://github.com/juedaiyuer/researchNote/wiki/wpcannotaccess) 插件，主题出现错误容易导致
 - [wp备份](https://github.com/juedaiyuer/researchNote/wiki/wpbackup)
+- [wordpress固定链接](https://github.com/juedaiyuer/researchNote/wiki/wppermalink)
+- [文章缩略图]()
+- [微博插件](https://github.com/juedaiyuer/researchNote/wiki/wpweibo)
+- [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
 
 ## 图片存储 ##
 

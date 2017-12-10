@@ -5,6 +5,7 @@
 - [wp 无法访问](https://github.com/juedaiyuer/researchNote/wiki/wpcannotaccess) 插件，主题出现错误容易导致
 - [WP-phpMyAdmin](https://github.com/juedaiyuer/researchNote/wiki/wpphpmyadmin)  在后台直接使用phpMyAdmin管理数据库
 - [七牛云插件](https://github.com/juedaiyuer/researchNote/wiki/wpjam) wpjam
+- [WP Super Cache快速缓存插件](https://github.com/juedaiyuer/researchNote/wiki/wpsupercache)
 
 ## wp管理相关 ##
 
