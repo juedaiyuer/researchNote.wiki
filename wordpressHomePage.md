@@ -18,6 +18,10 @@
 - [微博插件](https://github.com/juedaiyuer/researchNote/wiki/wpweibo)
 - [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
 
+## SEO ##
+
+- [Yoast](https://github.com/juedaiyuer/researchNote/wiki/wpyoastseo)
+
 ## 图片存储 ##
 
 虽然目前不需要考虑，但是也要注意提上日程

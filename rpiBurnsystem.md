@@ -1,6 +1,6 @@
 # 烧录系统 #
 
-进入官网https://www.raspberrypi.org/downloads/，里面有相应的系统镜像
+[进入官网](https://www.raspberrypi.org/downloads/)，里面有相应的系统镜像
 
 SD卡格式化工具 SD Formatter 4.0
 
@@ -15,6 +15,7 @@ SD卡格式化工具 SD Formatter 4.0
 ## 系统表单 ##
 
 - kail linux
+- window系统（）
 
 ## 一些记录 ##
 

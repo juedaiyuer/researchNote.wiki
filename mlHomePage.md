@@ -44,6 +44,7 @@
 - [神经网络](https://github.com/juedaiyuer/researchNote/wiki/nn)
 - [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 - [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
+- [AGI](https://github.com/juedaiyuer/researchNote/wiki/agi)
 
 ## 语音 ##
 
