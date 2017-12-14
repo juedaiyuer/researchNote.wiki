@@ -185,6 +185,10 @@
 - [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
 - [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
 
+## 人物 ##
+
+- [徐立](http://www.lxu.me/) 计算机视觉 商汤科技 
+
 ## 代表公司 ##
 
 - [陌上花科技](http://www.dress-plus.com/)
