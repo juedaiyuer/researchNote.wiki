@@ -18,7 +18,7 @@
 >手里有粮，心中不慌
 
 - Everything 一款文件搜索工具
-- putty
+- [putty](https://github.com/juedaiyuer/researchNote/wiki/putty)
 - [Xshell](https://github.com/juedaiyuer/researchNote/wiki/Xshell)
 - CPUz 检查硬件
 - [xftp](https://github.com/juedaiyuer/researchNote/wiki/xftp)

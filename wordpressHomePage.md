@@ -17,6 +17,7 @@
 - [文章缩略图]()
 - [微博插件](https://github.com/juedaiyuer/researchNote/wiki/wpweibo)
 - [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
+- [wordpress主题存放位置](https://github.com/juedaiyuer/researchNote/wiki/wpthemelocation)
 
 ## SEO ##
 
@@ -39,6 +40,7 @@
 - [511遇见 不一样的遇见 wordpress](http://www.511yj.com/wordpress)
 - [我爱水煮鱼 BLOG](http://blog.wpjam.com/)
 - [toptheme wordpress](http://www.toptheme.org/)
+- [理解和利用wordpress中的数据 wordpress大学](https://www.wpdaxue.com/series/data-in-wordpress/)
 
 ## 知乎 ##
 

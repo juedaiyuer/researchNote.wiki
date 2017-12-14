@@ -209,7 +209,6 @@
 - [eclipse](https://github.com/juedaiyuer/researchNote/wiki/eclipse)
 - [emacs](https://github.com/juedaiyuer/researchNote/wiki/emacsHomePage)
 - [RSS](https://github.com/juedaiyuer/researchNote/wiki/rss)
-- [secureRCT]()
 - [网站工具](https://github.com/juedaiyuer/researchNote/wiki/websiteTool)
 - [Jenkins]()
 - [VS Code-微软](https://github.com/juedaiyuer/researchNote/wiki/vsCode) （专业的、强大的、开源的、社区超强的、免费的、跨平台的，不给其他编辑器留活路的）
@@ -217,6 +216,10 @@
 - [Atom](https://github.com/juedaiyuer/researchNote/wiki/atom)
 - [TeamViewer](https://github.com/juedaiyuer/researchNote/wiki/teamviewer) 远程控制 基本打通所有平台
 
+### 远程连接 ##
+
+- [secureRCT]()
+- [putty](https://github.com/juedaiyuer/researchNote/wiki/putty)
 
 ### 代码托管 ###
 

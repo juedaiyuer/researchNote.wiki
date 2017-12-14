@@ -185,6 +185,13 @@
 - [深度学习5种框架介绍包括官网，优缺点等-About云](http://www.aboutyun.com/thread-20305-1-1.html)
 - [Deep Learning Papers Reading Roadmap-Github](https://github.com/songrotek/Deep-Learning-Papers-Reading-Roadmap)
 
+## 代表公司 ##
+
+- [陌上花科技](http://www.dress-plus.com/)
+- [旷世科技](https://www.faceplusplus.com.cn/)
+- [科大讯飞](http://www.xfyun.cn/)
+- [地平线](http://www.horizon.ai/)
+
 ## blog ##
 
 - [LeftNotEasy - Wangda Tan](http://www.cnblogs.com/LeftNotEasy/)

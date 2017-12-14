@@ -3,8 +3,9 @@
 - [算法个人主页](https://github.com/juedaiyuer/researchNote/wiki/AlgorithmHomePage)
 - [hadoop个人主页](https://github.com/juedaiyuer/researchNote/wiki/hadoopHomePage)
 - [spark个人主页](https://github.com/juedaiyuer/researchNote/wiki/sparkHomePage)
-- [ElasticSearch个人主页]()  分布式存储和搜索引擎
-- [kafka]()  大数据缓存
+- [ElasticSearch个人主页](elasticsearch)  分布式存储和搜索引擎
+- [kafka](kafka)  大数据缓存
+- [Zookeeper](zookeeper)
 - [Flume个人主页](https://github.com/juedaiyuer/researchNote/wiki/FlumeHomePage) 分布式，高可用的海量数据聚合系统
 - [storm]()  实时大数据处理
 - [heron]()  实时大数据处理
@@ -73,5 +74,3 @@ HR与大数据的经理看的是你的“学历”“专业”“经验”
 
 挺好的，听说培训完还有同学之间相互证明工作经验、面试话术培训等等，可能一开始进不了大公司，可以先找小公司混着，过段时间再去大公司，虽然无耻点，但不得不说很管用。-_-||
 这个世界，需要更多混子。--------鲁迅
-
-
