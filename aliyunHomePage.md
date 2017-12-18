@@ -4,6 +4,7 @@
 
 ECS
 - [HiTSDB 高性能时间序列数据库](https://github.com/juedaiyuer/researchNote/wiki/HiTSDBaliyun)
+- [解析添加二级域名](https://github.com/juedaiyuer/researchNote/wiki/addsldaliyun)
 
 ## source ##
 

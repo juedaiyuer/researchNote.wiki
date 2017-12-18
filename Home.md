@@ -339,7 +339,7 @@
 - 单片机
 - robot
 - 3D打印
-- 树霉派
+
 
 >将来有时间了，一定玩玩仿真，都没有继续深入  
 
@@ -426,7 +426,7 @@
 
 ### 云 ###
 
-- [阿里云](https://www.aliyun.com/?utm_medium=text&utm_source=bdbrand&utm_campaign=bdbrand&utm_content=se_32492)
+- [阿里云](https://www.aliyun.com/?utm_medium=text&utm_source=bdbrand&utm_campaign=bdbrand&utm_content=se_32492) --- [阿里云个人使用笔记](https://github.com/juedaiyuer/researchNote/wiki/aliyunHomePage)
 - [百度云]()
 - [七牛云](https://www.qiniu.com/)
 

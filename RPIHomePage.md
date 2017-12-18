@@ -8,6 +8,7 @@
 - [树莓派HDMI](https://github.com/juedaiyuer/researchNote/wiki/rpiHDMI)
 - [烧录系统](https://github.com/juedaiyuer/researchNote/wiki/rpiBurnsystem)
 - [连接wifi](https://github.com/juedaiyuer/researchNote/wiki/rpiwifi)
+- [树莓派的FTP](https://github.com/juedaiyuer/researchNote/wiki/rpiftp)
 
 ## 家庭媒体库 ##
 
