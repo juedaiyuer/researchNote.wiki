@@ -5,6 +5,10 @@
 ## OS ##
 
 - [ubunut个人主页](https://github.com/juedaiyuer/researchNote/wiki/ubuntuHomePage)
+- Fedora
+- openbsd
+- kail
+- mint
 
 ##  更新源 ##
 
@@ -109,6 +113,7 @@
 - [youtube-dl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要被名字骗了，其实它什么都能下
 - [chown](https://github.com/juedaiyuer/researchNote/wiki/chown)
 - [压缩包]()
+- [查看版本 系统位数](https://github.com/juedaiyuer/researchNote/wiki/versionosdigit)
 
 
 ### 磁盘管理 ###

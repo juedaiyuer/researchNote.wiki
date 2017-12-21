@@ -1,5 +1,7 @@
 # 为知笔记使用笔记 #
 
+- [博客离线撰写工具 为知](https://github.com/juedaiyuer/researchNote/wiki/wizofflinewriter)
+
 ## Ubuntu ##
 
 install from PPA is much more convenient:
@@ -13,9 +15,6 @@ install from PPA is much more convenient:
 隐藏  
 
 证书密码  
-
-
-
 
 ## source ##
 

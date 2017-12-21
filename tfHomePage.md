@@ -6,7 +6,7 @@
 
 - [tensorflow的目录结构](https://github.com/juedaiyuer/researchNote/wiki/tfdictionarystructure) 源代码
 - [tensorflow 源代码 learn板块](https://github.com/juedaiyuer/researchNote/wiki/tfsclearn)
-- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序
+- [tensorflow安装](https://github.com/juedaiyuer/researchNote/wiki/tensorflowInstall) 安装，测试运行小程序;pip安装
 - [tensorflow的一次尝试](https://github.com/juedaiyuer/researchNote/wiki/tensorflowFirstTest)
 >Sample code for "Tensorflow and deep learning, without a PhD" presentation and code lab.
 

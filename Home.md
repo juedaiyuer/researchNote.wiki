@@ -149,7 +149,7 @@
 - [自动控制](https://github.com/juedaiyuer/researchNote/wiki/autocontrol)
 - [企业软件](https://github.com/juedaiyuer/researchNote/wiki/enterprisesoftware)
 - [区域链](https://github.com/juedaiyuer/researchNote/wiki/blockchain)
-- [工业控制](https://github.com/juedaiyuer/researchNote/wiki/industrialcontrol )
+- [工业控制](https://github.com/juedaiyuer/researchNote/wiki/industrialcontrol)  工控
 
 >异构运算，GPU....
 
@@ -326,8 +326,7 @@
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 - [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
 
-工控机，研祥  
-
+ 
 电子设计，嵌入式  
 
 

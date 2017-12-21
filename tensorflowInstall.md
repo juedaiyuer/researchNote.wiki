@@ -2,6 +2,10 @@
 
 ## 1. pip安装 ##
 
+终端使用以下的命令，来确保系统上所有的包都是新的
+  sudo apt-get update
+  sudo apt-get upgrade
+
 Install pip (or pip3 for python3) if it is not already installed:
 
 	# Ubuntu/Linux 64-bit
@@ -13,8 +17,15 @@ Install pip (or pip3 for python3) if it is not already installed:
 
 Successfully installed funcsigs-1.0.2 mock-2.0.0 pbr-1.10.0 protobuf-3.1.0 six-1.10.0 tensorflow-0.12.0
 
-
 找到合适的安装包URL  
+
+**当apt安装失败的时候，采用下面的方法**
+
+脚本安装pip
+
+    $ curl -O https://raw.github.com/pypa/pip/master/contrib/get-pip.py
+
+    $ python get-pip.py
 
 
 ## 2. 源代码编译安装 ##
@@ -66,3 +77,4 @@ Successfully installed funcsigs-1.0.2 mock-2.0.0 pbr-1.10.0 protobuf-3.1.0 six-1
 
 - [TensorFlow官方网站](https://www.tensorflow.org/get_started/os_setup#pip_installation)
 - [tensorflow下载与安装 极客学院wiki](http://wiki.jikexueyuan.com/project/tensorflow-zh/get_started/os_setup.html)
+- [Python包管理工具——Pip](http://blog.csdn.net/olanlanxiari/article/details/48086917)
