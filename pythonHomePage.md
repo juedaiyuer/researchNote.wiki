@@ -24,6 +24,7 @@
 - [ipynb文件类型](https://github.com/juedaiyuer/researchNote/wiki/ipynb)
 - [simpleHTTPServer](https://github.com/juedaiyuer/researchNote/wiki/pysimpleHTTPServer)
 - [python操作Excel](https://github.com/juedaiyuer/researchNote/wiki/pyExcel)
+- [下载工具 youtubedl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要看名称，其实什么都可以下
 
 ## 工具使用 ##
 

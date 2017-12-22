@@ -46,6 +46,7 @@
 - [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
 - [AGI](https://github.com/juedaiyuer/researchNote/wiki/agi)
 
+
 ## 语音 ##
 
 - [隐马尔可夫HMM](https://github.com/juedaiyuer/researchNote/wiki/HMM)
@@ -187,7 +188,7 @@
 
 ## 人物 ##
 
-- [徐立](http://www.lxu.me/) 计算机视觉 商汤科技 
+- [徐立](http://www.lxu.me/) 计算机视觉 商汤科技
 
 ## 代表公司 ##
 

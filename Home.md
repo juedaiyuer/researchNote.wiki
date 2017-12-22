@@ -150,6 +150,8 @@
 - [企业软件](https://github.com/juedaiyuer/researchNote/wiki/enterprisesoftware)
 - [区域链](https://github.com/juedaiyuer/researchNote/wiki/blockchain)
 - [工业控制](https://github.com/juedaiyuer/researchNote/wiki/industrialcontrol)  工控
+- [3D打印](https://github.com/juedaiyuer/researchNote/wiki/3Dprint)
+
 
 >异构运算，GPU....
 
@@ -326,7 +328,7 @@
 - [FPGA个人主页](https://github.com/juedaiyuer/researchNote/wiki/FPGAHomePage)
 - [无人机](https://github.com/juedaiyuer/researchNote/wiki/UAVHomePage)
 
- 
+
 电子设计，嵌入式  
 
 
@@ -337,7 +339,7 @@
 - DSP
 - 单片机
 - robot
-- 3D打印
+
 
 
 >将来有时间了，一定玩玩仿真，都没有继续深入  
