@@ -10,6 +10,10 @@
 - [连接wifi](https://github.com/juedaiyuer/researchNote/wiki/rpiwifi)
 - [树莓派的FTP](https://github.com/juedaiyuer/researchNote/wiki/rpiftp)
 
+## 服务器教程 ##
+
+- [树莓派3 搭建基于LAMP的web服务器](https://github.com/juedaiyuer/researchNote/wiki/rpilamp)
+
 ## 家庭媒体库 ##
 
 - [家庭娱乐库个人实践](https://github.com/juedaiyuer/researchNote/wiki/rpimediacenter)

@@ -18,6 +18,7 @@
 - [微博插件](https://github.com/juedaiyuer/researchNote/wiki/wpweibo)
 - [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
 - [wordpress主题存放位置](https://github.com/juedaiyuer/researchNote/wiki/wpthemelocation)
+- [wordpress修改页脚版权信息](https://github.com/juedaiyuer/researchNote/wiki/wpfooter)
 
 ## SEO ##
 

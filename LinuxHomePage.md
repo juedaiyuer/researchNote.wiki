@@ -51,7 +51,7 @@
 - [终端](https://github.com/juedaiyuer/researchNote/wiki/terminal)
 - [ps](https://github.com/juedaiyuer/researchNote/wiki/ps)
 - [下载工具 youtubedl](https://github.com/juedaiyuer/researchNote/wiki/youtubedl) 不要看名称，其实什么都可以下
-
+- [关机命令](https://github.com/juedaiyuer/researchNote/wiki/linuxshutdown)
 
 ## ubuntu使用笔记 ##
 
