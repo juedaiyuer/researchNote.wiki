@@ -19,6 +19,9 @@
 - [家庭娱乐库个人实践](https://github.com/juedaiyuer/researchNote/wiki/rpimediacenter)
 - [用树莓派打造家庭影院媒体库+硬盘播放机+无人值守下载机](http://blog.csdn.net/cs9dn003/article/details/52623758)
 
+## 玩法 ##
+
+- [有哪些对树莓派的有趣改造和扩展应用？ 知乎](https://www.zhihu.com/question/20697024)
 
 ## source ##
 
