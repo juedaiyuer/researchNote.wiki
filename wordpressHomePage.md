@@ -19,16 +19,29 @@
 - [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
 - [wordpress主题存放位置](https://github.com/juedaiyuer/researchNote/wiki/wpthemelocation)
 - [wordpress修改页脚版权信息](https://github.com/juedaiyuer/researchNote/wiki/wpfooter)
+- [wordpress文章形式](https://github.com/juedaiyuer/researchNote/wiki/wpformarticle)
 
 ## SEO ##
 
 - [Yoast](https://github.com/juedaiyuer/researchNote/wiki/wpyoastseo)
+
+## 备份 ##
+
+- [wordpress备份](https://github.com/juedaiyuer/researchNote/wiki/wpbackup)
+
+## 微信 ##
+
+- [wordpress 微信相关](https://github.com/juedaiyuer/researchNote/wiki/wpweixin) include:草料二维码
 
 ## 图片存储 ##
 
 虽然目前不需要考虑，但是也要注意提上日程
 
 - [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
+
+## 站内视频 ##
+
+- [wordpress插入腾讯视频](https://github.com/juedaiyuer/researchNote/wiki/wptengxunvideo)
 
 ## source ##
 
@@ -42,6 +55,10 @@
 - [我爱水煮鱼 BLOG](http://blog.wpjam.com/)
 - [toptheme wordpress](http://www.toptheme.org/)
 - [理解和利用wordpress中的数据 wordpress大学](https://www.wpdaxue.com/series/data-in-wordpress/)
+
+## wordpress优秀博主 ##
+
+- [陌小雨](http://www.dedewp.com/)
 
 ## 知乎 ##
 

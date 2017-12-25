@@ -7,7 +7,7 @@
 - [Businessx使用记录](https://github.com/juedaiyuer/researchNote/wiki/businessx)
 - [simple melody](https://github.com/juedaiyuer/researchNote/wiki/simplemelody)
 - [Esteem](https://github.com/juedaiyuer/researchNote/wiki/wpEsteem)
-- [twenty fourteen](https://github.com/juedaiyuer/researchNote/wiki/wptwentyfourteen)
+- [twenty fourteen](https://github.com/juedaiyuer/researchNote/wiki/wptwentyfourteen) 正在用于juedaiyuer
 
 ## 付费主题 ##
 
