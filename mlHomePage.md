@@ -45,6 +45,7 @@
 - [神经网络 知乎个人笔记](https://github.com/juedaiyuer/researchNote/wiki/zhihuAI)
 - [深度学习-理解视角](https://github.com/juedaiyuer/researchNote/wiki/dlvisualangle) 不同角度看DL
 - [AGI](https://github.com/juedaiyuer/researchNote/wiki/agi)
+- [开源机器人项目个人集锦](https://github.com/juedaiyuer/researchNote/wiki/opensourcerobotprocollection)
 
 
 ## 语音 ##
@@ -196,6 +197,7 @@
 - [旷世科技](https://www.faceplusplus.com.cn/)
 - [科大讯飞](http://www.xfyun.cn/)
 - [地平线](http://www.horizon.ai/)
+- [波士顿动力]() [关于它的个人集锦](https://github.com/juedaiyuer/researchNote/wiki/bostondynamicsmynote)
 
 ## blog ##
 
