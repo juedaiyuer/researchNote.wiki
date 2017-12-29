@@ -20,4 +20,7 @@
 
     <embed name="tenvideo_flash_player_1514201106010" width="100%" height="100%" align="middle" id="tenvideo_flash_player_1514201106010" pluginspage="http://get.adobe.com/cn/flashplayer/" src="https://imgcache.qq.com/tencentvideo_v1/player/TPout.swf?max_age=86400&amp;v=20140714" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" bgcolor="#000000" quality="high" flashvars="vid=g0506agnxzt&amp;tpid=0&amp;showend=1&amp;showcfg=1&amp;searchbar=1&amp;pic=//shp.qpic.cn/qqvideo_ori/0/g0506agnxzt_496_280/0&amp;shownext=1&amp;list=2&amp;autoplay=0" wmode="direct">
 
+关于它的资源查看，可以在网页上的腾讯视频上，复制HTML代码。
+
+
 ## 插件wp-video ##

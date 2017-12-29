@@ -14,7 +14,6 @@
 - [wp 无法访问](https://github.com/juedaiyuer/researchNote/wiki/wpcannotaccess) 插件，主题出现错误容易导致
 - [wp备份](https://github.com/juedaiyuer/researchNote/wiki/wpbackup)
 - [wordpress固定链接](https://github.com/juedaiyuer/researchNote/wiki/wppermalink)
-- [文章缩略图]()
 - [微博插件](https://github.com/juedaiyuer/researchNote/wiki/wpweibo)
 - [3D Tag Cloud](https://github.com/juedaiyuer/researchNote/wiki/wp3dtagcloud)
 - [wordpress主题存放位置](https://github.com/juedaiyuer/researchNote/wiki/wpthemelocation)
@@ -32,6 +31,10 @@
 ## 微信 ##
 
 - [wordpress 微信相关](https://github.com/juedaiyuer/researchNote/wiki/wpweixin) include:草料二维码
+
+## 文章展示 ##
+
+- [文章缩略图]()
 
 ## 图片存储 ##
 
@@ -59,6 +62,7 @@
 ## wordpress优秀博主 ##
 
 - [陌小雨](http://www.dedewp.com/)
+- [Timle](http://www.timle.cn/)
 
 ## 知乎 ##
 
