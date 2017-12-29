@@ -64,6 +64,10 @@
 - [陌小雨](http://www.dedewp.com/)
 - [Timle](http://www.timle.cn/)
 
+## 书籍 ##
+
+- 深入解析wordpress
+
 ## 知乎 ##
 
 - [国内企业网站建设为什么不用WordPress？](https://www.zhihu.com/question/48634948)
