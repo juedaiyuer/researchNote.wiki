@@ -63,6 +63,10 @@
 
 - [陌小雨](http://www.dedewp.com/)
 - [Timle](http://www.timle.cn/)
+- [酷壳 coolshell](https://coolshell.cn/) 左耳朵耗子
+- [BanYuner](http://www.banyuner.com/)
+- [知更鸟](http://zmingcx.com/)
+- [磊子的博客](http://www.favortt.com/)
 
 ## 书籍 ##
 

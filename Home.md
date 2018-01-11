@@ -33,7 +33,7 @@
 
 ### 自己的博客 ###
 
-- [整站开发Pro](https://github.com/juedaiyuer/researchNote/wiki/websiteHomePage) 整站开发记录
+- [整站开发Pro](https://github.com/juedaiyuer/researchNote/wiki/websiteHomePage) 整站开发记录，网站研究，网站开发
 - [CSDN博客](http://blog.csdn.net/alive2012)
 - [博客园](http://www.cnblogs.com/juedaiyuer/)
 
@@ -151,6 +151,7 @@
 - [区域链](https://github.com/juedaiyuer/researchNote/wiki/blockchain)
 - [工业控制](https://github.com/juedaiyuer/researchNote/wiki/industrialcontrol)  工控
 - [3D打印](https://github.com/juedaiyuer/researchNote/wiki/3Dprint)
+- [大型机](https://github.com/juedaiyuer/researchNote/wiki/mainframe)
 
 
 >异构运算，GPU....
@@ -317,7 +318,9 @@
 - [CG个人主页](https://github.com/juedaiyuer/researchNote/wiki/cgHomePage)
 
 
-## weapon && 军事##
+## weapon ##
+
+军事
 
 - [weapon](https://github.com/juedaiyuer/researchNote/wiki/weaponHomePage)
 
@@ -338,9 +341,6 @@
 - PLC
 - DSP
 - 单片机
-- robot
-
-
 
 >将来有时间了，一定玩玩仿真，都没有继续深入  
 
@@ -498,6 +498,7 @@
 - [JeffreyZhao](https://github.com/JeffreyZhao)---赵劼
 - [Milo Yip](https://github.com/miloyip)
 - [研究者July](https://github.com/julycoding)-七月在线创始人兼CEO
+- [酷壳 COOLSHELL](https://coolshell.cn/) 左耳朵耗子
 
 ### Blog && 博客 ###
 
@@ -540,7 +541,7 @@
 - [hzlzh](http://hzlzh.io/)
 - Milo Yip---游戏程序员、《游戏引擎架构》译者
 - [刘未鹏](http://mindhacks.cn/)---《暗时间》作者---[他的豆瓣](https://www.douban.com/people/pongba/)---[他的知乎](https://www.zhihu.com/people/pongba/answers)
-- 陈皓(左耳朵耗子)
+- [陈皓(左耳朵耗子)](https://coolshell.cn/)
 - 云风
 - 陈硕
 - 王垠
