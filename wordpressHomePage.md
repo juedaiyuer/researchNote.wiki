@@ -46,6 +46,10 @@
 
 - [wordpress插入腾讯视频](https://github.com/juedaiyuer/researchNote/wiki/wptengxunvideo)
 
+## Debug ##
+
+- [调试笔记](https://github.com/juedaiyuer/researchNote/wiki/wpdebug)
+
 ## source ##
 
 - [wordpress中文文档](http://codex.wordpress.org.cn/%E9%A6%96%E9%A1%B5)
