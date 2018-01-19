@@ -3,6 +3,10 @@
     mkdir twentyfourteenmy
     chown user:group twentyfourteenmy
 
+## 必须的style.css文件 ##
+
+
+汉化版问题，找不到父主题，需要下载？
 
 
 ## source ##

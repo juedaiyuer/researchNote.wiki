@@ -28,6 +28,7 @@
 ## 插件 ##
 
 - [wordpress插件](https://github.com/juedaiyuer/researchNote/wiki/wpplugin)
+- [wordpress支持PDF](https://github.com/juedaiyuer/researchNote/wiki/wppdf)
 
 
 ## 登陆页面 ##

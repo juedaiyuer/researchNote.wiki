@@ -15,3 +15,4 @@
 通过掷骰子这个例子来说明，易懂  
 
 - [一文搞懂HMM（隐马尔可夫模型） 博客园](https://www.cnblogs.com/skyme/p/4651331.html)
+- [如何用简单易懂的例子解释隐马尔可夫模型？](https://www.zhihu.com/question/20962240)

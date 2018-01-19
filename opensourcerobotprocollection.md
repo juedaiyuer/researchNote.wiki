@@ -111,3 +111,7 @@ Android项目Tower,通过3DRservice(另一个APP,主要用于将远程连接过�
 - [有哪些有趣的开源机器人项目？ 知乎](https://www.zhihu.com/question/37075464)
 - [GitHub 上有哪些机器人、无人机、自动控制等方面的有趣项目？ 知乎](https://www.zhihu.com/question/36611383/answer/91330365)
 - [玩转无人机 知乎](https://www.zhihu.com/roundtable/drone)
+- [为什么机器人研究了几十年，还是给人感觉没有太大进展？](https://www.zhihu.com/question/22056195)
+- [为什么一个应届本科生想找一个机器人相关的工作，却鲜有公司，为什么这么难？](https://www.zhihu.com/question/29984796)
+- [有哪些著名的机器人公司和机器人实验室？](https://www.zhihu.com/question/19826366)
+- [尝试揭开Boston Dynamics新发布Atlas后空翻的面纱——其背后的技术浅析 雷锋网](https://www.leiphone.com/news/201711/xkfiTZu08fmd3PPv.html)

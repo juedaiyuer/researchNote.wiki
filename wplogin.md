@@ -16,3 +16,4 @@ wordpress使用BING美图作为登陆页面背景
 ## source ##
 
 - [如何自定义WordPress的登录页面（Logo/链接/文本）](https://www.wpdaxue.com/custom-wordpress-login-page.html)
+- [20大最佳WordPress主题登陆页面](http://sc.chinaz.com/info/160830134459.htm)
