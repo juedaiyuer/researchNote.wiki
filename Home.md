@@ -264,6 +264,10 @@
 
 - [arXiv](https://github.com/juedaiyuer/researchNote/wiki/arXiv)
 
+### 思维导图 ###
+
+- XMind
+
 ### Tools source ##
 
 - [有哪些软件堪称「神器」，却不为大众所知？ 知乎](https://www.zhihu.com/question/36546814)

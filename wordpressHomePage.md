@@ -5,7 +5,6 @@
 - [wordpress 初步记录](https://github.com/juedaiyuer/researchNote/wiki/wordpressNote)
 - [wordpress主题](https://github.com/juedaiyuer/researchNote/wiki/wordpressThemes)
 - [wordpress菜单](https://github.com/juedaiyuer/researchNote/wiki/wordpressmenu)
-- [wordpress插件](https://github.com/juedaiyuer/researchNote/wiki/wpplugin)
 - [wordpress数据库表说明](https://github.com/juedaiyuer/researchNote/wiki/wpdbtable)
 - [wordpress无插件实现带缩略图的随机小文章](https://github.com/juedaiyuer/researchNote/wiki/wpnopluinarticles)
 - [wordpress小工具](https://github.com/juedaiyuer/researchNote/wiki/wptool)
@@ -19,6 +18,21 @@
 - [wordpress主题存放位置](https://github.com/juedaiyuer/researchNote/wiki/wpthemelocation)
 - [wordpress修改页脚版权信息](https://github.com/juedaiyuer/researchNote/wiki/wpfooter)
 - [wordpress文章形式](https://github.com/juedaiyuer/researchNote/wiki/wpformarticle)
+- [防止复制](https://github.com/juedaiyuer/researchNote/wiki/wpnocopy)
+- [wordpress的more标签](https://github.com/juedaiyuer/researchNote/wiki/wpmore)
+
+## 主题 ##
+
+- [wordpress在主题的基础上建立子主题](https://github.com/juedaiyuer/researchNote/wiki/wpchildtheme)
+
+## 插件 ##
+
+- [wordpress插件](https://github.com/juedaiyuer/researchNote/wiki/wpplugin)
+
+
+## 登陆页面 ##
+
+- [登陆页面](https://github.com/juedaiyuer/researchNote/wiki/wplogin)
 
 ## SEO ##
 
@@ -34,13 +48,14 @@
 
 ## 文章展示 ##
 
-- [文章缩略图]()
+- [文章缩略图](https://github.com/juedaiyuer/researchNote/wiki/wppostthumbnails)
 
-## 图片存储 ##
+## 图片 ##
 
 虽然目前不需要考虑，但是也要注意提上日程
 
 - [wordpress图片库](https://github.com/juedaiyuer/researchNote/wiki/wpPic)
+- [图片压缩插件无损WP Smush](https://github.com/juedaiyuer/researchNote/wiki/wpsmush)
 
 ## 站内视频 ##
 
@@ -49,6 +64,14 @@
 ## Debug ##
 
 - [调试笔记](https://github.com/juedaiyuer/researchNote/wiki/wpdebug)
+
+## 搜索 ##
+
+- [wordpress搜索](https://github.com/juedaiyuer/researchNote/wiki/wpsearch)
+
+## 优化 ##
+
+
 
 ## source ##
 
@@ -62,6 +85,7 @@
 - [我爱水煮鱼 BLOG](http://blog.wpjam.com/)
 - [toptheme wordpress](http://www.toptheme.org/)
 - [理解和利用wordpress中的数据 wordpress大学](https://www.wpdaxue.com/series/data-in-wordpress/)
+- [逍遥乐](http://www.luoxiao123.cn/)
 
 ## wordpress优秀博主 ##
 
@@ -71,6 +95,8 @@
 - [BanYuner](http://www.banyuner.com/)
 - [知更鸟](http://zmingcx.com/)
 - [磊子的博客](http://www.favortt.com/)
+- [googlo乐趣公园](https://googlo.me/)
+- [Wopus](http://www.wopus.org/)
 
 ## 书籍 ##
 

@@ -7,6 +7,7 @@
 - [七牛云插件](https://github.com/juedaiyuer/researchNote/wiki/wpjam) wpjam
 - [WP Super Cache快速缓存插件](https://github.com/juedaiyuer/researchNote/wiki/wpsupercache)
 - [WordPress和阿里云对象存储OSS配置](https://github.com/juedaiyuer/researchNote/wiki/wpaliyunoss) 阿里云OSS的使用笔记
+- [访问者地球仪](https://github.com/juedaiyuer/researchNote/wiki/wprevlvermaps)
 
 ## wp管理相关 ##
 
