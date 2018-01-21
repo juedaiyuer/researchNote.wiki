@@ -50,6 +50,7 @@
 ## 文章展示 ##
 
 - [文章缩略图](https://github.com/juedaiyuer/researchNote/wiki/wppostthumbnails)
+- [文章显示](https://github.com/juedaiyuer/researchNote/wiki/wppostshow)
 
 ## 图片 ##
 
@@ -88,7 +89,7 @@
 - [理解和利用wordpress中的数据 wordpress大学](https://www.wpdaxue.com/series/data-in-wordpress/)
 - [逍遥乐](http://www.luoxiao123.cn/)
 
-## wordpress优秀博主 ##
+## wordpress博主 ##
 
 - [陌小雨](http://www.dedewp.com/)
 - [Timle](http://www.timle.cn/)
@@ -98,6 +99,9 @@
 - [磊子的博客](http://www.favortt.com/)
 - [googlo乐趣公园](https://googlo.me/)
 - [Wopus](http://www.wopus.org/)
+- [511遇见](http://www.511yj.com/)
+- [solagirl](http://www.solagirl.net/)
+- [小影志](https://c7sky.com/)
 
 ## 书籍 ##
 
