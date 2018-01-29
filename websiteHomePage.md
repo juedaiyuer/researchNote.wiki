@@ -4,6 +4,7 @@
 - [企业邮箱](https://github.com/juedaiyuer/researchNote/wiki/enterprisemail)
 - [about me](https://github.com/juedaiyuer/researchNote/wiki/aboutme)
 - [12306网站研究](https://github.com/juedaiyuer/researchNote/wiki/12306research)
+- [SEO](https://github.com/juedaiyuer/researchNote/wiki/seo)
 
 ## 商业化 ##
 

@@ -64,6 +64,13 @@
       </body>
       </html>
 
+## cosy主题下的底部版权 ##
+
+    Copyright © 2017-2018 能源互联网 Design by juedaiyuer  <br />
+    <span>友情链接</span><li><a href="https://www.nicetheme.cn">NICETHEME</a></li>
+
+
 ## source ##
 
 - [WordPress添加底部页脚动态版权时间](http://www.timle.cn/copyright.html)
+- [在Wordpress底部添加Copyright ©和时间](https://jingyan.baidu.com/article/64d05a025b016ade55f73bbb.html)

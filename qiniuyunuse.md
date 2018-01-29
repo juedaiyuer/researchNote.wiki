@@ -4,7 +4,16 @@
 
 网站的二级域名：
 
+## 原图保护 ##
 
+## window下的工具QSunSync ##
+
+- [qiniu/QSunSync](https://github.com/qiniu/QSunSync)
+
+需要安装一定的依赖库
+
+- .Net Framework 4.0支持
+- SQLite
 
 ## source ##
 

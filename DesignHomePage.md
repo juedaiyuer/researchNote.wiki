@@ -57,6 +57,7 @@
 - [花瓣](http://huaban.com/)
 - LOFTER
 - [Deviantant](http://www.deviantart.com/)
+- [成都模特](http://chengdumote.com/)
 
 ## QQ空间关注 ##
 
