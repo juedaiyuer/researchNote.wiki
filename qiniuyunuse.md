@@ -18,3 +18,4 @@
 ## source ##
 
 - [如何使用七牛云做为图床？](https://zhuanlan.zhihu.com/p/20380531)
+- [软件开发工具包 七牛](https://developer.qiniu.com/sdk#community-plugin)

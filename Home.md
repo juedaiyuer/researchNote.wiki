@@ -408,6 +408,7 @@
 - [博文视点](http://www.broadview.com.cn/)
 - [七月在线](http://julyedu.com/)
 - [无所不能](http://www.wusuobuneng.com/)
+- [Linux公社](http://www.linuxidc.net/forum.php)---[个人Note](https://github.com/juedaiyuer/researchNote/wiki/linuxidcmyNote)
 
 
 ### source ###
